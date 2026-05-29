@@ -1,0 +1,163 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra tạo mới Shipping Type thành công,,,Kiểm tra tạo mới Shipping Type thành công,"1. Account: Odoo Ops / Admin
+2. Data:
+",,,,,,,,,"1. Vào Odoo > Sales > Configuration > Shipping Types > Click Create
+2. Vào Odoo > Sales > Configuration > Shipping Method > Tạo mới hoặc Edit 1 method","Name: Liquid Line
+Status: Enable","- Record được lưu thành công
+- Trong field Shipping type (x_shipping_type) hiển thị giá trị 'Liquid Line' để chọn",
+,,,Kiểm tra cập nhật đổi tên Shipping Type ở các màn hình liên quan,,,Kiểm tra cập nhật đổi tên Shipping Type ở các màn hình liên quan,"1. Account: Odoo Ops / Admin
+2. Data:
+Đã có Shipping type 'Liquid Line' được gán cho Shipping Method 'US Liquid' và Product 'Perfume 50ml'",,,,,,,,,"1. Vào Odoo > Configuration > Shipping Types > Edit name 'Liquid Line'
+2. Kiểm tra Shipping Method 'US Liquid'
+3. Kiểm tra Product 'Perfume 50ml'",Name mới: Liquid Line Updated,"- Update name thành công
+- Field Shipping type hiển thị 'Liquid Line Updated'
+- Field Shipping method hiển thị 'Liquid Line Updated'",
+,,,Kiểm tra không cho phép disable/delete Shipping Type đang được sử dụng,,,Kiểm tra không cho phép disable/delete Shipping Type đang được sử dụng,"1. Account: Odoo Ops / Admin
+2. Data:
+Đã có Shipping type 'Oversize' được gán cho Shipping Method 'US Oversize (id: 123)' và Product 'Big Teddy Bear'",,,,,,,,,"1. Vào Odoo > Configuration > Shipping Types > Chọn 'Oversize'
+2. Toggle Disable status
+3. Click Action > Delete",,"- Báo lỗi: 'This shipping type has been set for US Oversize (123) and Big Teddy Bear. Please check again.' (khi disable)
+- Báo lỗi tương tự khi delete",
+,,,Kiểm tra bắt buộc Product phải có ít nhất 1 Shipping Type,,,Kiểm tra bắt buộc Product phải có ít nhất 1 Shipping Type,"1. Account: Odoo Ops / Admin
+2. Data:
+Product 'Normal T-shirt' đang có Shipping type 'Standard'",,,,,,,,,"1. Vào Odoo > Product > Mở 'Normal T-shirt' > Click Edit
+2. Xóa bỏ tất cả các giá trị trong field Shipping method (x_shipping_method)
+3. Select 'Standard' shipping type > Click Save",Remove all shipping method -> add 'Standard',"- Hệ thống báo lỗi validation bắt buộc điền shipping method, không cho phép save.
+- Product được lưu thành công khi có data.",
+,,,Kiểm tra Quotation chỉ hiển thị Shipping Method khớp với Shipping Type của Product,,,Kiểm tra Quotation chỉ hiển thị Shipping Method khớp với Shipping Type của Product,"1. Account: Odoo Ops / Admin
+2. Data:
+Product 'Powerbank 10000mAh' được gán type 'Battery'.
+Shipping method SM_Battery có type 'Battery'.
+Shipping method SM_Standard có type 'Standard'.",,,,,,,,,"1. Tạo Quotation mới
+2. Add product: Powerbank 10000mAh",Product: Powerbank 10000mAh,- List shipping method khả dụng cho quotation chỉ hiển thị 'SM_Battery'. Không hiển thị 'SM_Standard'.,
+,,,Kiểm tra Quotation báo lỗi khi cân nặng Product vượt quá giới hạn của Shipping Method,,,Kiểm tra Quotation báo lỗi khi cân nặng Product vượt quá giới hạn của Shipping Method,"1. Account: Odoo Ops / Admin
+2. Data:
+Product 'Liquid Detergent' (weight = 0.5kg) được gán type 'Liquid'.
+Shipping method SM_Liquid (type 'Liquid') chỉ hỗ trợ weight >= 0.8kg.",,,,,,,,,"1. Tạo Quotation mới
+2. Add product: Liquid Detergent (variant: 500ml, id: 999)",Product variant ID: 999,- Báo lỗi: 'Product weight 500ml (999) invalid. Please check again',
+,,,Kiểm tra hệ thống chọn mặc định Shipping Method đi US có giá rẻ nhất trong Quotation,,,Kiểm tra hệ thống chọn mặc định Shipping Method đi US có giá rẻ nhất trong Quotation,"1. Account: Odoo Ops / Admin
+2. Data:
+Product 'Shoes' type 'Standard'.
+Các SM_Standard đi US: SM_US_Fast ($8), SM_US_Eco ($4).
+SM_Standard đi CA: SM_CA ($3).",,,,,,,,,"1. Tạo Quotation mới
+2. Add product: Shoes
+3. Kiểm tra màn hình quotation detail",Destination: US,"- Tạo quotation thành công
+- Shipping method được select mặc định là 'SM_US_Eco' (cost $4, thấp nhất đi US).",
+,,,Kiểm tra logic fallback cho các Product cũ không có Shipping Type,,,Kiểm tra logic fallback cho các Product cũ không có Shipping Type,"1. Account: Odoo Ops / Admin
+2. Data:
+Product 'Old Mug' (tạo trước tính năng, type = null). Weight = 0.3kg.
+SM_3 support weight 0.3kg.",,,,,,,,,"1. Tạo Quotation mới
+2. Add product: Old Mug",,"- Quotation hiển thị tất cả các shipping method thỏa mãn điều kiện cân nặng (0.3kg) theo logic cũ, bao gồm SM_3.",
+,,,Kiểm tra hiển thị phí ship theo Shipping Type tại màn hình Fulfill order,,,Kiểm tra hiển thị phí ship theo Shipping Type tại màn hình Fulfill order,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Order #1001 có chứa Product 'Wine' (type 'Liquid')",,,,,,,,,"1. Vào SBFF > Fulfill orders > Chọn order #1001
+2. Kiểm tra shipping fee",Order ID: 1001,- Màn hình hiển thị shipping cost được tính toán theo shipping method của type 'Liquid'.,
+,,,Kiểm tra báo lỗi khi Fulfill order tới địa chỉ không được Shipping Type hỗ trợ,,,Kiểm tra báo lỗi khi Fulfill order tới địa chỉ không được Shipping Type hỗ trợ,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Order #1002 ship tới 'Vietnam'. Product 'Battery Pack' (type 'Battery'). Không có shipping method 'Battery' nào support ship tới 'Vietnam'.",,,,,,,,,1. Vào SBFF > Fulfill orders > Chọn order #1002,"Order ID: 1002, Location: Vietnam",- Màn hình fulfill hiển thị lỗi order không thể ship do location không được setup trong shipping type.,
+,,,Kiểm tra tự động tách kiện hàng (split package) khi Fulfill order có line ship đặc biệt,,,Kiểm tra tự động tách kiện hàng (split package) khi Fulfill order có line ship đặc biệt,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Order #1003 gồm: 1x 'T-Shirt' (type 'Standard'), 1x 'Perfume' (type 'Liquid')",,,,,,,,,"1. Vào SBFF > Fulfill orders > Chọn order #1003
+2. Thực hiện fulfill order",Order ID: 1003,"- Hệ thống tự động tách thành 2 packages riêng biệt: 1 package dùng shipping method 'Standard', 1 package dùng shipping method 'Liquid'.",
+,,,Kiểm tra cập nhật lại Shipping Method khi thực hiện Change Mapping lúc Fulfill order,,,Kiểm tra cập nhật lại Shipping Method khi thực hiện Change Mapping lúc Fulfill order,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Order #1004 đang map product A (type 'Standard')",,,,,,,,,"1. Vào Fulfill orders > Order #1004 > Change mapping
+2. Replace/Change sang product B (type 'Liquid')",Order ID: 1004,"- Shipping method của item được cập nhật sang method của type 'Liquid', shipping cost update tương ứng.",
+,,,Kiểm tra hiển thị Shipping Type và công thức tính shipping rate cho AliExpress product trên PlusBase Catalog,,,Kiểm tra hiển thị Shipping Type và công thức tính shipping rate cho AliExpress product trên PlusBase Catalog,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+- Product AliExpress có phí ship Ali Standard Shipping đến Mỹ = $2.4
+- Product cost gốc (không tính giá flashsale/new user deal).
+- Cấu hình consul Y = 0.99.
+- Odoo Ops set Shipping Type cho product này là 'AliExpress Standard'.",,,,,,,,,"1. Login PlusBase Merchant > Catalog > Search Product
+2. Mở Product detail > Tab Pricing / Shipping info
+3. Kiểm tra Product cost và Shipping fee hiển thị (First item & Additional item).","Ali Standard Ship: $2.4
+X: 0.6, Y: 0.99
+First item: $3.99
+Add item: $2.0","- Shipping type hiển thị đúng 'AliExpress Standard'.
+- Product cost = Ali product cost (không trừ discount Flashsales/New User Deals).
+- First item ship hiển thị = $3.99 (Công thức: Ali Standard Shipping $2.4 + X làm tròn $0.6 + Y $0.99).
+- Additional item ship hiển thị = $2.0 (Công thức: (First item $3.99 + 0.01)/2 + 0.01).",
+,,,Kiểm tra tính toán Profit trong Order Detail sau khi Fulfill đơn có Shipping Type đặc biệt,,,Kiểm tra tính toán Profit trong Order Detail sau khi Fulfill đơn có Shipping Type đặc biệt,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Order #1005 đã được fulfill thành công. Chứa Product 'Liquid Perfume' (Shipping Type: Liquid).",,,,,,,,,"1. Vào màn hình quản lý Orders > Mở Order Detail #1005
+2. Kiểm tra phần Profit calculation.",Profit formula,- Lợi nhuận được tính toán chính xác theo công thức: Profit = Revenue - Basecost - Shipping Cost (tính theo type Liquid) - Handling Fee.,
+,,,Kiểm tra tính phí ship First + Additional cho nhiều sản phẩm cùng Shipping Type đặc biệt mà không tách kiện,,,Kiểm tra tính phí ship First + Additional cho nhiều sản phẩm cùng Shipping Type đặc biệt mà không tách kiện,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Order #1006 gồm 2 sản phẩm A và B. Cả 2 đều thuộc cùng Shipping Type 'Liquid'.",,,,,,,,,"1. Vào màn hình Fulfill orders > Chọn order #1006
+2. Thực hiện fulfill order
+3. Kiểm tra thông tin kiện hàng (package) và phí ship.",Order ID: 1006 (2 items Liquid),"- Hệ thống gom chung vào 1 package, KHÔNG tách kiện (do cùng type Liquid).
+- Phí ship được cộng dồn theo công thức First item + Additional item của type Liquid.",
+,,,Kiểm tra thay đổi cấu hình Shipping Type trên Odoo đồng bộ ngay lập tức sang PlusBase,,,Kiểm tra thay đổi cấu hình Shipping Type trên Odoo đồng bộ ngay lập tức sang PlusBase,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Product 'PB Mug' đang được gán type 'POD STANDARD' trên Odoo và hiển thị tương ứng trên PlusBase Catalog.",,,,,,,,,"1. Tại Odoo, đổi Shipping Type của 'PB Mug' sang 'POD FAST'
+2. Nhấn Save
+3. Sang PlusBase Merchant > Catalog > Search 'PB Mug' và kiểm tra tab Shipping info.",Product: PB Mug,"- Thông tin Shipping Type trên PlusBase được cập nhật thành 'POD FAST' ngay lập tức (không bị delay/cache).
+- Phí ship hiển thị tương ứng với type mới.",
+,,,Kiểm tra hiển thị phương thức vận chuyển và tính phí ship khi 1 product dropship config nhiều shipping method,,,Kiểm tra hiển thị phương thức vận chuyển và tính phí ship khi 1 product dropship config nhiều shipping method,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Product 'Smart Watch' được cấu hình 2 shipping methods trên hệ thống: Standard và Fast.",,,,,,,,,"1. Tại Merchant Dashboard, vào Catalog > Tìm product 'Smart Watch' > Mở Product detail > Tab Pricing / Shipping info.
+2. Thực hiện add to cart và tiến hành Checkout trên Storefront.
+3. Tại bước shipping method của màn hình Checkout, chọn lần lượt từng phương thức vận chuyển.","Product: Smart Watch, Shipping methods: Standard, Fast","- Ở màn Catalog / Product detail hiển thị đủ cả 2 phương thức vận chuyển (Standard và Fast) kèm giá và thời gian tương ứng.
+- Ở màn Checkout, hiển thị đủ các phương thức để buyer lựa chọn.
+- Khi chọn phương thức nào thì phí ship tổng của đơn hàng được cập nhật tương ứng với giá của phương thức đó.",
+,,,Kiểm tra hiển thị thông tin shipping của product tại màn hình Product Request sau khi có Quotation,,,Kiểm tra hiển thị thông tin shipping của product tại màn hình Product Request sau khi có Quotation,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Merchant đã tạo Private Request cho link AliExpress. Odoo Ops đã hoàn thành Quotation và setup shipping cho product này.",,,,,,,,,"1. Tại  Dashboard, vào Dropship > Product Request > Chọn request đã có kết quả Quotation.
+2. Kiểm tra thông tin Shipping info hiển thị trong trang chi tiết.",Request ID có quotation.,- Thông tin phương thức vận chuyển (Shipping method) và phí ship (Shipping fee) hiển thị chính xác theo dữ liệu đã được Odoo Ops cấu hình.,
+,,,Kiểm tra hiển thị thông tin shipping tại màn hình Product Detail sau khi import sản phẩm vào store,,,Kiểm tra hiển thị thông tin shipping tại màn hình Product Detail sau khi import sản phẩm vào store,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Merchant thực hiện import 1 sản phẩm dropship từ Catalog / Private Request vào store.",,,,,,,,,"1. Tại Dashboard, vào Products > All products.
+2. Chọn sản phẩm vừa được import.
+3. Kéo xuống phần Shipping và kiểm tra thông tin hiển thị.",Product đã import.,"- Thông tin shipping type, các phương thức vận chuyển và chi phí được đồng bộ và hiển thị chính xác giống trên Catalog/Request.",
+,,,Kiểm tra tính phí ship tổng và hiển thị thông tin vận chuyển khi Checkout đơn hàng mix Dropship và POD,,,Kiểm tra tính phí ship tổng và hiển thị thông tin vận chuyển khi Checkout đơn hàng mix Dropship và POD,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Sản phẩm A là Dropship.
+Sản phẩm B là POD.",,,,,,,,,"1. Add sản phẩm A (Dropship) và sản phẩm B (POD) vào giỏ hàng.
+2. Chuyển sang màn hình Checkout.
+3. Kiểm tra phần tính toán phí ship (Shipping method line) và thời gian giao hàng.",Cart mix Dropship + POD,"- Tổng phí ship = phí ship của sản phẩm Dropship + phí ship của sản phẩm POD.
+- Thời gian giao hàng (Estimated Delivery) hiển thị dải thời gian tương ứng (thường cover khoảng thời gian của cả 2).",
+,,,Kiểm tra hệ thống tách kiện đơn hàng mix Dropship và POD sau khi checkout thành công,,,Kiểm tra hệ thống tách kiện đơn hàng mix Dropship và POD sau khi checkout thành công,"1. Account: Shop Merchant
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-product-level.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-product-level-prod.onshopbase.com
+2. Data:
+Đơn hàng #1007 mix sản phẩm Dropship và POD đã thanh toán thành công.",,,,,,,,,"1. Tại Merchant Dashboard, vào Orders > Mở chi tiết đơn hàng #1007.
+2. Vào mục Fulfillment để kiểm tra kiện hàng.",Order ID: 1007 (Mix Dropship + POD),"- Hệ thống tự động tách thành 2 kiện hàng (packages) riêng biệt.
+- Item POD được tách thành kiện riêng để routing về xưởng in POD.
+- Item Dropship được tách thành kiện riêng chờ xử lý fulfillment của luồng Dropship.",

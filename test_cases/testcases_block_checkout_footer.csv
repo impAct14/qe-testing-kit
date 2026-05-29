@@ -1,0 +1,22 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra tự động nạp Links chính sách theo từng loại Shop,,,Kiểm tra tự động nạp Links chính sách theo từng loại Shop,Web Builder,,,,,,,,,Chọn Pages -> Chọn checkout -> của lần lượt 3 loại shop.,Shop Types,"ShopBase: Hiển thị đủ 4 links (Refund policy, Shipping policy, Terms of service, Privacy policy) ngoài SF.",
+,,,,,,,,,,,,,,,,Nhấn Save và verify danh sách các link chính sách hiển thị tại chân trang ngoài Storefront.,,"PlusBase và PrintBase: Hiển thị đủ 4 links (Refund policy, Shipping policy, Privacy policy, Payment Agreement) ngoài SF.",
+,,,Kiểm tra hiển thị văn bản SMS Consents,,,Kiểm tra hiển thị văn bản SMS Consents,Sidebar Open,,,,,,,,,"1. Bật tùy chọn 'SMS Consent' trong Sidebar.
+2. Nhấn Save và verify hiển thị ngoài Storefront.
+3. Kiểm tra đoạn văn bản pháp lý hiển thị.",Toggle ON,"1. Hiển thị đúng 100% đoạn text: 'I consent to receive informational text messages from [shop-name], including reminders and updates related to my activity. Message frequency varies. STOP to cancel, HELP for help. Message & data rates may apply.' trên cả SF.",
+,,,Kiểm tra Text Color và Alignment,,,Kiểm tra Text Color và Alignment,Sidebar Design,,,,,,,,,"Tại Tab Design, thay đổi 'Text color' bằng bảng màu.",Color & Align,Màu chữ của toàn bộ footer và link thay đổi chính xác trên SF.,
+,,,,,,,,,,,,,,,,"Thay đổi 'Align' qua 3 mốc: Trái, Giữa, Phải.",,Nội dung Footer căn lề đúng theo lựa chọn ngoài SF.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,,
+,,,"Kiểm tra Width, Height và Opacity",,,"Kiểm tra Width, Height và Opacity",Sidebar Design,,,,,,,,,Thay đổi 'Width' và 'Height' từ Auto sang Manual và kéo thanh trượt.,Size & Opacity,Kích thước block co giãn đúng theo giá trị nhập trên SF.,
+,,,,,,,,,,,,,,,,Điều chỉnh 'Opacity' từ 0 đến 100.,,Độ trong suốt của block thay đổi mượt mà ngoài SF.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,,
+,,,"Kiểm tra Background, Border, Radius và Shadow",,,"Kiểm tra Background, Border, Radius và Shadow",Sidebar Design,,,,,,,,,"1. Thiết lập 'Background' color/image.
+2. Chọn kiểu 'Border' (Solid/Dashed...), màu viền và kích thước.
+3. Chỉnh 'Radius' (bo góc) và chọn 'Shadow' preset.
+4. Nhấn Save và verify hiển thị ngoài Storefront.",Box Styles,1. Các thuộc tính ngoại quan áp dụng chính xác lên khung của block Checkout Footer ngoài Storefront.,
+,,,"Kiểm tra Padding, Margin và Layout Responsiveness",,,"Kiểm tra Padding, Margin và Layout Responsiveness",Sidebar Design,,,,,,,,,Thay đổi 'Padding' và 'Margin' (4 chiều).,Spacing & Resize,Khoảng cách trong/ngoài thay đổi đúng trên SF.,
+,,,,,,,,,,,,,,,,Kéo thu hẹp chiều rộng block (hoặc xem Mobile) để check Layout dọc.,,Link chính sách tự động xếp dọc (Vertical) khi không đủ chiều ngang ngoài SF.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,,
+,,,Kiểm tra Click mở Modal nội dung chính sách,,,Kiểm tra Click mở Modal nội dung chính sách,Storefront,,,,,,,,,1. Click vào các link policy ở cả 3 shop,SF Click,"1. Không chuyển trang.
+2. Mở Modal hiển thị nội dung chi tiết của chính sách tương ứng.",
+,,,Kiểm tra hiển thị Cảnh báo PayPal ACDC Alert,,,Kiểm tra hiển thị Cảnh báo PayPal ACDC Alert,Checkout Page,,,,,,,,,1. Chọn phương thức thanh toán 'Credit Card' có liên kết 'PayPal ACDC'.,PayPal ACDC,"1. Hiển thị thêm dòng text phía dưới: 'By paying with your card, you acknowledge that your data will be processed by PayPal subject to the PayPal Privacy Statement available at PayPal.com.'",

@@ -1,0 +1,28 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+103422,1894,SB_CHE_CACDC_202,Check error message is displayed when PayPal returns Description in the error response,0,,"Check error message is displayed when PayPal returns Description in the error response
+
+","Active paypal ACDC successfully  
+
+Shop test: (Acc: Dpro\_1)  
+
+- Dev: https://linh-test-manual-sb-dev.sbdev.top  
+
+- Prod test: https://au-paypal-acdc-prodtest.onshopbase.com/  
+
+- Prod: https://linh-test-multi-sf-prod.onshopbase.com/admin/settings
+
+",0,0,0,0,50,383,71,0,"Trên SF->Add product to cart->Checkout-
+
+",,"Hiển thị màn checkout 
+
+",50
+,,,,,,,,,,,,,,,,"Trên SF->Add product to cart->Checkout->Tại payment method: Input a valid card number > Click button place order
+
+","3714 4963 5398 431
+
+","Error message -> Order không thể hoàn thành 
+
+
+Msg hiển thị lỗi giống trong sheet: https://docs.google.com/spreadsheets/d/1T10\_l5El74vn3zVQpyZYaui0gPBaqXw\_\_C1MKeHulT4/edit?gid=957110404#gid=957110404""
+
+",50

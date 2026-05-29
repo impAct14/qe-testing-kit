@@ -1,0 +1,21 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Quản trị Payment Platform Account và Ràng buộc xóa,,,Quản trị Payment Platform Account và Ràng buộc xóa,Tài khoản đăng nhập trang quản trị (Jan) có quyền Admin.,,,,,,,,,"1. Login vào Jan, chọn menu Payment Platform Account.
+2. Thực hiện Tạo mới 1 Platform Account (Ví dụ: Hyperswitch) và Lưu.
+3. Chuyển sang menu Provider Account, link Platform Account vừa tạo vào 1 Provider Account đang active.
+4. Quay lại menu Payment Platform Account, chọn account đó và thực hiện hành động Delete.",,"- Các thao tác Thêm/Sửa/Tìm kiếm hoạt động bình thường.
+- Khi cố gắng xóa account đang được link với Provider Account, hệ thống chặn lại và văng ra lỗi: ""Cannot delete Payment Platform Account"", đồng thời liệt kê danh sách Provider Account đang link tới.",
+,,,Kiểm tra tự động luân chuyển cổng (Payment Rotation) dựa trên Threshold (Data-Driven),,,Kiểm tra tự động luân chuyển cổng (Payment Rotation) dựa trên Threshold (Data-Driven),"Tại Hive > Settings > Spay, đã cài đặt và kích hoạt 2 cổng: CA1 (Hyperswitch) và CA2 (Tazapay). CA2 được set làm cổng mặc định (Default).",,,,,,,,,"1. Config Threshold cho CA1 theo bảng Test Data.
+2. Lên Storefront, thực hiện checkout liên tục các đơn hàng để đẩy volume của CA1 đạt tới điểm giới hạn (Limit).
+3. Thực hiện checkout 1 đơn hàng tiếp theo.
+4. Bật Devtool, bắt API `payment-method.json` và xem `gateway_account_id`.
+5. Vào hệ thống Jan > Xem lại status threshold.","Data 1 [Max Volume]: CA1 (Hyperswitch) có Total Volume = $1000. Khách mua 2 đơn 500$ -> CA1 Limit. Đơn thứ 3 tự nhảy sang CA2 (Tazapay).
+Data 2 [Ends after occurrences]: CA1 cài đặt Recurrence = Ends after 3 occurrences. Checkout đến lượt giao dịch thứ 4 -> CA1 bị khóa, nhảy sang CA2.","- Khi CA1 chưa đạt giới hạn -> Order charge qua CA1 (Hyperswitch). Status: `Running`.
+- Khi CA1 chạm ngưỡng (Max volume hoặc hết chu kỳ lặp lại) -> Status nhảy sang `Limit`.
+- Order tiếp theo hệ thống tự động ngắt kết nối CA1, luân chuyển (rotate) giao dịch sang cổng CA2 (Tazapay).",
+,,,Bypass luật Rotation cho giao dịch Upsell (PPC),,,Bypass luật Rotation cho giao dịch Upsell (PPC),"Store có setup Product Post-Purchase (PPC) giá $200. Cổng CA1 (Hyperswitch) đã đạt gần mức Threshold (Config Max Volume $1000, hiện tại đang đã tiêu thụ $900).",,,,,,,,,"1. Lên Storefront mua 1 order trị giá $100 bằng CA1. (Lúc này CA1 đạt mốc $1000 -> Threshold Status bị chuyển sang Limit).
+2. Tại trang Thank You Page hiện popup PPC, click Add to order mua thêm sản phẩm PPC $200.
+3. Vào DB kiểm tra Order Timeline và Transaction ID của đơn hàng này.",,"- Giao dịch mua thêm PPC ($200) được charge vào CHÍNH XÁC cổng CA1 (Hyperswitch) đã dùng để thanh toán đơn hàng ban đầu.
+- Hệ thống BỎ QUA luật luân chuyển (Bypass Rotation) đối với sản phẩm PPC, tránh tình trạng bắt khách hàng phải load cổng khác (dù CA1 đã chạm Limit).",
+,,,Cấu hình chặn hiển thị theo IP (IP Exclude Fallback),,,Cấu hình chặn hiển thị theo IP (IP Exclude Fallback),Cổng CA1 (Hyperswitch) được cài đặt luật: Exclude địa chỉ IP Việt Nam. Buyer sử dụng IP Việt Nam truy cập web.,,,,,,,,,"1. Lên Storefront, thêm hàng vào giỏ và tiến hành checkout.
+2. Kiểm tra API `payment-method.json` và UI phương thức thanh toán tại trang Checkout theo từng trường hợp trong Test Data.","Data 1 [Nhiều cổng]: Store đang bật cả CA1 (Hyperswitch) và CA2 (Tazapay) -> Buyer VN bị chặn CA1, chỉ nhìn thấy cổng thanh toán CA2.
+Data 2 [Fallback độc đạo]: Store chỉ có duy nhất 1 cổng CA1 (Hyperswitch), tắt hết cổng khác -> Hệ thống tự động kích hoạt luật Fallback, VÔ HIỆU HÓA Exclude. Buyer VN VẪN THẤY cổng Hyperswitch để trả tiền (chống rớt đơn toàn hệ thống).",- Hệ thống áp dụng luật chặn hiển thị (ẩn/hiện) cổng thanh toán vô cùng chuẩn xác theo Data cung cấp.,

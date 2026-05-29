@@ -1,0 +1,1265 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+82143,1582,SB_WEB_BUILDER_LB_TABA_01,Check việc add block Tab vào preview,0,,"Check việc add block Tab vào preview
+
+","- Mở web builder với url {domain}/admin/builder/page/{pageId}  
+- https://prnt.sc/ZlBvq\_cJCaXr
+
+",1,0,0,0,1,238,96,0,"Click ""+"" icon trên Navigation bar
+
+",,"Mở category Basics trên insert panel  
+- Tại block Structure hiển thị 2 block là Tabs và Accordion như design: http://joxi.ru/L21gDwvcDGZbkr
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Tab vào 1 vị trí auto trên preview (nằm ngoài 1 block Container, Tabs, Accordion)
+
+",,"- Hiển thị gosh của block khi kéo thả  
+- Hiển thị placeholder tại vị trí auto gần nhất  
+- Thả block và đúng vị trí placeholder của vị trí auto. Position ở sidebar default data là Auto
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Tab vào 1 vị trí manual trên preview
+
+",,"- Hiển thị gosh của block khi kéo thả  
+- Không hiển thị placeholder của vị trí auto  
+- Thả block tại đúng vị trí đặt chuột. Position ở sidebar default data là Manual
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Tab vào trong 1 Container
+
+",,"Không add được block vào trong Container
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả 1 block bất kì (trừ block Container, Tabs, Accordion) vào item content của block Tab level 1
+
+",,"Có thể kéo thả được block vào item content level 1
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả nhiều block vào item content level 1 (trừ Container, Tab, Accordion)
+
+",,"Có thể add được nhiều block vào item content
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Container vào item content của block Tab level 1
+
+",,- Có thể kéo block Container vào 1 block Tab,50
+,,,,,,,,,,,,,,,,"Kéo thả block Tab vào trong item content của 1 block Tab khác (level 1)
+
+",,"- Có thể kéo block Tab vào 1 block Tab khác thành block level 2  
+- Hiển thị đúng block đã kéo thả là block Tab
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Accordion vào trong item content của 1 block Tab khác (level 1)
+
+",,"- Có thể kéo block Tab vào 1 block Tab khác thành block level 2  
+- Hiển thị đúng block đã kéo thả là block Accordion
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add block tại item content của 1 block Tab level 1 và select block Tab trên Insert panel
+
+",,"Add block Tab vào đúng vị trí đã click Add block
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả 1 block bất kì (trừ block Container, Tabs, Accordion) vào item content của block Tab level 2
+
+",,"Có thể kéo thả được block vào item content level 2
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả nhiều block vào item content level 2 (trừ Container, Tab, Accordion)
+
+",,"Có thể add được nhiều block vào item content
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Container vào item content của block Tab level 2
+
+",,,50
+,,,,,,,,,,,,,,,,"Kéo thả block Tab vào item content của 1 block Tab level 2 (block Tab đã ở trong 1 block Tab khác)
+
+",,"- Không thể kéo thêm block Tab vào block Tab ở level 2 để tạo level 3  
+- Hiển thị err: ""You can not add layout more than levels 3, try other block type""
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Accordion vào trong item content của 1 block Tab khác (level 2)
+
+",,"- Không thể kéo thêm block Tab vào block Tab ở level 2 để tạo level 3  
+- Hiển thị err: ""You can not add layout more than levels 3, try other block type""
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add block tại item content của 1 block Tab level 2 và select block Tab trên Insert panel
+
+",,"- Không thể kéo thêm block Tab vào block Tab ở level 2 để tạo level 3  
+- Hiển thị err: ""You can not add layout more than levels 3, try other block type""
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add block tại item content của 1 block Tab level 2 và select 1 block bất kì (trừ Container, Tab, Accordion)
+
+",,"Có thể add block vào item content level 2
+
+",50
+82144,1582,SB_WEB_BUILDER_LB_TABA_02,Check việc add block Accordion vào preview,0,,"Check việc add block Accordion vào preview
+
+","- Mở web builder với url {domain}/admin/builder/page/{pageId}
+
+",1,0,0,0,2,238,96,0,"Click ""+"" icon trên Navigation bar
+
+",,"Mở category Basics trên insert panel  
+- Tại block Structure hiển thị 2 block là Tabs và Accordion như design: http://joxi.ru/L21gDwvcDGZbkr
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Accordion vào 1 vị trí auto trên preview (nằm ngoài 1 block Container, Tabs, Accordion)
+
+",,"- Hiển thị gosh của block khi kéo thả  
+- Hiển thị placeholder tại vị trí auto gần nhất  
+- Thả block và đúng vị trí placeholder của vị trí auto. Position ở sidebar default data là Auto
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Accordion vào 1 vị trí manual trên preview
+
+",,"- Hiển thị gosh của block khi kéo thả  
+- Không hiển thị placeholder của vị trí auto  
+- Thả block tại đúng vị trí đặt chuột. Position ở sidebar default data là Manual
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Accordion vào trong 1 Container
+
+",,"Không add được block vào trong Container
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả 1 block bất kì (trừ block Container, Tabs, Accordion) vào item content của block Accordion level 1
+
+",,"Có thể kéo thả được block vào item content level 1
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả nhiều block vào item content level 1 (trừ Container, Tab, Accordion)
+
+",,"Có thể add được nhiều block vào item content
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Container vào item content của block Accordion level 1
+
+",,,50
+,,,,,,,,,,,,,,,,"Kéo thả block Accordion vào trong item content của 1 block Accordion khác (level 1)
+
+",,"- Có thể kéo block Accordion vào 1 block Accordion khác thành block level 2  
+- Hiển thị đúng block đã kéo thả là block Accordion 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add block tại item content của 1 block Tab level 1 và select block Tab trên Insert panel
+
+",,"Add block Tab vào đúng vị trí đã click Add block
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả 1 block bất kì (trừ block Container, Tabs, Accordion) vào item content của block Accordion level 2
+
+",,"Có thể kéo thả được block vào item content level 2
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả nhiều block vào item content level 2 (trừ Container, Tab, Accordion)
+
+",,"Có thể add được nhiều block vào item content
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Container vào item content của block Accordion level 2
+
+",,"Có thể kéo Container vào item content của block Accordion
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Tab vào item content của 1 block Accordion level 2 (block Tab đã ở trong 1 block Tab khác)
+
+",,"- Không thể kéo thêm block Tab vào block Accordion ở level 2 để tạo level 3  
+- Hiển thị err: ""You can not add layout more than levels 3, try other block type""
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả block Accordion vào trong item content của 1 block Accordion khác (level 2)
+
+",,"- Không thể kéo thêm block Accordion vào block Accordion ở level 2 để tạo level 3  
+- Hiển thị err: ""You can not add layout more than levels 3, try other block type""
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add block tại item content của 1 block Tab level 2 và select block Accordion trên Insert panel
+
+",,"- Không thể kéo thêm block Accordion vào block Accordion ở level 2 để tạo level 3  
+- Hiển thị err: ""You can not add layout more than levels 3, try other block type""
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add block tại item content của 1 block Accordion level 2 và select 1 block bất kì (trừ Container, Tab, Accordion)
+
+",,"Có thể add block vào item content level 2
+
+",50
+82145,1582,SB_WEB_BUILDER_LB_TABA_03,Check các action với block Tab,0,,"Check các action với block Tab
+
+","- Đã add block Tab ""Tab Auto"" vào vị trí auto trên preview  
+- Đã add block Tab ""Tab Manual"" vào vị trí manual trên preview. 1 block bất kì (""Block A"") ở vị trí manual đè lên block ""Tab Manual""  
+- https://prnt.sc/ZlBvq\_cJCaXr
+
+",1,0,0,0,3,238,96,0,"Click vào block Tab Auto
+
+",,"Hiển thị Quickbar settings với các option: Settings, Move forward, Move backward, Duplicate, Hide, Add to library, Remove
+
+",50
+,,,,,,,,,,,,,,,,"Click Settings trên Quickbar
+
+",,"Mở tab Settings ở Sidebar. hiển thị UI như design http://joxi.ru/Dr8zQwvtKVVzD2
+
+",50
+,,,,,,,,,,,,,,,,"Click Move forward/ Move backward trên Quickbar của block ""Tab Auto""
+
+",,"Disable option Move forward/ Move backward
+
+",50
+,,,,,,,,,,,,,,,,"Click Move forward/ Move backward trên Quickbar của block ""Tab Manual""
+
+",,"- Enable option Move forward/ Move backward trên Quickbar  
+- Hiển thị block ""Tab Manual"" ở bên trên/dưới block ""Block A""
+
+",50
+,,,,,,,,,,,,,,,,"Click Duplicate option trên Quickbar trên block ""Tab Auto""
+
+",,"- Duplicate 1 block tab mới ở bên dưới block ""Tab Auto""  
+- Block mới có data giống với block ""Tab Auto""
+
+",50
+,,,,,,,,,,,,,,,,"Click Hide option trên Quickbar trên block ""Tab Auto""
+
+",,"- Ẩn block khỏi preview và SF  
+- Trên Sidebar vẫn hiển thị block ở dạng Hide
+
+",50
+,,,,,,,,,,,,,,,,"Click Show block ""Tab Auto"" trên Sidebar
+
+",,"- Block trên sidebar hiển thị ở dạng Show  
+- Hiển thị block ""Tab Auto"" trên preview và SF
+
+",50
+,,,,,,,,,,,,,,,,"Click Save as template option trên Quickbar của block ""Tab Auto"" và save block vào library
+
+",,"- Save block thành công  
+- Screenshot đúng của block
+
+",50
+,,,,,,,,,,,,,,,,"Click Delete option trên Quickbar của block ""Tab Auto""
+
+",,"- Xoá block khỏi preview + SF  
+- Xoá block khỏi Sidebar
+
+",50
+82146,1582,SB_WEB_BUILDER_LB_TABA_04,Check resize ngang block Tab,0,,"Check resize ngang block Tab  
+https://prnt.sc/ZlBvq\_cJCaXr
+
+","- Đã có block Tab 1 có align  = left với các tabs:  
+ + CHECK  
+ + CONSIDERING  
+ + TESTING CONTENT  
+- Đã có block Tab 2 có align  = center với các tabs:  
+ + CHECK  
+- Đã có block Tab 3 có align = distribute với các tabs:  
+ + CHECK  
+ + CONSIDERING
+
+",1,0,0,0,4,238,96,0,"Resize block Tab 1 width của block > tổng width của các item name
+
+",,"- Hiển thị tất cả các item name trên 1 dòng  
+- Width của item name giữ nguyên  
+- Thay đổi width  của header và content theo width của block  
+ http://joxi.ru/Dr8zQwvtDkzWa2
+
+",50
+,,,,,,,,,,,,,,,,"Resize block Tab 1 width của block nhỏ dần bằng với tổng width của các item name
+
+",,"- Hiển thị tất cả các item name trên 1 dòng  
+- Width của item name giữ nguyên  
+- Thay đổi width  của header và content theo width của block  
+http://joxi.ru/a2Xj50xTpyVO3r
+
+",50
+,,,,,,,,,,,,,,,,"Resize block Tab 1 tiếp width của block nhỏ dần
+
+",,"- Resize item có width lớn nhất ( TESTING CONTENT ). Text của item sẽ xuống max là 2 dòng. Height của block sẽ thay đổi theo khi text xuống dòng. Khi text quá 2 dòng sẽ cắt bớt text  
+- Giữ nguyên width của 2 item CHECK và CONSIDERING  
+- Khi width của item TESTING CONTENT resize bằng width của block CONSIDERING thì resize đồng đều width của 2 tab này  
+- Khi width của tất cả các item bằng min = 40px thì không cho phép resize tiếp
+
+",50
+,,,,,,,,,,,,,,,,"Resize block Tab 2 nhỏ dần
+
+",,"- Khi width của các tabs lớn hơn width của block thì thêm scroll ngang bên trong block  
+- Thêm toast ""Change mobile tab display to accordion via the 'Display as' widget in sitebar setting."" để gợi ý user đổi tab tahnfh accordion  
+- Khi kéo width block tới 80px thì k cho phép kéo nữa 
+
+",50
+,,,,,,,,,,,,,,,,"Resize block Tab 3 nhỏ dần
+
+",,"- Các tabs sẽ cùng thay đổi width  
+- Label sẽ xuống max = 2 dòng. quá 2 dòng sẽ cắt text  
+- Min width của các tabs là 40px
+
+",50
+82147,1582,SB_WEB_BUILDER_LB_TABA_05,Resize height của block Tab,0,,"Resize height của block Tab  
+https://prnt.sc/ZlBvq\_cJCaXr
+
+","- Đã có block Tab 1 với các tabs:  
+ + CHECK  
+ + CONSIDERING  
+ + TESTING CONTENT
+
+",1,1,0,0,5,238,96,0,"Resize height của block > height của content
+
+",,"Hiển thị đầy đủ nội dung của content như design:  
+- Height của header không thay đổi khi resize height http://joxi.ru/BA0qBwMhqB9DJr
+
+",50
+,,,,,,,,,,,,,,,,"Resize height của block nhỏ hơn height của content
+
+",,"- Hiển overflow content tràn ra khỏi block tabs  
+- Có thêm thanh scroll bên trong content. có thể scroll để xem tiếp content của tab
+
+",50
+,,,,,,,,,,,,,,,,"Resize content < 160px
+
+",,"- Min height content là 160 px. không cho user tiếp tục resize (Chưa support resize min)
+
+",50
+,,,,,,,,,,,,,,,,"Resize height dài ra
+
+",,"COntent cũng dài ra theo height của block
+
+",50
+82148,1582,SB_WEB_BUILDER_LB_TABA_06,Check các action với block Accordion,0,,"Check các action với block Accordion
+
+","- Đã add block Accordion ""Accordion Auto"" vào vị trí auto trên preview  
+- Đã add block Accordion ""Accordion Manual"" vào vị trí manual trên preview. 1 block bất kì (""Block A"") ở vị trí manual đè lên block ""Accordion Manual""
+
+",1,0,0,0,6,238,96,0,"Click vào block Accordion 
+
+",,"Hiển thị Quickbar settings với các option: Settings, Move up, Move down, Duplicate, Hide, Add to library, Remove
+
+",50
+,,,,,,,,,,,,,,,,"Click Settings trên Quickbar
+
+",,"Mở tab Settings ở Sidebar. hiển thị UI như design http://joxi.ru/VrwG5j3SgVVGDr
+
+",50
+,,,,,,,,,,,,,,,,"Click Move up/Move down trên Quickbar của block ""Accordion Auto""
+
+",,"Disable option Move up/ Move down
+
+",50
+,,,,,,,,,,,,,,,,"Click Duplicate option trên Quickbar trên block ""Accordion Auto""
+
+",,"- Duplicate 1 block Accordion mới ở bên dưới block ""Accordion Auto""  
+- Block mới có data giống với block ""Accordion Auto""
+
+",50
+,,,,,,,,,,,,,,,,"Click Hide option trên Quickbar trên block ""Accordion Auto""
+
+",,"- Ẩn block khỏi preview và SF  
+- Trên Sidebar vẫn hiển thị block ở dạng Hide
+
+",50
+,,,,,,,,,,,,,,,,"Click Show block ""Accordion Auto"" trên Sidebar
+
+",,"- Block trên sidebar hiển thị ở dạng Show  
+- Hiển thị block ""Accordion Auto"" trên preview và SF
+
+",50
+,,,,,,,,,,,,,,,,"Click Add to library option trên Quickbar của block ""Accordion Auto"" và save block vào library
+
+",,"- Save block thành công  
+- Screenshot đúng của block
+
+",50
+,,,,,,,,,,,,,,,,"Click Remove option trên Quickbar của block ""Accordion Auto""
+
+",,"- Xoá block khỏi preview + SF  
+- Xoá block khỏi Sidebar
+
+",50
+82149,1582,SB_WEB_BUILDER_LB_TABA_07,Check resize block Accordion,0,,"Check resize block Accordion
+
+",,1,0,0,0,7,238,96,0,"Resize block Accordion với width block > width của item name
+
+",,"- Hiển thị hết width của block trên 1 dòng  
+- Không hiển thị scroll ngang
+
+",50
+,,,,,,,,,,,,,,,,"Resize width block nhỏ hơn width của item name
+
+",,"- Hiển thị text tối đa trên 2 dòng  
+- Text dài hơn 2 dòng thì cắt content. Hiển thị thêm scroll ngang. có thể scroll để xem thêm text
+
+",50
+,,,,,,,,,,,,,,,,"Resize width block < 256px
+
+",,"- Min width = 256px. không cho phép resize tiếp (Chưa support -> resize min đến 20px)
+
+",50
+82150,1582,SB_WEB_BUILDER_LB_TABA_08,Check setting Design cho block Tab,0,,"Check setting style cho block Tab  
+https://prnt.sc/ZlBvq\_cJCaXr
+
+",,1,0,0,0,8,30,96,0,"Add block Tab mới vào preview
+
+",,"Hiển thị block Tab trên preview và SF với data default <chưa có>:  
+ + Layout: Text only  
+ + Align: left  
+ +
+
+",50
+,,,,,,,,,,,,,,,,"Setting layout 1 cho Tabs Heading
+
+",,"- Highlight layout 1  
+- Hiển thị các field Active color, Underline với data default:  
+ + Active color: color 5  
+ + Underline: true  
+ http://joxi.ru/E2p7GJVsjO5d8m
+
+",50
+,,,,,,,,,,,,,,,,"Setting cho layout 1:  
+- color: màu đỏ  
+- Underline: true
+
+",,"Trên preview và SF apply đúng setting vào heading của block: Tab active item name màu đỏ, có gạch chân
+
+",50
+,,,,,,,,,,,,,,,,"Setting cho layout 1:  
+- color: màu xanh  
+- Underline: false
+
+",,"Trên preview và SF apply đúng setting vào heading của block: Tab active item name màu xanh, không có gạch chân
+
+",50
+,,,,,,,,,,,,,,,,"Setting layout 2 cho Tabs Heading
+
+",,"- Highlight layout 2  
+- Hiển thị các field Active color, Shape với data default:  
+ + Active color: color 5  
+ + Shape: rectangle  
+http://joxi.ru/vAWEQG4SRjpYPm  
+- Trên preview và SF hiển thị heading dạng rectangle như desgin: http://joxi.ru/brRq0NLh8y5weA
+
+",50
+,,,,,,,,,,,,,,,,"Setting cho layout 2:  
+ - color: color 1, opacity: 0%  
+ - shape: rounded
+
+",,"- Highlight layout 2  
+- Trên preview và SF hiển thị heading có color 1 như desgin: http://joxi.ru/EA40Dw9T0PbDVA
+
+",50
+,,,,,,,,,,,,,,,,"Setting cho layout 2:  
+ - color: color 2, opacity: 50%  
+ - shape: pill
+
+",,"- Highlight layout 2  
+- Trên preview và SF hiển thị heading có color 2 như desgin: http://joxi.ru/Rmzjd6eTVXpWxm
+
+",50
+,,,,,,,,,,,,,,,,"Setting layout 3 cho Tabs Heading
+
+",,"- Highlight layout 3  
+- Hiển thị các field Active color, Shape với data default:  
+ + Active color: color 5  
+ + Shape: rectangle  
+http://joxi.ru/DmBK3dnH6d0NR2  
+- Trên preview và SF hiển thị heading dạng rectangle như desgin: http://joxi.ru/Vm6jDwvTKVyxym
+
+",50
+,,,,,,,,,,,,,,,,"Setting cho layout 3:  
+ - color: color 1, opacity 100%  
+ - shape: shape thứ 2
+
+",,"- Highlight layout 2  
+- Trên preview và SF hiển thị heading có color 1 như desgin: http://joxi.ru/5mdKXR0HJ4Nk4r
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi Align của Heading: left/center/right/distribute
+
+",,"Trên preview và SF hiển thị align text ở vị trí tương ứng: http://joxi.ru/zAN7q1yswJEBOr
+
+",50
+,,,,,,,,,,,,,,,,"Settings:  
+- Position: Auto  
+- Align: Left  
+- Width: auto  
+- Height: auto  
+- Background: upload image  
+- Border: size S  
+- Opacity: 50%  
+- Radius: 8px  
+- Shadow: Light  
+- Pading: 10,10, 20, 20  
+- Margin: None
+
+",,"- Hiển thị block trên preview và SF như đã setting  
+- Hiển thị các tab nằm ngang như design http://joxi.ru/l2ZzWj1tl66ng2
+
+",50
+,,,,,,,,,,,,,,,,"Click vào từng tab
+
+",,"Mở item content của từng tab tương ứng
+
+",50
+82151,1582,SB_WEB_BUILDER_LB_TABA_09,Check setting Design cho block Accordion,0,,"Check setting style cho block Accordion
+
+",,1,0,0,0,9,238,96,0,"Add block Accordion mới vào preview
+
+",,"Hiển thị block Accordion trên preview và SF với data default <chưa có>
+
+",50
+,,,,,,,,,,,,,,,,"Select Expand icon: expand more/chevron right/ unfold more/ add/ arrow right/ arrow dropdown
+
+",,"Trên preview và sf, trạng thái collapse, expand item content hiển thị như design: http://joxi.ru/krDanK8CdMRKJm
+
+",50
+,,,,,,,,,,,,,,,,"Settings:  
+- Icon position: Left  
+- Spacing: M  
+- Divider: true  
+- Position: Auto  
+- Align: Left  
+- Width: auto  
+- Height: auto  
+- Background: upload image  
+- Border: size S  
+- Opacity: 50%  
+- Radius: 8px  
+- Shadow: Light  
+- Pading: 10,10, 20, 20  
+- Margin: None
+
+",,"- Hiển thị block trên preview và SF như đã setting:  
+ + Hiển thị icon ở bên trái text  
+ + Padding của item với label bên trong nó là M <tức là bao nhiêu px?>  
+ + Hiển thị thêm divider giữa các item
+
+",50
+,,,,,,,,,,,,,,,,"Settings:  
+- Icon position: Right  
+- Spacing: S  
+- Divider: false  
+- Position: Manual  
+- Align: Rigth  
+- Width: 100px  
+- Height: 100px  
+- Background: upload image  
+- Border: size custom  
+- Opacity: 0%  
+- Radius: 0px  
+- Shadow: Strong  
+- Pading: None  
+- Margin: 10,10,10,10
+
+",,"- Hiển thị block trên preview và SF như đã setting:  
+ + Hiển thị icon ở bên trái phải  
+ + Padding của item với label bên trong nó là S <tức là bao nhiêu px?>  
+ + Không hiển thị divider giữa các item
+
+",50
+,,,,,,,,,,,,,,,,"Settings:  
+- Icon position: Right  
+- Spacing: L  
+- Divider: false  
+- Position: Auto  
+- Align: Left  
+- Width: 100%  
+- Height: 100px  
+- Background: color 2  
+- Border: size M  
+- Opacity: 100%  
+- Radius: 8px  
+- Shadow: Medium  
+- Pading: None  
+- Margin: 10,10,10,10
+
+",,"- Hiển thị block trên preview và SF như đã setting:  
+ + Hiển thị icon ở bên trái phải  
+ + Padding của item với label bên trong nó là L <tức là bao nhiêu px?>  
+ + Không hiển thị divider giữa các item
+
+",50
+,,,,,,,,,,,,,,,,Expend icon: Select option None,,"- Trên preview không hiển thị expand icon ở các item  
+- Click vào item để expand/collapse content",50
+,,,,,,,,,,,,,,,,"Click vào từng tab
+
+",,"Mở item content của từng tab tương ứng
+
+",51
+82152,1582,SB_WEB_BUILDER_LB_TABA_10,Check setting Content với block Tab,0,,"Check setting tại tab Settings ở Sidebar với block Tab
+
+",,1,0,0,0,10,30,96,0,"Add block tab mới vào preview
+
+",,"Tại tab Settings trong Sidebar default add sẵn x item với data default:  
+<https://prnt.sc/ZlBvq_cJCaXr> (default là layout Vertical)
+
+",1
+,,,,,,,,,,,,,,,,"Switch tab Content ->  Click Add item
+
+",,"- Add thêm 1 item mới vào block ở vị trí cuối với data default: Tab  
+- Hiển thị thêm item mới của block trên preview
+
+",2
+,,,,,,,,,,,,,,,,"Add > 10 items vào block
+
+",,"Khi add đến item thứ 10 thì ẩn button Add item
+
+",3
+,,,,,,,,,,,,,,,,"Click Duplicate item khi đang có 10 items
+
+",,"Disable option Duplicate
+
+",4
+,,,,,,,,,,,,,,,,"Kéo thả để thay đổi vị trí của các item
+
+",,"- Thay đổi vị trí các items thành công  
+- Trên preview apply vị trí mới của các item
+
+",5
+,,,,,,,,,,,,,,,,"Click Remove item 1
+
+",,"- Xoá item đã chọn ở Sidebar  
+- Xoá item đã chọn trên preview
+
+",6
+,,,,,,,,,,,,,,,,"Remove đến khi chỉ còn 1 item
+
+",,"- Có thể remove tối đa 9 items  
+- khi chỉ còn 1 item sẽ disable option Remove
+
+",7
+,,,,,,,,,,,,,,,,"Click Duplicate item khi đang có < 10 items
+
+",,"- Duplicate item thành công  
+- Tạo thêm 1 item mới với data giống như item được duplicate ở bên ngay bên dưới item đó
+
+",8
+,,,,,,,,,,,,,,,,"Click vào option Edit
+
+",,"Hiển thị popup select icon như design http://joxi.ru/p27pDwOcZ3RQvA với data default:  <chưa có>
+
+",9
+,,,,,,,,,,,,,,,,"Turn on Icon và select icon
+
+",,"- Hiển thị list icon có sẵn để chọn  
+- Hiển thị icon đã chọn ở bên trái item name trên preview và SF
+
+",10
+,,,,,,,,,,,,,,,,"Turn off Icon
+
+",,"Không hiển thị icon ở item name trên preview và SF
+
+",11
+82153,1582,SB_WEB_BUILDER_LB_TABA_11,Check setting Content với block Accordion,0,,"Check setting tại tab Settings ở Sidebar với block Accordion
+
+",,1,0,0,0,11,30,96,0,"Add block Accordion mới vào preview
+
+",,"Tại tab Settings trong Sidebar default add sẵn x item với data default:  
+http://joxi.ru/8An1g8GcK17xD2
+
+",1
+,,,,,,,,,,,,,,,,"Click Add item
+
+",,"- Add thêm 1 item mới vào block ở vị trí cuối với data default: <chưa có>  
+- Hiển thị thêm item mới của block trên preview
+
+",2
+,,,,,,,,,,,,,,,,"Add > 10 items vào block
+
+",,"Khi add đến item thứ 10 thì ẩn button Add item
+
+
+Duplicate bị disabled
+
+",3
+,,,,,,,,,,,,,,,,"Kéo thả để thay đổi vị trí của các item
+
+",,"- Thay đổi vị trí các items thành công  
+- Trên preview apply vị trí mới của các item
+
+",4
+,,,,,,,,,,,,,,,,"Click Remove item 10
+
+",,"- Xoá item đã chọn ở Sidebar  
+- Xoá item đã chọn trên preview
+
+",5
+,,,,,,,,,,,,,,,,"Remove đến khi chỉ còn 1 item
+
+",,"- Có thể remove tối đa 9 items  
+- khi chỉ còn 1 item sẽ disable option Remove
+
+",6
+,,,,,,,,,,,,,,,,"Click Duplicate item khi đang có < 10 items
+
+",,"- Duplicate item thành công  
+- Tạo thêm 1 item mới với data giống như item được duplicate ở bên ngay bên dưới item đó
+
+",7
+,,,,,,,,,,,,,,,,"Click vào option Edit
+
+",,"Hiển thị popup select icon như design http://joxi.ru/p27pDwOcZ3RQvA
+
+",8
+,,,,,,,,,,,,,,,,"Turn on Icon và select icon
+
+",,"- Hiển thị list icon có sẵn để chọn  
+- Hiển thị icon đã chọn ở bên trái item name trên preview và SF
+
+",9
+,,,,,,,,,,,,,,,,"Turn off Icon
+
+",,"Không hiển thị icon ở item name trên preview và SF
+
+",10
+,,,,,,,,,,,,,,,,"Turn on toggle Expand first item
+
+",,"Check Preview, SF item 1 tự động expand",11
+,,,,,,,,,,,,,,,,"Turn off toggle Expand first item
+
+",,"Check Preview, SF item 1 ko expand
+
+",12
+82154,1582,SB_WEB_BUILDER_LB_TABA_12,Check edit item name của block Tab level 1/ level 2,0,,"Check edit item name của block Tab level 1/ level 2
+
+",https://prnt.sc/ZlBvq\_cJCaXr,1,0,0,0,12,30,96,0,"Double click vào item name của block Tab
+
+",,"Edit được item name của block
+
+",50
+,,,,,,,,,,,,,,,,"Xoá item name
+
+",,"Hiển thị placeholder khi ko focus vào block
+
+",50
+,,,,,,,,,,,,,,,,"Edit font
+
+",,"Trên preview và SF apply setting đã thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"Enable/disable Blod text
+
+",,"Trên preview và SF apply setting đã thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"Italic text
+
+",,"Trên preview và SF apply setting đã thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"insert biến
+
+",,"- Hiển thị list biến có sẵn  
+- Preview và SF hiển thị value của biến
+
+",50
+,,,,,,,,,,,,,,,,"Click vào item name khác
+
+",,"Hiển thị item content theo đúng item name đã mở
+
+",50
+82155,1582,SB_WEB_BUILDER_LB_TABA_13,Check edit item name của block Accordion level 1/ level 2,0,,"Check edit item name của block Accordion level 1/ level 2
+
+",,1,0,0,0,13,30,96,0,"Double click vào item name của block Accordion
+
+",,"Edit được item name của block
+
+",50
+,,,,,,,,,,,,,,,,"Xoá item name
+
+",,"HIển thị placeholder khi ko focus vào block
+
+",50
+,,,,,,,,,,,,,,,,"Nhập item name dài hơn width của block
+
+",,"- Hiển thị full text
+
+",50
+,,,,,,,,,,,,,,,,"Nhập item name < width của block
+
+",,"Hiển thị đầy đủ item name trên 1 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Edit font
+
+",,"Trên preview và SF apply setting đã thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"Enable/disable Blod text
+
+",,"Trên preview và SF apply setting đã thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"Italic text
+
+",,"Trên preview và SF apply setting đã thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"insert biến
+
+",,"- Hiển thị list biến có sẵn  
+- Preview và SF hiển thị value của biến
+
+",50
+,,,,,,,,,,,,,,,,"Click collapse/expand item
+
+",,"Collapse/expand item
+
+",50
+82156,1582,SB_WEB_BUILDER_LB_TABA_14,Check settings item content của block Tab level 1/level 2 khi item content là Section (không phải là Container),0,,"Check settings item content của block Tab level 1/level 2 khi item content là Section (không phải là Container)
+
+","- Đã add sẵn block Tab level 1/level 2 vào preview  
+- Item content của block Tab có key <chưa biết>  
+- Item content không chứa Container
+
+",1,0,0,0,14,30,96,0,"Click vào item content
+
+",,Item được select trên preview và hiển thị settings trên sidebar (default ở tab content),1
+,,,,,,,,,,,,,,,,"Tại Tab Content trên sidebar, select Source = None",,Trên preview và SF không apply datasource,2
+,,,,,,,,,,,,,,,,"Tại Tab Content trên sidebar, select Source = ""Product""",,Trên preview và SF hiển thị value của key theo datasource của product,3
+,,,,,,,,,,,,,,,,"Chuyển qua tab Design
+
+",,"Mở Design tab trên Sidebar với UI như design: <ảnh> với data default: border: none  
+background: none  
+padding: top/bottom: 16, left/right: 0  
+margin 0
+
+",4
+,,,,,,,,,,,,,,,,"Setting style cho item content:  
+- Background: màu 1 - upload image  
+- Border: size M  
+- Padding: none  
+- Margin: 10,10,10,10
+
+",,"Hiển thị style của item content đúng như đã setting
+
+",5
+,,,,,,,,,,,,,,,,"Setting style cho item content:  
+- Background: màu 5 - không upload image  
+- Border: custom  
+- Padding: 10, 15, 20, 25,  
+- Margin: 5,5,5,5
+
+",,"Hiển thị style của item content đúng như đã setting
+
+",6
+,,,,,,,,,,,,,,,,Select row trong item content,Select bằng breadcrumb hoặc select tại sidebar,"Hiển thị setting row,  
+2 nút add row ở preview",7
+,,,,,,,,,,,,,,,,"Ấn nút add row
+
+",,"Add thêm 1 row mới vào item content
+
+",8
+,,,,,,,,,,,,,,,,"Click list option layout
+
+",,"Hiển thị list các layout để lựa chọn
+
+",9
+,,,,,,,,,,,,,,,,"Chọn layout và spacing
+
+",,"Trên preview và SF hiển thị đúng layout với spacing đã chọn
+
+",10
+,,,,,,,,,,,,,,,,Click vào content của block Tab level 2,,- Trên sidebar mặc định ở tab Design. Không có tab Content. Sidebar không chia tab,11
+82157,1582,SB_WEB_BUILDER_LB_TABA_15,Check settings item content của block Tab level 1/level 2 khi item content là Container,0,,"Check settings item content của block Tab level 1/level 2 khi item content là Container
+
+","- Đã add sẵn block Tab level 1/level 2 vào preview  
+- Item content của block Tab có key <chưa biết>  
+- Item content đã add sẵn Container
+
+",1,0,0,0,15,30,96,0,"Click vào item content (container)
+
+",,"Select item content trên preview, hiển thị settings trên sidebar
+
+",1
+,,,,,,,,,,,,,,,,"Tại Tab Content trên sidebar, select Source = None",,Trên preview và SF không apply datasource,2
+,,,,,,,,,,,,,,,,"Tại Tab Content trên sidebar, select Source = ""Product""",,Trên preview và SF hiển thị value của key theo datasource của product,3
+82158,1582,SB_WEB_BUILDER_LB_TABA_16,Check settings item content của block Accordion level 1/level 2 khi item content là Section (không phải là Container),0,,"Check settings item content của block Accordion level 1/level 2 khi item content là Section (không phải là Container)
+
+","- Đã add sẵn block Accordion level 1/level 2 vào preview  
+- Item content của block Accordion có key <chưa biết>  
+- Item content không chứa Container
+
+",1,0,0,0,16,30,69,0,"Click vào item content
+
+",,"Select item content, sidebar hiển thị tab content
+
+",1
+,,,,,,,,,,,,,,,,"Tại Tab Content trên sidebar, select Source = source của parent (none nếu chưa đc set)",,Trên preview và SF không apply datasource,2
+,,,,,,,,,,,,,,,,"Tại Tab Content trên sidebar, select Source = ""Product""",,3Trên preview và SF hiển thị value của key theo datasource của product,3
+,,,,,,,,,,,,,,,,"Click tab Design của block Accordion level 1
+
+",,"Mở Settings tab trên Sidebar với UI như design: <ảnh> với data default: border: none  
+background: none  
+padding: top/bottom: 16, left/right: 0  
+margin: 0
+
+",4
+,,,,,,,,,,,,,,,,"Setting style cho item content:  
+- Background: màu 1 - upload image  
+- Border: size M  
+- Padding: none  
+- Margin: 10, 20, 30, 40
+
+",,"Hiển thị style của item content đúng như đã setting
+
+",5
+,,,,,,,,,,,,,,,,"Setting style cho item content:  
+- Background: màu 5 - không upload image  
+- Border: custom  
+- Padding: 10, 15, 20, 25  
+- Margin: None
+
+",,"Hiển thị style của item content đúng như đã setting
+
+",6
+,,,,,,,,,,,,,,,,"Select row
+
+",select qua breadcrumb hoặc tại sidebar,"Select row hiển thị 2 nút add row, tab settings ở sidebar",7
+,,,,,,,,,,,,,,,,"Click Add row trên Quickbar
+
+",,"Add thêm 1 row mới vào item content
+
+",8
+,,,,,,,,,,,,,,,,"Click list option layout
+
+",,"Hiển thị list các layout để lựa chọn
+
+",9
+,,,,,,,,,,,,,,,,"Chọn layout và spacing
+
+",,"Trên preview và SF hiển thị đúng layout với spacing đã chọn
+
+",10
+,,,,,,,,,,,,,,,,Click vào content của block Accordion level 2,,- Trên sidebar mặc định ở tab Design. Không có tab Content. Sidebar không chia tab,11
+82159,1582,SB_WEB_BUILDER_LB_TABA_17,Check settings item content của block Accordion level 1/level 2 khi item content là Container,0,,"Check settings item content của block Accordion level 1/level 2 khi item content là Container
+
+","- Đã add sẵn block Accordion level 1/level 2 vào preview  
+- Item content của block Accordion có key <chưa biết>  
+- Item content đã add sẵn Container
+
+",1,0,0,0,17,30,69,0,"Click vào item content
+
+",,"Select item content default side bar hiển thị tab content
+
+",1
+,,,,,,,,,,,,,,,,"Tại Tab Content trên sidebar, select Source = source parent (none nếu chưa set)",,Trên preview và SF không apply datasource,2
+,,,,,,,,,,,,,,,,"Tại Tab Content trên sidebar, select Source = ""Product""",,Trên preview và SF hiển thị value của key theo datasource của product,3
+82160,1582,SB_WEB_BUILDER_LB_TABA_18,Check switch display giữa block Tab và Accordion,0,,"Check switch display giữa các block
+
+","Add 1 block Tab mới
+
+",1,0,0,0,18,30,69,0,"Mở Sidebar setting của block
+
+",,"- Display đang hiển thị là Tab  
+- Hiển thị các setting style và setting trong tab Design của block Tab  
+  
+
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Display là Accordion
+
+",,"- Trên preview và SF hiển thị block là Accordion  
+- Các setting style và settings hiển thị theo Accordion  
+- Hiển thị các setting data với data default của block Accordion (do chưa có thay đổi setting)
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi các setting của block Accordion
+
+",,"Trên preview và SF hiển thị đúng theo setting đã thay đổi của Accordion
+
+",50
+,,,,,,,,,,,,,,,,"Tại Sidebar, chọn Display sang Tab
+
+",,"- Trên preview và SF hiển thị block là Tab  
+- Các setting style và settings hiển thị theo Tab  
+- Giữ nguyên data đã settings (position, align...) với block Accordion ở trên
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi các setting của block Tab
+
+",,"Trên preview và SF hiển thị đúng theo setting đã thay đổi của Tab
+
+",50
+,,,,,,,,,,,,,,,,"Tại Sidebar, chọn Display sang Accordion
+
+",,"- Trên preview và SF hiển thị đúng là accordion  
+- Các setting style và settings hiển thị theo accordion  
+- Giữ nguyên data đã settings (position, align...) với block Accordion ở trên
+
+",50
+82161,1582,SB_WEB_BUILDER_LB_TABA_19,Check hiển thị block Accordion khi thực hiện switch qua lại giữa desktop và mobile,0,,"Check hiển thị block Accordion khi thực hiện switch qua lại giữa desktop và mobile
+
+","Đã add block Accordion với setting:   
+  
+Tab Design:  
+- Icon position: Right  
+- Spacing: S  
+- Divider: false  
+- Position: Manual  
+- Align: Rigth  
+- Width: 100px  
+- Height: 100px  
+- Background: upload image  
+- Border: size custom  
+- Opacity: 88%  
+- Radius: 24px  
+- Shadow: Hard  
+- Pading: 5,5,5,5  
+- Margin: 2,2,2,2
+
+",1,0,0,0,19,30,69,0,"Tại màn preview desktop, click icon desktop ở Action bar để chuyển màn preview từ desktop sang mobile
+
+",,"Hiển thị màn preview mobile với:  
+- Sidebar + Preview:   
++ Màn preview mobile có các thuộc tính setting + style đã set cho block Accodion được responsive cho màn mobile
+
+",50
+,,,,,,,,,,,,,,,,"Click icon mobile ở action bar để chuyển từ mobile sang desktop
+
+",,"Trở về màn preview desktop với các thuộc tính style ban đầu của block
+
+",50
+,,,,,,,,,,,,,,,,"Ở màn mobile, thực hiện thay đổi một số data so với ban đầu cho phù hợp với màn mobile
+
+","  
+Tab Design:  
+ Position: Manual  
+*Width: 500px* Height: 200px  
+*Background: custom color* Border: None  
+*Opacity: 100%* Radius: 2px  
+*Shadow: Light* Padding: None  
+\* Margin: None
+
+","Hiển thị màn preview mobile với:  
+- Layer panel + Preview: Hiển thị đúng các thuộc tính setting + style của block Accordion được set riêng cho màn mobile
+
+",50
+,,,,,,,,,,,,,,,,"Click icon mobile ở Action bar để chuyển từ mobile sang desktop
+
+",,"- Trở về màn preview desktop với các thuộc tính style ban đầu của block Accordion  
+- Có sự độc lập data của thuộc tính settings giữa desktop và mobile
+
+",50
+82162,1582,SB_WEB_BUILDER_LB_TABA_20,Check hiển thị block Tabs khi thực hiện switch qua lại giữa desktop và mobile,0,,"Check hiển thị block Tabs khi thực hiện switch qua lại giữa desktop và mobile
+
+","Đã add block Tab với settings:  
+  
+Tab Design:  
+- Position: Auto  
+- Align: Left  
+- Width: auto  
+- Height: auto  
+- Background: upload image  
+- Border: size S  
+- Opacity: 50%  
+- Radius: 8px  
+- Shadow: Light  
+- Pading: 10,10, 20, 20  
+- Margin: None
+
+",1,0,0,0,20,30,69,0,"Tại màn preview desktop, click icon desktop ở Action bar để chuyển màn preview từ desktop sang mobile
+
+",,"Hiển thị màn preview mobile với:  
+- Sidebar + Preview:   
++ Màn preview mobile có các thuộc tính setting + style đã set cho block Tabs được responsive cho màn mobile
+
+",50
+,,,,,,,,,,,,,,,,"Click icon mobile ở action bar để chuyển từ mobile sang desktop
+
+",,"Trở về màn preview desktop với các thuộc tính style ban đầu của block
+
+",50
+,,,,,,,,,,,,,,,,"Ở màn mobile, thực hiện thay đổi một số data so với ban đầu cho phù hợp với màn mobile
+
+","Tab Design:  
+ Position: Manual  
+*Width: 500px* Height: 250px  
+*Background: custom color* Border: None  
+*Opacity: 100%* Radius: 2px  
+*Shadow: Light* Padding: None  
+\* Margin: None
+
+","Hiển thị màn preview mobile với:  
+- Layer panel + Preview: Hiển thị đúng các thuộc tính setting + style của block Accordion được set riêng cho màn mobile
+
+",50
+,,,,,,,,,,,,,,,,"Click icon mobile ở Action bar để chuyển từ mobile sang desktop
+
+",,"- Trở về màn preview desktop với các thuộc tính style ban đầu của block Accordion  
+- Có sự độc lập data của thuộc tính settings giữa desktop và mobile
+
+",50
+82163,1582,SB_WEB_BUILDER_LB_TABA_21,Check hiển thị row khi khi switch qua lại block Tabs/Accordion giữa desktop và mobile,0,,"Check hiển thị row khi khi switch qua lại block Tabs/Accordion giữa desktop và mobile
+
+","- Shop: https://au-wsb-sections.onshopbase.com/ Account: shopbase@beeketing.net Pass: Q(f!3Kx+6n;?Us%F   
+- Shop add theme mới (Criadora, Packwise...) và publish theme này   
+- Customize published theme mở website builder  
+- Theme có 1 block tabs, có 3 rows   
++ Row 1 có status = on;   
+border = none;   
+backgound = {color 1} trong bộ 5 màu;   
+padding = none;   
+margin = none   
++ Row 2 có status = on,   
+border có size = 7 và color = {color 3} trong bộ 5 màu;   
+background: upload image;   
+padding = 34,44,50,52;   
+margin = 22,22,22,22   
++ Row 3 có status = off;   
+border có size = 5 và color = custom color ;   
+background = none;   
+padding = 34,44,50,52;   
+margin = 22,22,22,22   
+- Setting data cho desktop, chưa setting data cho mobile
+
+",1,0,0,0,21,30,69,0,"Tại màn preview desktop, click icon mobileở Action bar để chuyển màn preview từ desktop sang mobile
+
+",,"Hiển thị màn preview mobile với:  
+- Layer panel: sắp xếp thứ tự row: row 1 -> row 2 -> row 3  
+- Sidebar + Preview: Màn preview mobile có các thuộc tính style đã set cho row được responsive cho màn mobile 
+
+",50
+,,,,,,,,,,,,,,,,"Click icon desktop ở action bar để chuyển từ mobile sang desktop
+
+",,"Trở về màn preview desktop với các thuộc tính style ban đầu của row
+
+",50
+,,,,,,,,,,,,,,,,"Ở màn mobile, thực hiện thay đổi một số data so với ban đầu cho phù hợp với màn mobile
+
+","`+ Row 1 có status = off  
++ Row 2 có status = on, border có size = 7 và color = {color 3} trong bộ 5 màu; background: color 4 ; padding = 10,10,10,10; margin = 5,5,5,5   
++ Row 3 có status = on  
+- Sắp xếp lại vị trí section: Row 1 -> Row 3 -> Row 2 
+
+","Hiển thị màn preview mobile với:  
+- Layer panel + Preview: có chứa thuộc tính style của row được set riêng cho màn mobile  
+- Thứ tự hiển thị section ở Layer panel: Row 1 -> Row 3 -> Row 2
+
+",50
+,,,,,,,,,,,,,,,,"Click icon desktop ở Action bar để chuyển từ mobile sang desktop
+
+",,"Sidebar + Layer panel: Trở về màn preview desktop với các thuộc tính style ban đầu của Row
+
+",50
+82164,1582,SB_WEB_BUILDER_LB_TABA_22,Check hiển thị column khi switch qua lại block Tabs/Accordion giữa desktop và mobile,0,,"Check hiển thị column khi switch qua lại block Tabs/Accordion giữa desktop và mobile
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Theme có 1 section, có 2 rows  
++ Row 1 có 1 column có setting border = none; background = {color 1} trong bộ 5 màu; padding = none  
++ Row 2 có layout 2 column, spacing = 10px  
+*Column 1 có setting border có size = 2 và color = custom color; background = upload image; padding = 20,25,15,25* Column 2 có setting border = none, background = none, padding = none  
+- Setting data cho desktop, chưa setting data cho mobile
+
+",1,0,0,0,22,30,69,0,"Tại màn preview desktop, click icon mobile ở Action bar để chuyển màn preview từ desktop sang mobile
+
+",,"Hiển thị màn preview mobile với:  
+- Layer panel: sắp xếp thứ tự row: row 1 -> row 2, trong row 2 có: column 1 -> column 2  
+- Sidebar + Preview: Màn preview mobile có các thuộc tính style đã set cho column được responsive cho màn mobile   
+- Đưa row với [n] column về 1 column, các column được sắp xếp theo thứ tự từ trên xuống dưới giống layer panel và giữ nguyên spacing đã được set khi tạo layout cho row
+
+",50
+,,,,,,,,,,,,,,,,"Click icon desktop ở action bar để chuyển từ mobile sang desktop
+
+",,"Trở về màn preview desktop với các thuộc tính style ban đầu của column
+
+",50
+,,,,,,,,,,,,,,,,"Ở màn mobile, thực hiện thay đổi một số data so với ban đầu cho phù hợp với màn mobile
+
+","`+ Row 1 có 1 column có setting border có size 5 và color = custom color; background = {color 2} trong bộ 5 màu; padding = none  
++ Row 2 có 2 column:  
+*Column 1 có setting border có size = 2 và color = custom color; background = upload image; padding = 15,15,15,15* Column 2 có setting border = none, background = none, padding = none  
+\* Chình spacing = 20px trên thanh Quickbar của Row  
++ Column2 sắp xếp: column 2> column1
+
+","Hiển thị màn preview mobile với:  
+- Layer panel + Preview: có chứa thuộc tính style của column được set riêng cho màn mobile  
+- Thứ tự hiển thị section ở Layer panel: column 2> column1
+
+",50
+,,,,,,,,,,,,,,,,"Click icon desktop ở Action bar để chuyển từ mobile sang desktop
+
+",,"Sidebar + Layer panel: Trở về màn preview desktop với các thuộc tính style ban đầu của column
+
+",50
+82165,1582,SB_WEB_BUILDER_LB_TABA_23,Check hiển thị vị trí của block khi switch qua lại giữa desktop và mobile,0,,"Check hiển thị vị trí của block khi switch qua lại giữa desktop và mobile
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Theme có setting block:  
+
++ Column 1 có 2 block: block 1 có status = on và static = on, block 2 có status = on và static = on  
+
++ Column 2 có 3 block: block 1 có status = on và static = off; block 2 có status =on và static = on, block 3 có status = off và static = off  
+
+- Setting data cho desktop, chưa setting data cho mobile
+
+",1,0,0,0,23,30,69,0,"Tại màn preview desktop, click icon desktop ở Action bar để chuyển màn preview từ desktop sang mobile
+
+",,"Hiển thị màn preview mobile với:  
+
+- Layer panel:  
+
++ Column 1: block 1 -> block 2  
+
++ Column 2: block 1 -> block 2 -> block 3  
+
+- Sidebar + Preview:   
+
++ Màn preview mobile có các thuộc tính style đã set cho block được responsive cho màn mobile  
+
++Các block ở trạng thái static = off sẽ chuyển về static = on
+
+",50
+,,,,,,,,,,,,,,,,"Click icon mobile ở action bar để chuyển từ mobile sang desktop
+
+",,"Trở về màn preview desktop với các thuộc tính style ban đầu của block
+
+",50
+,,,,,,,,,,,,,,,,"Ở màn mobile, thực hiện thay đổi một số data so với ban đầu cho phù hợp với màn mobile
+
+","`+ Column 1 có 2 block: block 1 có status = off và static = on, block 2 có status = on và static = on  
+
++ Column 2 có 3 block: block 1 có status = on và static = off; block 2 có status =on và static = off, block 3 có status = on và static = on  
+
++ Thay đổi vị trí block ở column 2: block 2 -> block 1 -> block 3
+
+","Hiển thị màn preview mobile với:  
+
+- Layer panel + Preview: Hiển thị đúng trạng thái và vị trí của block được set riêng cho màn mobile  
+
+- Thứ tự hiển thị section ở Layer panel:  
+
++ Column 1: block 1 -> block 2  
+
++ Column 2: block 2 -> block 1 -> block 3
+
+",50
+,,,,,,,,,,,,,,,,"Click icon mobile ở Action bar để chuyển từ mobile sang desktop
+
+",,"Sidebar + Layer panel: Trở về màn preview desktop với các setting ban đầu của block
+
+",50
+92228,1582,SB_WEB_BUILDER_LB_TABA_43,Check tránh trạng thái null của block tabs/accordion,1,238,Cover case shop có block tabs/accordion null (hide tất cả item) khi refresh ở SFN sẽ bị lỗi 500,Dashboard > Onlinestore > Customize theme v3 bất kỳ > Add sẵn block tabs/accordion,1,0,0,1,50,238,,0,Tại Sidebar expand section chứa block Tabs/accordion,,"Hiển thị item 1, 2, 3 của tabs/accordion",50
+,,,,,,,,,,,,,,,,Hover vào item,,Hiển thị icon Hide (con mắt),50
+,,,,,,,,,,,,,,,,Ấn Hide,Hide tất cả item,"- Item bị hide icon Hide->icon Show  
+- Item bị hide sẽ bị ẩn khỏi web front  
+- Còn 1 item show duy nhất thì sẽ ko cho hide  
+(NOTE: Chỗ này mới hotfix cho khách chưa improve, hiện tại vẫn hide đc)",50
+,,,,,,,,,,,,,,,,Click vào item,"a. Khi có nhiều item  
+b. Khi chỉ có 1 item","- Hiển thị settings của item ở sidebar  
+a. Hiển thị nút Delete item  
+b. Không có nút Delete item ở sidebar, không hiển thị quickbar ở web front",50
+,,,,,,,,,,,,,,,,Click block tabs/accordion,,Hiển thị tab Content chứa list những item của block,50
+,,,,,,,,,,,,,,,,Click remove,Remove lần lượt cho đến hết,Khi còn duy nhất 1 item -> Ẩn nút remove,50
+,,,,,,,,,,,,,,,,Dùng shortcut key,"a. Backspace  
+b. Delete",Không delete được item cuối cùng,50

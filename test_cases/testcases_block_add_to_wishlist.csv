@@ -1,0 +1,44 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra data mặc định ở tab Content và Design khi add block Add to Wishlist vào Product Detail,,,Kiểm tra data mặc định ở tab Content và Design khi add block Add to Wishlist vào Product Detail,Đã mở Web Builder trang Product Detail và có 1 blank section,,,,,,,,,"1. Click Insert ( + ), và tìm kiếm block Add to wishlist
+2. Nhấn giữ block, sau đó kéo vào trang Product Detail và thả ra
+3. Kiểm tra các setting mặc định ở tab Content.
+4. Kiểm tra các setting mặc định ở tab Design.",,"Tab Content:
+- Label before add: Add to wishlist
+- Label after added: Added to wishlist
+- Helpdoc link 'Learn how to build...' hiển thị đúng.
+Tab Design:
+- Type: Icon only
+- Icon size: M (24px)
+- Icon color: Color 5
+- Background: White
+- Border: Small (1px, Color 5 16%)
+- Align: Center
+- Radius: 32
+- Shadow: None
+- Padding/Margin: 0,0,0,0",
+,,,Verify thay đổi thiết lập Label và nguồn dữ liệu (Tab Content),,,Verify thay đổi thiết lập Label và nguồn dữ liệu (Tab Content),Đã thêm block Add to Wishlist vào Product Detail,,,,,,,,,"Tại tab Content, chọn nguồn Label ""None"" và nhập text tùy chỉnh cho cả 2 trạng thái Before/After.",,Nhãn trên button thay đổi đúng theo text đã nhập.,
+,,,,,,,,,,,,,,,,"Đổi nguồn sang ""Translate label"".",,Nhãn tự động dịch theo ngôn ngữ store.,
+,,,,,,,,,,,,,,,,"Đổi nguồn sang ""Get text from shop"" (chọn Shop name) và ""Get text from product"" (chọn Product title).",,Nhãn hiển thị đúng tên Shop hoặc tên Product tương ứng.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,Storefront hiển thị đồng bộ với thiết lập trong Web Builder.,
+,,,"Verify thay đổi giao diện, kiểu dáng và màu sắc (Tab Design)",,,"Verify thay đổi giao diện, kiểu dáng và màu sắc (Tab Design)",Đã thêm block Add to Wishlist vào Product Detail,,,,,,,,,"Tại tab Design, đổi Type sang ""Icon & Label"".",,Block hiển thị cả icon và nhãn văn bản.,
+,,,,,,,,,,,,,,,,"Thay đổi Shape (Square, Rounder, Pill).",,Hình dạng button thay đổi (bo góc hoặc vuông).,
+,,,,,,,,,,,,,,,,"Thay đổi Icon size (S, M, L) và màu sắc (Icon color, Text color, Background, Border).",,Kích thước và màu sắc cập nhật đúng theo palette đã chọn.,
+,,,,,,,,,,,,,,,,"Điều chỉnh Opacity, Radius và Shadow.",,Hiệu ứng trong suốt và đổ bóng hiển thị chính xác.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,Storefront hiển thị đồng bộ with thiết lập trong Web Builder.,
+,,,Verify luồng tương tác Thêm/Xóa Wishlist và Undo,,,Verify luồng tương tác Thêm/Xóa Wishlist và Undo,User đang ở trang Product Detail ngoài Storefront,,,,,,,,,Click vào block Add to Wishlist (trạng thái chưa add).,,Icon trái tim chuyển sang trạng thái Active (filled).,
+,,,,,,,,,,,,,,,,Kiểm tra trạng thái icon trái tim và Toast thông báo.,,"Hiển thị Success toast ""Added to your wishlist.""",
+,,,,,,,,,,,,,,,,"Click ""Go to my wishlist"" trên toast.",,Chuyển hướng đúng sang trang /my-wishlist.,
+,,,,,,,,,,,,,,,,"Quay lại sản phẩm, click vào block (trạng thái đã add) để xóa.",,"Icon trở về trạng thái Inactive, hiện Info toast ""Removed...""",
+,,,,,,,,,,,,,,,,"Kiểm tra Toast thông báo xóa và click ""Undo"".",,"Click Undo giúp product được add lại, icon chuyển Active.",
+,,,Verify logic Yêu cầu đăng nhập (Required Login) và Guest Wishlist,,,Verify logic Yêu cầu đăng nhập (Required Login) và Guest Wishlist,Đã thiết lập wishlist trong Website Settings,,,,,,,,,"Truy cập Website Settings > Product, tắt ""Required login"". Logout ngoài Storefront và click Add to Wishlist.",,Khi tắt yêu cầu: User chưa login vẫn add được sản phẩm (Icon chuyển Active).,
+,,,,,,,,,,,,,,,,"Sau khi add thành công, truy cập trang /my-wishlist. Kiểm tra thông báo cho Guest.",,"Tại trang wishlist hiển thị thông báo: ""Guest favorites are stored on your device for 30 days..."" kèm nút Sign In.",
+,,,,,,,,,,,,,,,,"Quay lại Website Settings, bật ""Required login"". Logout ngoài SF và click Add to Wishlist.",,Khi bật yêu cầu: Hệ thống redirect user sang trang Sign-in.,
+,,,,,,,,,,,,,,,,Kiểm tra hành vi hệ thống.,,"Sau khi login thành công, hệ thống chuyển user về đúng trang product cũ.",
+,,,Verify giới hạn số lượng wishlist (Max items),,,Verify giới hạn số lượng wishlist (Max items),Wishlist đã đạt 100 items (max),,,,,,,,,Thực hiện add sản phẩm cho đến khi đạt giới hạn 100 items. Thử add item thứ 101.,,"Khi đạt 100 items, hiển thị Warning toast ""You have reached the maximum number of wishlist items (100)."" kèm link ""Go to my wishlist"".",
+,,,,,,,,,,,,,,,,Kiểm tra thông báo Warning toast.,,Item thứ 101 không được thêm vào danh sách wishlist.,
+,,,Verify hành vi trong Preview mode và với Sample Product,,,Verify hành vi trong Preview mode và với Sample Product,Đang mở Web Builder,,,,,,,,,"Trong Web Builder (Preview mode), click vào block Add to Wishlist.",,"Ở Preview mode, click chỉ dùng để chọn (select) block, không thực hiện add/remove.",
+,,,,,,,,,,,,,,,,Mở trang Product Detail của một Sample Product và click vào block.,,"Với Sample Product, click không có tác dụng (tránh rác data wishlist).",
+,,,Verify thay đổi khoảng cách và các tính năng trên Quick Bar,,,Verify thay đổi khoảng cách và các tính năng trên Quick Bar,Đã thêm block Add to Wishlist vào Product Detail,,,,,,,,,Thay đổi Padding và Margin.,,Khoảng cách trong/ngoài block cập nhật đúng trên SF.,
+,,,,,,,,,,,,,,,,"Click block để hiện Quick Bar, thực hiện: Move, Duplicate, Hide.",,"Block di chuyển, nhân bản hoặc ẩn thành công ngoài SF.",
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,Block bị xóa hoàn toàn khỏi trang.,
+,,,,,,,,,,,,,,,,Click nút 'Delete block' ở cuối sidebar.,,,

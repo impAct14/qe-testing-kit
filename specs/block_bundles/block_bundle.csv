@@ -1,0 +1,2651 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+100690,1588,SB_WEB_BUILDER_LBA_BBO_70,PLB: Verify case hiển thị offer bundle có chứa sản phẩm mà ảnh của variant không nằm trong 2 ảnh đầu tiên,0,,"PLB: Verify case hiển thị offer bundle có chứa sản phẩm mà ảnh của variant không nằm trong 2 ảnh đầu tiên
+
+","- Product A là target product của bundle: bundle 1{A, B}  với discount 30% trong đó: ảnh của các variant của cả 2 sản phẩm đều không nằm trong nhóm 2 ảnh đầu tiên của sản phẩm  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net / Pass: Q(f!3Kx+6n;?Us%F  
+đã turn off smart bundle  
+- Bật FS: plb\_non\_variant\_image và front\_min\_variant
+
+",1,1,0,0,1,307,,0,Open product A ngoài SF,,"Show bundle gồm 2 sản phẩm A, B như bình thường",50
+83992,1588,SB_WEB_BUILDER_SM_01,Check smart bundle khi hiển thị với target product case product có cả manual bundle và smart bundle,0,,"Check smart bundle khi hiển thị với target product case product có cả manual bundle và smart bundle
+
+","- Product A là target product của bundle: bundle 1{A, B}  với discount 30%  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net / Pass: Q(f!3Kx+6n;?Us%F  
+đã turn on smart bundle với discount 50%  
+- Shop add theme Criadora và active theme này  
+- Product A thoải mãn điều kiện hiển thị smart bundle A, smart bundle B  
+- Amount discount Bundle A  < bundle B  
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product A
+
+",1,1,0,0,1,62,,0,"Add block bundle -> Save
+
+",,"- Hiển thị bundle upsell theo manual bundle với discount 30%
+
+",50
+,,,,,,,,,,,,,,,,"Add target product vào cart ->  
+ Add recommend product
+
+",,"Tính discount = (A + B) \* discount ( trong đấy discount = 30%)
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến dashboard shop -> Chọn menu App -> Upsell -> Settings -> Cross-sell -> Bundles -> Delete Bundle munual đã add
+
+",,"Delete bundle thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click menu Online store -> Customize themes để đi đến WB -> chọn WB của Product details 
+
+",,"Hiển thị bundle upsell theo manual bundle với discount 50%
+
+",50
+,,,,,,,,,,,,,,,,"Add target product vào cart ->  
+ Add recommend product
+
+",,"Tính discount = (A + B) \* discount ( trong đấy discount = 50%)
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến dashboard shop -> Chọn menu App -> Upsell -> Settings -> Off toggle switch Smart Bundle -> Save
+
+",,"Hiển thị msg báo thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click menu Online store -> Customize themes để đi đến WB -> chọn WB của Product details 
+
+",,"Không hiển thị Bundlle
+
+",50
+83993,1588,SB_WEB_BUILDER_SM_02,Smart bundle -Check smart bundle khi turn on/turn off discount,0,,"Smart bundle -Check smart bundle khi turn on/turn off discount
+
+","- Turn on smart bundle   
+ - Turn on discount với discount 50%  
+- Không có manual bundle  
+- Shop add theme Criadora và active theme này  
+- Product A thoải mãn điều kiện hiển thị smart bundle A  
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product A
+
+",1,0,0,0,2,307,,0,"Open product detail product A
+
+",,"Smart bundle được show dưới button Add to cart của product   
+ Product được suggest theo rule:   
+ - Same collection   
+ - Same title   
+ - Random
+
+",50
+,,,,,,,,,,,,,,,,"Add all bundle to cart
+
+",,"Add to cart với đúng các product của bundle
+
+",50
+,,,,,,,,,,,,,,,,"Mở cart page
+
+",,"Tính đúng discount cho bundle với discount 50%
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến dashboard shop -> Chọn menu App -> Upsell -> Settings -> Set up recommendation rules smart bundles -> Off toggle switch discount -> Save changes
+
+",,"Hiển thị msg báo settings thành công ""Settings save successfully""
+
+",50
+,,,,,,,,,,,,,,,,"Open product detail
+
+",,"Smart bundle được show dưới button Add to cart của product   
+ Product được suggest theo rule:   
+ - Same collection   
+ - Same title   
+ - Random
+
+",50
+,,,,,,,,,,,,,,,,"Add all bundle to cart
+
+",,"Add to cart với đúng các product của bundle
+
+",50
+,,,,,,,,,,,,,,,,"Mở cart page
+
+",,"Tính tổng giá tất cả product trong bundle, không có discount
+
+",50
+83994,1588,SB_WEB_BUILDER_SM_03,Smart bundle - Check discount khi chỉ có smart bundle,0,,"Check discount khi chỉ có smart bundle case add đủ bundle
+
+","- Shop add theme Criadora và active theme này  
+- Turn on smart bundle  
+- Product A thoải mãn điều kiện hiển thị smart bundle với các product A,B,C  
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product A
+
+",1,0,0,0,3,307,,0,"Add all bundle to cart
+
+",,"Tại preview, discount = (A+B+C)\*discount smart
+
+",50
+,,,,,,,,,,,,,,,,"SF: Đi đến trang product A
+
+",,"Hiển thị bundle với discount  = (A+B+C)\*discount smart
+
+",50
+,,,,,,,,,,,,,,,,"Chỉ add 1 product trong bundle bundle
+
+",,"Không tính discount cho sản phẩm trong bundle
+
+",50
+,,,,,,,,,,,,,,,,"SF: Đi đến trang product A -> Chỉ add 1 product của bundle
+
+",,"Không tính discount  cho sản phẩm trong bundle
+
+",50
+83995,1588,SB_WEB_BUILDER_SM_04,Smart bundle - Check discount khi có smart bundle và quantity discount,0,,"Smart bundle - Check discount khi có smart bundle và quantity discount
+
+","- Shop add theme Criadora và active theme này  
+- Turn on smart bundle  
+- Product A thoải mãn điều kiện hiển thị smart bundle, quantity discount  
+- Amount discount smart bundle (10$)  < quantity discount (20$) khi add đủ các product   
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product A
+
+",1,0,0,0,4,307,,0," Add 3 sp có cả smart bundle và quantity discount
+
+",,"Tính discount cho tất cả các sp theo discount quantity discount = tổng các sp\* %discount (giảm $20)
+
+",50
+,,,,,,,,,,,,,,,," Xóa target product khỏi cart
+
+",," Không tính discount
+
+",50
+,,,,,,,,,,,,,,,," Xóa recommend product
+
+",,"Không tính discount
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến dashboard shop -> Chọn menu App -> Upsell -> Settings -> Setting  discount smart bundle ($20) > quantity discount ($10)
+
+",,"Setting thành công
+
+",50
+,,,,,,,,,,,,,,,," Add 3 sp có cả smart bundle và quantity discount
+
+",,"Tính discount cho recommend product theo discount smart bundle =  = tổng các sp\* %discount  (giảm $20)
+
+",50
+,,,,,,,,,,,,,,,," Xóa target product khỏi cart
+
+",," Không tính discount
+
+",50
+,,,,,,,,,,,,,,,," Xóa recommend product
+
+",," Không tính discount
+
+",50
+83997,1588,SB_WEB_BUILDER_SM_06,Smart bundle - Check discount khi có add nhiều smart bundle vào cart,0,,"Smart bundle - Check discount khi có add nhiều smart bundle vào cart
+
+","- Shop add theme Criadora và active theme này  
+
+- Turn on smart bundle  
+
+- Product A thoải mãn điều kiện hiển thị smart bundle A, smart bundle B  
+
+- Amount discount Bundle A (giảm $10) < bundle B(giảm $20)  
+
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product A
+
+",1,0,0,0,6,307,,0,"Add all bundle của product A
+
+",," Tính discount theo discount smart bundle  A= tổng các sp\* %discount (giảm $10)
+
+",50
+,,,,,,,,,,,,,,,,"Add all bundle của product B
+
+",," Tính discount theo discount smart bundle  B= tổng các sp\* %discount (giảm $20)
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến dashboard shop -> Chọn menu App -> Upsell -> Settings -> Setting  product A có 1 bundle: bundle 1{A, B} - total 60$ - discount 20%  
+
+-> Setting product B có 1 bundle: bundle 1{A, B, C} - total 60$ - discount 10% 
+
+",,"setting thành công
+
+",50
+,,,,,,,,,,,,,,,,"Add all bundle của product A
+
+",," Tính discount theo discount smart bundle  A= tổng các sp\* %discount (discount = $12)
+
+",50
+,,,,,,,,,,,,,,,,"Add all bundle của product B
+
+",," Tính discount theo discount smart bundle  A= tổng các sp\* %discount (discount = $12)
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến dashboard shop -> Chọn menu App -> Upsell -> Settings -> Setting  product A,B tích chọn Only show this bundle when customers visit target product
+
+",,"Setting thành công
+
+",50
+,,,,,,,,,,,,,,,,"Add all bundle của product A
+
+",," Tính discount theo discount smart bundle  A= tổng các sp\* %discount (discount = $12)
+
+",50
+,,,,,,,,,,,,,,,,"Add all bundle của product B
+
+",," Tính discount theo discount smart bundle  B= tổng các sp\* %discount (discount = $6)
+
+",50
+83998,1588,SB_WEB_BUILDER_SM_07,Check discount khi xóa/uppdate product của smart bundle khỏi cart,0,,"Check discount khi xóa/uppdate product của smart bundle khỏi cart
+
+","- Shop add theme Criadora và active theme này  
+- Turn on smart bundle  
+- Product A thoải mãn điều kiện hiển thị smart bundle A gồm các product A,B,C  
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product A  
+- Block đang có data là Product A: 10$; product B: 50$  
+- Product A có 1 bundle: bundle 1{A, B} - off 10% - set discount On
+
+",1,0,0,0,7,307,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 total 2 product = 54$ - mess: Frequently bought together
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF: Hiển thị bundle 1 total 2 product = 54$ - mess: Frequently bought together
+
+",50
+,,,,,,,,,,,,,,,,"Dùng api Update bundle:  
+- mess: Special deal of the day  
+- Discount: 20%  
+Reload lại sf
+
+",,"SF: Hiển thị bundle 1 total 3 product = 80$ - mess: Special deal of the day
+
+",50
+,,,,,,,,,,,,,,,,"Dùng api off smart bundle  
+Reload lại sf
+
+",,"SF: Không hiển thị bundle 1
+
+",50
+83999,1588,SB_WEB_BUILDER_SM_08,"Smart bundle - Check discount có smart pre-purchase, smart bundle",0,,"Smart bundle - Check discount có smart pre-purchase, smart bundle
+
+","- Shop add theme Criadora và active theme này  
+- Turn on smart bundle  
+- Product A thoải mãn điều kiện hiển thị smart bundle, smart pre-purchase  
+- Product A có smart pre-purchase {A, B} - total 60$ - discount 10%, target product: product A  
+- Product B có 1 bundle: bundle 1{A, B, C} - total 60$ - discount 20%, target product: product A  
+- Amount discount smart pre-purchase < bundle  
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product A
+
+",1,0,0,0,8,307,,0," Add 2 sp có cả smart pre-purchase và bundle
+
+",,"Tính discount cho tất cả các sp = (A+B) \* %discount = $12
+
+",50
+,,,,,,,,,,,,,,,," Xóa target product hoặc recommend khỏi cart
+
+",," Không tính discount
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến dashboard shop -> Chọn menu App -> Upsell -> Settings : Product A có smart pre-purchase {A, B} - total 60$ - discount 20%, target product: product A  
+; Product B có 1 bundle: bundle 1{A, B, C} - total 60$ - discount 10%, target product: product A  
+-> Amount discount smart pre-purchase < bundle
+
+",,,50
+,,,,,,,,,,,,,,,," Add 2 sp có cả smart pre-purchase và bundle
+
+",," Tính discount cho recommend product theo discount smart  pre-purchase (giảm $12)
+
+",50
+,,,,,,,,,,,,,,,," Xóa target product hoặc recommend khỏi cart
+
+",," Không tính discount
+
+",50
+84000,1588,SB_WEB_BUILDER_SM_09,Check tăng analytics với order smart bundle,0,,"Check tăng analytics với order smart bundle
+
+","- Shop add theme Criadora và active theme này  
+- Product A thoải mãn điều kiện hiển thị smart bundle  
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product A
+
+",1,1,0,0,9,62,,0,"Add smart bundle
+
+",,"Add thành công smart bundle
+
+",50
+,,,,,,,,,,,,,,,,"SF: Đi đến trang product A -> Check out product với smart bundle
+
+",,"Checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"Check analytics
+
+",,"Hiển thị đúng data analytics trong dashboard
+
+",50
+84001,1588,SB_WEB_BUILDER_SM_10,Check smart bundle với product có custom option,0,,"Check smart bundle với product có custom option
+
+","- Turn on smart bundle Product B có custom option  
+- Turn on smart bundle  
+- Shop add theme Criadora và active theme này  
+- Product B thoải mãn điều kiện hiển thị smart bundle  
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product B
+
+",1,1,0,0,10,62,,0,"Open product B detail
+
+",,"Hiển thị smart bundle trên product B
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Hiển thị variant popup với product B, có button Next product:  
+- Width = fix 798px  
+- Height = Auto (max = cách mép của viewport 40px)  
+STYLE:  
+- Product name = H4, Color 5  
+PRICE   
+- Normal = P1 Bold, Color 4  
+- Strike through = P1, Color 5 (48%)  
+- Review = Color 5  
+STICKY  
+- Label = 12px Color 5  
+- Strike through = 12px Color 5 (48%)  
+- Price = P2 Bold, Color 4  
+- Button = Primary  
+- Nếu option quá dài(> 351Px), hiển thị thanh scroll
+
+",50
+,,,,,,,,,,,,,,,,"Check content của bundle popup
+
+",,"1. Heading: Customize products  
+2. Title: You need to customize your products before adding them to cart.  
+3. Hiển thị đủ ảnh của các product ngay dưới title, không có ảnh nào ở trạng thái checked. Ảnh các product hiển thị theo cơ chế fill, nằm trong khung tỉ lệ 1:1  
+4. Total price nằm bên phải chuỗi ảnh, hiển thị đúng giá của sản phẩm, có compare price  
+5. Popup content: hiển thị nội dung của product A, có button See item detail  
+6. Button Next product  
+http://joxi.ru/Dr8b9yziDJg3N2 
+
+",50
+,,,,,,,,,,,,,,,,"Click See item detail
+
+",,"Mở tab mới, redirect sang trang product B
+
+",50
+84002,1588,SB_WEB_BUILDER_SM_11,Check variant popup trường hợp sản phẩm không có custom option,0,,"Check variant popup trường hợp sản phẩm không có custom option
+
+","- Shop: https://au-wsb-sections.onshopbase.com/   
+   
+ Account: shopbase@beeketing.net   
+   
+ Pass: Q(f!3Kx+6n;?Us%F   
+   
+ - Shop add theme Criadora và active theme này   
+   
+ - Customize website builder active   
+   
+ - Đã add section 1 gồm 1 row, 1 column   
+   
+ - Add bundle block vào section 1   
+   
+ - Block đang có data là Product A   
+   
+ - Product A có 2 bundle: bundle 1{A, B} - A, B đều không có custom option; bundle 2{A, C} - C có custom option
+
+",1,0,0,0,11,307,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 với 2 product A & B
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF: Hiển thị bundle 1 với 2 product A, B
+
+",50
+,,,,,,,,,,,,,,,,"click Add all to cart
+
+",,"Không show variant popup, redirect đến trang checkout page với 2 sản phẩm A và B
+
+",50
+84003,1588,SB_WEB_BUILDER_SM_12,Check add smart bundle vào cart,0,,"Check add smart bundle vào cart
+
+","- Shop add theme Criadora và active theme này  
+- Turn on smart bundle  
+- Product A thoải mãn điều kiện hiển thị smart bundle, smart pre-purchase  
+- Product A có smart pre-purchase {A, B} - total 60$ - discount 10%, target product: product A  
+- Amount discount smart pre-purchase < bundle  
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product A
+
+",1,0,0,0,12,307,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1, không có next/back button trên heading
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF: Hiển thị bundle 1, không có next/back button trên heading   
+ Total price = 54$ 60$
+
+",50
+,,,,,,,,,,,,,,,,"Untick sản phẩm A trong bundle 1
+
+",,"Total price thay đổi = giá của product B   
+ Add all to cart button vẫn enable
+
+",50
+,,,,,,,,,,,,,,,,"Untick sản phẩm B trong bundle 1
+
+",,"Total price thay đổi = 0$   
+ Không hiển thị Add all to cart button
+
+",50
+,,,,,,,,,,,,,,,,"Tick product A
+
+",,"Total price thay đổi = giá của product A   
+ Hiển thị Add all to cart button
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Trong cart có duy nhất sản phẩm A đúng với giá
+
+",50
+,,,,,,,,,,,,,,,,"Tick product B
+
+",,"Total price thay đổi bằng giá của 2 product, có apply discount đã set   
+ Total price = 54$ 60$
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Trong cart có 3 sản phẩm A, A, B đúng với giá, có apply discount cho {A, B}
+
+",50
+,,,,,,,,,,,,,,,,"Redirect sang checkout page
+
+",,"Check out page có 3 sản phẩm A, A, B đúng giá, có apply discount cho {A, B}
+
+",50
+84004,1588,SB_WEB_BUILDER_SM_13,Check bundle khi set 1 bộ data,0,,"Check bundle khi set 1 bộ data
+
+","- Shop: https://au-wsb-sections.onshopbase.com/   
+   
+ Account: shopbase@beeketing.net   
+   
+ Pass: Q(f!3Kx+6n;?Us%F   
+ 
+
+
+- Shop add theme Criadora và active theme này  
+- Turn on smart bundle  
+- Product A thoải mãn điều kiện hiển thị smart bundle, smart pre-purchase  
+ - Block đang có data là Product A  
+ - Add bundle block   
+- Từ Online store -> Customize theme Criadora -> Chọn page Product details -> Chọn product A
+
+",1,0,0,0,13,307,,0,"Đổi setting của style tab   
+   
+ - Align left   
+   
+ - Shape = Round   
+   
+ - Width = 100% container   
+   
+ - Height = Auto   
+   
+   
+ - Align: Right   
+   
+ - Width: 500Px   
+   
+ - Height: Auto   
+   
+ - Background: màu 4   
+   
+ - Border: none   
+   
+ - Opacity: 80   
+   
+ - Radius: 10   
+   
+ - Shadow: 100   
+   
+ - Padding: 10,20,10,10   
+   
+ - Margin: 20,20,20,20
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Bên Web front: Hiển thị Bundle block với data style tab:   
+   
+ - Align left   
+   
+ - Shape = Round   
+   
+ - Width = 100% container   
+   
+ - Height = Auto   
+   
+   
+ - Align: Right   
+   
+ - Width: 500Px   
+   
+ - Height: Auto   
+   
+ - Background: màu 4   
+   
+ - Border: none   
+   
+ - Opacity: 80   
+   
+ - Radius: 10   
+   
+ - Shadow: 100   
+   
+ - Padding: 10,20,10,10   
+   
+ - Margin: 20,20,20,20
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Đổi setting tab:   
+   
+ - Data = data source   
+   
+ - Heading = Off   
+   
+ - Button action: continue shopping
+
+",,"Bên Web front: Hiển thị Bundle block:   
+   
+ - Không hiển thị tên product
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block với data đã setting: apply product nhưng không hiển thị heading
+
+",50
+,,,,,,,,,,,,,,,,"Click add all to cart
+
+",,"Sản phầm của bundle được add vào cart, vẫn ở trang hiện tại
+
+",50
+84005,1588,SB_WEB_BUILDER_SM_14,Check default data khi add smart Bundle block,0,,"Check default data khi add smart Bundle block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/   
+ Account: shopbase@beeketing.net   
+ Pass: Q(f!3Kx+6n;?Us%F   
+ - Shop add theme Criadora và active theme này   
+ - Customize website builder active   
+ - Đã add section 1 gồm 1 row, 2 column http://joxi.ru/DrlLMoxtdvLQLr
+
+",0,0,0,0,14,307,,0,"Tại column, click Add block
+
+",,"Hiển thị drawer Insert block có Bundle block
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Bundle block
+
+",,"- Hiển thị block Bundle ở vị trí vừa add block + hiển thị setting block bên sidebar   
+ 1. Bên sidebar:    
+ STYLE TAB:   
+ - Align left   
+ - Shape = Rectangle   
+ - Align: Center   
+ - Width = 50% container/column   
+ - Background = None   
+ - Border = none   
+ - Opacity = 100%   
+ - Radius = 0px   
+ - Shadow = none   
+ - Padding = 0   
+ - Margin = 0  
+   
+   
+ SETTING TAB:   
+ - Heading = On   
+ - Button action: Go to checkout page  
+   
+   
+ FIXED STYLE:   
+ - Heading = H4, Color 5   
+ - Label = P3, Color 5   
+ - Sub text = 12px, line height 154%, Color 5 (48%)   
+ - Price = P3 Bold, Color 4   
+ - Button = Primary   
+ - Total price label = P3 bold Color 5 (48%)   
+ - Total Price = P2 Bold, Color 4   
+ - Divider = Color 5 (6%)   
+ http://joxi.ru/DrlLMoxtdxZ1dr  
+   
+   
+ 2. Bên Web front:   
+ + Hiển thị mặc định Bundle block   
+ + Button Add product có cùng 1 kiểu viết hoa chữ cái đầu, viết thường các chữ cái sau.
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block với data default: apply product
+
+",50
+,,,,,,,,,,,,,,,,"Click add all to cart
+
+",,"Redirect đến checkout page
+
+",50
+103546,1588,SB_WEB_BUILDER_LBA_BBO_74,[Mock data - Edit bundle] Check khi Edit bundle,1,,"[Mock data - Edit bundle] Check khi Edit bundle
+
+","tạo shop shopbase thành công với các product : product A, product B, product C
+
+",1,0,1,0,50,30,,0,"create bundle
+
+","""method: post,  
+
+api: /admin/offers.json,  
+
+headers = {  
+
+        'Content-Type': 'application/json',  
+
+        'X-Shop-Id': str(shop\_id)  
+
+    },  
+
+input\_data = {  
+
+        ""offer\_name"": ""create\_bundle\_offer"",  
+
+        ""target\_ids"": product\_ids,  
+
+        ""offer\_type"": ""bundle"",  
+
+        ""target\_type"": ""all"",  
+
+        ""recommend\_type"": ""product"",  
+
+        ""discount\_data"": '{""percentage\_discount"": 10,""stock\_item\_limit"":30}'  
+
+    }
+
+","- push api thành công, respone = 200
+
+",50
+,,,,,,,,,,,,,,,,"update name, discount bundle, product target, message offer
+
+","method: PUT,  
+
+headers = {  
+
+        'Content-Type': 'application/json',  
+
+        'X-Shop-Id': str(shop\_id)  
+
+    },  
+
+push api: /admin/offers/{offer\_id}.json  
+
+expect\_bundle\_data = {  
+
+        ""offer\_name"": ""Update bundle offer"",  
+
+        ""offer\_type"": ""bundle"",  
+
+        ""target\_type"": ""all"",  
+
+        ""offer\_message"": ""Special deal of the day"",  
+
+        ""recommend\_type"": ""product"",  
+
+        ""discount\_data"": '{""percentage\_discount"": 20,""stock\_item\_limit"":30}'  
+
+    }
+
+","- push api thành công, respone = 200  
+
+- query db bảng offers hiển thị bundle vừa tạo, check compare data mới update   
+
+-> expect\_bundle\_data = {  
+
+        ""offer\_name"": ""Update bundle offer"",  
+
+        ""offer\_type"": ""bundle"",  
+
+        ""target\_type"": ""all"",  
+
+        ""offer\_message"": ""Special deal of the day"",  
+
+        ""recommend\_type"": ""product"",  
+
+        ""discount\_data"": '{""percentage\_discount"": 20,""stock\_item\_limit"":30}'  
+
+    }
+
+",50
+,,,,,,,,,,,,,,,,"turn off disscount
+
+","method: PUT,  
+
+headers = {  
+
+        'Content-Type': 'application/json',  
+
+        'X-Shop-Id': str(shop\_id)  
+
+    },  
+
+push api: /admin/offers/{offer\_id}.json  
+
+expect\_bundle\_data = {  
+
+        ""offer\_name"": ""Update bundle offer"",  
+
+        ""offer\_type"": ""bundle"",  
+
+        ""target\_type"": ""all"",  
+
+        ""offer\_message"": ""Special deal of the day"",  
+
+         ""enable\_discount"": False,  
+
+        ""recommend\_type"": ""product"",  
+
+        ""discount\_data"": '{""percentage\_discount"": 20,""stock\_item\_limit"":30}'  
+
+    }
+
+","- push api thành công, respone = 200  
+
+- query db bảng offers hiển thị bundle vừa tạo với ""enable\_discount"": False
+
+",50
+103545,1588,SB_WEB_BUILDER_LBA_BBO_73,[Mock data - Delete bundle] Check khi Delete bundle,1,,"[Mock data - Delete bundle] Check khi Delete bundle
+
+","- tạo shop shopbase thành công với các product : product A, product B, product C  
+
+- shop có sẵn 3 offer bundle : Bundle 1, Bundle 2, Bundle 3
+
+",1,0,1,0,50,30,,0,"delete bundle
+
+","method: DELETE,  
+
+headers = {  
+
+        'Content-Type': 'application/json',  
+
+        'X-Shop-Id': str(shop\_id)  
+
+    },  
+
+push api: /admin/offers/delete.json  
+
+->data input: [""ids"":ids]  
+
+(ids là list id của bundle muốn xóa, xóa Bundle 1 )
+
+","- push api thành công, respone = 200  
+
+- query db bảng offer với điều kiện: id =bundle \_id đã input  
+
+-> không trả ra bản ghi nào cả và đảm bảo các offer Bundle 2, Bundle 3 vẫn còn 
+
+",50
+103544,1588,SB_WEB_BUILDER_LBA_BBO_72,[Mock data - Deactive bundle] Check turn off bundle offer manual thành công,1,,"[Mock data - Deactive bundle] Check turn off bundle offer manual thành công
+
+","- tạo shop shopbase thành công với các product : product A, product B, product C  
+
+- Shop có sẵn các offer bundle 1, bundle 2, bundle 3 đang active 
+
+",1,0,1,0,50,30,,0,"turn off bundle
+
+","""method: put,  
+
+api: admin/offers/change-offer-status.json,  
+
+headers = {  
+
+        'Content-Type': 'application/json',  
+
+        'X-Shop-Id': str(shop\_id)  
+
+    },  
+
+-> input\_data = {  
+
+        ""offer\_ids"": [offer\_id],  
+
+            ""active"": False,  
+
+            ""shop\_id"": shop\_id  
+
+    }
+
+","- push api thành công = 200   
+
+- query db status offer thay đổi sang : ""active"": 0
+
+",50
+103543,1588,SB_WEB_BUILDER_LBA_BBO_71,[Mock data - Create bundle] Check create bundle manual thành công với discount,1,,"[Mock data - Create bundle] Check create bundle manual thành công
+
+","tạo shop shopbase thành công với các product : product A, product B, product C
+
+",1,0,1,0,50,30,,0,"create bundle thành công với discount  
+
+","""method: post,  
+
+api: /admin/offers.json,  
+
+headers = {  
+
+        'Content-Type': 'application/json',  
+
+        'X-Shop-Id': str(shop\_id)  
+
+    },  
+
+input\_data = {  
+
+        ""offer\_name"": ""'create\_bundle\_offer"",  
+
+        ""target\_ids"": product\_ids,  
+
+        ""offer\_type"": ""bundle"",  
+
+        ""target\_type"": ""all"",  
+
+        ""recommend\_type"": ""product"",  
+
+        ""discount\_data"": '{""percentage\_discount"": 10,""stock\_item\_limit"":30}'  
+
+    }
+
+","- push api thành công, respone = 200  
+
+- query db bảng offers hiển thị bundle vừa tạo với ""active"" : 1
+
+",50
+97057,1588,cloned_aEMmVn_SB_WEB_BUILDER_LBA_BBO_69,Clone of [Smart Bundle] Verify hiển thị đúng rule recommended product với smart Bundle upsell ngoài storefront,0,,"[Smart Bundle]  Verify hiển thị đúng rule recommended product với smart Bundle upsell ngoài storefront
+
+","- Shop: au-hotfix-upsell.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123    l  
+
+- Tại Dashboard > Apps > Boost Upsell > Upsell   
+
+- Store có:   
+
++ Collection Best seller chứa: Product A,B,C,D, E, F  
+
++ Collection X chứa: Product A,B,C,D  
+
+- Tại menu Product có:  
+
++ Product A, X,Y,Z cùng type: Gift  
+
++ Product A,S,F,G cùng tag: Gift  
+
++ Product L,K,J,H cùng vendor: Gift  
+
++ Product: M,N là 2 product lowest price trong store
+
+",0,0,0,0,50,,,0,"Đi đến vào dashboard shop -> App -> Boost upsell -> Smart Bundle > Set up secommecdation rules 
+
+",,"- Hiển thị menu Upsell product ranking rules với thư tự:   
+
+Best seller products in the same collection  
+
+Same collection  
+
+Same type (base product)  
+
+Title similarity  
+
+Same tag  
+
+Lowest price  
+
+Same product vendor  
+
+- Mặc định tích chọn tất cả các option rules  
+
+https://monosnap.com/file/o2pjhlhw7dw0kuOZJOYas3UPMSWsPO 
+
+",50
+,,,,,,,,,,,,,,,,"Bỏ tích tất cả các option, tích option Best seller products in the same collection -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show 3 product cùng collection với product A + collection best seller: A,B,C,D   
+
+https://monosnap.com/file/gBu6zHnHv3Hbw8lbApTKpW3gUv1hcU 
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard: Bỏ tích tất cả các option, tích option Same type -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show 3 product cùng type với product A: A,X,Y
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard: Bỏ tích tất cả các option, tích option Title similarity -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show các product có title giống với product A, không có title giống sẽ tự động random 2 product bất kì
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard: Bỏ tích tất cả các option, tích option Same tag -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show các product cùng tag với product A
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard: Bỏ tích tất cả các option, tích option Lowest price -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show các product Lowest price trong shop: Product: M,N
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard: Bỏ tích tất cả các option, tích option Same product vendor -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show các product Same product vendor với product A trong shop: 2 product trong 4 Product: L,K,J,H
+
+",50
+96967,1588,SB_WEB_BUILDER_LBA_BBO_69,[Smart Bundle] Verify hiển thị đúng rule recommended product với smart Bundle upsell ngoài storefront,0,,"[Smart Bundle]  Verify hiển thị đúng rule recommended product với smart Bundle upsell ngoài storefront
+
+","- Shop: au-hotfix-upsell.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123    l  
+
+- Tại Dashboard > Apps > Boost Upsell > Upsell   
+
+- Store có:   
+
++ Collection Best seller chứa: Product A,B,C,D, E, F  
+
++ Collection X chứa: Product A,B,C,D  
+
+- Tại menu Product có:  
+
++ Product A, X,Y,Z cùng type: Gift  
+
++ Product A,S,F,G cùng tag: Gift  
+
++ Product L,K,J,H cùng vendor: Gift  
+
++ Product: M,N là 2 product lowest price trong store
+
+",0,0,0,0,50,,,0,"Đi đến vào dashboard shop -> App -> Boost upsell -> Smart Bundle > Set up secommecdation rules 
+
+",,"- Hiển thị menu Upsell product ranking rules với thư tự:   
+
+Best seller products in the same collection  
+
+Same collection  
+
+Same type (base product)  
+
+Title similarity  
+
+Same tag  
+
+Lowest price  
+
+Same product vendor  
+
+- Mặc định tích chọn tất cả các option rules  
+
+https://monosnap.com/file/o2pjhlhw7dw0kuOZJOYas3UPMSWsPO 
+
+",50
+,,,,,,,,,,,,,,,,"Bỏ tích tất cả các option, tích option Best seller products in the same collection -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show 3 product cùng collection với product A + collection best seller: A,B,C,D   
+
+https://monosnap.com/file/gBu6zHnHv3Hbw8lbApTKpW3gUv1hcU 
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard: Bỏ tích tất cả các option, tích option Same type -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show 3 product cùng type với product A: A,X,Y
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard: Bỏ tích tất cả các option, tích option Title similarity -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show các product có title giống với product A, không có title giống sẽ tự động random 2 product bất kì
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard: Bỏ tích tất cả các option, tích option Same tag -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show các product cùng tag với product A
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard: Bỏ tích tất cả các option, tích option Lowest price -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show các product Lowest price trong shop: Product: M,N
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard: Bỏ tích tất cả các option, tích option Same product vendor -> Save
+
+",,"Update smart bundles thành công
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến storefront màn collections all, click vào product A -> Click Add to cart
+
+",,"Hiển thị bundles offer show các product Same product vendor với product A trong shop: 2 product trong 4 Product: L,K,J,H
+
+",50
+96966,1588,SB_WEB_BUILDER_LBA_BBO_68,[Smart Bundle] Verify smart rule ranking Bundle clone từ shop template,0,,"[Smart Bundle]  Verify smart rule ranking Bundle clone từ shop template
+
+",,0,0,0,0,50,,,0,"Đi đến vào dashboard shop template -> App -> Boost upsell -> Smart Bundle > Set up secommecdation rules 
+
+","Shop dev: https://checkout-refactor-us.myshopbase.net  
+
+Shop prodtest: https://multi-charge-prodtest.onshopbase.com/  
+
+Shop prod:  
+
++ plusbase:  https://plusbasestore-template.onshopbase.com  
+
++ printbase:  https://printbasestore.onshopbase.com  
+
++ shopbase: https://sb-upsell.onshopbase.com/admin/
+
+","- Hiển thị menu Upsell product ranking rules với thư tự:   
+
+Best seller products in the same collection  
+
+Same collection  
+
+Same campaign  
+
+Same type (base product)  
+
+Title similarity  
+
+Same tag  
+
+Lowest price  
+
+Same product vendor  
+
+- Mặc định tích chọn tất các option rules  
+
+https://monosnap.com/file/o2pjhlhw7dw0kuOZJOYas3UPMSWsPO 
+
+",50
+,,,,,,,,,,,,,,,,"Tạo mới 1 shop ShopBase -> Đi đến App -> Boost upsell -> Smart Bundle > Set up secommecdation rules 
+
+",,"- Hiển thị menu Upsell product ranking rules với thư tự:   
+
+Best seller products in the same collection  
+
+Same collection  
+
+Same campaign  
+
+Same type (base product)  
+
+Title similarity  
+
+Same tag  
+
+Lowest price  
+
+Same product vendor  
+
+- Mặc định tích các option rules  
+
+https://monosnap.com/file/o2pjhlhw7dw0kuOZJOYas3UPMSWsPO 
+
+",50
+,,,,,,,,,,,,,,,,"Tạo mới 1 shop PrintBase -> Đi đến App -> Boost upsell -> Smart Bundle > Set up secommecdation rules 
+
+",,"- Hiển thị menu Upsell product ranking rules với thư tự:   
+
+Best seller products in the same collection  
+
+Same collection  
+
+Same campaign  
+
+Same type (base product)  
+
+Title similarity  
+
+Same tag  
+
+Lowest price  
+
+Same product vendor  
+
+- Mặc định tích các option rules  
+
+https://monosnap.com/file/o2pjhlhw7dw0kuOZJOYas3UPMSWsPO 
+
+",50
+,,,,,,,,,,,,,,,,"Tạo mới 1 shop PlusBase -> Đi đến App -> Boost upsell -> Smart Bundle > Set up secommecdation rules 
+
+",,"- Hiển thị menu Upsell product ranking rules với thư tự:   
+
+Best seller products in the same collection  
+
+Same collection  
+
+Same campaign  
+
+Same type (base product)  
+
+Title similarity  
+
+Same tag  
+
+Lowest price  
+
+Same product vendor  
+
+- Mặc định tích chọn tất cả các option rules  
+
+https://monosnap.com/file/o2pjhlhw7dw0kuOZJOYas3UPMSWsPO 
+
+",50
+,,,,,,,,,,,,,,,,"Đi vào shop template PrintBase, bỏ tích 1 option, đổi chỗ option rule 1 và 2
+
+",,"- Hiển thị menu Upsell product ranking rules với thư tự:   
+
+Same collection  
+
+Best seller products in the same collection  
+
+Same campaign  
+
+Same type (base product)  
+
+Title similarity  
+
+Same tag  
+
+Lowest price  
+
+Same product vendor  
+
+- Không tích option rule Best seller products in the same collection, các option còn lại đều tích
+
+",50
+,,,,,,,,,,,,,,,,"Tạo shop PrintBase mới > Đi đến App -> Boost upsell -> Smart Bundle > Set up secommecdation rules 
+
+",,"- Hiển thị menu Upsell product ranking rules với thư tự:   
+
+Same collection  
+
+Best seller products in the same collection  
+
+Same campaign  
+
+Same type (base product)  
+
+Title similarity  
+
+Same tag  
+
+Lowest price  
+
+Same product vendor  
+
+- Không tích option rule Best seller products in the same collection, các option còn lại đều tích
+
+",50
+,,,,,,,,,,,,,,,,"Đi vào shop PrintBase đã tạo ở step 3
+
+",,"- Hiển thị menu Upsell product ranking rules với thư tự:   
+
+Best seller products in the same collection  
+
+Same collection  
+
+Same campaign  
+
+Same type (base product)  
+
+Title similarity  
+
+Same tag  
+
+Lowest price  
+
+Same product vendor  
+
+- Mặc định tích chọn tất các option rules  
+
+https://monosnap.com/file/o2pjhlhw7dw0kuOZJOYas3UPMSWsPO 
+
+",50
+83850,1588,SB_WEB_BUILDER_LBA_BBO_64,Check hiển thị empty data và missing data của block bundle,1,,"Check hiển thị empty data và missing data của block bundle
+
+","1. Đã kéo thả block Bundle vào page product detail  
+2. Shop có product 1, product 2
+
+",1,0,0,0,50,307,,0,"- Turn off app Upsell
+
+",,,50
+,,,,,,,,,,,,,,,,"Mở preview product 1 trong web builder
+
+",,"không hiển thị bundle block
+
+",50
+,,,,,,,,,,,,,,,,"Mở product 1 ngoài SF
+
+",,"không hiển thị bundle ngoài SF
+
+",50
+,,,,,,,,,,,,,,,,"- Turn on app upsell  
+- Xoá hết offer bundle của shop
+
+",,,50
+,,,,,,,,,,,,,,,,"Mở preview product 1 trong web builder
+
+",,"HIển thị block bundle state empty data:  
+- default: <https://imgur.com/peemccF>  
+- selected/hover: <https://imgur.com/QANuJkg>
+
+",50
+,,,,,,,,,,,,,,,,"Mở product 1 ngoài SF
+
+",,"Không hiển thị bundle ngoài SF
+
+",50
+,,,,,,,,,,,,,,,,"- Tạo bundle cho product 1 (bundle 1)
+
+",,,50
+,,,,,,,,,,,,,,,,"Mở preview product 1 trong web builder
+
+",,"Hiển thị block bundle với đúng bundle 1 đã tạo
+
+",50
+,,,,,,,,,,,,,,,,"Mở product 1 ngoài SF
+
+",,"hiển thị bundle 1
+
+",50
+,,,,,,,,,,,,,,,,"- Tạo thêm bundle cho product 1 (bundle 2)
+
+",,,50
+,,,,,,,,,,,,,,,,"Mở preview product 1 trong web builder
+
+",,"Hiển thị block bundle với đúng bundle 2 đã tạo. Có thể click mũi tên phải để switch sang bundle 1
+
+",50
+,,,,,,,,,,,,,,,,"Mở product 1 ngoài SF
+
+",,"hiển thị bundle 2. Có thể click mũi tên phải để switch sang bundle 1
+
+",50
+,,,,,,,,,,,,,,,,"Mở preview product 1 trong web builder, Đổi data source của section chứa block bundle thành không phải Product",,"HIển thị block bundle state missing data:  
+- default: https://imgur.com/kZ7iGaz  
+- selected/hover: https://imgur.com/MGGRyCQ",50
+,,,,,,,,,,,,,,,,Mở product 1 ngoài SF,,Không hiển thị bundle ngoài SF,50
+82365,1588,SB_WEB_BUILDER_LBA_BBO_31,Check hiển thị bundle trên mobile,1,,"Check hiển thị bundle trên mobile
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block vào section 1  
+- Block đang có data là Product A  
+- Product A có 1 bundle: bundle 1{A, B, C, D} - A, B đều không có custom option; C có custom option required; D có custom option not required  
+- Thao tác trên mobile
+
+",1,0,0,0,50,62,,0,"Check hiển thị bundle block trên SF
+
+",,"SF: Hiển thị bundle 1 với 4 product A, B, C, D
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Hiển thị variant popup với product A, có button Next product:  
+Popup có width full width; có button close popup  
+STYLE:  
+Product name = H4, Color 5  
+Price   
+Normal = P1 Bold, Color 4  
+Strike through = P1, Color 5 (48%)  
+Review = Color 5  
+Sticky  
+Label = 12px Color 5  
+Strike through = 12px Color 5 (48%)  
+Price = P2 Bold, Color 4  
+Button = Primary  
+- Nếu option quá dài(> 351Px), hiển thị thanh scroll
+
+",50
+,,,,,,,,,,,,,,,,"Check content của bundle popup
+
+",,"1. Heading: Customize products  
+2. Title: You need to customize your products before adding them to cart.  
+3. Hiển thị đủ ảnh của các product ngay dưới title, không có ảnh nào ở trạng thái checked  
+4. Total price nằm bên phải chuỗi ảnh, hiển thị đúng giá của sản phẩm, có compare price  
+5. Popup content: hiển thị nội dung của product A, có button View product detail  
+6. Button Next product
+
+",50
+,,,,,,,,,,,,,,,,"Tại bundle popup -> Click Next product button
+
+",,"1. Image của product A ở trạng thái checked  
+2. Content hiển thị product B  
+3. Button Next product
+
+",50
+,,,,,,,,,,,,,,,,Click Next product button,,"1. Image của product B ở trạng thái checked  
+2. Content hiển thị product C với custom option  
+3. Button Next product  
+http://joxi.ru/xAePXDZUVbDKq2",50
+,,,,,,,,,,,,,,,,Click Next product button,,"1. Image của product C ở trạng thái UNCHECKED  
+2. Content hiển thị product D với custom option  
+3. Button Next product",50
+,,,,,,,,,,,,,,,,Click Next product button,,"1. Image của product D ở trạng thái checked  
+2. Content hiển thị product C với custom option  
+3. Button Add all to cart",50
+,,,,,,,,,,,,,,,,Click Add all to cart,,Hiển thị message lỗi tại custom option required,50
+,,,,,,,,,,,,,,,,"Chọn custom option cho product C, click Add all to cart",,"Đóng variant popup, redirect đến trang checkout page với 4 sản phẩm A, B, C, D đúng custom option",50
+82364,1588,SB_WEB_BUILDER_LBA_BBO_30,Check hiển thị bundle ngoài SF khi update/delete bundle trong dashboard,1,,"Check hiển thị bundle ngoài SF khi update/delete bundle trong dashboard
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block vào section 1  
+- Block đang có data là Product A: 10$; product B: 50$  
+- Product A có 1 bundle: bundle 1{A, B, C} - off 10% - set discount On
+
+",1,0,0,0,50,62,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 total 3 product - mess: Frequently bought together
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF: Hiển thị bundle 1 total 3 product - mess: Frequently bought together
+
+",50
+,,,,,,,,,,,,,,,,"Dùng api Update bundle:  
+- mess: Special deal of the day  
+- thêm product C: 40$ => bundle: {A, B, C}  
+- Discount: 20%  
+Reload lại sf
+
+",,"SF: Hiển thị bundle 1 total 3 product  - mess: Special deal of the day
+
+",50
+,,,,,,,,,,,,,,,,"Dùng api Delete bundle  
+Reload lại sf
+
+",,"SF: Không hiển thị bundle 1
+
+",50
+82363,1588,SB_WEB_BUILDER_LBA_BBO_29,Check hiển đi bundle ngoài SF khi block api rồi turn off discount,1,,"Check hiển đi bundle ngoài SF khi block api rồi turn off discount
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme Criadora và active theme này  
+
+- Customize website builder active  
+
+- Đã add section 1 gồm 1 row, 1 column  
+
+- Add bundle block vào section 1  
+
+- Block đang có data là Product A: 10$; product B: 50$  
+
+- Product A có 1 bundle: bundle 1{A, B} - off 10% - set discount Off
+
+",1,0,0,0,50,307,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 total 2 product = 60.00$
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF: Hiển thị bundle 1 total 2 product = 60.00$
+
+",50
+,,,,,,,,,,,,,,,,"User block api discount  
+
+Xóa recommend product hoặc target
+
+",,"Hiển thị discount = 54$
+
+",50
+,,,,,,,,,,,,,,,,"Click add all to cart
+
+",,"Redirect đến checkout page với total = 60$, không tính discount
+
+",50
+82362,1588,SB_WEB_BUILDER_LBA_BBO_28,Check performance trong dashboard apply thay đổi ngoài SF,1,,"Check performance trong dashboard apply thay đổi ngoài SF
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block vào section 1  
+- Block đang có data là Product A  
+- Product A có 1 bundle: bundle 1{A, B} - total = 60$   
++ Trong đó product A là target, với price = $25  
++ Product B là bundle, với price = $35
+
+",1,1,0,0,50,62,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 với 2 product A & B
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF: Hiển thị bundle 1
+
+",50
+,,,,,,,,,,,,,,,,"API get số view trong performance của bundle 1
+
+",,"số view = tăng lên 1
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart button
+
+",,"Redirect sang trang checkout
+
+",50
+,,,,,,,,,,,,,,,,"API get số Add to cart trong performance của bundle 1
+
+",,"số add to cart= tăng lên 1
+
+",50
+,,,,,,,,,,,,,,,,"Tại trang checkout, checkout success bundle 1  
+API get số Checkout success trong performance của bundle 1
+
+",,"số Checkout success tăng lên 1
+
+",50
+,,,,,,,,,,,,,,,,"API get số Conversion rate trong performance của bundle 1
+
+",,"số Conversion rate = tổng checkout/view
+
+",50
+,,,,,,,,,,,,,,,,"API get số Sale trong performance của bundle 1
+
+",,"số Sale tăng lên $35 (là price của product bundle, không bao gồm price của target)
+
+",50
+82361,1588,SB_WEB_BUILDER_LBA_BBO_27,Check bundle hiển khi thị với target product,1,,"Check bundle hiển khi thị với target product
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme Criadora và active theme này  
+
+- Customize website builder active  
+
+- Đã add section 1 gồm 1 row, 1 column  
+
+- Add bundle block vào section 1  
+
+- Block đang có data là Product A  
+
+- Product A có 1 bundle: bundle 1{A, B} - set A là target product
+
+",1,0,0,0,50,62,,0,"Update bằng API cho Only show this bundle when customers visit target product = OFF  
+
+Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 với 2 product A & B
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > đi đến trang product A
+
+",,"SF: Hiển thị bundle 1
+
+",50
+,,,,,,,,,,,,,,,,"SF: Đi đến trang product B
+
+",,"Hiển thị bundle 1
+
+",50
+,,,,,,,,,,,,,,,,"Update bằng API cho Only show this bundle when customers visit target product = ON  
+
+Reload lại page product B
+
+",,"Không hiển thị Bundle 1
+
+",50
+,,,,,,,,,,,,,,,,"SF: Đi đến trang product A
+
+",,"Hiển thị bundle 1
+
+",50
+82359,1588,SB_WEB_BUILDER_LBA_BBO_25,Check UI variant popup trường hợp sản phẩm có custom option,1,,"Check UI variant popup trường hợp sản phẩm có custom option
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block vào section 1  
+- Block đang có data là Product A  
+- Product A có 1 bundle: bundle 1{A, B, C, D} - A, B đều không có custom option; C có custom option required; D có custom option not required
+
+",1,0,0,0,50,62,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 với 4 product A, B, C, D
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF: Hiển thị bundle 1
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Hiển thị variant popup với product A, có button Next product:  
+- Width = fix 798px  
+- Height = Auto (max = cách mép của viewport 40px)  
+STYLE:  
+- Product name = H4, Color 5  
+PRICE   
+- Normal = P1 Bold, Color 4  
+- Strike through = P1, Color 5 (48%)  
+- Review = Color 5  
+STICKY  
+- Label = 12px Color 5  
+- Strike through = 12px Color 5 (48%)  
+- Price = P2 Bold, Color 4  
+- Button = Primary  
+- Nếu option quá dài(> 351Px), hiển thị thanh scroll
+
+",50
+,,,,,,,,,,,,,,,,"Check content của bundle popup
+
+",,"1. Heading: Customize products  
+2. Title: You need to customize your products before adding them to cart.  
+3. Hiển thị đủ ảnh của các product ngay dưới title, không có ảnh nào ở trạng thái checked. Ảnh các product hiển thị theo cơ chế fill, nằm trong khung tỉ lệ 1:1  
+4. Total price nằm bên phải chuỗi ảnh, hiển thị đúng giá của sản phẩm, có compare price  
+5. Popup content: hiển thị nội dung của product A, có button View product detail  
+6. Button Next product  
+http://joxi.ru/Dr8b9yziDJg3N2
+
+",50
+,,,,,,,,,,,,,,,,"Click hyperlink [See item details](https://hien-test-newecom.onshopbase.com/products/product-nhieu-variants)
+
+",,"Mở tab mới, redirect sang trang product details của product A
+
+",50
+,,,,,,,,,,,,,,,,Tại bundle popup -> Click Next product button,,"1. Image của product A ở trạng thái checked  
+2. Content hiển thị product B  
+3. Button Next product",50
+,,,,,,,,,,,,,,,,Click Next product button,,"1. Image của product B ở trạng thái checked  
+2. Content hiển thị product C với custom option  
+3. Button Next product  
+http://joxi.ru/xAePXDZUVbDKq2",50
+,,,,,,,,,,,,,,,,Click Next product button,,"1. Image của product C ở trạng thái UNCHECKED  
+2. Content hiển thị product D với custom option  
+3. Button Next product",50
+,,,,,,,,,,,,,,,,Click Next product button,,"1. Image của product D ở trạng thái checked  
+2. Content hiển thị product C với custom option  
+3. Button Add all to cart",50
+,,,,,,,,,,,,,,,,Click Add all to cart,,Hiển thị message lỗi tại custom option required,50
+,,,,,,,,,,,,,,,,"Chọn custom option cho product C, click Add all to cart",,"Đóng variant popup, redirect đến trang checkout page với 4 sản phẩm A, B, C, D đúng custom option",50
+82358,1588,SB_WEB_BUILDER_LBA_BBO_24,Check variant popup trường hợp sản phẩm không có custom option,1,,"Check variant popup trường hợp sản phẩm không có custom option
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme Criadora và active theme này  
+
+- Customize website builder active  
+
+- Đã add section 1 gồm 1 row, 1 column  
+
+- Add bundle block vào section 1  
+
+- Block đang có data là Product A  
+
+- Product A có 2 bundle: bundle 1{A, B} - A, B đều không có custom option; bundle 2{A, C} - C có custom option
+
+",1,0,0,0,50,307,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 với 2 product A & B
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF: Hiển thị bundle 1 với 2 product A, B
+
+",50
+,,,,,,,,,,,,,,,,"click Add all to cart
+
+",,"Không show variant popup, redirect đến trang checkout page với 2 sản phẩm A và B
+
+",50
+82357,1588,SB_WEB_BUILDER_LBA_BBO_23,Check apply discount khi có nhiều loại offer trong cart,1,,"Check apply discount khi có nhiều loại offer trong cart
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block vào section 1  
+-**Block đang có data là Product A: 10$; product B: 50$**  
+-**Product A có 1 bundle: bundle 1{A, B} - off 10% - set discount ON**  
+**- Quantity discount set cho product B là off 50% cho mỗi sản phẩm B**
+
+",1,0,0,0,50,62,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 total 2 product = 60.00$ 54.00$
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF: Hiển thị bundle 1 total 2 product = 60.00$ 54.00$
+
+",50
+,,,,,,,,,,,,,,,,"Click add all to cart
+
+",,"Redirect đến checkout page với total = 35$ - chỉ apply discount lớn nhất là 50%
+
+",50
+82356,1588,SB_WEB_BUILDER_LBA_BBO_22,Check apply discount khi bundle có discount,1,,"Check apply discount khi bundle có discount
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block vào section 1  
+**- Block đang có data là Product A**  
+**- Product A có: bundle 1{A, B} - off 10%; bundle 2{A, C} - off 5%**  
+- Set button action = Continue shopping
+
+",1,0,0,0,50,62,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 với total 2 product = 60.00$(do default Offer discount = Off)
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF: Hiển thị bundle 1 total 2 product = 60.00$
+
+",50
+,,,,,,,,,,,,,,,,"Update bằng API cho offer discount = on = 10%  
+Reload lại SF
+
+",,"SF: Hiển thị bundle 1 total 2 product = 60.00$ 54.00$
+
+",50
+,,,,,,,,,,,,,,,,"Click add all to cart
+
+",,"{A, B} được add vào cart
+
+",50
+,,,,,,,,,,,,,,,,"Click next sang bundle 2
+
+",,"Hiển thị bundle 2 với total 2 product = 20.00$ 19.00$
+
+",50
+,,,,,,,,,,,,,,,,"Click add all to cart, đi đến trang checkout
+
+",,"Redirect đến checkout page với total = 74$ - chỉ apply discount lớn nhất là 10%
+
+",50
+,,,,,,,,,,,,,,,,"Tại checkout page, xóa bớt product B
+
+",,"Tổng sản phẩm {A, A, C}  
+Total lúc này apply discount 5%
+
+",50
+82355,1588,SB_WEB_BUILDER_LBA_BBO_21,Check show product instock nhưng bundle chứa product outstock,1,,"Check show product instock nhưng bundle chứa product outstock 
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block vào section 1  
+- Block đang có data là Product A  
+- Product A có 2 bundle: bundle 1{A, B}, bundle2{A, A}
+
+",1,0,0,0,50,307,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị product A có 2 bundle
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > Mở SF trang product A
+
+",,"SF: Hiển thị product A có 2 bundle
+
+",50
+,,,,,,,,,,,,,,,,"Update bằng API cho product B out of stock  
+Reload lại SF
+
+",,"SF:   
+Product A chỉ còn bundle 2{A, A}  
+Không hiển thị bundle 1 nữa
+
+",50
+82354,1588,SB_WEB_BUILDER_LBA_BBO_20,Check show bundle với product out of stock,1,,"Check show bundle với product out of stock
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme Criadora và active theme này  
+
+- Customize website builder active  
+
+- Đã add section 1 gồm 1 row, 1 column  
+
+- Add bundle block vào section 1  
+
+- Block đang có data là Product B  
+
+- Product B có 1 bundle: bundle 1{A, B}  
+
+- Product A có 1 variant, product B có 2 variant là S/Black và S/Red
+
+",1,0,0,0,50,307,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1 với 2 product A & B
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > Mở SF trang product B
+
+",,"SF: Hiển thị bundle 1 với 2 product A & B
+
+",50
+,,,,,,,,,,,,,,,,"Update bằng API cho variant S/Black của product B out of stock  
+
+Reload lại SF
+
+",,"SF: Hiển thị bundle 1 với 2 product A & B - variant S/Red
+
+",50
+,,,,,,,,,,,,,,,,"Update bằng API cho product B out of stock  
+
+Reload lại SF
+
+",,"SF: Không hiển thị bundle
+
+",50
+82353,1588,SB_WEB_BUILDER_LBA_BBO_19,Check show bundle với product nhiều variant,1,,"Check show bundle với product nhiều variant
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block vào section 1  
+- Block đang có data là Product A  
+- Product A có 1 bundle: bundle 1{A, B}  
+- Product A có 1 variant, product B có 2 variant là S/Black và S/Red  
+- Setting Default variant selection = Auto choóe the first variant (online store -> customize theme -> website setting)
+
+",1,0,0,0,50,62,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front:   
+- Hiển thị bundle 1  
+- product A không có dropdown chọn variant  
+- product B có drropdown, mặc định hiển thị S/Black
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF:   
+- Hiển thị bundle 1  
+- product A không có dropdown chọn variant  
+- product B có drropdown, mặc định hiển thị variant đầu tiên là S/Black
+
+",50
+,,,,,,,,,,,,,,,,"Chọn variant cho product B = S/Red
+
+",,"Đóng dropdown, hiển thị variant cạnh product B là S/Red
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart button
+
+",,"Redirect đến checkout page với các sản phẩm đúng như đã chọn:  
+- Product A  
+- Product B - variant S/Red
+
+",50
+82352,1588,SB_WEB_BUILDER_LBA_BBO_18,Check show bundle khi chưa chọn variant của product,1,,"Check show bundle khi chưa chọn variant của product
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block vào section 1  
+- Block đang có data là Product A  
+- Product A có 1 bundle: bundle 1{A, B}  
+- Product A có 1 variant, product B có 2 variant là S/Black và S/Red
+
+",1,0,0,0,50,307,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front:   
+- Hiển thị bundle 1  
+- product A không có dropdown chọn variant  
+- product B Có dropdown variants
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF:   
+- Hiển thị bundle 1  
+- product A không có dropdown chọn variant  
+- product B Có dropdown variants
+
+",50
+,,,,,,,,,,,,,,,,"Chọn variant cho product B = S/Red
+
+",,"Đóng dropdown, hiển thị variant cạnh product B là S/Red
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart button
+
+",,"Redirect đến checkout page với các sản phẩm đúng như đã chọn:  
+- Product A  
+- Product B - variant S/Red
+
+",50
+82351,1588,SB_WEB_BUILDER_LBA_BBO_17,Check add bundle vào cart,1,,"Check add bundle vào cart
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block vào section 1  
+- Block đang có data là Product A  
+- Product A có 1 bundle: bundle 1{A, B} - total 60$ - discount 10%  
+- Set button action = Continue shopping
+
+",1,0,0,0,50,62,,0,"Check hiển thị bundle block trên web front
+
+",,"Web front: Hiển thị bundle 1, không có next/back button trên heading
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF: Hiển thị bundle 1, không có next/back button trên heading  
+Total price = 54$ 60$
+
+",50
+,,,,,,,,,,,,,,,,"Untick sản phẩm A trong bundle 1
+
+",,"Total price thay đổi = giá của product B  
+Add all to cart button vẫn enable
+
+",50
+,,,,,,,,,,,,,,,,"Untick sản phẩm B trong bundle 1
+
+",,"Total price thay đổi = 0$  
+Không hiển thị Add all to cart button
+
+",50
+,,,,,,,,,,,,,,,,"Tick product A
+
+",,"Total price thay đổi = giá của product A  
+Hiển thị Add all to cart button
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Trong cart có duy nhất sản phẩm A đúng với giá
+
+",50
+,,,,,,,,,,,,,,,,"Tick product B
+
+",,"Total price thay đổi bằng giá của 2 product, có apply discount đã set  
+Total price = 54$ 60$
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Trong cart có 3 sản phẩm A, A, B đúng với giá, có apply discount cho {A, B}
+
+",50
+,,,,,,,,,,,,,,,,"Redirect sang checkout page
+
+",,"Check out page có 3 sản phẩm A, A, B đúng giá, có apply discount cho {A, B}
+
+",50
+82350,1588,SB_WEB_BUILDER_LBA_BBO_16,Check hiển thị product có nhiều Bundle,1,,"Check hiển thị product có nhiều Bundle 
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Block đang có data là Product A  
+- Product A có 3 bundle lần lượt theo thứ tự updated:   
++ bundle 1 - mess: ""Frequently bought together""  
++ bundle 2 - mess:""Hang on! We have this offer just for you!""   
++ bundle 3 - mess:""Special deal of the day""
+
+",1,0,0,0,50,62,,0,"Add bundle block vào section 1
+
+",,"Web front: Hiển thị bundle 1, có next/back button trên heading, nút back bị disable http://joxi.ru/n2YG0apf07Qpor
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF: Hiển thị bundle 1, có next/back button trên heading, nút back bị disable http://joxi.ru/n2YG0apf07Qpor
+
+",50
+,,,,,,,,,,,,,,,,"Check message của bundle 1
+
+",,"Hiển thị message trên header của block: ""Frequently bought together""  
+http://joxi.ru/8AnZNo1iKo6qMA
+
+",50
+,,,,,,,,,,,,,,,,"Click Next button
+
+",,"Hiển thị bundle 2, back button enable
+
+",50
+,,,,,,,,,,,,,,,,"Check message của bundle 2
+
+",,"Hiển thị message trên header của block: ""Hang on! We have this offer just for you!""
+
+",50
+,,,,,,,,,,,,,,,,"Click Next button
+
+",,"Hiển thị bundle 3, next button disable
+
+",50
+,,,,,,,,,,,,,,,,"Check message của bundle 3
+
+",,"Hiển thị message trên header của block: ""Special deal of the day""
+
+",50
+,,,,,,,,,,,,,,,,"Click back button
+
+",,"Hiển thị bundle 2, next/back button enable
+
+",50
+82349,1588,SB_WEB_BUILDER_LBA_BBO_15,Check hiển thị product có 1 bundle duy nhất,1,,"Check hiển thị product có 1 bundle duy nhất
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme Criadora và active theme này  
+
+- Customize website builder active  
+
+- Đã add section 1 gồm 1 row, 1 column  
+
+- Product A có 1 bundle: bundle 1{A, B} - product A là target product, product B không có ảnh
+
+",1,0,0,0,50,62,,0,"Add bundle block vào section 1
+
+",,"Web front: Hiển thị bundle 1, không có next/back button trên heading  
+
+- 2 product A, B đều auto ticked, bên cạnh là giá tiền(không có compare price)  
+
+- Label This product hiển thị cạnh product A
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF: Hiển thị bundle 1, không có next/back button trên heading  
+
+- 2 product A, B đều auto ticked, bên cạnh là giá tiền(không có compare price)  
+
+- Label This product hiển thị cạnh product A http://joxi.ru/p27zE9pHZnP31m
+
+",50
+,,,,,,,,,,,,,,,,"Check hiển thị product không có ảnh
+
+",,"Product A có ảnh, product B hiển thị ảnh placehoder
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Redirect đến checkout page với các sản phẩm đúng như đã chọn:  
+
+- Product A  
+
+- Product B
+
+",50
+82348,1588,SB_WEB_BUILDER_LBA_BBO_14,Check remove Bundle block trên side bar,1,,"Check remove Bundle block trên side bar
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme Criadora và active theme này  
+
+- Customize website builder active  
+
+- Đã add section 1 gồm 1 row, 1 column  
+
+- Add bundle block
+
+",1,0,0,0,50,62,,0,"Click vào Bundle block
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị Bundle block vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị Bundle block vừa xóa
+
+",50
+82347,1588,SB_WEB_BUILDER_LBA_BBO_13,Check add to library bundle block,1,,"Check add to library bundle block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block
+
+",1,0,0,0,50,62,,0,"Click vào Bundle block
+
+",,"Hiển thị quick bar setting của Bundle block: có button add to library
+
+",50
+,,,,,,,,,,,,,,,,"Click add to library button
+
+",,"Mở save as template popup
+
+",50
+,,,,,,,,,,,,,,,,"Điền đầy đủ thông tin cho template, nhấn Save
+
+",,"Save template thành công, có message successfully
+
+",50
+82346,1588,SB_WEB_BUILDER_LBA_BBO_12,Check hide/show bundle block,1,,"Check hide/show bundle block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme Criadora và active theme này  
+
+- Customize website builder active  
+
+- Đã add section 1 gồm 1 row, 1 column  
+
+- Add bundle block
+
+",1,0,0,0,50,62,,0,"Click vào Bundle block
+
+",,"Hiển thị quick bar setting của Bundle block: button hide enable
+
+",50
+,,,,,,,,,,,,,,,,"Click hide block
+
+",,"Web front: không hiển thị bundle block
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"SF không hiển thị bundle
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, click show block
+
+",,"Web front: hiển thị bundle block
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"SF hiển thị bundle
+
+",50
+82345,1588,SB_WEB_BUILDER_LBA_BBO_11,Check move forward/backward bundle block,1,,"Check move up/move down bundle block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 2 column  
+- Add bundle block vào column 1 - position = auto
+
+",1,0,0,0,50,307,,0,"Click vào Bundle block
+
+",,"Hiển thị quick bar setting của Bundle block  
+- Move forward/backward button disable
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, đổi position của bundle = manual, button = manual theo đúng thứ tự
+
+",,"Enable 2 button forward/backward trên quick bar  
+bundle có zindex = 4, button có zindex = 5
+
+",50
+,,,,,,,,,,,,,,,,Click forward bundle,,Bundle zindex = 5 button zindex =4,50
+,,,,,,,,,,,,,,,,Click backward bundle,,Bundle zindex = 4 button zindex = 5,50
+,,,,,,,,,,,,,,,,Chuyển block bundle position = auto,,- Move forward/backward button disable,50
+82344,1588,SB_WEB_BUILDER_LBA_BBO_10,Check duplicate Bundle block,1,,"Check duplicate Bundle block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme Criadora và active theme này  
+
+- Customize website builder active  
+
+- Đã add section 1 gồm 1 row, 1 column  
+
+- Add bundle block
+
+",1,0,0,0,50,62,,0,"Click vào Bundle block
+
+",,"Hiển thị quick bar setting của Bundle block
+
+",50
+,,,,,,,,,,,,,,,,"Click duplicate block
+
+",,"Web front hiển thị Bundle block mới giống các setting và nằm ngay dưới block vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"SF hiển thị 2 Bundle block giống nhau, nằm sát nhau
+
+",50
+82343,1588,SB_WEB_BUILDER_LBA_BBO_09,Check remove Bundle block trên Quick bar setting,1,,"Check remove Bundle block trên Quick bar setting
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme Criadora và active theme này  
+
+- Customize website builder active  
+
+- Đã add section 1 gồm 1 row, 1 column  
+
+- Add bundle block
+
+",1,0,0,0,50,62,,0,"trên web front, click vào Bundle block
+
+",,"Mở thanh quick bar và tự động mở side bar, default là style tab
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị Bundle block vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị Bundle block vừa xóa
+
+",50
+82342,1588,SB_WEB_BUILDER_LBA_BBO_08,Check resize Bundle block bằng thao tác trên web front,1,,"Check resize Bundle block bằng thao tác trên web front
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 1 column  
+- Add bundle block  
+- Block đang có data là Product A  
+- Tổng Image của bundle = 7
+
+",1,0,0,0,50,62,,0,"Dashboard > Click vào bundle block
+
+",,"Chỉ hiển thị 2 điểm resize ngang của block
+
+",50
+,,,,,,,,,,,,,,,,"trên web front, Kéo dài size chiều ngag của Bundle block đến cạnh của side bar
+
+",,"- Không kéo được size của Bundle quá column chứa nó: Max width = width collumn = 1020Px  
+- Chiều ngang của của Bundle tăng theo thao tác  
+- Width bên side bar cũng thay đổi theo
+
+",50
+,,,,,,,,,,,,,,,,"Check hiển thị image
+
+",,"- Các image thay đổi width theo resize sao cho:  
++ width của các image bằng nhau, > 55Px  
++ padding giữa các width luôn = 6Px  
++ padding trái phải so với block parent = 0  
+(image vẫn giữ nguyên ratio)
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, thu hẹp size chiều ngang của Bundle block < 240Px 
+
+","230
+
+","- Không kéo được size của bundle nhỏ hơn 20px: Min width = 20Px  
+- Chiều ngang của của bundle thay đổi theo thao tác  
+- Width bên side bar cũng thay đổi theo = 230px  
+- Clip content của Bundle block
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Bundle size thay đổi giống với web front 
+
+",50
+,,,,,,,,,,,,,,,,"tại side bar, thay đổi giá trị của width
+
+","500Px
+
+","Trên wed front: Chiều ngang của của Bundle tăng theo thao tác
+
+",50
+,,,,,,,,,,,,,,,,"Check hiển thị image
+
+",,"- Các image thay đổi width theo resize sao cho:  
++ width của các image bằng nhau, > 55Px  
++ padding giữa các width luôn = 6Px  
++ padding trái phải so với block parent = 0  
+(image vẫn giữ nguyên ratio)
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Bundle size thay đổi giống với web front 
+
+",50
+82341,1588,SB_WEB_BUILDER_LBA_BBO_07,Check trường Button action,1,,"Check trường Button action
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 2 column  
+- Add bundle block  
+- Block đang có data là Product A  
+- Bundle không có product nào có custom option
+
+",1,0,0,0,50,62,,0,"Dashboard > Set button action = goto checkout page   
+Nhấn save > click preview button
+
+",,"Mở SF có Bundle block hiển thị default
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart button
+
+",,"không mở variant popup, redirect đến checkout page trong đó có đủ product của bundle 
+
+",50
+,,,,,,,,,,,,,,,,"Dashboard > Set button action = goto cart page  
+Nhấn save > click preview button
+
+",,"Mở SF có Bundle block hiển thị default
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart button
+
+",,"không mở variant popup, redirect đến cart page trong đó có đủ product của bundle
+
+",50
+,,,,,,,,,,,,,,,,"Dashboard > Set button action = continue shopping   
+Nhấn save > click preview button
+
+",,"Mở SF có Bundle block hiển thị default
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart button
+
+",,"không mở variant popup, không redirect đến page khác, cart draw có đủ product của bundle 
+
+",50
+,,,,,,,,,,,,,,,,"Dashboard > Set button action = Open cart drawer  
+Nhấn save > click preview button",,Mở SF có Bundle block hiển thị default,50
+82340,1588,SB_WEB_BUILDER_LBA_BBO_06,Check trường Heading tab setting,1,,"Check trường Heading tab setting
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 2 column  
+- Add bundle block  
+- Block đang có data là Product A
+
+",1,0,0,0,50,62,,0,"Click off heading toggle
+
+",,"Web front: ẩn heading của product trên bundle block, giữ nguyên setting content align
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block ẩn heading của product giống trong web front
+
+",50
+,,,,,,,,,,,,,,,,"Click on heading toggle
+
+",,"Web front: hiển thị heading của product trên bundle block, giữ nguyên setting content align
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block hiển thị heading của product giống trong web front
+
+",50
+82339,1588,SB_WEB_BUILDER_LBA_BBO_05,Check bundle block apply data source/page data,1,,"Check bundle block apply data source/page data(chờ PM chốt)
+
+",,1,0,0,0,50,62,,0,"Add blank section, không assign data source cho section",,Data source không apply product nào http://joxi.ru/Q2KOqYkugqqGB2,50
+,,,,,,,,,,,,,,,,Add block bundle vào section,,"- web front: Hiển thị placeholder của bundle  
+- Breadcrumb missing data source  
+- Validate source message",50
+,,,,,,,,,,,,,,,,Chọn section data source = Product test 1(product này không có bundle),,"- web front: Hiển thị placeholder của bundle  
+- breadcumb không còn hiển thị missing data source nữa",50
+,,,,,,,,,,,,,,,,Chọn section data source = Product test 2(product này đã có bundle),,- web front: hiển thị bundle block của product 2,50
+,,,,,,,,,,,,,,,,Chọn data source = product new(product có bundle),,- web front: thay đổi hiển thị bundle block của product new,50
+,,,,,,,,,,,,,,,,"Nhấn save, click preview",,Hiển thị trang preview có bundle vừa set trong web front,50
+82338,1588,SB_WEB_BUILDER_LBA_BBO_04,Check trường Shape,1,,"Check trường Shape
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 2 column  
+- Add bundle block  
+- Block đang có data là Product A  
+- Width của block = 242Px => có 4 image, mỗi image 56Px
+
+",1,0,0,0,50,62,,0,"Chọn shape = Square
+
+",,"Web front: Ảnh + button + dropdown trong bundle block apply square shape <http://joxi.ru/Rmz8QxjiVjJBPA> 
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block với Ảnh + button + dropdown trong bundle block apply square shape giống trong web front 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn shape = Rounded
+
+",,"Web front: Ảnh + button + dropdown trong bundle block apply Rounded shape http://joxi.ru/Rmz8QxjiVjJBPA:  
+- Image radius = image width/8 = 56/8 = 7  
+- Button fix cứng radius = 8px  
+- Dropdown radius = 8
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block với Ảnh + button + dropdown trong bundle block apply Rounded shape giống trong web front
+
+",50
+,,,,,,,,,,,,,,,,"Chọn shape = Pill
+
+",,"Web front: Ảnh + button + dropdown trong bundle block apply Pill shape http://joxi.ru/Rmz8QxjiVjJBPA:  
+- Image radius = hình tròn  
+- Button fix cứng radius = 20  
+- Dropdown radius = 16
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block với Ảnh + button + dropdown trong bundle block apply Pill shape giống trong web front
+
+",50
+82337,1588,SB_WEB_BUILDER_LBA_BBO_03,Check trường Content align,1,,"Check trường Content align
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 2 column  
+- Add bundle block  
+- Block đang có data là Product A
+
+",1,0,0,0,50,62,,0,"Chọn content align = Left
+
+",,"Web front: Heading của block apply align = left, next/back button nằm bên phải so với heading <http://joxi.ru/52aoezWf0gd1Dr> 
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block với Heading của block apply align = left giống trong web front
+
+",50
+,,,,,,,,,,,,,,,,"Chọn content align = Center
+
+",,"Web front: Heading của block apply align = Center, next/back button nằm hai bên so với heading http://joxi.ru/52aoezWf0gd1Dr
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block với Heading của block apply align = Center giống trong web front
+
+",50
+,,,,,,,,,,,,,,,,"Chọn content align = Right
+
+",,"Web front: Heading của block apply align = Right, next/back button nằm bên trái so với heading http://joxi.ru/52aoezWf0gd1Dr
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block với Heading của block apply align = Right giống trong web front
+
+",50
+82336,1588,SB_WEB_BUILDER_LBA_BBO_02,Check bundle khi set 1 bộ data,1,,"Check bundle khi set 1 bộ data
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 2 column  
+- Add bundle block  
+- Block đang có data là Product A
+
+",1,0,0,0,50,62,,0,"Đổi setting của style tab  
+- Content Align left  
+- Shape = Round  
+- Position: Auto  
+- Align: Right  
+- Width: 500Px  
+- Background: màu 4  
+- Border: none  
+- Opacity: 80  
+- Radius: 10  
+- Shadow: None  
+- Padding: 10,20,10,10  
+- Margin: 20,20,20,20
+
+",,"Bên Web front: Hiển thị Bundle block với data style tab:  
+- Content Align left  
+- Shape = Round  
+- Position: Auto  
+- Align: Right  
+- Width: 500Px  
+- Background: màu 4  
+- Border: none  
+- Opacity: 80  
+- Radius: 10  
+- Shadow: None  
+- Padding: 10,20,10,10  
+- Margin: 20,20,20,20
+
+",50
+,,,,,,,,,,,,,,,,"Đổi setting tab:  
+- Data = Product B  
+- Heading = Off  
+- Button action: continue shopping
+
+",,"Bên Web front: Hiển thị Bundle block:  
+- Hiển thị This product: Product B
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block với data đã setting: apply product nhưng không hiển thị heading
+
+",50
+,,,,,,,,,,,,,,,,"Click add all to cart
+
+",,"Sản phầm của bundle được add vào cart, vẫn ở trang hiện tại
+
+",50
+82335,1588,SB_WEB_BUILDER_LBA_BBO_01,Check default data khi add Bundle block,1,,"Check default data khi add Bundle block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme Criadora và active theme này  
+- Customize website builder active  
+- Đã add section 1 gồm 1 row, 2 column http://joxi.ru/DrlLMoxtdvLQLr 
+
+",1,0,0,0,50,62,,0,"Tại column, click Add block
+
+",,"Hiển thị drawer Insert block có Bundle block
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Bundle block
+
+",,"- Hiển thị block Bundle ở vị trí vừa add block + hiển thị setting block bên sidebar  
+1. Bên sidebar:   
+STYLE TAB:  
+- Align left  
+- Shape = Rectangle  
+- Position: Auto  
+- Align: Center  
+- Width = 50% container/column  
+- Background = None  
+- Border = none  
+- Opacity = 100%  
+- Radius = 0px  
+- Shadow = none  
+- Padding = 0  
+- Margin = 0
+
+
+SETTING TAB:  
+- Heading = On  
+- Button action: Go to checkout page  
+  
+-HELPTEXT: 
+
+
+To create an bundles offer, go to Bundles in Boost Upsell app
+
+
+FIXED STYLE:  
+- Heading = H4, Color 5  
+- Label = P3, Color 5  
+- Sub text = 12px, line height 154%, Color 5 (48%)  
+- Price = P3 Bold, Color 4  
+- Button = Primary  
+- Total price label = P3 bold Color 5 (48%)  
+- Total Price = P2 Bold, Color 4  
+- Divider = Color 5 (6%)  
+http://joxi.ru/DrlLMoxtdxZ1dr
+
+
+2. Bên Web front:  
++ Hiển thị mặc định Bundle block  
++ Button Add product có cùng 1 kiểu viết hoa chữ cái đầu, viết thường các chữ cái sau.
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bundle block với data default: apply product
+
+",50
+,,,,,,,,,,,,,,,,"Click add all to cart
+
+",,"Redirect đến checkout page
+
+",50
+,,,,,,,,,,,,,,,,Back lại màn Customize webfront. Click Bundles ở helptext ,,Open a new tab mở ra phần setting Bundles ở Boost Upsell app ,50

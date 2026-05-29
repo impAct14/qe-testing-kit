@@ -1,0 +1,39 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra trạng thái Default khi thêm mới Container block,,,Kiểm tra trạng thái Default khi thêm mới Container block,Shop đã cài đặt theme Website Builder và mở giao diện Customize,,,,,,,,,Kéo thả block Container từ Insert panel vào Section trống.,,Container hiển thị thành công.,
+,,,,,,,,,,,,,,,,"Kiểm tra các thiết lập mặc định ở Sidebar (Layout, Clip content, Size, Padding).",,"Layout mặc định là Vertical, Alignment = Center, Spacing = 0.",
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị trên Webfront.,,"Kích thước mặc định chuẩn theo Specs (Width = 100%, Height = 250px hoặc Auto tùy xác nhận lại).",
+,,,Kiểm tra tính năng kéo thả các block con vào Container,,,Kiểm tra tính năng kéo thả các block con vào Container,Đã thêm 1 Container block vào giao diện,,,,,,,,,Kéo thả các block khác từ Insert panel vào bên trong Container.,"block_types: [Paragraph, Button, Image]",Các block lọt vào trong Container và trở thành block con.,
+,,,,,,,,,,,,,,,,Kiểm tra Layer Panel.,,Layer panel cập nhật cấu trúc phân cấp đúng (Block con nằm trong Container).,
+,,,,,,,,,,,,,,,,Di chuyển toàn bộ Container sang vị trí khác.,,"Khi di chuyển Container, các block con di chuyển theo và giữ nguyên vị trí tương đối.",
+,,,Kiểm tra thiết lập Layout Vertical và Alignment,,,Kiểm tra thiết lập Layout Vertical và Alignment,Container đã có sẵn 3 block con,,,,,,,,,Chọn Layout = Vertical cho Container.,"alignment: [Top, Middle, Bottom]
+spacing: 16px",Các block con xếp dọc (từ trên xuống).,
+,,,,,,,,,,,,,,,,"Thay đổi Alignment lần lượt: Top, Middle, Bottom.",,"Các block tự động căn lên trên, vào giữa, hoặc xuống dưới cùng.",
+,,,,,,,,,,,,,,,,Thay đổi Spacing.,,Khoảng cách giữa các block áp dụng đúng 16px.,
+,,,,,,,,,,,,,,,,Xem Preview/SF.,,SF hiển thị chính xác như Webfront.,
+,,,Kiểm tra thiết lập Layout Horizontal và Alignment,,,Kiểm tra thiết lập Layout Horizontal và Alignment,Container đã có sẵn 3 block con,,,,,,,,,Chọn Layout = Horizontal cho Container.,"alignment: [Left, Center, Right, Spacing distribute]",Các block con xếp ngang (từ trái qua phải).,
+,,,,,,,,,,,,,,,,"Thay đổi Alignment lần lượt: Left, Center, Right, Spacing distribute.",,"Các block căn trái, giữa, phải hoặc dàn đều theo thiết lập.",
+,,,,,,,,,,,,,,,,Xem Preview/SF.,,"Nếu Spacing distribute, các block tự dàn đều không quan tâm trường spacing.",
+,,,Kiểm tra giới hạn của trường Spacing (Validation),,,Kiểm tra giới hạn của trường Spacing (Validation),Container có 2 block con,,,,,,,,,Nhập Spacing là số âm.,"invalid_min: -10
+invalid_max: 1500
+valid: 24",Hệ thống tự convert số âm về 0px.,
+,,,,,,,,,,,,,,,,Nhập Spacing lớn hơn mức cho phép.,,Hệ thống tự convert số vượt mức về Max value (32px hoặc 64px theo system rule).,
+,,,,,,,,,,,,,,,,Nhập Spacing hợp lệ.,,Áp dụng khoảng cách 24px bình thường.,
+,,,Kiểm tra tính năng Clip Content On/Off khi nội dung block con tràn Container,,,Kiểm tra tính năng Clip Content On/Off khi nội dung block con tràn Container,Container có 1 block con có kích thước lớn hơn Container mẹ,,,,,,,,,Bật Clip Content = ON. Kiểm tra hiển thị.,"clip_content: [ON, OFF]",Khi ON: Nội dung block con nằm ngoài viền Container bị ẩn đi (cắt bớt).,
+,,,,,,,,,,,,,,,,Tắt Clip Content = OFF. Kiểm tra hiển thị.,,Khi OFF: Nội dung block con tràn ra ngoài viền Container vẫn hiển thị đủ.,
+,,,,,,,,,,,,,,,,Lưu và xem Preview/SF.,,SF hiển thị đúng với cài đặt.,
+,,,Kiểm tra tính năng Resize Container trực tiếp trên Webfront bằng 8 điểm neo,,,Kiểm tra tính năng Resize Container trực tiếp trên Webfront bằng 8 điểm neo,Đã thêm 1 Container block,,,,,,,,,Click vào Container trên Webfront.,"min_width: 20px
+min_height: 20px",Width/Height của Container trên Webfront và thông số trên Sidebar thay đổi đồng bộ.,
+,,,,,,,,,,,,,,,,Kéo thả 8 điểm neo để thay đổi width/height.,,Không thể thu nhỏ hơn kích thước tối thiểu (20px).,
+,,,,,,,,,,,,,,,,Thu nhỏ width/height đến mức tối thiểu.,,,
+,,,Kiểm tra tính toán Width cho block con có Position = Absolute với đơn vị % (Code Logic),,,Kiểm tra tính toán Width cho block con có Position = Absolute với đơn vị % (Code Logic),Container block đã được thêm,,,,,,,,,Thêm 1 block con vào Container.,"position: absolute
+width: 50
+unit: %",Khung của block con được tính chính xác bằng 50% chiều rộng của Container chứa nó (dựa vào config.meta.width).,
+,,,,,,,,,,,,,,,,Set Position của block con = Absolute.,,Hiển thị đúng và không làm vỡ layout của các block khác.,
+,,,,,,,,,,,,,,,,Set Width của block con = 50% (unit = %).,,,
+,,,,,,,,,,,,,,,,Lưu và xem Preview.,,,
+,,,Kiểm tra khả năng render block của Third Party App bên trong Container (Code Logic),,,Kiểm tra khả năng render block của Third Party App bên trong Container (Code Logic),Đã cài đặt app bên thứ 3 có hỗ trợ app block,,,,,,,,,Kéo thả block của Third Party App vào Container.,"block_type: ThirdPartyApp
+app_id: 12345",App block hiển thị bình thường bên trong Container.,
+,,,,,,,,,,,,,,,,Lưu và xem Preview/SF.,,SF render thành công component <ThirdPartsyApps> và không có lỗi Console báo thiếu props.,
+,,,,,,,,,,,,,,,,Kiểm tra console log xem có lỗi truyền Props không.,,,
+,,,Kiểm tra tính năng Duplicate Container,,,Kiểm tra tính năng Duplicate Container,Container đang chứa 2 block con,,,,,,,,,"1. Click vào Container, chọn Duplicate từ Quick bar.",action: Duplicate,"Một Container mới được tạo ngay dưới Container gốc, nhân bản chính xác tất cả các cài đặt (layout, spacing, clip content) và bao gồm toàn bộ block con bên trong.",
+,,,Kiểm tra tính năng Remove Container,,,Kiểm tra tính năng Remove Container,Container đang chứa 2 block con,,,,,,,,,"1. Click vào Container, chọn Remove từ Sidebar hoặc Quick bar.",action: Remove,Container gốc cùng các block con bên trong bị xóa hoàn toàn khỏi Webfront và Layer panel.,

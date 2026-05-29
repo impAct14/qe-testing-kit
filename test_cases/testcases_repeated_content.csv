@@ -1,0 +1,42 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check việc drag and drop allowed blocks và logic Sync Design,,,Check việc drag and drop allowed blocks và logic Sync Design,User đang ở Web Builder > Home page,,,,,,,,,"Kéo thả block ""Repeated Content"" vào 1 section.","blocks: ""Heading, Image, Button, Trustpilot, etc.""",Tất cả các block trong danh sách đều có thể kéo vào item thành công.,
+,,,,,,,,,,,,,,,,"Thử kéo các block sau vào Item 1: Heading, Paragraph, Image, Video, Button, Icon, Rating, Divider, Add to wishlist, Logo, Trustpilot.",,"Khi kéo 1 block vào 1 item, block đó tự động xuất hiện ở tất cả các items khác.",
+,,,,,,,,,,,,,,,,"Thay đổi Design (VD: Border, Opacity) của 1 block con bất kỳ.",,Thay đổi Design của block con sẽ được sync đồng bộ qua tất cả các items.,
+,,,Check việc drag and drop disallowed blocks,,,Check việc drag and drop disallowed blocks,Đã có sẵn block Repeated Content trên page,,,,,,,,,1. Drag 1 block KHÔNG nằm trong danh sách cho phép (VD: chính block Repeated Content hoặc Slider) vào Item 1.,"invalid_block: ""Repeated Content, Slider""","1. Block KHÔNG được add vào item.
+2. Hiển thị Toast/Message cảnh báo: ""You can drag and drop some certain blocks into Repeated content"".",
+,,,Check giới hạn responsive của Layout Grid (Desktop vs Mobile),,,Check giới hạn responsive của Layout Grid (Desktop vs Mobile),Block Repeated Content đang set Layout = Grid,,,,,,,,,"Ở Desktop view, mở tab Design, set ""Item per row"" = 6.","desktop_input: 7, mobile_input: 3","Ở Desktop, max value bị cap ở 6. Set 7 sẽ tự động revert lại hoặc không cho phép.",
+,,,,,,,,,,,,,,,,"Thử set ""Item per row"" = 7.",,"Ở Mobile, max value bị cap ở 2. Set 3 sẽ tự động revert lại hoặc không cho phép.",
+,,,,,,,,,,,,,,,,"Switch sang Mobile view, set ""Item per row"" = 2.",,,
+,,,,,,,,,,,,,,,,"Thử set ""Item per row"" = 3 ở Mobile.",,,
+,,,Check Add/Remove và thay đổi thứ tự Items ở tab Content,,,Check Add/Remove và thay đổi thứ tự Items ở tab Content,Đã có sẵn block Repeated Content,,,,,,,,,"Select block Repeated Content, mở tab Content.","new_name: ""Promo Item"", position: 1, delete: ""Item 2""","Item mới được add thành công, tổng width chia đều cho các item.",
+,,,,,,,,,,,,,,,,"Click ""Add item"".",,Tên item update thành tên mới.,
+,,,,,,,,,,,,,,,,Đổi tên cho item mới add (VD: Promo Item).,,Vị trí thay đổi đồng bộ trên cả Sidebar và Webfront.,
+,,,,,,,,,,,,,,,,Drag and drop item mới lên vị trí đầu tiên trong list.,,"Item 2 bị xóa, width của các item còn lại tự động chia đều.",
+,,,,,,,,,,,,,,,,Click icon Delete ở Item 2.,,,
+,,,Check việc sync các settings ở Item Layer,,,Check việc sync các settings ở Item Layer,Block Repeated Content có 3 items,,,,,,,,,Select Layer của Item 1.,"layout: ""Horizontal"", align: ""Center"", spacing: ""32px""",Tất cả items bên trong Repeated Content ngay lập tức apply layout và alignment giống nhau.,
+,,,,,,,,,,,,,,,,"Set Layout thành ""Horizontal"" hoặc ""Vertical"".",,"Các setting Spacing, Padding, và Margin được sync đồng bộ qua tất cả child items.",
+,,,,,,,,,,,,,,,,"Set Align items = ""Center"".",,,
+,,,,,,,,,,,,,,,,Set Spacing giữa các blocks con bên trong item.,,,
+,,,,,,,,,,,,,,,,Set Padding và Margin cho item.,,,
+,,,Check điều kiện chặn resize minimum width,,,Check điều kiện chặn resize minimum width,Block Repeated Content có 4 items,,,,,,,,,Select block Repeated Content trên Webfront.,"min_item_width: ""80px""",Block không thể resize nhỏ hơn mức width tối thiểu yêu cầu (80px mỗi item + spacing).,
+,,,,,,,,,,,,,,,,Drag kéo thả icon resize để thu nhỏ width tới mức minimum.,,UI chặn không cho kéo nhỏ hơn nữa.,
+,,,Check việc add block Repeated Content vào các vị trí khác nhau,,,Check việc add block Repeated Content vào các vị trí khác nhau,User đang ở Web Builder,,,,,,,,,"1. Kéo thả block vào 1 Section trống.
+2. Kéo thả block vào bên trong 1 Container.
+3. Kéo thả block vào bên trong 1 Tab hoặc Accordion item.","position: ""Section, Container, Tab, Accordion""",Block được add thành công và hiển thị đúng vị trí thả trong các loại container khác nhau.,
+,,,"Check các action trên Quickbar (Move up/down, Duplicate, Hide, Template, Remove)",,,"Check các action trên Quickbar (Move up/down, Duplicate, Hide, Template, Remove)",Block Repeated Content đã được chọn,,,,,,,,,"1. Click Move Up/Move Down.
+2. Click Duplicate.
+3. Click Hide icon.
+4. Click Save as template.
+5. Click Remove icon.","actions: ""Move, Duplicate, Hide, Save, Remove""","1. Block di chuyển vị trí, duplicate, ẩn/hiện, lưu template và xóa thành công.",
+,,,Check UI default khi add mới block Repeated Content,,,Check UI default khi add mới block Repeated Content,Thêm mới block Repeated Content,,,,,,,,,1. Quan sát sidebar và Webfront ngay sau khi add.,"default_settings: ""4 items, Grid, Spacing 24px""","1. Mặc định có 4 items. Sidebar hiển thị đúng các giá trị default (Spacing 24px, Align Center).",
+,,,"Check logic ""Add item"" button trực tiếp trên Webfront (Preview)",,,"Check logic ""Add item"" button trực tiếp trên Webfront (Preview)",Block Repeated Content được chọn trên Webfront,,,,,,,,,"1. Hover xuống cạnh dưới của block trên Webfront.
+2. Click button ""Add item"" hiển thị ở center bottom.","action: ""Click Add item on preview""",1. Thêm item mới trực tiếp từ preview thành công. Sidebar cập nhật số lượng item.,
+,,,"Check logic ""Add block"" button bên trong Item",,,"Check logic ""Add block"" button bên trong Item",Block Repeated Content rỗng (chưa có child block),,,,,,,,,"1. Click vào 1 item trên Webfront.
+2. Click vào button ""+ Add block"" bên trong item đó.
+3. Chọn block Heading từ Insert panel.","child_block: ""Heading""",1. Block Heading được add vào tất cả các items cùng lúc.,
+,,,Check các setting Design tổng thể của block Repeated Content,,,Check các setting Design tổng thể của block Repeated Content,Tab Design của Repeated Content,,,,,,,,,"1. Thay đổi Background color, Border, Radius, Shadow cho toàn bộ block.","design: ""Background, Border, Radius, Shadow""",1. Toàn bộ block Repeated Content apply đúng style đã set.,
+,,,Check Drag and Drop reorder items trực tiếp trên Webfront,,,Check Drag and Drop reorder items trực tiếp trên Webfront,"Webfront, block Repeated Content được selected",,,,,,,,,"1. Click và giữ icon Drag của Item 1 trên Webfront.
+2. Drag sang vị trí của Item 3 và thả ra.","action: ""Drag reorder on Webfront""",1. Thứ tự items thay đổi đồng bộ trên Webfront và Sidebar.,
+,,,Check logic Sync Content tab cho child blocks (Không sync),,,Check logic Sync Content tab cho child blocks (Không sync),Có block Button bên trong các items,,,,,,,,,"1. Chọn Button ở Item 1, đổi Label thành ""Buy Now"".
+2. Chọn Button ở Item 2, đổi Label thành ""Add to Cart"".","content: ""Label change""","1. Nội dung (Label) ở mỗi item là độc lập, KHÔNG bị sync.",
+,,,Check setting Spacing giữa các items,,,Check setting Spacing giữa các items,Tab Design của Repeated Content,,,,,,,,,1. Kéo slider Spacing thay đổi giá trị.,"spacing_range: ""0 - 64px""",1. Khoảng cách giữa các items thay đổi tương ứng trên preview.,

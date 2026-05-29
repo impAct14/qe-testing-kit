@@ -1,0 +1,617 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+88560,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_13,Bullet block\_Check setting icon size,0,243,"Bullet block\_Check setting icon size
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column chứa bullet block default
+
+",1,0,0,0,50,187,87,0,"Verify default trường Icon size
+
+",,"Default sz M
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Design, Chọn lần lượt icon size 
+
+","S, M, L, Custom size
+
+","Icon size:   
+Size S: 16x16px   
+Size M: 24x24px (Default)   
+Size L: 32x32px   
+Custom: Slider từ 16-40px  
+https://imgur.com/1Xc40w2
+
+",50
+80012,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_12,Bullet block\_Check hide/show Bullet block,1,,"Check hide/show Bullet block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Setting Override Website style = Off  
+
+- Đã add section A gồm 1 row, 1 column chứa Bullet block default
+
+",1,0,0,0,50,187,,0,"Click vào Bullet block
+
+",,"Hiển thị quick bar setting của Bullet block, mặc định icon đang ở trạng thái show như hình http://joxi.ru/brR7n5qu87Baam
+
+",50
+,,,,,,,,,,,,,,,,"Click Hide icon 
+
+",,"Trên web front không còn bullet block, bên side bar cũng hiển thị trạng thái hide http://joxi.ru/KAgQJoRCOE5o6m
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"SF không hiển thị bullet block
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, click show bullet block tại side bar
+
+",,"Trên web front hiển thị bullet block, bên side bar cũng hiển thị trạng thái show
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"SF hiển thị bullet block
+
+",50
+80011,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_11,Bullet block\_Check duplicate Bullet block,1,,"Check duplicate Bullet block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Setting Override Website style = Off  
+
+- Đã add section A gồm 1 row, 1 column chứa Bullet block default
+
+",1,0,0,0,50,187,,0,"Click vào Bullet block
+
+",,"Hiển thị quick bar setting của Bullet block
+
+",50
+,,,,,,,,,,,,,,,,"Click duplicate block
+
+",,"Web front hiển thị Bullet block mới giống các setting và nằm ngay dưới block vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"SF hiển thị 2 Bullet block giống nhau, nằm sát nhau
+
+",50
+80010,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_10,Bullet block\_Check remove Bullet block trên Quick bar setting,1,,"Check remove Bullet block trên Quick bar setting
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Setting Override Website style = Off  
+
+- Đã add section A gồm 1 row, 1 column chứa Bullet block default
+
+",1,0,0,0,50,187,,0,"trên web front, click vào Bullet block
+
+",,"Mở thanh quick bar và tự động mở side bar, default là style tab
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị Bullet block vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị Bullet block vừa xóa
+
+",50
+80009,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_9,Bullet block\_Check edit item với Bullet block,1,,"Check edit item in Bullet block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column chứa bullet block default
+
+",1,1,0,0,50,30,,0,"Trên web front, click dup vào content của item 1 trong bullet block
+
+",,"mở quick bar editor ngay trên/dưới bullet block http://joxi.ru/5mdwnYKFJ38GWr với default:  
+Color: màu [5]  
+Text decoration: paragraph 2  
+Bold: none  
+Italic: none  
+Strikethrought: none  
+Underline: none  
+Text align:  
+Left  
+Hyperlink: none  
+Bullet list: none  
+Ordered list: none
+
+
+: p Insert variable: none
+
+",50
+,,,,,,,,,,,,,,,,"Edit text của item Bullet 1
+
+",,"-> Edit:   
+Item content: Are my results guaranteed? Web front hiển thị item 1 như vừa edit
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: hiển thị bullet block với item 1 như đã edit http://joxi.ru/8AnZNo1iKzy3DA
+
+",50
+80008,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_8,Bullet block\_Check resize width Bullet block,1,,"Check resize width Bullet block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Setting Override Website style = Off  
+
+- Đã add section A gồm 1 row, 1 column chứa bullet block default
+
+",1,0,0,0,50,187,,0,"Click vào Bullet block
+
+",,"Hiển thị có 2 điểm ở 2 cạnh bên của block
+
+",50
+,,,,,,,,,,,,,,,,"trên web front, Kéo dài size chiều ngag của Bullet block đến cạnh của side bar
+
+",,"- Không kéo được size của Bullet quá column chứa nó: Max width = width collumn  
+
+- Chiều ngang của của Bullet tăng theo thao tác  
+
+- Width bên side bar cũng thay đổi theo http://joxi.ru/D2P1yYNiWqJLBA
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, thu hẹp size chiều ngang của Bullet block hết cỡ 
+
+",,"- Không kéo được size của Bullet nhỏ hơn 20px: Min width = 20Px  
+
+- Chiều ngang của của Bullet thay đổi theo thao tác  
+
+- Width bên side bar cũng thay đổi theo = 20px http://joxi.ru/krDdklaHdK4Ddr 
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Bullet size thay đổi giống với web front 
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, thay đổi giá trị width ở side bar
+
+","20%
+
+","Bullet size thay đổi tương ứng = 20% column width
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Bullet size thay đổi giống với web front
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, thay đổi giá trị height ở side bar
+
+","500
+
+","Height của block thay đổi theo nhưng kích thước/khoảng cách giữa các item không đổi http://joxi.ru/vAWgeKEFRgOdEA
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: block size thay đổi giống với web front
+
+",50
+80007,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_7,Bullet block\_Check dnd item trong bullet block,1,,"Check dnd item trong bullet block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Setting Override Website style = Off  
+
+- Đã add section A gồm 1 row, 1 column chứa bullet block default
+
+",1,1,0,0,50,30,,0,"Select bullet block > settings tab
+
+",,"Hiển thị setting tab default có 3 paragraph, mỗi paragraph đều có delete & dnd icon bên phải; bên dưới là Add item button http://joxi.ru/D2P1yYNiWqJnBA
+
+",50
+,,,,,,,,,,,,,,,,"Đổi icon của item 1 = search
+
+",,"Hiển thị setting tab có 3 paragraph, item 1 có icon Search http://joxi.ru/LmGZpeOiZwlW7r
+
+",50
+,,,,,,,,,,,,,,,,"DnD item 1 xuống vị trí cuối cùng
+
+",,"Side bar: hiển thị đúng thứ tự vừa edit  
+
+Web front: hiển thị đúng thứ tự vừa edit http://joxi.ru/E2pln17Cj7GzK2
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị đúng thứ tự 3 paragraph giống trong preview
+
+",50
+80006,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_6,Bullet block\_Check xóa item của Bullet block,1,,"Check xóa item của Bullet block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Setting Override Website style = Off  
+
+- Đã add section A gồm 1 row, 1 column chứa bullet block default
+
+",1,1,0,0,50,30,,0,"Select bullet block > settings tab
+
+",,"Hiển thị setting tab default có 3 paragraph, mỗi paragraph đều có delete & dnd icon bên phải; bên dưới là Add item button http://joxi.ru/D2P1yYNiWqJnBA
+
+",50
+,,,,,,,,,,,,,,,,"Click delete button tại item 1
+
+",,"Side bar: không còn item vừa xóa  
+
+Web front: không còn item vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị 2 paragraph giống trong preview
+
+",50
+80005,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_5,Bullet block\_Check add item vào bullet block,1,,"Check add item vào bullet block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Setting Override Website style = Off  
+
+- Đã add section A gồm 1 row, 1 column chứa bullet block default
+
+",1,1,0,0,50,30,,0,"Select bullet block > settings tab
+
+",,"Hiển thị setting tab default có 3 paragraph, mỗi paragraph đều có delete & dnd icon bên phải; bên dưới là Add item button http://joxi.ru/D2P1yYNiWqJnBA
+
+",50
+,,,,,,,,,,,,,,,,"Click Add item button
+
+",,"Side bar: tự động có thêm 1 paragraph mới với icon giống icon liền kề nó, mặc định size icon = 20x20Px  
+
+Web front: hiển thị 4 paragraph với icon giống nhau, content là nội dung default  
+
+http://joxi.ru/l2Z0YRzcVz7qQr
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị 4 paragraph với icon giống nhau có content giống trong preview
+
+",50
+80004,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_4,Bullet block\_Check remove Bullet block trên side bar,1,,"Check remove Bullet block trên side bar
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Block đang ở trạng thái default
+
+",1,0,0,0,50,187,,0,"Click vào Bullet block
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị Bullet block vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị Bullet block vừa xóa
+
+",50
+80003,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_3,Bullet block\_Check setting color cho icon,1,,"Check setting color của icon
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Setting Override Website style = Off  
+
+- Đã add section A gồm 1 row, 1 column chứa bullet block
+
+",1,1,0,0,50,30,,0,"Click vào Color
+
+",,"Hiển thị color picker, default select màu 3 trong bảng màu preset
+
+",50
+,,,,,,,,,,,,,,,,"Chọn màu số 5 trong bảng preset
+
+",,"Web front hiển thị bullet block với các icon có màu số 5 đúng như setting http://joxi.ru/82308xGcw98x4A
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị bullet block với các icon có màu số 5
+
+",50
+80002,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_2,Bullet block\_Check preview & store front apply các thay đổi data trong dashboard,1,,"Check preview & store front apply các thay đổi data trong dashboard
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column
+
+",1,1,0,0,50,30,,0,"Tại column, click Add block
+
+",,"Hiển thị drawer Insert block có Bullet block http://joxi.ru/vAWgeKEFRgONdA
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Bullet block
+
+",,"- Hiển thị block bullet ở vị trí vừa add block + hiển thị setting block bên sidebar  
+- Bên sidebar:   
+STYLE Tab:  
+- Icon color: màu 3 trong bảng preset  
+- Align: Center  
+- Width: 50%  
+- Height: Auto  
+- Background: none  
+- Border: none  
+- Opacity: 100  
+- Radius: 0  
+- Shadow: 0  
+- Padding: 0,0,0,0  
+- Margin: 0,0,0,0  
+http://joxi.ru/82Qy4QJF4w9oD2   
+SETTINGS Tab:   
+- 3 đoạn paragraph  
+- Text color: màu [5]  
+- Font-Style = Paragraph 2   
+- 3 icon mặc định [Icon Play Circle]   
+- Sample text: ""Bullet, Bullet, Bullet"" tương ứng với 3 đoạn văn  
+- Icon có width = height = line-height của text ở từng bullet  
+- Add item button   
+http://joxi.ru/52aoezWf0Eko0r 
+
+
+- Bên Web front:  
++ Hiển thị mặc định Bullet block http://joxi.ru/82Qy4QJF4w9oD2 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Thay đổi các setting trên side bar:  
+STYLE Tab:  
+- Icon color: màu 2 trong bảng preset  
+- Align: Right  
+- Width: 500Px  
+- Height: Auto  
+- Background: màu 4  
+- Border: none  
+- Opacity: 80  
+- Radius: 10  
+- Shadow: 100  
+- Padding: 10,20,10,10  
+- Margin: 20,20,20,20  
+SETTINGS Tab:   
+- 3 đoạn paragraph  
+- Font-Style paragraph 1 = Heading 2   
+- Change icon đầu => [Home]   
+- Sample text: ""Bullet 1, Bullet, Bullet"" tương ứng với 3 đoạn văn  
+http://joxi.ru/v299yPbTjZpyo2
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Bên web front: hiển thị Bullet block với các setting đã set
+
+
+- Icon color: màu 2 trong bảng preset  
+- Align: Right  
+- Width: 500Px  
+- Height: Auto  
+- Background: màu 4  
+- Border: none  
+- Opacity: 80  
+- Radius: 10  
+- Shadow: 100  
+- Padding: 10,20,10,10  
+- Margin: 20,20,20,20
+
+
+- 3 đoạn paragraph  
+- Font-Style paragraph 1 = Heading 2   
+- Change icon đầu => [Home]   
+- Sample text: ""Bullet 1, Bullet, Bullet"" tương ứng với 3 đoạn văn  
+- Icon có width = height = line-height của text ở từng bullet  
+http://joxi.ru/v299yPbTjZpyo2
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF  hiển thị Bullet block với các setting đã set
+
+
+- Icon color: màu 2 trong bảng preset  
+- Align: Right  
+- Width: 500Px  
+- Height: Auto  
+- Background: màu 4  
+- Border: none  
+- Opacity: 80  
+- Radius: 10  
+- Shadow: 100  
+- Padding: 10,20,10,10  
+- Margin: 20,20,20,20
+
+
+- 3 đoạn paragraph  
+- Font-Style paragraph 1 = Heading 2   
+- Change icon đầu => [Home]   
+- Sample text: ""Bullet 1, Bullet, Bullet"" tương ứng với 3 đoạn văn  
+- Icon có width = height = line-height của text ở từng bullet
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+80001,1548,SB_WEB_BUILDER_LB_BULLET_BLOCK_1,Bullet block\_Check default setting khi add Bullet block,1,,"Check default setting khi add Bullet block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column
+
+",1,1,0,0,50,30,,0,"Tại column, click Add block
+
+",,"Hiển thị drawer Insert block có Bullet block http://joxi.ru/vAWgeKEFRgONdA
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Bullet block
+
+",,"- Hiển thị block bullet ở vị trí vừa add block + hiển thị setting block bên sidebar  
+- Bên sidebar:   
+STYLE Tab:  
+- Icon color: màu 3 trong bảng preset  
+- Icon size: default M  
+- Align: Center  
+- Width: 85px  
+- Height: Auto  
+- Background: none  
+- Border: none  
+- Opacity: 100  
+- Radius: 0  
+- Shadow: 0  
+- Padding: 0,0,0,0  
+- Margin: 0,0,0,0  
+http://joxi.ru/82Qy4QJF4w9oD2   
+SETTINGS Tab:   
+- 3 đoạn paragraph  
+- Text color: màu [5]  
+- Font-Style = Paragraph 2   
+- 3 icon mặc định [Icon Play Circle]   
+- Sample text: ""Bullet, Bullet, Bullet"" tương ứng với 3 đoạn văn  
+- Add item button   
+http://joxi.ru/52aoezWf0Eko0r 
+
+
+- Bên Web front:  
++ Hiển thị mặc định Bullet block http://joxi.ru/82Qy4QJF4w9oD2 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bullet button với data default 
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, click Insert panel button
+
+",,"Hiển thị drawer Insert block có Bullet block http://joxi.ru/vAWgeKEFRgONdA
+
+",50
+,,,,,,,,,,,,,,,,"Kéo Bullet block và thả vào webfront khác vị trí static
+
+",,"- Hiển thị block bullet ở vị trí vừa add block + hiển thị setting block bên sidebar  
+- Bên sidebar:   
+STYLE Tab:  
+- Icon color: màu 3 trong bảng preset  
+- Icon size: default M  
+- Align: Center  
+- Width: 85px  
+- Height: Auto  
+- Background: none  
+- Border: none  
+- Opacity: 100  
+- Radius: 0  
+- Shadow: 0  
+- Padding: 0,0,0,0  
+- Margin: 0,0,0,0  
+http://joxi.ru/MAjWeonFYjklqr  
+SETTINGS Tab:   
+- 3 đoạn paragraph  
+- Text color: màu [5]  
+- Font-Style = Paragraph 2   
+- 3 icon mặc định [Icon Play Circle]   
+- Sample text: ""Bullet, Bullet, Bullet"" tương ứng với 3 đoạn văn  
+- Add item button   
+http://joxi.ru/52aoezWf0Eko0r 
+
+
+- Bên Web front:  
++ Hiển thị mặc định Bullet block http://joxi.ru/MAjWeonFYjklqr 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Bullet button với data default 
+
+",50

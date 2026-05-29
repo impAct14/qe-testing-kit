@@ -1,0 +1,492 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+98695,1521,SB_WEB_BUILDER_LB_BA_10,kiểm tra hiển thị storefront của block Toggle list,0,,kiểm tra hiển thị storefront của block Toggle list,"- Shop: https://wb-block-accordion.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A",1,0,0,,50,62,,0,"Click add block trong blank section  
+-> Chọn block toggle list  
+-> thực hiện setting data cho block  
+-> click Save","data setting:   
+- Setting section: design > padding 12 0 17 0  
+- toggle list block:   
+  + design: width 736 px  
+  + Content: add 4 item với content bất kỳ","Save thành công, hiển thị message ""All changes are saved""",50
+,,,,,,,,,,,,,,,,"Trên desktop  
+-> Go to storefront -> đi đến section chứa block Toggle list đã setting ở step trên   
+-> hover chuột, kiểm tra hiển thị block",,"- block hiển thị đủ content và UI như setting  
+- không hiển thị scroll cho block  
+- dùng chuột kéo lên, kéo xuống block vẫn hiển thị nội dung, không bị ẩn mất",50
+,,,,,,,,,,,,,,,,"Trên mobile  
+-> Go to storefront -> đi đến section chứa block Toggle list đã setting ở step trên   
+-> kiểm tra hiển thị block",,"- block hiển thị đủ content và UI như setting  
+- không hiển thị scroll cho block  
+- kéo lên, kéo xuống block vẫn hiển thị nội dung, không bị ẩn mất",50
+79221,1521,SB_WEB_BUILDER_LB_BA_9,Sidebar\_Check remove block accordion,1,,"Check remove block accordion
+
+","- Shop: https://wb-block-accordion.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A  
+- Add block accordion vào section A với 1 list item
+
+",1,0,0,0,50,187,,0,"Click vào block accordion
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click button remove block
+
+",,"Preview Không hiển thị block accordion vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị block accordion vừa xóa
+
+",50
+79220,1521,SB_WEB_BUILDER_LB_BA_8,"Sidebar\_Check icon color, border, opacity, shadow, background, radius, padding, margin block accordion",1,,"Check icon color, border, opacity, shadow, background, radius, padding, margin block accordion
+
+","- Shop: https://wb-block-accordion.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A  
+- Add block accordion vào section A với 1 list item
+
+",1,0,0,0,50,187,,0,"Click vào block accordion
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Setting style của block accordion:  
+- icon color = màu 2  
+- background có màu   
+- border: size 3, color = 1 trong 5 bộ màu của page style  
+- radius = 10  
+- opacity = 100  
+- shadow = hard/l/topleft  
+- padding = 5px 10px 5px 10px  
+- margin = 15px 20px 15px 20px
+
+",,"- Trên preview, hiển thị đúng như setting :  
++ Icon color +/- có màu theo setting  
++ Background  
++ Border 3px, có màu  
++ Radius có bo viền  
++ Opacity = 100  
++ Shadow = hard/l/topleft  
++ Padding = 5 10 5 10  
++ Margin = 15 20 15 20
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"- Hiển thị đúng như setting   
++ Icon color +/- có màu theo setting  
++ Background có ảnh, màu đè lên ảnh  
++ Border 3px, có màu  
++ radius có bo góc  
++ Opacity = 100  
++ Shadow =hard/l/topleft  
++ Padding = 5 10 5 10  
++ Margin = 15 20 15 20
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+79219,1521,SB_WEB_BUILDER_LB_BA_7,Sidebar\_Check width height block accordion,1,,"Check width height block accordion
+
+","- Shop: https://wb-block-accordion.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A  
+- Add block accordion vào section A với 1 list item
+
+",1,1,0,0,50,30,,0,"Click vào block accordion
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Setting width = px, height = px
+
+",,"Trên preview hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Setting width = px, height = %
+
+",,"Trên preview hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Setting width = px, height = auto
+
+",,"- Trên preview hiển thị đúng width height đã setting  
+- accordion hiển thị đúng tỉ lệ ratio
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"- Hiển thị đúng width height đã setting  
+- accordion hiển thị đúng tỉ lệ ratio
+
+",50
+,,,,,,,,,,,,,,,,"Setting width = %, height = px
+
+",,"Trên preview hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Setting width = %, height = %
+
+",,"Trên preview hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Setting width = %, height = auto
+
+",,"- Trên preview hiển thị đúng width height đã setting  
+- accordion hiển thị đúng tỉ lệ ratio
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"- Hiển thị đúng width height đã setting  
+- accordion hiển thị đúng tỉ lệ ratio
+
+",50
+,,,,,,,,,,,,,,,,"Setting width = auto, height = px
+
+",,"Trên preview hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Setting width = auto, height = %
+
+",,"Trên preview hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Hiển thị đúng width height đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Setting width = auto, height = auto
+
+",,"- Trên preview hiển thị đúng width height đã setting  
+- accordion hiển thị đúng tỉ lệ ratio
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"- Hiển thị đúng width height đã setting  
+- accordion hiển thị đúng tỉ lệ ratio
+
+",50
+79217,1521,SB_WEB_BUILDER_LB_BA_5,Check delete item accordion,1,,"Check delete item accordion
+
+","- Shop: https://wb-block-accordion.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A  
+- Add block accordion vào section A với data default
+
+",1,1,0,0,50,30,,0,"Click block accordion > Chọn tab setting
+
+",,,50
+,,,,,,,,,,,,,,,,"Click icon xóa ở 1 vài item sao cho list item > 1 item trong accordion
+
+",,"Trên preview, xóa item tương ứng, giữa các item ngăn cách nhau border màu xám
+
+",50
+,,,,,,,,,,,,,,,,"Click save > Preview ngoài SF
+
+",,"Ngoài SF xóa item tương ứng, giữa các item ngăn cách nhau border màu xám
+
+",50
+,,,,,,,,,,,,,,,,"Close shop ngoài SF
+
+",,,50
+,,,,,,,,,,,,,,,,"Click icon xóa ở 1 vài item sao cho list item = 1 item trong accordion
+
+",,"Trên preview, xóa item tương ứng, không có border màu xám dưới item
+
+",50
+,,,,,,,,,,,,,,,,"Click save > Preview ngoài SF
+
+",,"Ngoài SF, xóa item tương ứng, không có border màu xám dưới item
+
+",50
+,,,,,,,,,,,,,,,,"Close shop ngoài SF
+
+",,,50
+,,,,,,,,,,,,,,,,"Click icon xóa all item trong accordion
+
+",,"Trên preview không show accordion
+
+",50
+,,,,,,,,,,,,,,,,"Click save > Preview ngoài SF
+
+",,"Trên SF không show accordion
+
+",50
+79216,1521,SB_WEB_BUILDER_LB_BA_4,Check edit item and drag drop item in accordion,1,,"Check edit item accordion
+
+","- Shop: https://wb-block-accordion.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A  
+- Add block accordion vào section A với data default
+
+",1,1,0,0,50,30,,0,"Click block accordion > Chọn tab setting
+
+",,,50
+,,,,,,,,,,,,,,,,"Trên preview, click 2 lần vào title item 1
+
+",,"- Hiển thị text editor ở title item 1
+
+",50
+,,,,,,,,,,,,,,,,"Nhập title mới + text ngắn 1 dòng + có setting editor (color + font size ...)
+
+",,"- Edit title item 1 thành công  
+- Icon +/- bên phải title căn giữa height title
+
+",50
+,,,,,,,,,,,,,,,,"Trên preview, click 2 lần vào title item 2
+
+",,,50
+,,,,,,,,,,,,,,,,"Nhập title mới + text dài 2 dòng + có setting editor (color + font size ...)
+
+",,"- Edit title item 1 thành công  
+- Icon +/- bên phải title căn giữa height title
+
+",50
+,,,,,,,,,,,,,,,,"Trên preview, click 2 lần vào paragraph item 1
+
+",,"- Hiển thị text editor ở content item 1
+
+",50
+,,,,,,,,,,,,,,,,"Nhập content mới + có setting editor
+
+",,"- Edit paragraph content item 1 thành công
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,Kéo thả item lên/ dưới nhau để thay đổi vị trí các item trên sidebar,,"Trên preview, thay đổi đúng vị trí các item",50
+,,,,,,,,,,,,,,,,Kéo thả item ở vị trí khác vị trí có thể drop (header + web preview),,Không có action gì xảy ra,50
+,,,,,,,,,,,,,,,,Click button save > click icon preview trên thanh bar,,"Ngoài SF thay đổi đúng vị trí các item  
++ Show đúng text title + pargraph đã nhập ở item 1, 2  
++ Icon +/- bên phải title luôn căn giữa height title",50
+79215,1521,SB_WEB_BUILDER_LB_BA_3,Check add item accordion,1,,"Check add item accordion
+
+","- Shop: https://wb-block-accordion.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A  
+- Add block accordion vào section A với data default
+
+",1,1,0,0,50,30,,0,,,,
+,,,,,,,,,,,,,,,,"Click block accordion > Chọn tab setting
+
+",,,50
+,,,,,,,,,,,,,,,,"Ở tab setting accordion, click add item sao cho list item < 10
+
+",,"- Trên sidebar, thêm item ngay dưới các item trước đó + vẫn còn button Add item  
+- Trên preview show đúng số item đã add với data default
+
+",50
+,,,,,,,,,,,,,,,,"Add đủ 10 item
+
+",,"- Add tối đa được 10 item  
+- Ẩn button Add item
+
+",50
+,,,,,,,,,,,,,,,,"Click button save > click icon preview trên thanh bar
+
+",,"Ngoài SF show đúng số item đã add với data default
+
+",50
+79214,1521,SB_WEB_BUILDER_LB_BA_2,Check setting expand accordion,1,,"Check setting expand accordion
+
+","- Shop: https://wb-block-accordion.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A  
+- Add block accordion vào section A (accordion đang expand)  với data default
+
+",1,1,0,0,50,30,,0,"Click block accordion > Chọn tab setting
+
+",,,50
+,,,,,,,,,,,,,,,,"Trên sidebar, setting expand = ON
+
+",,"Trên preview, accordion vẫn expand
+
+",50
+,,,,,,,,,,,,,,,,"Click button save > click icon preview trên thanh bar
+
+",,"Ngoài  SF, default tự động expand toàn bộ Item
+
+",50
+,,,,,,,,,,,,,,,,"Click vào title item 1
+
+",,"Collapse nội dung item 1
+
+",50
+,,,,,,,,,,,,,,,,"Reload lại page
+
+",,"Expand toàn bộ Item
+
+",50
+,,,,,,,,,,,,,,,,"Close shop ngoài SF
+
+",,,50
+,,,,,,,,,,,,,,,,"Trên preview, click vào icon - item 1 ở accordion
+
+",,"- Collapse nội dung item 1  
+- Các item khác vẫn expand
+
+",50
+,,,,,,,,,,,,,,,,"Trên sidebar, setting expand = OFF
+
+",,"- Trên preview  
++ Item 1 vẫn collapse  
++ Item còn lại vẫn expand
+
+",50
+,,,,,,,,,,,,,,,,"Click button save > click icon preview trên thanh bar
+
+",,"Ngoài SF, default tự động đóng toàn bộ item
+
+",50
+,,,,,,,,,,,,,,,,"Close shop ngoài SF
+
+",,,50
+,,,,,,,,,,,,,,,,"Reload lại page web builder
+
+",,"- Trên preview, default collapse toàn bộ item
+
+",50
+,,,,,,,,,,,,,,,,"Trên sidebar, setting expand = ON
+
+",,"- Trên preview, các item vẫn default collapse
+
+",50
+,,,,,,,,,,,,,,,,"Click button save > click icon preview trên thanh bar
+
+",,"- Ngoài SF, default tự động mở toàn bộ item
+
+",50
+,,,,,,,,,,,,,,,,"Close shop ngoài SF
+
+",,,50
+,,,,,,,,,,,,,,,,"Reload lại page web builder
+
+",,"- Trên preview, default expand toàn bộ item
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+79213,1521,SB_WEB_BUILDER_LB_BA_1,Check data mặc định khi add block accordion,1,,"Check data mặc định khi add block accordion
+
+","- Shop: https://wb-block-accordion.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A
+
+",1,1,0,0,50,30,,0,"Click add block trong blank section
+
+",,"Hiển thị drawer Insert block
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block accordion
+
+",,"- Hiển thị block accordion ở vị trí vừa add block + hiển thị setting block bên sidebar  
+- Bên sidebar, tab styles:  
++ Icon color = màu 4  
++ Align = center  
++ width = 230  
++ height = auto  
++ Background = none  
++ Border = none  
++ Opacity = 100  
++ Radius = 0  
++ Shadow = 0  
++ Padding = 0 0 0 0  
++ Margin = 0 0 0 0  
+http://joxi.ru/Y2LOqMOcvnXNlm
+
+
+- Bên sidebar, tab setting:  
++ Expand = ON  
++ Default 3 Item + icon xóa + icon di chuyển  
++ Button Add item  
+http://joxi.ru/Dr8pnZpcDk1bNr
+
+
+- Trên preview show đúng accordion theo data default với 3 item có:  
++ Tiêu đề = H4 / Sample Text: “Input your Title here”   
++ Đoạn văn bản = P2 / Sample Text: “Input your paragraph here”
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Trên preview, click vào title
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"Trên preview, click vào icon +/- ở bên phải title
+
+",,"Expand/Collapse được accordion
+
+",50
+,,,,,,,,,,,,,,,,"Click button save > click icon preview trên thanh bar
+
+",,"- Ngoài SF show đúng accordion theo default data ở vị trí auto đã chọn  
++ accordion căn giữa collumn  
++ width = kích thước thực tế của block  
++ Không background, border, radius, shadow, padding, margin  
++ Opacity = 100  
++ Mặc định có 3 item. Mỗi item đều có title + Content, tự động expand toàn bộ Item  
++ Tiêu đề = H4 / Sample Text: “Input your Title here”   
++ Đoạn văn bản = P2 / Sample Text: “Input your paragraph here”  
+http://joxi.ru/52a9Qb9i0GwyB2
+
+",50
+,,,,,,,,,,,,,,,,"Click vào title
+
+",,"Expand/Collapse được accordion
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon +/- ở bên phải title
+
+",,"Expand/Collapse được accordion
+
+",50
+,,,,,,,,,,,,,,,,"Close shop ngoài SF
+
+",,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50

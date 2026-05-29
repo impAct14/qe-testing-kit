@@ -1,0 +1,66 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra hiển thị block collection image (Thumbnail và Cover) tại dashboard,,,Kiểm tra hiển thị block collection image (Thumbnail và Cover) tại dashboard,Login dashboard. Mở chi tiết collection,,,,,,,,,1. Cuộn đến phần Collection image,Không có,Hiển thị 2 block ảnh riêng biệt: Thumbnail image và Cover image với tooltip giải thích cụ thể cho từng ảnh.,
+,,,Kiểm tra chức năng upload Thumbnail và Cover image với file hợp lệ,,,Kiểm tra chức năng upload Thumbnail và Cover image với file hợp lệ,Login dashboard,,,,,,,,,"1. Click Upload/Kéo thả ảnh vào Thumbnail và Cover
+2. Click Save","File .jpg, .png, .webp, dung lượng chuẩn",Ảnh được upload và preview đúng trong block. Save thành công.,
+,,,Kiểm tra chức năng upload Thumbnail/Cover image với file không hợp lệ,,,Kiểm tra chức năng upload Thumbnail/Cover image với file không hợp lệ,Login dashboard,,,,,,,,,1. Upload file không hợp lệ,File .pdf hoặc file dung lượng quá lớn,"Hiển thị lỗi định dạng, không cho phép upload và save.",
+,,,"Kiểm tra chức năng Change, Edit alt text, Remove image",,,"Kiểm tra chức năng Change, Edit alt text, Remove image",Login dashboard. Collection đã có ảnh,,,,,,,,,"1. Đổi ảnh (Change image)
+2. Sửa alt text
+3. Remove ảnh
+4. Save",Alt text = 'new collection cover',Các action được thực hiện thành công. Ảnh được xoá hiển thị trống.,
+,,,Kiểm tra hiển thị Data source 'Get image from collection' của Background (Section/Row/Column),,,Kiểm tra hiển thị Data source 'Get image from collection' của Background (Section/Row/Column),Mở Web Builder tại trang Collection detail,,,,,,,,,"1. Chọn Setting Background cho Section / Row / Column
+2. Chọn Data source = Get image from collection
+3. Preview storefront",Collection đã có Cover/Thumbnail image,Hình nền của Section/Row/Column hiển thị đúng ảnh của collection tương ứng,
+,,,Kiểm tra hiển thị Data source 'Get image from collection' trên custom page có source Collection,,,Kiểm tra hiển thị Data source 'Get image from collection' trên custom page có source Collection,Mở Web Builder tại custom page có gán source Collection,,,,,,,,,"1. Chọn Setting Background hoặc Block Image
+2. Chọn Data source = Get image from collection
+3. Preview",Source = Collection bất kỳ,Khối hình ảnh hoặc Background hiển thị chính xác ảnh từ collection đã chọn.,
+,,,Kiểm tra hiển thị ảnh collection khi đổi layout của block Collection List (Kéo thả được),,,Kiểm tra hiển thị ảnh collection khi đổi layout của block Collection List (Kéo thả được),"Mở Web Builder, sử dụng block Collection List",,,,,,,,,"1. Thay đổi layout (Grid, Mix, Brick...)
+2. Preview trên Desktop và Mobile",Các collection test đã có ảnh thumbnail,"Ảnh thumbnail hiển thị đầy đủ, đúng tỷ lệ cho từng loại layout trên cả Desktop và Mobile.",
+,,,Kiểm tra hiển thị ảnh collection tại page All Collections,,,Kiểm tra hiển thị ảnh collection tại page All Collections,Mở trang All Collections ngoài Storefront,,,,,,,,,"1. Đổi kiểu hiển thị: All collections
+2. Đổi kiểu hiển thị: Selected collections
+3. Đổi layout (Grid, Mix...)",Nhiều collection đã được gán ảnh,"Hình ảnh collection load đúng, sắp xếp theo layout trên cả Desktop và Mobile.",
+,,,Kiểm tra tuỳ chọn ẩn collection khỏi 'All Collections Page',,,Kiểm tra tuỳ chọn ẩn collection khỏi 'All Collections Page',Login dashboard. Mở chi tiết collection,,,,,,,,,"1. Tại Collection Visibility, check 'Hide from All Collections Page'
+2. Save
+3. Truy cập trang All Collections ngoài storefront",Check/Uncheck tuỳ chọn,"Trạng thái hiển thị cập nhật ngay lập tức: nếu bị hide, collection sẽ không xuất hiện trên All Collections Page của Storefront.",
+,,,Kiểm tra chức năng nút 'View',,,Kiểm tra chức năng nút 'View',Login dashboard. Mở chi tiết collection,,,,,,,,,1. Click button View,Không,Mở ra trang storefront/collection listing page trên tab mới. URL hiển thị bằng Primary domain đã cài đặt trong hệ thống.,
+,,,Kiểm tra chức năng nút 'Create another collection',,,Kiểm tra chức năng nút 'Create another collection',Login dashboard. Mở chi tiết collection,,,,,,,,,1. Click button Create another collection,Không,Trang chuyển hướng đến giao diện Create collection mới.,
+,,,Kiểm tra block hiển thị danh sách Products trong collection,,,Kiểm tra block hiển thị danh sách Products trong collection,Login dashboard. Mở collection chứa sản phẩm,,,,,,,,,"1. Kéo xuống danh sách Products
+2. Kiểm tra các field hiển thị",Sản phẩm test,"Hiển thị đúng: Product thumbnail image, Product title, Status (Available/Unavailable).",
+,,,Kiểm tra tooltip Product availability khi hover vào status sản phẩm,,,Kiểm tra tooltip Product availability khi hover vào status sản phẩm,Login dashboard. Mở collection chứa sản phẩm,,,,,,,,,"1. Hover chuột vào Product Status
+2. Click vào droplist kế bên Status value để kiểm tra Availability",Sản phẩm A: check 'Online shop listing'. Sản phẩm B: không check gì,Nếu có check: dropdown hiển thị danh sách các tuỳ chọn được check. Nếu không check: hiển thị message 'No option is selected. Please check Product availability configuration in Product detail.',
+,,,Kiểm tra tính năng tự động Sorting sản phẩm,,,Kiểm tra tính năng tự động Sorting sản phẩm,Login dashboard. Mở collection chứa nhiều sản phẩm,,,,,,,,,"1. Chọn mục Sorting
+2. Lần lượt thay đổi kiểu: Best selling, Title A-Z, Z-A, Highest/Lowest price, Newest, Oldest","Các sản phẩm với giá cả, lượng bán, ngày tạo khác nhau",Các sản phẩm được tự động sắp xếp lại chính xác theo đúng tuỳ chọn sort được chọn.,
+,,,Kiểm tra tính năng Sorting Manually (Kéo thả),,,Kiểm tra tính năng Sorting Manually (Kéo thả),Login dashboard. Mở collection chứa nhiều sản phẩm,,,,,,,,,"1. Chọn Sorting = Manually
+2. Kéo thả để thay đổi vị trí các sản phẩm
+3. Save và load lại trang, kiểm tra ngoài storefront",Đổi vị trí sản phẩm 1 và 3,Dữ liệu Position data được hệ thống tự động cập nhật. Thứ tự thay đổi được lưu thành công và đồng bộ chính xác trên Storefront.,
+,,,Kiểm tra chỉnh sửa thông vị SEO (Search engine listing preview),,,Kiểm tra chỉnh sửa thông vị SEO (Search engine listing preview),Login dashboard. Mở chi tiết collection,,,,,,,,,"1. Click Edit website SEO
+2. Nhập Page title, Description, URL and handle
+3. Save","Title = 'SEO Test', Handle = 'seo-test'",Thông tin SEO được lưu. Đoạn preview URL and handle hiển thị đúng định dạng domain chính (Primary domain).,
+,,,Kiểm tra cảnh báo Unsaved changes (Leave page popup),,,Kiểm tra cảnh báo Unsaved changes (Leave page popup),Login dashboard. Mở chi tiết collection,,,,,,,,,"1. Chỉnh sửa một field bất kỳ (VD: sửa Title)
+2. Không nhấn Save
+3. Click back hoặc chuyển sang menu khác để rời khỏi trang",Title = 'Changed Title',"Hệ thống chặn lại và hiển thị popup cảnh báo (Leave page popup). Nếu confirm leave, mọi thay đổi chưa save sẽ bị huỷ bỏ.",
+,,,Dashboard - Check reload page vẫn giữ rule sort,,,Dashboard - Check reload page vẫn giữ rule sort,"- User đăng nhập vào Dashboard
+- Collection 1 có: product A (số sale: 10), product B (số sale: 5), product C (số sale: 1)
+- Collection 1 đang được sort theo Best selling",,,,,,,,,Reload page,Không có,"Tại Dashboard, hiển thị danh sách sản phẩm được sort theo product có số sale(trong 30 ngày gần nhất) từ lớn đến bé ( A, B, C)",
+,,,,,,,,,,,,,,,,Mở Collection 1 trong Dashboard,,Hiển thị dropdownList gồm các sort option trong đó có Best selling hiển thị theo design,
+,,,Dashboard - Check sort theo các rule khác vẫn work bình thường,,,Dashboard - Check sort theo các rule khác vẫn work bình thường,"- User đăng nhập vào Dashboard
+- Collection 1 có: Product A tạo trước product B
+- Collection 1 đang được sort theo Best selling",,,,,,,,,Chọn sort by newest,Không có,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo newest: sản phẩm tạo mới hơn được xếp trước (A, B)",
+,,,,,,,,,,,,,,,,Chọn sort by oldest,,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo oldest: sản phẩm tạo mới hơn được xếp sau (B, A)",
+,,,,,,,,,,,,,,,,Chọn sort by Alphabet A - Z,,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo Alphabet chữ cái đầu tên (A, B)",
+,,,,,,,,,,,,,,,,Chọn sort by Alphabet Z - A,,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo Alphabet chữ cái đầu tên (B, A)",
+,,,,,,,,,,,,,,,,"Chọn sort by Price, low to high",,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo giá: sản phẩm có giá thấp hơn xếp trước (B, A)",
+,,,,,,,,,,,,,,,,"Chọn sort by Price, high to low",,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo giá: sản phẩm có giá cao hơn xếp trước (A, B)",
+,,,,,,,,,,,,,,,,Mở Collection 1 trong Dashboard,,Hiển thị dropdownList gồm các sort option trong đó có Best selling hiển thị theo design,
+,,,Dashboard - Check sort theo best selling những products có số sale bằng nhau trong một Collection,,,Dashboard - Check sort theo best selling những products có số sale bằng nhau trong một Collection,"- User đăng nhập vào Dashboard
+- Collection 1 có: product A (số sale: 10), product B (số sale: 10)
+- Product A tạo trước product B",,,,,,,,,Mở Collection 1 trong Dashboard,Không có,"Tại Dashboard, sản phẩm cùng số sale được sắp xếp theo newest: sản phẩm tạo mới hơn được xếp trước (A, B)",
+,,,,,,,,,,,,,,,,Chọn Best Selling,,Hiển thị dropdownList gồm các sort option trong đó có Best selling hiển thị theo design,
+,,,,,,,,,,,,,,,,Mở Collection 1 trong Dashboard,,,
+,,,Dashboard - Check sort theo best selling những products chưa có sale trong một Collection,,,Dashboard - Check sort theo best selling những products chưa có sale trong một Collection,"- User đăng nhập vào Dashboard
+- Collection 1 chưa có product nào được sale: product A tạo trước product B",,,,,,,,,Mở Collection 1 trong Dashboard,Không có,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo newest: sản phẩm tạo mới hơn được xếp trước (A, B)",
+,,,,,,,,,,,,,,,,Chọn Best Selling,,Hiển thị dropdownList gồm các sort option trong đó có Best selling hiển thị theo design,
+,,,,,,,,,,,,,,,,Mở Collection 1 trong Dashboard,,,
+,,,Dashboard - Check sort theo best selling những products đã sale trong một Collection,,,Dashboard - Check sort theo best selling những products đã sale trong một Collection,"- User đăng nhập vào Dashboard
+- Collection 1 có: product A (số sale: 10), product B (số sale: 5), product C (số sale: 1)",,,,,,,,,Mở Collection 1 trong Dashboard,Không có,"Tại Dashboard, hiển thị danh sách sản phẩm được sort theo product có số sale(trong 30 ngày gần nhất) từ lớn đến bé ( A, B, C)",
+,,,,,,,,,,,,,,,,Chọn Best Selling,,Hiển thị dropdownList gồm các sort option trong đó có Best selling hiển thị theo design,
+,,,,,,,,,,,,,,,,Mở Collection 1 trong Dashboard,,,

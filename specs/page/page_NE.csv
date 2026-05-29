@@ -1,0 +1,1317 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+92769,1529,SB_NEWECOM_PM_03,Check customize page và change data source của section,0,,"Check customize page và change data source của section
+
+","- Shop: pagemanage.onshopbase.com    
+- Acc: shopbase@beeketing.net    
+- Pass: Q(f!3Kx+6n;?Us%F    
+- Mở Website > Pages    
+- Shop đã có page     
++ Page 1 (apply template A): có section A chứa block ""paragraph 1"" có text là ""Test change variable page"" chứa các variable phía sau text: Page title, Product's title, Collection's title, Blog's title, Blog post's title, policy's title     
++ About us    
++ Contact us    
++ Privacy Pokicy - Term of service    
++ Order tracking
+
+",0,0,0,0,0,30,,0,"Click Customize ""Page 1"" ở ngoài list page
+
+",,"- Mở trang customize của Page 1 theo template A  
+- Data source của section chưa block ""paragraph 1"" = Current page, hiển thị content của block là ""Test change variable page Page 1""
+
+",50
+,,,,,,,,,,,,,,,,"View ngoài SF
+
+",,"Hiển thị content của block là ""Test change variable page Page 1""
+
+",50
+,,,,,,,,,,,,,,,,"Đổi data source của section A = None
+
+",,"Hiển thị content của block là: ""Test change variable page""
+
+",50
+,,,,,,,,,,,,,,,,"View ngoài SF
+
+",,"Hiển thị content của block là: ""Test change variable page""
+
+",50
+,,,,,,,,,,,,,,,,"Đổi data source của section A = Product
+
+","Product title: ""Test product"" 
+
+","Hiển thị content của block là: ""Test change variable page Test product""
+
+",50
+,,,,,,,,,,,,,,,,"View ngoài SF
+
+",,"Hiển thị content của block là: ""Test change variable page Test product""
+
+",50
+,,,,,,,,,,,,,,,,"Đổi data source của section A = collection
+
+","collection title: ""Test collection"" 
+
+","Hiển thị content của block là: ""Test change variable page Test collection""
+
+",50
+,,,,,,,,,,,,,,,,"View ngoài SF
+
+",,"Hiển thị content của block là: ""Test change variable page Test collection""
+
+",50
+,,,,,,,,,,,,,,,,"Đổi data source của section A = Blog
+
+","Blog title: ""Test blog"" 
+
+","Hiển thị content của block là: ""Test change variable page Test blog""
+
+",50
+,,,,,,,,,,,,,,,,"View ngoài SF
+
+",,"Hiển thị content của block là: ""Test change variable page Test blog""
+
+",50
+,,,,,,,,,,,,,,,,"Đổi data source của section A = Blog post
+
+","Blog post title: ""Test blog post"" 
+
+","Hiển thị content của block là: ""Test change variable page Test blog post""
+
+",50
+,,,,,,,,,,,,,,,,"View ngoài SF
+
+",,"Hiển thị content của block là: ""Test change variable page Test blog post""
+
+",50
+,,,,,,,,,,,,,,,,"Đổi data source của section A = Policy page
+
+","Policy page title: ""Refund policy"" 
+
+","Hiển thị content của block là: ""Test change variable page Refund policy""
+
+",50
+,,,,,,,,,,,,,,,,"View ngoài SF
+
+",,"Hiển thị content của block là: ""Test change variable page Refund policy""
+
+",50
+,,,,,,,,,,,,,,,,"Back lại section A = Current page
+
+",,"Hiển thị content của block là ""Test change variable page Page 1""
+
+",50
+,,,,,,,,,,,,,,,,"View ngoài SF
+
+",,"Hiển thị content của block là ""Test change variable page Page 1""
+
+",50
+79391,1529,SB_NEWECOM_PM_13,Check hiển thị page detail khi switch theme v2>v3 và từ v3>v2,1,,"Check với các page được tạo trước khi publish theme Criadora
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Shop đang publish theme Inside v2  
+-Shop đã có page    
++Page old có content ""ABCDE"" đang ở trạng thái published
+
+",1,0,0,0,0,62,,0,"Website > Themes   
+- Add theme Criadora mới  
+- Publish theme này  
+- Tạo 1 page ""New Criadora""
+
+",,"- Publish thành công theme Criadora  
+  
+
+
+
+- Tạo page ""New Criadora"" thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Website > Pages  
+- Mở detail Page old
+
+",,"  
+- Phần content cũ của Page old hiển thị ở https://prnt.sc/6rp6FbkEq2sD  
+- Detail của Page old hiển thị phía dưới https://prnt.sc/3XX470hjISKy
+
+",50
+,,,,,,,,,,,,,,,,"Website > Themes   
+Publish lại theme Inside v2  
+  
+Mở detail page ""New Criadora""",,Hiển thị content của page,50
+79389,1529,SB_NEWECOM_PM_12,Check phân trang page khi có > 30 pages ở page management,1,,"Check phân trang page khi có > 50 pages ở page management
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Shop đã có các page   
++ Page 1 đến Page 90 (published)  
++ Page 91 đến Page 180 (unlisted)
+
+",0,0,0,0,0,30,,0,"- Mở Website > Pages (tab All)
+
+",,"- HIển thị 50 page: Page 1- 30  
+- Paging = 1   
+- Disable icon <
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn paging 2
+
+",,"- HIển thị 50 page: Page 31- 60  
+- Paging = 2
+
+",50
+,,,,,,,,,,,,,,,,"Click icon > (https://prnt.sc/I4N7KafFOrrd)
+
+",,"- HIển thị 50 page: Page 61- 90  
+- Paging = 3
+
+",50
+,,,,,,,,,,,,,,,,"Click icon < (https://prnt.sc/I4N7KafFOrrd)
+
+",,"- HIển thị 50 page: Page 91- 120  
+- Paging = 2
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn paging 4
+
+",,"- HIển thị 50 page: Page 121- 150  
+- Paging = 4
+
+",50
+,,,,,,,,,,,,,,,,"Click icon > (https://prnt.sc/I4N7KafFOrrd)
+
+",,"- HIển thị 50 page: Page 151- 180  
+- Paging = 5  
+- Disable icon >
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn tab ""Visible""
+
+",,"- HIển thị 50 page: Page 1- 30  
+- Paging = 1   
+- Disable icon <
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn paging 2
+
+",,"- HIển thị 50 page: Page 31- 60  
+- Paging = 2
+
+",50
+,,,,,,,,,,,,,,,,"Click icon > (https://prnt.sc/I4N7KafFOrrd)
+
+",,"- HIển thị 20 page: Page 61- 90  
+- Paging = 3  
+- Disable icon >
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn tab ""Hidden""
+
+",,"- HIển thị 50 page: Page 91- 120  
+- Paging = 1   
+- Disable icon <
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn paging 2
+
+",,"- HIển thị 50 page: Page 121- 150  
+- Paging = 2
+
+",50
+,,,,,,,,,,,,,,,,"Click icon > (https://prnt.sc/I4N7KafFOrrd)
+
+",,"- HIển thị 20 page: Page 151 - 180  
+- Paging = 3  
+- Disable icon >
+
+",50
+79388,1529,SB_NEWECOM_PM_11,Check search page ở page management,1,,"Check search page ở page management
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Mở Website > Pages  
+- Shop đã có các page   
++ About us   
++ Contact us   
++ Page review  
++ Page Connect  
++ Page A (tag=contact)  
++ Page B (tag=about)  
++ Page C (tag= yoga)  
++ Privacy Policy - Term of service   
++ Order tracking 
+
+",1,1,0,0,0,62,,0,"Nhập keyword match page name tại Search box trong Page management
+
+","review
+
+","Show list page:   
++ Page review
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword có kí tự match page name tại Search box trong Page management
+
+","ect
+
+","Show list page:   
++ Page Connect
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword match page tag tại Search box trong Page management
+
+","yoga
+
+","Show list page:   
++ Page C
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword có kí tự match page tag tại Search box trong Page management
+
+","out
+
+","Show list page:   
++ Page B
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword match page name và page tag tại Search box trong Page management
+
+","contact
+
+","Show list page:   
++ Contact us  
++ Page A (tag = contact)
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword ko match 
+
+","xyzt
+
+","Show notice ""No pages found"" như https://prnt.sc/6V46PdUMRfph
+
+",50
+79387,1529,SB_NEWECOM_PM_10,Check filter page theo status,1,,"Check filter page theo status
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Mở Website > Pages  
+- Shop đã có các page   
++ About us (published)  
++ Contact us (published)  
++ Page 1-10 (published)  
++ Page 11-20 (unlisted)  
++ Privacy Pokicy - Term of service (published)  
++ Order tracking (published)
+
+",1,0,0,0,0,62,,0,"Mở Website > Pages
+
+",,"Show list tất cả các page ở tab All  
++ About us (published)  
++ Contact us (published)  
++ Page 1-10 (published)  
++ Page 11-20 (unlisted)  
++ Privacy Pokicy - Term of service (published)  
++ Order tracking (published)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn tab ""Visible"" 
+
+",,"SHow list các page có Page status = publised  
++ About us (published)  
++ Contact us (published)  
++ Page 1-10 (published)  
++ Privacy Pokicy - Term of service (published)  
++ Order tracking (published)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn tab ""Hidden""
+
+",,"SHow list các page có Page status = unlisted  
++ Page 11-20 (unlisted)
+
+",50
+79386,1529,SB_NEWECOM_PM_9,Check Action khi tich chọn các page,1,,"Check Action khi tich chọn các page 
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Mở Website > Pages  
+- Shop đã có các page   
++ Page 1 đến Page 35 (default unpublished)
+
+",1,1,0,0,0,62,,0,"Tick chọn vào check box bên cạnh Title
+
+",,"Tất cả các page ở paging1 đều được chọn   
+- Số lượng page được chọn ""30 items selected""  
+- Dropdown list actions ""More actions""   
+- Textlink: Select on all pages 
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Select on all page""
+
+",,"Tất cả các page đang có ở paging1 đều được chọn   
+- HIển thị Số lượng page được chọn ""30 items selected""  
+- Dropdown list actions ""More actions""   
+- Textlink: Clear all
+
+",50
+,,,,,,,,,,,,,,,,"Click dropdown list ""More actions"" 
+
+",,"Show list action như ảnh https://prnt.sc/IBS-hDFS\_Juz gồm có:  
+- Publish Selected Pages  
+- Unpublish Selected Pages  
+- Delete Pages
+
+",50
+,,,,,,,,,,,,,,,,"Chọn action ""Publish Selected Pages""
+
+",,"- Show toast ""Published 30 pages""
+
+",50
+,,,,,,,,,,,,,,,,"Click tab ""Visible""
+
+",,"Show paging 1 có 30 pages Page 1 - 30 
+
+",50
+,,,,,,,,,,,,,,,,Click preview page đầu tiên trong list page được visible,,redirect đến đúng page ngoài SF,50
+,,,,,,,,,,,,,,,,"Dashboard > Page > click tab ""All""",,"Hiển thị đủ 35 page cả visible cả hidden, trong đó pagging 1 có 30 page đầu tiên, pagging 2 có 5 page cuối",50
+,,,,,,,,,,,,,,,,"- Tick chọn vào check box bên cạnh Title  
+- Click ""Select on all page""  
+- Chọn action ""Unpublish Selected Pages""
+
+",,"- Show toast ""Unpublished 30 pages""
+
+",50
+,,,,,,,,,,,,,,,,"Click tab ""Hidden""",,"Show paging 1 có 30 pages Page 1 - 30, tổng page hidden = 35",50
+,,,,,,,,,,,,,,,,Click preview page đầu tiên trong list page bị hidden,,"redirect đến đúng link page ngoài SF, hiển thị 404 not found",50
+,,,,,,,,,,,,,,,,"Dashboard > Page > click tab ""All""",,"Hiển thị đủ 35 page cả visible cả hidden, trong đó pagging 1 có 30 page đầu tiên, pagging 2 có 5 page cuối",50
+,,,,,,,,,,,,,,,,"- Tick chọn vào check box bên cạnh Title  
+- Click ""Select on all page""  
+- Chọn action ""Delete Pages""
+
+",,Hiển thị popup confrim delete page,50
+,,,,,,,,,,,,,,,,Click confirm delete,,"đóng popup, show toast ""deleted 30 page"", xóa 30 page đã chọn",50
+,,,,,,,,,,,,,,,,Check All page,,"hiển thị 5 page cuối, không còn chia pagging",50
+79385,1529,SB_NEWECOM_PM_8,Check edit page detail không thành công,1,,"Check edit page detail không thành công 
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Mở Website > Pages  
+- Shop đã có các page   
++ About us  
++ Contact us  
++ Page 1  
++ Page 2 (URL =page-2)  
++ Page 3   
++ Privacy Pokicy - Term of service  
++ Order tracking
+
+",1,1,0,0,0,62,,0,"Click mở Detail của Page 1
+
+",,"- Mở page detail của page như design https://prnt.sc/xYuxobcgmkvs mặc định có:  
++ Title: Page 1  
++ Tag: trống  
++ URL: https://pagemanage.onshopbase.com/pages/page-1  
++ Page status: Published  
++ Page title: Page 1  
++ Page description: trống  
++ Social image: trống  
++ Show in search results: ON
+
+",50
+,,,,,,,,,,,,,,,,"- Edit page name   
+- Click Cancel
+
+","Page new
+
+","- Page detail của Page 1 vẫn hiển thị như cũ https://prnt.sc/xYuxobcgmkvs mặc định  
++ Title: Page 1  
++ Tag: trống  
++ URL: https://pagemanage.onshopbase.com/pages/page-1  
++ Page status: Published  
++ Page title: Page 1  
++ Page description: trống  
++ Social image: trống  
++ Show in search results: ON
+
+",50
+,,,,,,,,,,,,,,,,"- Edit page name   
+- Reload lại page
+
+","Page new 2
+
+","- Page detail của Page 1 vẫn hiển thị như cũ https://prnt.sc/xYuxobcgmkvs mặc định  
++ Title: Page 1  
++ Tag: trống  
++ URL: https://pagemanage.onshopbase.com/pages/page-1  
++ Page status: Published  
++ Page title: Page 1  
++ Page description: trống  
++ Social image: trống  
++ Show in search results: ON
+
+",50
+79384,1529,SB_NEWECOM_PM_7,Check edit page detail thành công,1,,"Check edit page detail thành công 
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Mở Website > Pages  
+- Shop đã có các page   
++ About us  
++ Contact us  
++ Page 1  
++ Page 2 (URL =page-2)  
++ Page 3   
++ Privacy Pokicy - Term of service  
++ Order tracking
+
+",1,1,0,0,0,62,,0,"Click mở Detail của Page 1
+
+",,"- Mở page detail của page như design https://prnt.sc/xYuxobcgmkvs mặc định có:  
++ Title: Page 1  
++ Tag: trống  
++ URL: https://pagemanage.onshopbase.com/pages/page-1  
++ Page status: Visible  
++ Page title: Page 1  
++ Page description: trống  
++ Social image: trống  
++ Show in search results: ON
+
+",50
+,,,,,,,,,,,,,,,,"- Xóa title của Page  
+- Click Save
+
+",,"Show notice ""Title can't be blank"" như https://prnt.sc/uYmM3vmnH6rL
+
+",50
+,,,,,,,,,,,,,,,,"- Nhập title page chứa chữ, số và kí tự đặc biệt  
+- Click Save
+
+","New#456
+
+","- Show toast ""Your page was updated""   
+- Title mới của Page hiển thị ở 2 vị trí https://prnt.sc/AeIOXxkuNLx7
+
+",50
+,,,,,,,,,,,,,,,,"- Nhập tag vào textbox tag  
+- Click ,  
+- Click Save
+
+","tagA, tagB, tagC, tagD
+
+","- Show toast ""Your page was updated""   
+- ""tagA, tagB,  tagC, tagD"" tự động được add thêm vào field tag, hiển thị phía dưới như https://prnt.sc/y01LQDuAwYgP  
+(Chờ PM update)
+
+",50
+,,,,,,,,,,,,,,,,"- Click bỏ bớt tag  
+- Click Save
+
+","tagA, tagC
+
+","- Show toast ""Your page was updated""   
+- "" tagB, tagD"", hiển thị phía dưới như https://prnt.sc/y01LQDuAwYgP
+
+",50
+,,,,,,,,,,,,,,,,"- Edit URL   
+- Click Save
+
+","""pageeditURL""
+
+","- Show toast ""Your page was updated""   
+- URL hiển thị trong page detail= https://pagemanage.onshopbase.com/pages/pageeditURL
+
+",50
+,,,,,,,,,,,,,,,,"Back lại màn Page management
+
+",,"Page vừa update hiển thị ở list page có  
++ Title: Page#456  
++ URL: /pages/pageeditURL
+
+",50
+,,,,,,,,,,,,,,,,"Open Page#456 ngoài SF
+
+",,"Page hiển thị có  
+-Title= New#456  
+- URL= https://pagemanage.onshopbase.com/pages/pageeditURL
+
+",50
+,,,,,,,,,,,,,,,,"- Mở detail Page 3  
+- Edit URL của Page 3 trùng với URL của page khác
+
+","""page-2""
+
+","- Show toast ""Your page was updated""   
+- URL hiển thị trong page detail= https://pagemanage.onshopbase.com/pages/page-2-2
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn Page status = Hidden  
+- Click Save  
+- CLick preview 
+
+",,"Page hiển thị 404 (chờ PM update logic)
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn Page status = Visible  
+- Click Save  
+-  Mở page ngoài SF
+
+",,"Page hiển thị đúng content
+
+",50
+,,,,,,,,,,,,,,,,"- Edit Seo&Social Sharing của Page  
+- Click Save  
+- Mở page ngoài SF
+
+","-Page title= Page new information  
+-Page description= Description here  
+-Image= https://img.shopbase.com/files/10374855/2022/11/23/16692205053d862d63e8.png
+
+","Page hiển thị có các thông tin đúng như vừa edit
+
+",50
+79383,1529,SB_NEWECOM_PM_6,Check preview page,1,,"Check preview page
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Mở Website > Pages  
+- Shop đã có các page   
++ About us  
++ Contact us  
++ Page 1 (chưa apply template)  
++ Page 2 (đã apply template Course)  
++ Page 3 (chưa apply template)  
++ Privacy Pokicy - Term of service  
++ Order tracking  
+Login dashboard > Online store > Pages
+
+",1,1,0,0,0,62,,0,Click preview ,Page: Page 1 (chưa apply template),"Mở newtab url: https://{domain}/pages/{page handler}  
+Page không có data.",50
+,,,,,,,,,,,,,,,,Back lại pages list > Preview page đã apply page template,Page: Page 2 (đã apply template),"Mở newtab url: https://{domain}/pages/{page handler}  
+Page có data của template apply",50
+79382,1529,SB_NEWECOM_PM_5,Check xóa page,1,,"Check xóa page
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Mở Website > Pages  
+- Shop đã có các page   
++ About us  
++ Contact us  
++ Page 1   
++ Page 2  
++ Page 3   
++ Privacy Pokicy - Term of service  
++ Order tracking
+
+",1,1,0,0,0,62,,0,"CLick icon ""Delete"" của Page 2
+
+",,"Show popup confirm Delete page như https://prnt.sc/IrAdyelmwQ5w có   
+- Title: Delete {{variable}} page?  
+- Content: Deleted page cannot be recovered. Do you still want to continue ?   
+- Button: Cancel/ Delete  
+- Icon X
+
+",50
+,,,,,,,,,,,,,,,,"Click button Cancel/ icon X
+
+",,"- Popup đóng  
+- Page 2 vẫn hiển thị tại list page
+
+",50
+,,,,,,,,,,,,,,,,"CLick icon ""Delete"" của Page 2
+
+",,"Show popup confirm Delete page như https://prnt.sc/IrAdyelmwQ5w có   
+- Title: Delete {{variable}} page?  
+- Content: Deleted page cannot be recovered. Do you still want to continue ?   
+- Button: Cancel/ Delete  
+- Icon X
+
+",50
+,,,,,,,,,,,,,,,,"Click button ""Delete""
+
+",,"- Show toast ""Delete 1 page""  
+- Page 2 không hiển thị tại list page
+
+",50
+,,,,,,,,,,,,,,,,"Mở page 2 bằng URL
+
+",,"- Ngoài SF hiện page 404
+
+",50
+,,,,,,,,,,,,,,,,"- Tick chọn vào check box bên cạnh Title  
+- Click chọn actions ""Delete""
+
+",,"Show popup confirm Delete page như https://prnt.sc/oPBO-GTF3QTb có   
+- Title: Delete  page?  
+- Content: Deleted page cannot be recovered. Do you still want to continue ?   
+- Button: Cancel/ Delete  
+- Icon X
+
+",50
+,,,,,,,,,,,,,,,,"Click button ""Delete""
+
+",,"- Show toast ""Delete 7 page""  
+- List page hiển thị  ""No pages found"" như https://prnt.sc/BMO5jsnNIDsr
+
+",50
+79381,1529,SB_NEWECOM_PM_4,Check duplicate page,1,,"Check duplicate page
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Mở Website > Pages  
+- Shop đã có các page thêm 1 page  
++ About us  
++ Contact us  
++ Page 1 (đã apply template A)   
++ Page 2   
++ Page 3   
++ Privacy Pokicy - Term of service  
++ Order tracking  
+- Page 1 có detail:   
++ Title: Page 1  
++ Tag: trống  
++ URL: https://creator-prodtest.onshopbase.com/pages/page-1  
++ Page status: Published  
++ Page title: Page 1  
++ Page description: trống  
++ Social image: trống  
++ Show in search results: ON
+
+",1,1,0,0,0,62,,0,"Tại Page management, click icon ""Duplicate"" của Page 1
+
+",,"- Tạo 1 page mới có title Page 1 (copy)
+
+",50
+,,,,,,,,,,,,,,,,"Click mở Detail của Page 1 (copy)
+
+",,"Detail của Page 1 (copy) hiển thị:  
++ Title: Page 1 (copy)  
++ Tag: trống  
++ URL: https://creator-prodtest.onshopbase.com/pages/page-1  
++ Page status: Published  
++ Page title: Page 1 (copy)  
++ Page description: trống  
++ Social image: trống  
++ Show in search results: ON
+
+",50
+,,,,,,,,,,,,,,,,"Click Customize ""Page 1 (copy)""
+
+",,"Mở vào trang Customize của ""Page 1 (copy)""
+
+",50
+,,,,,,,,,,,,,,,,"CLick preview Page 1 (copy)
+
+",,"Mở Page 1 (copy) ngoài SF được apply template A
+
+",50
+79380,1529,SB_NEWECOM_PM_3,Check customize page,1,,"Check customize page 
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+- Mở Website > Pages  
+- Shop đã có các page   
++ About us  
++ Contact us  
++ Page 1 (chưa apply template)  
++ Page 2 (apply template B)  
++ Privacy Pokicy - Term of service  
++ Order tracking
+
+",1,1,0,0,0,62,,0,,,,0
+79379,1529,SB_NEWECOM_PM_2,Check add new page,1,,"Check add new page
+
+","- Shop: pagemanage.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+Store đang public theme v3  
+Login dashboard > Online store > Pages
+
+",1,1,0,0,0,62,,0,"Click button Add new page 
+
+",,-Open Popup choose template page,50
+,,,,,,,,,,,,,,,,Apply 1 page template,Template,Redirect đến màn tạo page như: https://prnt.sc/Y4QQpFdHKUo0,50
+,,,,,,,,,,,,,,,,Bỏ trống Page title Click icon back bên cạnh Add page,,Back về màn Page management,50
+,,,,,,,,,,,,,,,,"-Click button Add new page  
+-Apply 1 page template  
+-Điền page title trung với Page đã có  
+-Click Save
+
+",Page A,"Tạo page thành công   
+Open WB để user customize page",50
+,,,,,,,,,,,,,,,,"-Click ""Exit"" > Vào màn page list  
+-Click button Add new page  
+-Apply 1 page template  
+-Điền page title có chữ, số và kí tự đặc biệt <= 255
+
+","Template: Contact us  
+Page title:   
+Lorem ipsum dolor sit amet consectetur adipiscing elit vehicula potenti, nunc dapibus senectus primis tellus tristique risus ligula massa scelerisque, vivamus augue condimentum cursus arcu diam conubia proin. Nec ante cursus facilisi consequat lacinia ve.","Tạo page thành công   
+Open WB để user customize page
+
+",50
+,,,,,,,,,,,,,,,,"-Click ""Exit"" Vào màn page list  
+-Click button Add new page  
+-Apply 1 page template  
+Điền page title có chữ, số và kí tự đặc biệt > 255","Template: Contact us  
+Page title:   
+Lorem ipsum dolor sit amet consectetur adipiscing elit dignissim viverra, integer habitant morbi velit platea libero vel semper faucibus justo, per sociosqu pellentesque conubia netus erat penatibus massa. Ad pulvinar nullam aliquam cras ultrices cum quis.
+
+","- Tạo page không thành công, show validate ""Title is too long (maximum is 255 characters)""
+
+",50
+79378,1529,SB_NEWECOM_PM_1,Check data default của Page management khi tạo shop,1,,"Check data default của Page management khi tạo shop 
+
+","Tạo shop mới   
+- Shop: newshop.onshopbase.com  
+- Acc: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F
+
+",0,0,0,0,0,30,117,0,"Mở Website > Pages
+
+",,"Màn page management hiển thị như design https://prnt.sc/JT8trZVXzo3W, mặc định ở tab All, có   
++ Title: You can use pages to collect leads for your products or display static contents such as Terms & Conditions. Learn more.  
++ Learn more link tới help docs https://help.shopbase.com/en/article/create-a-landing-page-64nb18/  
++ Button: Add new page  
++ 3 tab"" All/ Visible/ Hidden  
++ Textbox: Search page  
++ Hiển thị list page đã có sẵn 2 pages:   
+- About us  
+- Terms and Conditions  
+(các page đều published, có sẵn các button Customize/Duplicate/Delete)
+
+",50
+,,,,,,,,,,,,,,,,Hover vào Page About us tại list page,,Hiển thị icon eyes (có tooltip: Preview),50
+,,,,,,,,,,,,,,,,"Click tab ""Visible""",,"Hiển thị list page có 2 pages:   
+- About us  
+- Terms and Conditions",50
+,,,,,,,,,,,,,,,,"Click tab ""Hidden""",,"Hiển thị ""No pages found"" như [https://prnt.sc/BMO5jsnNIDsr](https://prnt.sc/BySDdjABDA04)",50
+,,,,,,,,,,,,,,,,"Click ""Learn more"" trên title",,Redirect đến trang helpdocs: https://help.shopbase.com/en/article/create-a-landing-page-64nb18/,50
+,,,,,,,,,,,,,,,,"Click ""Learn more"" trên title",,Redirect đến trang helpdocs: https://help.shopbase.com/en/article/create-a-landing-page-64nb18/,50
+94853,1529,SB_NEWECOM_PM_04,Check hiển thị page default của shop sau khi tạo shop mới theme v3,1,,"Check hiển thị page default của shop sau khi tạo shop mới theme v3 
+
+",,0,0,0,0,1,30,,0,"- Tạo shop mới: newshop-xx.onshopbase.com  
+- Dashboard > Online store > Pages   
+- Click Customize Page: Contact us/Order tracking/ ... 
+
+",,"Mở page Contact us/Order tracking/ ...  trong WB  https://drive.google.com/file/d/1YeB31VQ-e8oSAA9zVikC95BCg5KYDmiz/view
+
+",50
+,,,,,,,,,,,,,,,,"Click Preview page 
+
+",,"Page Contact us/Order tracking/ ...  hiển thị ngoài SF giống như setting trong WB. 
+
+",50
+86650,1529,SB_NEWECOM_PM_02,"[SB] Verify 2 page DMCA, Intellactual Property Violation được clone từ store template PLB",0,,"[SB] Verify 2 page DMCA, Intellactual Property Violation được clone từ store template PLB
+
+","Dev  
+
+acc: shopbase1  
+
+Prodtest, prod  
+
+acc: shopbase3
+
+",0,0,0,0,50,30,,0,"Tạo store mới
+
+","storename:sb-test-page
+
+","Tạo store thành công  
+
+Hiển thị dashboard
+
+",50
+,,,,,,,,,,,,,,,,"Vào Online stores > Pages
+
+",,"Hiển thị 2 page DMCA, Intellectual property violation  
+
+Không view detail được page DMCA, Intellectual Property violaton
+
+",50
+,,,,,,,,,,,,,,,,"Mở SF > view detail 2 pages
+
+",,"Content 2 page giống với content được pull từ store template PLB về
+
+",50
+83991,1529,SB_NEWECOM_PM_01,"[Shopbase Creator] Verify chặn sửa xoá 2 page mặc định của Shopbase Creator : Terms & Services , Privacy Policy",0,,"Verify chặn sửa xoá 2 page mặc định của Creator : Terms & Services , Privacy Policy
+
+","Creator:   
+
+Dev: shopbase1@beeketing.net/ F|0cGtp4dQL-&s6 sbcreator-addtemplate.myshopbase.net   
+
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ sbcreator-addtemplate-prodtest.onshopbase.com     
+
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ sbcreator-addtemplate.onshopbase.com  
+
+Shop template:  
+
+Acc:  phuongpham@beeketing.net / 123456  
+
+PLB: https://plb-new-ecom-template.myshopbase.net/admin/  
+
+PB: https://pb-new-ecom-template.myshopbase.net/admin  
+
+Website template:   
+
+Dev: https://templates-next.dev.shopbase.net/  
+
+Prod: https://templates.shopbase.com/
+
+",0,0,0,0,50,30,101,0,"Click Online store -> Pages
+
+",,"- Hiển thị list pages
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 2 pages Terms & Services , Privacy Policy 
+
+",,"- 2 page Terms & Services , Privacy Policy disable button Customize, Delete
+
+",50
+83778,1529,SB_NEWECOM_PM_26,Verify hiển thị page khi user public theme sau khi customize theme v3,0,,"Verify hiển thị page khi user public theme sau khi customize theme v3
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page contact us   
+Store có add theme v3  
+Page contact us đã được customize - add template page  
+Store đang public theme v2
+
+",0,0,0,0,50,30,117,0,"Vào ""Online store"" > Page > Chọn Page > Preview page
+
+","Page: Contact us
+
+","Hiển thị page contact us với data   
+- Tilte  
+- Content  
+- Description
+
+",50
+,,,,,,,,,,,,,,,,"Vào ""Online store"" > Design > Public theme v3 > Pages > Chọn page > Preview page
+
+","Page: Contact us
+
+","Hiển thị page contact us với data   
+- Tilte  
+- Content  
+- Description
+
+",50
+83777,1529,SB_NEWECOM_PM_25,Verify page type default của page thi user active theme v3,0,,"Verify page type default của page thi user active theme v3
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page contact us   
+Store có add theme v3
+
+",0,0,0,0,50,30,117,0,"Vào ""Online store"" > Page > Chọn Page > Click ""Customize""
+
+","Page: Contact us
+
+","HIển thị màn edit page contact us 
+
+",50
+,,,,,,,,,,,,,,,,"Click tab ""Pages style"" > Verify pages style default
+
+",,"Hiển thị page style đang off
+
+",50
+83776,1529,SB_NEWECOM_PM_24,Verify biến page meta description khi thực hiện customize page theme v2,0,,"Verify biến page meta description khi thực hiện customize page theme v2
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page contact us   
+Store có add theme v2
+
+",1,0,0,0,50,62,117,0,"Vào ""Online store"" > Design > Click ""Customize"" tại Website templates
+
+",,"Hiển thị màn edit bằng WB  
+- Hiển thị tất cả các page ở theme v2 trong danh sách list page
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Pages
+
+","Page: Contact us
+
+","Hiển thị màn customize page contact us
+
+",50
+,,,,,,,,,,,,,,,,"Kéo block ""Paragraph`"" vào page > Nhập biến page description > Click ra ngoài block`
+
+","Data: Page description
+
+","HIển thị nội dung description của page trong block Paragraph 
+
+",50
+,,,,,,,,,,,,,,,,"Click preview on newtab
+
+",,"Hiển thị page với data đã edit
+
+",50
+83775,1529,SB_NEWECOM_PM_23,Verify biến page content khi thực hiện customize page theme v2,0,,"Verify biến page content khi thực hiện customize page theme v2
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page contact us   
+Store có add theme v2
+
+",1,0,0,0,50,62,117,0,"Vào ""Online store"" > Design > Click ""Customize"" tại Website templates
+
+",,"Hiển thị màn edit bằng WB  
+- Hiển thị tất cả các page ở theme v2 trong danh sách list page
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Pages
+
+","Page: Contact us
+
+","Hiển thị màn customize page contact us
+
+",50
+,,,,,,,,,,,,,,,,"Kéo block ""Paragraph"" vào page > Nhập biến page content > Click ra ngoài block
+
+","Data: page.content
+
+","HIển thị nội dung content của page trong block Paragraph
+
+",50
+,,,,,,,,,,,,,,,,"Click preview on newtab
+
+",,"Hiển thị page với data đã edit
+
+",50
+83774,1529,SB_NEWECOM_PM_22,Verify biến page title khi thực hiện customize page theme v2,0,,"Verify biến page title khi thực hiện customize page theme v2
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page contact us   
+Store có add theme v2
+
+",1,0,0,0,50,62,117,0,"Vào ""Online store"" > Design > Click ""Customize"" tại Website templates
+
+",,"Hiển thị màn edit bằng WB  
+- Hiển thị tất cả các page ở theme v2 trong danh sách list page
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Pages
+
+","Page: Contact us
+
+","Hiển thị màn customize page contact us
+
+",50
+,,,,,,,,,,,,,,,,"Kéo block ""Paragraph"" vào page > Nhập biến page tilte > Click ra ngoài block
+
+","Data: page.title
+
+","HIển thị nội dung titte của page trong block Paragraph
+
+",50
+,,,,,,,,,,,,,,,,"Click preview on newtab
+
+",,"Hiển thị page với data đã edit
+
+",50
+83773,1529,SB_NEWECOM_PM_21,Verify các page được tạo ra ở theme v3 khi user active theme v2 thay v3,0,,"Verify các page được tạo ra ở theme v3 khi user active theme v2 thay v3
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page default, contact us, all review được tạo ra ở theme v3   
+Store có add theme v2
+
+",0,0,0,0,50,30,101,0,"Vào ""Online store"" > Design > Public theme v2 > Pages > Chọn page > Vào page detail > View
+
+","Page: Privacy Policy  
+Theme: Inside
+
+","Hiển thị page private policy đầy đủ data với theme v2  
+Template: Default  
+https://prnt.sc/9a2n-D3dsgy5 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại màn page list > Chọn page > View
+
+","Page: Contact us
+
+","Hiển thị page private policy đầy đủ data với theme v2  
+Template: Default  
+https://prnt.sc/9a2n-D3dsgy5 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại màn page list > Chọn page > View
+
+","Page: All review
+
+","Hiển thị page private policy đầy đủ data với theme v2  
+Template: Default  
+https://prnt.sc/9a2n-D3dsgy5 
+
+",50
+83772,1529,SB_NEWECOM_PM_20,Verify các page được tạo ra ở theme v2 đã apply template khi user active theme v3 thay v2,0,,"Verify các page được tạo ra ở theme v2 đã apply template khi user active theme v3 thay v2 
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page default, contact us, all review được tạo ra ở theme v2 và customize apply template  
+- Contact us: template contact us  
+- All review: tenplate all review  
+- Privacy policy: template privacy policy  
+Store có add theme v3
+
+",0,0,0,0,50,30,101,0,"Vào ""Online store"" > Design > Public theme v3 > Pages > Chọn page > View
+
+","Page: Privacy Policy
+
+","Hiển thị page private policy với template apply là privacy policy
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại màn page list > Chọn page > View
+
+","Page: Contact us
+
+","Hiển thị page contact us với template apply Contact us
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại màn page list > Chọn page > View
+
+","Page: All review
+
+","Hiển thị page contact us với template apply: All review
+
+",50
+83771,1529,SB_NEWECOM_PM_19,Verify các page được tạo ra ở theme v2 nhưng chưa apply template khi user active theme v3 thay v2,0,,"Verify các page được tạo ra ở theme v2 nhưng chưa apply template khi user active theme v3 thay v2
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page default, contact us, all review được tạo ra ở theme v2 và chưa customize apply template  
+Store có add theme v3
+
+",1,0,0,0,50,62,117,0,"Vào ""Online store"" > Design > Public theme v3 > Pages > Chọn page > View
+
+","Page: Privacy Policy
+
+","Hiển thị page private policy với template apply là default
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại màn page list > Chọn page > View
+
+","Page: Contact us
+
+","Hiển thị page contact us với template apply tag: Contact us
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại màn page list > Chọn page > View
+
+","Page: All review
+
+","Hiển thị page contact us với template apply tag: All review
+
+",50
+83770,1529,SB_NEWECOM_PM_18,Verify tag của template hiển thị để apply cho page All review,0,,"Verify tag của template hiển thị để apply cho page All review
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page: All review chưa apply template  
+Shop đang active theme v2  
+Shop đã add theme v3
+
+",0,0,0,0,50,30,101,0,"Vào ""Online store"" > Design > Click ""Customize"" tại Website templates
+
+",,"Hiển thị màn edit bằng WB  
+- Hiển thị tất cả các page ở theme v2 trong danh sách list page
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Page
+
+","Page: All review
+
+","Hiển thị pop-up để apply template cho pages  
+- Template hiển thị theo tag: All review
+
+",50
+,,,,,,,,,,,,,,,,"Chọn template 
+
+",,"Apply thành công template cho pages  
+Hiển thị màn edit page bằng WB  
+Hiển thị page detail với đầy đủ data:  
+- Content  
+- Page status  
+- General  
+https://prnt.sc/K8WisnRlVhjY 
+
+",50
+83769,1529,SB_NEWECOM_PM_17,Verify tag của template hiển thị để apply cho page Contact us,0,,"Verify tag của template hiển thị để apply cho page Contact us
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page: Contact us chưa apply template  
+Shop đang active theme v2  
+Shop đã add theme v3
+
+",0,0,0,0,50,30,101,0,"Vào ""Online store"" > Design > Click ""Customize"" tại Website templates
+
+",,"Hiển thị màn edit bằng WB  
+- Hiển thị tất cả các page ở theme v2 trong danh sách list page
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Page
+
+","Page: Contact us
+
+","Hiển thị pop-up để apply template cho pages  
+- Template hiển thị theo tag: Contact us
+
+",50
+,,,,,,,,,,,,,,,,"Chọn template 
+
+",,"Apply thành công template cho pages  
+Hiển thị màn edit page bằng WB  
+Hiển thị page detail với đầy đủ data:  
+- Content  
+- Page status  
+- General  
+https://prnt.sc/K8WisnRlVhjY 
+
+",50
+83768,1529,SB_NEWECOM_PM_16,"Verify customize page chưa apply template, đang active theme v2",0,,"Verify customize page chưa apply template, đang active theme v2 
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page chưa apply template  
+Shop đã add theme v3  
+Shop đang active theme v2
+
+",1,0,0,0,50,62,101,0,"Vào ""Online store"" > Design > Click ""Customize"" tại Website templates
+
+",,"Hiển thị màn edit bằng WB  
+- Hiển thị tất cả các page ở theme v2 trong danh sách list page
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Page
+
+","Page: Test pages
+
+","Hiển thị pop-up để apply template cho pages
+
+",50
+,,,,,,,,,,,,,,,,"Chọn template 
+
+","Template: Tag default
+
+","Apply thành công template cho pages  
+Hiển thị màn edit page bằng WB  
+Hiển thị page detail với đầy đủ data:  
+- Content  
+- Page status  
+- General  
+https://prnt.sc/K8WisnRlVhjY 
+
+",50
+83767,1529,SB_NEWECOM_PM_15,"Verify customize page đã apply template, đang active theme v2",0,,"Verify customize page đã apply template, đang active theme v2 
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com   
+Có page đã apply template  
+Shop đã add theme v3
+
+",0,0,0,0,50,30,101,0,"Vào online store > Pages > Search pages > Vào pages detail
+
+",,"Hiển thị page detail theme v2 với đầy đủ data:  
+- Tille   
+- Content  
+- Visibility  
+https://prnt.sc/yvBxPEjH\_3Z5 
+
+",50
+,,,,,,,,,,,,,,,,"Vào ""Online store"" > Design > Click ""Customize"" tại Website templates
+
+",,"Hiển thị màn edit bằng WB  
+- Hiển thị tất cả các page ở theme v2 trong danh sách list page
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Page
+
+","Page: Test pages
+
+","Hiển thị page detail với đầy đủ data:  
+- Content  
+- Page status  
+- General  
+https://prnt.sc/K8WisnRlVhjY 
+
+",50
+,,,,,,,,,,,,,,,,"Edit Page > Save
+
+","- Content: This is test page  
+- Page description: Please read these Terms of Service carefully before accessing or using our website.
+
+","Hiển thị message save page thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click preview on newtab
+
+",,"Hiển thị page với data đã edit  
+- Content: This is test page  
+- Page description: Please read these Terms of Service carefully before accessing or using our website.
+
+",50
+83766,1529,SB_NEWECOM_PM_14,Verify create page khi theme v2 đang active,0,,"Verify create page khi theme v2 đang active
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / pb\_event\_cio.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ pb-event-cio.onshopbase.com 
+
+",1,0,0,0,50,62,101,0,"Vào online store > Pages > Add new page > Nhập data page > Save
+
+","Title: Test page  
+Content: This is test page  
+Visibility: Visible
+
+","- Hiển thị pop-up: Test page created  
+- Hiển thị url: https://{domain}/pages/test-page
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Customize""
+
+",,"- Hiển thị màn để chọn page template để apply
+
+",50
+,,,,,,,,,,,,,,,,"Chọn template 
+
+",,"- Apply template vừa chọn cho pages
+
+",50
+,,,,,,,,,,,,,,,,"Click preview on newtab
+
+",,"- Hiển thị pages đúng nội dung và template vừa apply
+
+",50

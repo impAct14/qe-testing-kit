@@ -1,0 +1,21 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify logic tự động đẩy (Push) và thu hẹp (Auto-narrow) khi chèn/resize block,,,Verify logic tự động đẩy (Push) và thu hẹp (Auto-narrow) khi chèn/resize block,Desktop: Section đã có các block sẵn có,,,,,,,,,Kéo block mới vào giữa các block cũ.,N/A,Các block tự động đẩy nhau hoặc thu hẹp lại (Auto-narrow) để nhường chỗ.,
+,,,,,,,,,,,,,,,,Thực hiện Resize một block để lấn sang không gian của block bên cạnh.,,Không xảy ra hiện tượng đè lấn (Overlap).,
+,,,Verify logic tự động lấp đầy khoảng trống (Auto-fill) và chèn Blank section,,,Verify logic tự động lấp đầy khoảng trống (Auto-fill) và chèn Blank section,Desktop: Section có vùng trống hoặc vừa xóa block,,,,,,,,,Thực hiện xóa một block ở giữa hàng.,Delete/Insert,Các block còn lại tự động dàn hàng lấp đầy chỗ trống.,
+,,,,,,,,,,,,,,,,Kéo một block mới vào vùng trống (Blank section).,,Block mới chèn vào vùng trống tự động snap vào lưới.,
+,,,Verify chuyển đổi layout tại các điểm ngắt (Desktop -> Tablet -> Mobile),,,Verify chuyển đổi layout tại các điểm ngắt (Desktop -> Tablet -> Mobile),Giao diện có layout nhiều cột,,,,,,,,,"1. Lần lượt chuyển qua Viewport Tablet (768px) và Mobile (375px).
+2. Quan sát sự thay đổi bố cục cột (Columns).","768px, 375px",1. Layout tự động co giãn và chuyển từ nhiều cột sang ít cột (hoặc 1 cột dọc trên Mobile) một cách mượt mà.,
+,,,"Verify tùy chỉnh thông số Design riêng cho Mobile (Width, Padding, Margin, Align)",,,"Verify tùy chỉnh thông số Design riêng cho Mobile (Width, Padding, Margin, Align)",Đang ở màn hình Mobile view,,,,,,,,,"Thay đổi lần lượt: Width, Padding, Margin, Align sang giá trị khác Desktop.",N/A,Storefront Mobile áp dụng các thông số mới.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify trên cả 2 thiết bị ngoài Storefront.,,Storefront Desktop không bị ảnh hưởng (Override thành công).,
+,,,Verify tùy chỉnh Background và Border riêng cho Mobile,,,Verify tùy chỉnh Background và Border riêng cho Mobile,Đang ở màn hình Mobile view,,,,,,,,,"1. Thay đổi Màu nền (Background) và Viền (Border) khác Desktop.
+2. Nhấn Save và verify ngoài Storefront.",Color change,"1. Mobile hiển thị style mới, Desktop giữ style cũ.",
+,,,Verify logic kế thừa và ngắt kế thừa dữ liệu (Inheritance vs Override),,,Verify logic kế thừa và ngắt kế thừa dữ liệu (Inheritance vs Override),N/A,,,,,,,,,"Tại Desktop, thay đổi thuộc tính chưa được chỉnh sửa ở Mobile.",N/A,Thuộc tính chưa sửa ở Mobile: Tự động kế thừa từ Desktop.,
+,,,,,,,,,,,,,,,,"Tại Mobile, chỉnh sửa một thuộc tính khác rồi quay lại Desktop thay đổi chính thuộc tính đó.",,"Thuộc tính đã sửa ở Mobile: Ngắt kế thừa, giữ nguyên giá trị Mobile.",
+,,,Verify tính năng Ẩn block trên Mobile (Visibility),,,Verify tính năng Ẩn block trên Mobile (Visibility),Đang ở chế độ Mobile view,,,,,,,,,"1. Chọn block và nhấn 'Hide' (ẩn).
+2. Nhấn Save và verify ngoài Storefront Desktop & Mobile.",Hide on Mobile,1. Block bị ẩn hoàn toàn ngoài SF Mobile nhưng vẫn hiện ở Desktop.,
+,,,Verify Text Wrapping và Overflow trên Mobile,,,Verify Text Wrapping và Overflow trên Mobile,Block có text dài,,,,,,,,,"1. Nhập văn bản dài.
+2. Quan sát hiển thị trên Mobile và ngoài Storefront.",Long text,"1. Text tự động xuống dòng đẹp, không xuất hiện thanh cuộn ngang (No overflow).",
+,,,Verify Sticky behavior (Cố định vị trí) trên Mobile,,,Verify Sticky behavior (Cố định vị trí) trên Mobile,Block có tính năng Sticky,,,,,,,,,"1. Thiết lập Sticky cho block.
+2. Nhấn Save và cuộn trang ngoài SF Mobile.",Sticky: ON,"1. Block cố định vị trí khi cuộn trang, đảm bảo z-index không che khuất nội dung quan trọng.",
+,,,Verify Vùng tương tác và Hiển thị ảnh (Tap targets & Image Scaling),,,Verify Vùng tương tác và Hiển thị ảnh (Tap targets & Image Scaling),Block có link/nút và ảnh,,,,,,,,,"1. Kiểm tra khoảng cách các nút cho ngón tay.
+2. Kiểm tra ảnh có bị méo khi co màn hình không.",Object-fit,"1. Nút dễ bấm (Spacing chuẩn), ảnh không bị méo (giữ đúng tỷ lệ Cover/Contain).",

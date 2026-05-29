@@ -1,0 +1,33 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra add block Accordion từ Insert Panel,,,Kiểm tra add block Accordion từ Insert Panel,Web Builder đang mở,,,,,,,,,"1. Mở Insert Panel > Basics.
+2. Kéo thả block Accordion vào Preview.",Block: Accordion,Block hiển thị với 3 item default. Sidebar mở tab Content.,
+,,,Kiểm tra tính năng Expand first item,,,Kiểm tra tính năng Expand first item,Block Accordion có nhiều item,,,,,,,,,"1. Tại tab Content, bật toggle 'Expand first item'.
+2. Reload trang hoặc xem SF.",settings.expand_first: ON,Item đầu tiên luôn được mở sẵn nội dung. Các item khác đóng.,
+,,,Kiểm tra Add/Duplicate/Delete Item từ Sidebar,,,Kiểm tra Add/Duplicate/Delete Item từ Sidebar,Sidebar tab Content đang mở,,,,,,,,,Click 'Add item'.,"Actions: Add, Duplicate, Delete",Thêm item mới vào cuối danh sách.,
+,,,,,,,,,,,,,,,,Click icon Duplicate tại Item 1.,,Item 1 được nhân bản ngay bên dưới.,
+,,,,,,,,,,,,,,,,Click icon Delete tại Item 2.,,Item 2 bị xóa khỏi list và preview.,
+,,,Kiểm tra Reorder Item bằng icon Move,,,Kiểm tra Reorder Item bằng icon Move,Có ít nhất 3 item,,,,,,,,,"1. Nhấn giữ icon Move tại Item 3.
+2. Kéo lên trên Item 1 và thả ra.",Action: Drag & Drop item,Vị trí các item trên Preview thay đổi tương ứng (Item 3 lên đầu).,
+,,,Kiểm tra Nesting: Add block vào trong Accordion Item,,,Kiểm tra Nesting: Add block vào trong Accordion Item,Item 1 đang được expand,,,,,,,,,"1. Click nút '+ Add block' bên trong nội dung Item 1.
+2. Chọn 1 block bất kỳ (vd: Image).",Block: Image,Block Image được add vào trong Item 1 thành công.,
+,,,Kiểm tra Nesting Limit (Max 2 levels),,,Kiểm tra Nesting Limit (Max 2 levels),Đã có Accordion Level 2 bên trong Level 1,,,,,,,,,"1. Mở Accordion Level 2.
+2. Thử kéo thêm 1 block Accordion nữa vào bên trong.",Nesting level: 3,Hiển thị thông báo lỗi: 'You can't add a tab or accordion inside another more than 2 levels...',
+,,,Kiểm tra Setting: Expand Icon & Position,,,Kiểm tra Setting: Expand Icon & Position,Sidebar tab Design,,,,,,,,,"1. Chọn Expand icon = Plus.
+2. Chọn Icon position = Right.","Icon: Plus, Position: Right",Icon Plus hiển thị ở bên phải title của tất cả các item.,
+,,,"Kiểm tra Setting: Spacing (S, M, L)",,,"Kiểm tra Setting: Spacing (S, M, L)",Sidebar tab Design,,,,,,,,,"1. Click chọn các mức Spacing: S, M, L.",Spacing: S/M/L,Khoảng cách padding dọc của các item thay đổi tương ứng (Code: designs.spacing).,
+,,,Kiểm tra Setting: Divider toggle,,,Kiểm tra Setting: Divider toggle,Sidebar tab Design,,,,,,,,,1. Bật/Tắt toggle Divider.,designs.show_divider: ON/OFF,Nếu ON: Có đường kẻ ngang giữa các item. Nếu OFF: Mất đường kẻ.,
+,,,Kiểm tra tính năng 'Display as' (Chuyển sang Tab),,,Kiểm tra tính năng 'Display as' (Chuyển sang Tab),Sidebar tab Design,,,,,,,,,"1. Tại widget 'Display as', chọn 'Tab'.",Display: Tab,Giao diện block chuyển từ dạng dọc (Accordion) sang dạng ngang (Tab). Các settings của Tab hiện ra.,
+,,,"Kiểm tra Align block (Left, Center, Right)",,,"Kiểm tra Align block (Left, Center, Right)",Sidebar tab Design,,,,,,,,,1. Thay đổi Align của block.,Align: Center,Toàn bộ khối Accordion căn giữa theo chiều ngang của container chứa nó.,
+,,,Kiểm tra Width & Height (Custom/Auto),,,Kiểm tra Width & Height (Custom/Auto),Sidebar tab Design,,,,,,,,,"1. Set Width = 50%.
+2. Set Height = 400px.","Width: 50%, Height: 400px",Block thay đổi kích thước đúng theo giá trị input.,
+,,,Kiểm tra tương tác Click mở/đóng item trên SF,,,Kiểm tra tương tác Click mở/đóng item trên SF,Xem trên Storefront,,,,,,,,,Click vào Item 2.,Interaction: Click header,Item 2 mở ra.,
+,,,,,,,,,,,,,,,,Click tiếp vào Item 3.,,Item 3 mở ra (Item 2 vẫn đang mở - theo logic code hiện tại).,
+,,,Kiểm tra edit Item Name trực tiếp (Inline Edit),,,Kiểm tra edit Item Name trực tiếp (Inline Edit),Preview mode,,,,,,,,,"1. Double click vào text 'Accordion item 1' trên preview.
+2. Sửa text và format (Bold/Color).",Input: 'New Title',Text được cập nhật ngay lập tức và lưu vào config.headings.,
+,,,Kiểm tra CSS Settings: Radius & Shadow,,,Kiểm tra CSS Settings: Radius & Shadow,Sidebar tab Design,,,,,,,,,"1. Set Radius = 20px.
+2. Set Shadow = Strong.","Radius: 20px, Shadow: Strong",Khung Accordion bo góc và có bóng đổ đậm.,
+,,,Kiểm tra Border & Background,,,Kiểm tra Border & Background,Sidebar tab Design,,,,,,,,,"1. Chọn Background color.
+2. Set Border size = 2px, Color = Red.","BG: #FFF, Border: 2px Red",Block hiển thị màu nền và viền đỏ đúng thiết kế.,
+,,,Kiểm tra Quickbar: Hide block,,,Kiểm tra Quickbar: Hide block,Focus vào block trên Preview,,,,,,,,,"1. Click icon 'Hide' trên Quickbar.
+2. Kiểm tra Sidebar Layers.",Action: Hide,"Block biến mất trên Preview, trên Sidebar hiển thị icon ẩn.",
+,,,Kiểm tra Quickbar: Duplicate block,,,Kiểm tra Quickbar: Duplicate block,Focus vào block trên Preview,,,,,,,,,1. Click icon 'Duplicate' trên Quickbar.,Action: Duplicate block,Một block Accordion mới y hệt được tạo ra ngay bên dưới.,

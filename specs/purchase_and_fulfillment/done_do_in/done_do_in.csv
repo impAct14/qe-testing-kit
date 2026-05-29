@@ -1,0 +1,87 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+27040,699,SB_SBFF_DI_4,Verify FA reserve on hand quantity multiple DO OUT,1,,Verify FA reserve on hand quantity multiple DO OUT,"Có 100 DO OUT: 
+- 50 DO OUT ở trạng thái Ready
+- 50 DO OUT ở trạng thái Waiting",0,0,0,0,50,75,,0,"Select 100 DO OUT > action Check avaibility
+
+",,"Reserve On hand quantity của từng product variant vào các DO OUT của owner tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Check reserve cho các DO OUT 
+
+",,"Chỉ tiến hành reserve chi những DO OUT có status = Waiting.
+
+",50
+,,,,,,,,,,,,,,,,"Check ưu tiên reserve cho các DO OUT 
+
+",,"Ưu tiên reserve theo thời điểm tạo DO OUT từ cũ đến mới
+
+",50
+27039,699,SB_SBFF_DI_3,Verify PA done all DO IN,1,,Verify PA done all DO IN,"Order có lineitem done partially: 1 DO OUT S waiting, 1 DO OUT M Ready",0,0,0,0,50,75,,0,"Done DO IN cho variant S
+
+",,"DO chuyển status sang Done
+
+",50
+,,,,,,,,,,,,,,,,"Check PO Shopbase
+
+",,"PO được chuyển status sang In warehouse
+
+",50
+27038,699,SB_SBFF_DI_2,Verify PA done partially quantity in DO IN,1,,Verify PA done partially quantity in DO IN,"Product có 3 variant: S, M, L
+Order gồm variant: S = 5
+",0,0,0,0,50,75,,0,"Fulfill order 
+
+",,"Order chuyển status sang Awaiting stock
+
+",50
+,,,,,,,,,,,,,,,,"Tạo purchase cho variant S, M mỗi variant 5 qty
+
+",,"Incoming S, M = 10
+
+",50
+,,,,,,,,,,,,,,,,"Lên Odoo done 2 qty cho variant S
+
+",,"Order được tách làm 2 DO: 
+- DO S 2 qty: Ready
+- DO S 3 qty: Waiting
+
+",50
+,,,,,,,,,,,,,,,,"Check On hand quantity trên Odoo của Owner
+
+",,"Onhand của variant S đc tăng thêm 2qty
+
+",50
+,,,,,,,,,,,,,,,,"Check Warehouse của product trên Shopbase
+
+",,"Fulfilled của variant S được tăng thêm 2 
+
+",50
+27037,699,SB_SBFF_DI_1,Verify PA done partially variant in DO IN,1,,Verify PA done partially variant in DO IN,"Product có 3 variant: S, M, L
+Order gồm 2 lineitem: 
+S = 2
+M = 3 ",0,0,0,0,50,75,,0,"Fulfill order 
+
+",,"Order chuyển status sang Awaiting stock
+
+",50
+,,,,,,,,,,,,,,,,"Tạo purchase cho variant S, M mỗi variant 10 qty
+
+",,"Incoming S, M = 10
+
+",50
+,,,,,,,,,,,,,,,,"Lên Odoo done 10 qty cho variant S
+
+",,"Order được tách làm 2 DO: 
+- DO variant S: Ready
+- DO variant M: Waiting
+
+",50
+,,,,,,,,,,,,,,,,"Check On hand quantity trên Odoo của Owner
+
+",,"Onhand của variant S đc tăng thêm 2qty
+
+",50
+,,,,,,,,,,,,,,,,"Check PO Shopbase
+
+",,"PO với qty = 2 được chuyển status sang In warehouse
+
+",50

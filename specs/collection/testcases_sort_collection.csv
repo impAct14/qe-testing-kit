@@ -1,0 +1,156 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+21784,638,SB_SF_COLD_SF_SF_BS_12,"Sort Collection\_Check các collection khác k bị ảnh hưởng, vẫn sort theo setting của collection đó",1,,"Check các collection khác k bị ảnh hưởng, vẫn sort theo setting của collection đó",Trên Dashboard setup collection 1 được sort theo Newest,0,0,0,0,50,188,,0,"Tại Dashboard, setup collection 2 sort by Best selling
+
+",,,50
+,,,,,,,,,,,,,,,,"Mở Collection 2 trên StoreFront
+
+",,"Hiển thị danh sách products của collecion 2, default sorting theo Best selling
+
+",50
+,,,,,,,,,,,,,,,,"Mở Collection 1 trên StoreFront
+
+",,"Hiển thị danh sách products của collecion 1, default sorting theo Newest
+
+",50
+21783,638,SB_SF_COLD_SF_SF_BS_11,Sort Collection\_Check default sorting ngoài StoreFront phụ thuộc vào sorting setup trong Dashboard,1,,Check default sorting ngoài StoreFront phụ thuộc vào sorting setup trong Dashboard,Trên Dashboard setup collection được sort theo best selling,0,0,0,0,50,188,,0,"Mở Collection trên StoreFront
+
+",,"Hiển thị danh sách products của collecion vừa chọn, default sorting theo Best selling
+
+",50
+21782,638,SB_SF_COLD_SF_SF_BS_10,Sort Collection\_StoreFront - Check sort theo các rule khác vẫn work bình thường,1,,StoreFront - Check sort theo các rule khác vẫn work bình thường,"- User mở StoreFront
+- Collection 1 có: Product A tạo trước product B
+- Collection 1 đang được sort theo Best selling",0,0,0,0,50,188,,0,"Chọn sort by newest
+
+",,"Tại StoreFront, hiển thị danh sách sản phẩm được sắp xếp theo newest: sản phẩm tạo mới hơn được xếp trước (A, B)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by oldest
+
+",,"Tại StoreFront, hiển thị danh sách sản phẩm được sắp xếp theo oldest: sản phẩm tạo mới hơn được xếp sau (B, A)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by Alphabet A - Z
+
+",,"Tại StoreFront, hiển thị danh sách sản phẩm được sắp xếp theo Alphabet chữ cái đầu tên (A, B)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by Alphabet Z - A
+
+",,"Tại StoreFront, hiển thị danh sách sản phẩm được sắp xếp theo Alphabet chữ cái đầu tên (B, A)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by Price, low to high
+
+",,"Tại StoreFront, hiển thị danh sách sản phẩm được sắp xếp theo giá: sản phẩm có giá thấp hơn xếp trước (B, A)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by Price, high to low
+
+",,"Tại StoreFront, hiển thị danh sách sản phẩm được sắp xếp theo giá: sản phẩm có giá cao hơn xếp trước (A, B)
+
+",50
+21781,638,SB_SF_COLD_SF_SF_BS_9,Sort Collection\_StoreFront - Check sort theo best selling những products có số sale bằng nhau trong một Collection,1,,StoreFront - Check sort theo best selling những products có số sale bằng nhau trong một Collection,"- User mở StoreFront
+- Collection 1 có: product A (số sale: 10), product B (số sale: 10)
+- Product A tạo trước product B",0,0,0,0,50,188,,0,"Mở Collection 1 trên StoreFront
+
+",,,50
+,,,,,,,,,,,,,,,,"Chọn Best Selling
+
+",,"Tại StoreFront, sản phẩm cùng số sale được sắp xếp theo newest: sản phẩm tạo mới hơn được xếp trước (A, B)
+
+",50
+21780,638,SB_SF_COLD_SF_SF_BS_8,Sort Collection\_StoreFront - Check sort theo best selling những products chưa có sale trong một Collection,1,,StoreFront - Check sort theo best selling những products chưa có sale trong một Collection,"- User mở StoreFront
+- Collection 1 chưa có product nào được sale: product A tạo trước product B",0,0,0,0,50,188,,0,"Mở Collection 1 trên StoreFront
+
+",,,50
+,,,,,,,,,,,,,,,,"Chọn Best Selling
+
+",,"Tại StoreFront, hiển thị danh sách sản phẩm được sắp xếp theo newest: sản phẩm tạo mới hơn được xếp trước (A, B)
+
+",50
+21779,638,SB_SF_COLD_SF_SF_BS_7,Sort Collection\_StoreFront - Check sort theo best selling những products đã sale trong một Collection,1,,StoreFront - Check sort theo best selling những products đã sale trong một Collection,"- User mở StoreFront
+- Collection 1 có: product A (số sale: 10), product B (số sale: 5), product C (số sale: 1)",0,0,0,0,50,188,,0,"Mở Collection 1 trên StoreFront
+
+",,,50
+,,,,,,,,,,,,,,,,"Chọn Best Selling
+
+",,"Tại StoreFront, hiển thị danh sách sản phẩm được sort theo product có số sale(trong 30 ngày gần nhất) từ lớn đến bé ( A, B, C)
+
+",50
+21778,638,SB_SF_COLD_SF_SF_BS_6,Sort Collection\_Dashboard - Check reload page vẫn giữ rule sort,1,,Dashboard - Check reload page vẫn giữ rule sort,"- User đăng nhập vào Dashboard
+- Collection 1 có: product A (số sale: 10), product B (số sale: 5), product C (số sale: 1)
+- Collection 1 đang được sort theo Best selling",0,0,0,0,50,188,,0,"Reload page
+
+",,"Tại Dashboard, hiển thị danh sách sản phẩm được sort theo product có số sale(trong 30 ngày gần nhất) từ lớn đến bé ( A, B, C)
+
+",50
+21777,638,SB_SF_COLD_SF_SF_BS_5,Sort Collection\_Dashboard - Check sort theo các rule khác vẫn work bình thường,1,,Dashboard - Check sort theo các rule khác vẫn work bình thường,"- User đăng nhập vào Dashboard
+- Collection 1 có: Product A tạo trước product B
+- Collection 1 đang được sort theo Best selling",0,0,0,0,50,188,,0,"Chọn sort by newest
+
+",,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo newest: sản phẩm tạo mới hơn được xếp trước (A, B)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by oldest
+
+",,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo oldest: sản phẩm tạo mới hơn được xếp sau (B, A)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by Alphabet A - Z
+
+",,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo Alphabet chữ cái đầu tên (A, B)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by Alphabet Z - A
+
+",,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo Alphabet chữ cái đầu tên (B, A)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by Price, low to high
+
+",,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo giá: sản phẩm có giá thấp hơn xếp trước (B, A)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by Price, high to low
+
+",,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo giá: sản phẩm có giá cao hơn xếp trước (A, B)
+
+",50
+21776,638,SB_SF_COLD_SF_SF_BS_4,Sort Collection\_Dashboard - Check sort theo best selling những products có số sale bằng nhau trong một Collection,1,,Dashboard - Check sort theo best selling những products có số sale bằng nhau trong một Collection,"- User đăng nhập vào Dashboard
+- Collection 1 có: product A (số sale: 10), product B (số sale: 10)
+- Product A tạo trước product B",0,0,0,0,50,188,,0,"Mở Collection 1 trong Dashboard
+
+",,,50
+,,,,,,,,,,,,,,,,"Chọn Best Selling
+
+",,"Tại Dashboard, sản phẩm cùng số sale được sắp xếp theo newest: sản phẩm tạo mới hơn được xếp trước (A, B)
+
+",50
+21775,638,SB_SF_COLD_SF_SF_BS_3,Sort Collection\_Dashboard - Check sort theo best selling những products chưa có sale trong một Collection,1,,Dashboard - Check sort theo best selling những products chưa có sale trong một Collection,"- User đăng nhập vào Dashboard
+- Collection 1 chưa có product nào được sale: product A tạo trước product B",0,0,0,0,50,188,,0,"Mở Collection 1 trong Dashboard
+
+",,,50
+,,,,,,,,,,,,,,,,"Chọn Best Selling
+
+",,"Tại Dashboard, hiển thị danh sách sản phẩm được sắp xếp theo newest: sản phẩm tạo mới hơn được xếp trước (A, B)
+
+",50
+21774,638,SB_SF_COLD_SF_SF_BS_2,Sort Collection\_Dashboard - Check sort theo best selling những products đã sale trong một Collection,1,,Dashboard - Check sort theo best selling những products đã sale trong một Collection,"- User đăng nhập vào Dashboard
+- Collection 1 có: product A (số sale: 10), product B (số sale: 5), product C (số sale: 1)",0,0,0,0,50,188,,0,"Mở Collection 1 trong Dashboard
+
+",,,50
+,,,,,,,,,,,,,,,,"Chọn Best Selling
+
+",,"Tại Dashboard, hiển thị danh sách sản phẩm được sort theo product có số sale(trong 30 ngày gần nhất) từ lớn đến bé ( A, B, C)
+
+",50
+21773,638,SB_SF_COLD_SF_SF_BS_1,Sort Collection\_Check UI,0,,Check UI,- User đăng nhập vào Dashboard,0,0,0,0,50,188,,0,"Mở Collection 1 trong Dashboard
+
+",,"Hiển thị dropdownList gồm các sort option trong đó có Best selling hiển thị theo design https://mockingbot.in/app/emlz4q8715okkgjpc023kbe0mcd59k#screen=sE9268ACF271622697771813
+
+",50
+,,,,,,,,,,,,,,,,"Mở Collection 1 trên StoreFront
+
+",,"Hiển thị dropdownList gồm các sort option trong đó có Best selling hiển thị theo design https://mockingbot.in/app/emlz4q8715okkgjpc023kbe0mcd59k#screen=sE9268ACF271622697771813
+
+",50

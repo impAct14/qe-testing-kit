@@ -1,0 +1,32 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check drag & drop Tab block into preview (Auto/Manual),,,Check drag & drop Tab block into preview (Auto/Manual),Mở web builder,,,,,,,,,"1. Kéo Tab block vào vị trí Auto (giữa các block có sẵn)
+2. Kéo Tab block vào vị trí Manual (vùng trống tự do)","Vị trí: Auto, Manual","- Auto: Hiển thị placeholder và dồn block.
+- Manual: Thả đúng vị trí chuột, Position sidebar là 'Manual'",
+,,,Check nesting level limit (Level 3 Restriction),,,Check nesting level limit (Level 3 Restriction),Đã có Tab Level 2 lồng trong Level 1,,,,,,,,,1. Kéo 1 block Tab/Accordion/Container mới vào item content của Tab Level 2,,"- Không cho phép drop.
+- Hiển thị Toast Error: 'You can't add a tab or accordion inside another more than 2 levels...'",
+,,,Check Horizontal Tab Resize & Text Clipping,,,Check Horizontal Tab Resize & Text Clipping,Tab layout: Horizontal,,,,,,,,,"1. Nhập item name rất dài
+2. Resize width của block nhỏ lại dần",,"- Text xuống tối đa 2 dòng.
+- Nếu quá 2 dòng, text bị cắt bớt (clipping).
+- Min width của mỗi tab item là 40px.",
+,,,Check Content Height Resize constraint,,,Check Content Height Resize constraint,Block Tab/Accordion bất kỳ,,,,,,,,,1. Resize height của vùng content nhỏ hơn 160px,,- Vùng content không được phép nhỏ hơn 160px (Min-height: 160px).,
+,,,Check Desktop vs Mobile Styling Independence,,,Check Desktop vs Mobile Styling Independence,Đã có block Tab/Accordion,,,,,,,,,"1. Ở Desktop, set Background: Red, Padding: 20px
+2. Chuyển sang Mobile, set Background: Blue, Padding: 0px
+3. Chuyển ngược lại Desktop",,"- Desktop vẫn giữ Background: Red và Padding: 20px.
+- Dữ liệu style độc lập hoàn toàn giữa 2 thiết bị.",
+,,,Check Row/Column reordering in Mobile mode,,,Check Row/Column reordering in Mobile mode,Tab item content có 2-3 rows,,,,,,,,,"1. Chuyển sang Mobile
+2. Thực hiện đổi vị trí Row 1 xuống dưới Row 2
+3. Chuyển về Desktop",,"- Ở Mobile: Thứ tự mới được áp dụng.
+- Ở Desktop: Thứ tự ban đầu vẫn được giữ nguyên.",
+,,,Check Minimum Item Constraint (Avoid Null State),,,Check Minimum Item Constraint (Avoid Null State),Block chỉ còn 1 item duy nhất,,,,,,,,,"1. Click icon Delete trên Sidebar
+2. Dùng phím tắt Backspace/Delete để xóa block",,"- Nút Delete bị ẩn/disable.
+- Shortcut key không có tác dụng xóa item cuối cùng để tránh lỗi 500.",
+,,,Check Duplicate item with content,,,Check Duplicate item with content,Item content có chứa block con (vd: Button),,,,,,,,,1. Chọn item và click 'Duplicate' từ Sidebar hoặc Quickbar,,"- Item mới được tạo ra ở ngay dưới.
+- Toàn bộ nội dung bên trong Column (cùng các settings block con) được nhân bản chính xác.",
+,,,Check Tab Heading Layout & Active State,,,Check Tab Heading Layout & Active State,Tab tab 'Design' đang mở,,,,,,,,,"1. Đổi Layout heading (Text Only, Underline, Box...)
+2. Đổi Align (Left, Center, Right, Distribute)",,Preview apply đúng kiểu dáng và căn lề. Layout 'Distribute' tự động giãn đều tabs bằng width block.,
+,,,Check Accordion Icon Position & Divider,,,Check Accordion Icon Position & Divider,Accordion tab 'Design' đang mở,,,,,,,,,"1. Đổi Expand Icon (Plus, Arrow, Chevron)
+2. Đổi Icon Position (Left/Right)
+3. Toggle Divider ON/OFF",,"- Icon thay đổi đúng type và vị trí (Trái/Phải).
+- Divider hiển thị/ẩn giữa các item name đúng theo setting.",
+,,,Check Connect Datasource for Item Content,,,Check Connect Datasource for Item Content,Block Tab/Accordion,,,,,,,,,"1. Click vào vùng content của Item 1
+2. Tại Sidebar tab 'Content', chọn Source = 'Product'",,"Vùng content của item đó hiển thị dữ liệu theo product (title, price...) nếu có block con bind data.",

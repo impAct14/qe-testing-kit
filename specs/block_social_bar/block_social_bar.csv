@@ -1,0 +1,598 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+88558,1506,SB_WEB_BUILDER_LB_SOCIAL_BLOCK_01,Check setting icon size của block Social bar,0,243,"Check setting icon size của block Social bar
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add social block có 4 icon chưa có label
+
+",1,0,0,0,50,187,87,0,"Tại tab Design, Chọn Shape = None và chọn lần lượt icon size 
+
+","S, M, L, XL
+
+","Icon size   
+Size S = 16px   
+Size M = 24p (Default)   
+Size L = 32px  
+Size XL = 40px  
+Khi insert: default size M.   
+<http://joxi.ru/8AnlJa1cK35aMm>
+
+
+Spacing Default = 12px. Spacing custom range = 8 -> 24px.  
+Chỉ cho phép user resize witdth
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Shape = Square và chọn lần lượt icon size 
+
+","S, M, L, XL
+
+","Icon size   
+Size S = 16px   
+Size M = 24p (Default)   
+Size L = 32px  
+Size XL = 40px  
+Khi insert: default size M.   
+<http://joxi.ru/8AnlJa1cK35aMm>
+
+
+Spacing Default = 12px. Spacing custom range = 8 -> 24px.  
+Chỉ cho phép user resize witdth
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Shape = Round và chọn lần lượt icon size 
+
+","S, M, L, XL
+
+","Icon size   
+Size S = 16px   
+Size M = 24p (Default)   
+Size L = 32px   
+Size XL = 40px  
+Khi insert: default size M. http://joxi.ru/8AnlJa1cK35aMm
+
+
+Spacing Default = 12px. Spacing custom range = 8 -> 24px.  
+Chỉ cho phép user resize witdth
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Shape = Circle và chọn lần lượt icon size 
+
+","S, M, L, XL
+
+","Icon size   
+Size S = 16px   
+Size M = 24p (Default)   
+Size L = 32px  
+Size XL = 40px   
+Khi insert: default size M. http://joxi.ru/8AnlJa1cK35aMm
+
+
+Spacing Default = 12px. Spacing custom range = 8 -> 24px.  
+Chỉ cho phép user resize witdth
+
+",50
+,,,,,,,,,,,,,,,,"Add đủ label cho các icon  
+Chọn Shape = None và chọn lần lượt icon size 
+
+","S, M, L, XL
+
+","Icon size Size S = 16px Size M = 24p (Default) Size L = 32px Size XL = 40px Khi insert: default size M. Fixed spacing giữa icon và label = 8px Label = p3 website settings. http://joxi.ru/8AnlJa1cK35aMm Spacing Default = 12px. Spacing custom range = 8 -> 24px. Cho phép user resize witdth
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Shape = Square và chọn lần lượt icon size 
+
+","S, M, L, XL
+
+","Icon size Size S = 16px Size M = 24p (Default) Size L = 32px Size XL = 40px Khi insert: default size M. Fixed spacing giữa icon và label = 8px Label = p3 website settings. http://joxi.ru/8AnlJa1cK35aMm Spacing Default = 12px. Spacing custom range = 8 -> 24px. Cho phép user resize witdth
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Shape = Round và chọn lần lượt icon size 
+
+","S, M, L, XL
+
+","Icon size Size S = 16px Size M = 24p (Default) Size L = 32px Size XL = 40px Khi insert: default size M. Fixed spacing giữa icon và label = 8px Label = p3 website settings. http://joxi.ru/8AnlJa1cK35aMm Spacing Default = 12px. Spacing custom range = 8 -> 24px. Cho phép user resize witdth
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Shape = Circle và chọn lần lượt icon size 
+
+","S, M, L, XL
+
+","Icon size Size S = 16px Size M = 24p (Default) Size L = 32px Size XL = 40px Khi insert: default size M. Fixed spacing giữa icon và label = 8px Label = p3 website settings. http://joxi.ru/8AnlJa1cK35aMm Spacing Default = 12px. Spacing custom range = 8 -> 24px. Cho phép user resize witdth
+
+",50
+78920,1506,SB_WEB_BUILDER_SOCIAL_BLOCK_11,Check duplicate Social block,1,,"Check duplicate Social block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Block đang ở trạng thái default
+
+",0,0,0,0,50,187,,0,"Click vào block Social
+
+",,"Hiển thị quick bar setting của social block
+
+",50
+,,,,,,,,,,,,,,,,"Click duplicate block
+
+",,"Web front hiển thị Social block mới giống các setting và nằm ngay dưới block vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"SF hiển thị 2 social block giống nhau, nằm sát nhau
+
+",50
+78919,1506,SB_WEB_BUILDER_SOCIAL_BLOCK_10,Check remove block Social trên quick bar,1,,"Check remove block Social trên quick bar
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Block đang ở trạng thái default
+
+",0,0,0,0,50,187,,0,"Click vào block Social
+
+",,"Hiển thị quick bar setting của social block
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị block Social vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị block Social vừa xóa
+
+",50
+78918,1506,SB_WEB_BUILDER_SOCIAL_BLOCK_9,Check remove block Social trên side bar,1,,"Check remove block Social trên side bar
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Block đang ở trạng thái default
+
+",0,0,0,0,50,187,,0,"Click vào block Social
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị block Social vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị block Social vừa xóa
+
+",50
+78917,1506,SB_WEB_BUILDER_SOCIAL_BLOCK_8,Check resize với Social block,1,,"Check resize với Social block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Block đang có 4 icon: default, ig, twitter, tiktok http://joxi.ru/5mdwnYKFJvJ9er
+
+",0,0,0,0,50,187,,0,"Trên Web front, thực hiện resize kéo width block chạm tới label của icon tiktok
+
+",,"Web front: icon tiktok tự động xuống dòng  
+http://joxi.ru/bmoabzyClMlKxA
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save, mở product ngoài SF
+
+",,"SF: Block chia làm 2 dòng như Web front 
+
+",50
+,,,,,,,,,,,,,,,,"Trên sidebar, thực hiện thay đổi width của block = 0 Px
+
+",,"Web front: block chia làm 3 dòng: google 1 dòng, IG & Twitter 1 dòng, tiktok 1 dòng  
+http://joxi.ru/MAjWeonFYvYWLr
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save, mở product ngoài SF
+
+",,"SF: Block chia làm 3 dòng như Web front 
+
+",50
+78916,1506,SB_WEB_BUILDER_SOCIAL_BLOCK_7,"Social block\_Setting tab\_Check sửa, xóa, drap/drop icon",1,,"Setting tab\_Check sửa, xóa, drap/drop icon
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Block đang ở trạng thái default - setting tab: http://joxi.ru/gmvkVvMU0x0x32
+
+",1,1,0,0,50,30,,0,"Click edit icon facebook:  
+{  
+       label: google,  
+       link: https://www.google.com/,  
+       Open new tab: On  
+}
+
+",,"Web front: icon fb trở thành icon default có label là google http://joxi.ru/zANxBY7CwlwGem
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save, mở product ngoài SF
+
+",,"icon fb trở thành icon default có label là google http://joxi.ru/gmvkVvMU0x0W02
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon default đầu tiên
+
+",,"Redirect đến đúng link, open tab như đã set
+
+",50
+,,,,,,,,,,,,,,,,"Click delete Twitter icon
+
+",,"Web front: không còn icon Twitter
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save, mở product ngoài SF
+
+",,"SF: không còn icon Twitter
+
+",50
+,,,,,,,,,,,,,,,,"Click drap icon default đầu tiên xuống cuối
+
+",,"Web front: hiển thị thứ tự các icon như vừa set http://joxi.ru/52aoezWf0G0owr
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save, mở product ngoài SF
+
+",,"SF: hiển thị thứ tự các icon như vừa set
+
+",50
+78915,1506,SB_WEB_BUILDER_SOCIAL_BLOCK_6,Social block\_Setting tab\_Check Add Social Link,1,,"Setting tab\_Check Add Social Link
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Block đang ở trạng thái default - setting tab: http://joxi.ru/gmvkVvMU0x0x32
+
+",1,1,0,0,50,30,,0,"Click Add social link button
+
+",,"Hiển thị popup với các trường:  
+- Label: trống  
+- Link: trống  
+- Open new tab: On  
+http://joxi.ru/52aoezWf0G0E4r
+
+",50
+,,,,,,,,,,,,,,,,"hover vào tooltip
+
+",,"Hiển thị tooltip với nội dung như design <http://joxi.ru/YmELpaltLZLyer> 
+
+",50
+,,,,,,,,,,,,,,,,"Add 30 icon và link có dạng đúng: {tên icon}.com  
+- {  
+       label: facebook,  
+       link: https://www.facebook.com/,  
+       Open new tab: On  
+}  
+- {  
+       label: IG,  
+       link: https://www.instagram.com/,  
+       Open new tab: Off  
+}  
+(tương tự với các link bên dưới)  
+- https://twitter.com/  
+- https://www.tiktok.com/  
+- https://www.youtube.com/watch?v=XAfHoNAn8  
+- https://www.whatsapp.com  
+- https://www.wechat.com  
+- https://www.weibo.com  
+- https://www.qq.com  
+- https://www.telegram.com/  
+- https://www.snapchat.com  
+- https://www.amazon.com  
+- https://www.discord.com  
+- https://www.reddit.com  
+- https://www.quora.com  
+- https://www.skype.com  
+- https://www.microsoft.com  
+- https://www.linkedin.com  
+- https://www.pinterest.com  
+- https://www.line.com  
+- https://www.vine.com  
+- https://www.tumblr.com  
+- https://www.soundcloud.com  
+- https://www.spotify.com  
+- https://www.blogger.com  
+- https://www.medium.com  
+- https://www.messenger.com  
+- https://www.slack.com  
+- https://www.zalo.com  
+- <https://www.defautl.com>  
+  
+(Social có chứa icon @)  
+- https://www.youtube.com/@tooreno.easy.life  
+- https://www.tiktok.com/@tooreno.easy.life  
+- https://twitter.com/@tooreno.easy.life
+
+",,"Web front: Detect social và lấy icon tương ứng với đúng link http://joxi.ru/eAOk6Y8UG4GpbA
+
+",50
+,,,,,,,,,,,,,,,,"Mở product ngoài SF
+
+",,"SF: Detect social và lấy icon tương ứng với đúng link
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon
+
+",,"Redirect đến đúng link, open/not open tab như đã set
+
+",50
+78914,1506,SB_WEB_BUILDER_SOCIAL_BLOCK_5,Social block\_Style setting\_Check hiển thị social block khi setting Icon align,1,,"Style setting\_Check hiển thị social block khi setting Icon align
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Block đang ở trạng thái default  
+- Add social block có 10 icon và label
+
+",1,1,0,0,50,30,,0,"Chọn icon align = center
+
+",,"Web front: Hiển thị icon + label nằm bên trái so với width của block  
+http://joxi.ru/DmB6RLKC6N6dbm
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > Click Web front button
+
+",,"Mở Web front hiển thị icon + label nằm bên trái so với width của block  
+http://joxi.ru/Vm6p3xjiKxKVgA
+
+",50
+,,,,,,,,,,,,,,,,"Chọn icon align = Right
+
+",,"Web front: Hiển thị icon + label nằm bên phải so với width của block  
+http://joxi.ru/Q2KOqYkug9g9b2
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > Click Web front button
+
+",,"Mở Web front hiển thị icon + label nằm bên phải so với width của block  
+http://joxi.ru/82308xGcw6w6DA
+
+",50
+78912,1506,SB_WEB_BUILDER_SOCIAL_BLOCK_3,Social block\_Style setting\_Check hiển thị Social block khi Brand color = ON và setting Shape,1,,"Style setting\_Check hiển thị Social block khi Brand color = ON và setting Shape
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add social block có đủ 30 icon và label
+
+",1,1,0,0,50,30,,0,"Side bar: ở trạng thái default: Brand color = ON và Shape = none
+
+",,"Web front: Hiển thị icon + label không có background và ăn theo màu của icon   
+<http://joxi.ru/zANxBY7Cwl610m> 
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > Click Web front button
+
+",,"Mở Web front hiển thị social block có icon + label không có background và ăn theo màu của icon <http://joxi.ru/Q2KOqYkug9w0x2> 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn shape = Square
+
+",,"Web front: Hiển thị icon + label có background dạng square và ăn theo màu của icon; icon màu trắng http://joxi.ru/5mdwnYKFJve6Wr
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > Click Web front button
+
+",,"Mở Web front hiển thị social block có icon + label có background dạng square và ăn theo màu của icon; icon màu trắng http://joxi.ru/5mdwnYKFJve6Wr
+
+",50
+,,,,,,,,,,,,,,,,"Chọn shape = Round
+
+",,"Web front: Hiển thị icon + label có background dạng Round và ăn theo màu của icon; icon màu trắng http://joxi.ru/82308xGcw6DqOA
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > Click Web front button
+
+",,"Mở Web front hiển thị social block có icon + label có background dạng Round và ăn theo màu của icon; icon màu trắng http://joxi.ru/82308xGcw6DqOA
+
+",50
+,,,,,,,,,,,,,,,,"Chọn shape = Circle
+
+",,"Web front: Hiển thị icon + label có background dạng Circle và ăn theo màu của icon; icon màu trắng http://joxi.ru/v299yPbTjGzq02
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > Click Web front button
+
+",,"Mở Web front hiển thị social block có icon + label có background dạng Circle và ăn theo màu của icon; icon màu trắng http://joxi.ru/v299yPbTjGzq02
+
+",50
+78911,1506,SB_WEB_BUILDER_SOCIAL_BLOCK_2,Social block\_Style setting\_Check hiển thị Web front & SF khi thay đổi setting data của social block,1,,"Style setting\_Check hiển thị Web front & SF khi thay đổi setting data của social block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add social block
+
+",1,0,0,0,50,187,,0,"- Dùng API set data cho social block như sau:  
+STYLE:  
++ Brand color: click toggle  
++ Shape = Circle  
++ Icon align = Right  
++ Align = Left  
++ Width = 50%  
++ Height = 100Px  
++ Background = #BD3636D6  
++ Border = L  
++ Opacity = 80%  
++ Radius = 10px  
++ Shadow = strong 100%  
++ Padding = 10, 20, 20, 30  
++ Margin = 20, 20, 20, 20
+
+
+SETTINGS:  
++ FB icon: có label  
++ IG  
++ Twitter  
++ Tiktok  
++ default icon: default  
++ YT icon: label: Youtube
+
+
+- Check hiển thị sidebar và Web front của social block
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)","https://${conf.suiteConf.domain}/admin/themes/builder/page/${conf.suiteConf.page}.json
+
+","1. Sidebar:   
+- STYLE Tab:  
++ brand color = off  
++ xuất hiện trường custom color default là màu số 3 trong bảng màu preset  
+http://joxi.ru/Vm6p3xjiKx46WA
+
+
+- SETTINGS Tab:  
+Hiển thị 6 icon như setting:   
++ FB icon: có label  
++ IG  
++ Twitter  
++ Tiktok  
++ default icon: default  
++ YT icon: label: Youtube  
+http://joxi.ru/V2VqvL0FG0dvjm 
+
+
+2. Web front: Hiển thị social block đúng các setting như ảnh dưới  
+- Background = custom color  
+- Các icon có shape là cricle, icon align = right  
+- Align của block so với column = Left  
+- WIdth so với column của block = 50%  
+- Background của block =  #BD3636D6  
+- Boder = L  
++ Opacity = 80%  
++ Radius = 10px  
++ Shadow = strong 100%  
++ Padding = 10, 20, 20, 30  
++ Margin = 20, 20, 20, 20  
+http://joxi.ru/Vm6p3xjiKx46WA
+
+",50
+,,,,,,,,,,,,,,,,"Check hiển thị Social block ngoài web front
+
+",,"Hiển thị social block đúng các setting   
+- Background = custom color  
+- Các icon có shape là cricle, icon align = right  
+- Align của block so với column = Left  
+- WIdth so với column của block = 50%  
+- Background của block =  #BD3636D6  
+- Boder = L  
++ Opacity = 80%  
++ Radius = 10px  
++ Shadow = strong 100%  
++ Padding = 10, 20, 20, 30  
++ Margin = 20, 20, 20, 20  
+http://joxi.ru/MAjWeonFYvjDxr
+
+",50
+78910,1506,SB_WEB_BUILDER_SOCIAL_BLOCK_1,Social block\_Style setting\_Check default setting khi add social block,1,,"Style setting\_Check default setting khi add social block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column
+
+",1,1,0,0,50,30,,0,"Tại column, click Add block
+
+",,"Hiển thị drawer Insert block có social block <http://joxi.ru/krDdklaHd0W5yr> 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Social block
+
+",,"- Hiển thị block Social trong Insert Panel with setting :
+
+
++ Brand color = On  
++ Shape = None  
++ Icon align = Left  
++ Icon size = S, M, L default M  
++ Align = Center  
++ Width = 164px  
++ Height = Auto  
++ Background = none  
++ Border = none  
++ Opacity = 100  
++ Radius = 0px  
++ Shadow = none  
++ Padding = 0  
++ Margin = 0
+
+
+ 
+
+
+ ",50
+,,,,,,,,,,,,,,,,"Click Insert panel button
+
+",,"Hiển thị drawer Insert block có social block
+
+",50
+,,,,,,,,,,,,,,,,"Kéo social block và thả vào webfront 
+
+",,"- trạng thái ghost hiển thị đúng: khi kéo đến vị trí section/row/column, element chuyển sang dạng hover, vị trí static gần nhất sáng lên màu xanh dương, giống video https://streamable.com/9qljz8  
+- Hiển thị block Social ở vị trí vừa add block + hiển thị setting block bên sidebar  
+- Bên sidebar:   
+STYLE Tab:  
++ Brand color = On  
++ Shape = None  
++ Icon align = Left  
++ Icon size = S, M, L default M  
++ Align = Center  
++ Width = 164px  
++ Height = Auto  
++ Background = none  
++ Border = none  
++ Opacity = 100  
++ Radius = 0px  
++ Shadow = none  
++ Padding = 0  
++ Margin = 0
+
+
+SETTINGS Tab: 4 icon Facebook, Instagram, Twitter, Tiktok, Mỗi icon kèm theo edit, delete, DnD button, không có label; Add social link button http://joxi.ru/J2bvXVdUM4XdB2
+
+
+- Bên Web front:  
++ Hiển thị mặc định 4 social default: Facebook, Instagram, Twitter, Tiktok  
+http://joxi.ru/eAOk6Y8UG4xLMA 
+
+",50

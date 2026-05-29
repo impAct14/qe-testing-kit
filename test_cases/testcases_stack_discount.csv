@@ -1,0 +1,120 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra checkout cho phép apply tối đa 5 product + shipping discounts,,,Kiểm tra checkout cho phép apply tối đa 5 product + shipping discounts,"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Storefront có 6 manual discounts (Product/Shipping) được setting cho phép combination.",,,,,,,,,"1. Thêm product vào cart.
+2. Đi tới Checkout page.
+3. Lần lượt apply 5 mã discount.
+4. Cố gắng apply mã discount thứ 6.",Mã discount: CODE1 đến CODE6,"- Tại step 3: 5 discounts được apply thành công, order summary hiển thị đúng giá trị giảm.
+- Tại step 4: Hệ thống hiển thị lỗi báo đã đạt giới hạn discount. Mã thứ 6 không được apply.",
+,,,Kiểm tra hệ thống chỉ apply 1 Quantity discount có giá trị lớn nhất,,,Kiểm tra hệ thống chỉ apply 1 Quantity discount có giá trị lớn nhất,"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Store có 2 Boost Upsell Quantity discounts:
+  + Qty_A (giảm $5)
+  + Qty_B (giảm $10)",,,,,,,,,"1. Thêm product vào cart đủ điều kiện áp dụng cả 2 Quantity discounts.
+2. Đi tới Checkout page.
+3. Kiểm tra block discount ở order summary.",,"- Hệ thống tự động apply Qty_B ($10) vì có giá trị lớn hơn.
+- Qty_A không được apply.",
+,,,"Kiểm tra checkout cho phép apply không giới hạn Bundle, Upsell, Smart upsell discounts",,,"Kiểm tra checkout cho phép apply không giới hạn Bundle, Upsell, Smart upsell discounts","1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Store đang active nhiều Bundle và Upsell discounts (> 5 offers).",,,,,,,,,"1. Thêm product vào cart để trigger 6 offers Bundle và Upsell khác nhau.
+2. Đi tới Checkout page.
+3. Kiểm tra list discount được apply.","Trigger 6 offers: B1, B2, U1, U2, S1, S2","- Toàn bộ 6 Bundle và Upsell discounts đều được apply thành công vào order.
+- Không có giới hạn số lượng chặn lại.",
+,,,Kiểm tra hiển thị các discount đang active tại tab Combination,,,Kiểm tra hiển thị các discount đang active tại tab Combination,"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Store có 1 Manual, 1 Automatic, 1 Upsell, 1 Quantity, 1 Bundle discount (đều active).
+- Store có 1 Manual discount (inactive).",,,,,,,,,"1. Truy cập Dashboard -> Discounts -> Tab Combination.
+2. Quan sát danh sách hiển thị.
+3. Click vào tiêu đề của Manual discount trong bảng.",,"- Bảng hiển thị đầy đủ 5 discounts đang active.
+- Inactive manual discount không hiển thị.
+- Click vào tiêu đề sẽ redirect sang màn chi tiết của discount đó.",
+,,,Kiểm tra bật/tắt chế độ combination cho Manual discount,,,Kiểm tra bật/tắt chế độ combination cho Manual discount,"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Store có 1 Manual discount đang tắt chế độ combination.",,,,,,,,,"1. Truy cập Tab Combination.
+2. Gạt toggle bật combination cho Manual discount.
+3. Gạt toggle tắt combination cho Manual discount.",,"- Step 2: Toggle được bật thành công, discount có thể combine.
+- Step 3: Toggle tắt thành công, discount không thể combine.",
+,,,"Kiểm tra auto bật combination cho Automatic, Upsell, Quantity, Bundle discounts",,,"Kiểm tra auto bật combination cho Automatic, Upsell, Quantity, Bundle discounts","1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Store có đủ các loại Automatic, Upsell, Quantity, Bundle discounts đang active.",,,,,,,,,"1. Truy cập Tab Combination.
+2. Kiểm tra trạng thái toggle của các loại discount (ngoại trừ Manual).",,"- Toggle của các discount này auto bật (ON) theo mặc định.
+- Toggle bị disable (không cho phép seller click để tắt).",
+,,,Kiểm tra logic Cart khi Automatic discount > Total Boost Upsell (Automatic ko combine),,,Kiểm tra logic Cart khi Automatic discount > Total Boost Upsell (Automatic ko combine),"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Automatic discount có giá trị = $20 (Không bật combination).
+- Total các Boost Upsell discounts = $15.",,,,,,,,,"1. Thêm product đủ điều kiện ăn cả 2 loại vào cart.
+2. Mở Cart (Page hoặc Drawer).
+3. Kiểm tra discount được apply.",,"- Hệ thống so sánh $20 và $15.
+- Automatic discount ($20) được apply.
+- Các Boost Upsell discounts bị loại bỏ.",
+,,,Kiểm tra logic Cart khi Automatic discount < Total Boost Upsell (Automatic ko combine),,,Kiểm tra logic Cart khi Automatic discount < Total Boost Upsell (Automatic ko combine),"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Automatic discount có giá trị = $10 (Không bật combination).
+- Total các Boost Upsell discounts = $15.",,,,,,,,,"1. Thêm product đủ điều kiện ăn cả 2 loại vào cart.
+2. Mở Cart (Page hoặc Drawer).
+3. Kiểm tra discount được apply.",,"- Hệ thống so sánh $10 và $15.
+- Các Boost Upsell discounts ($15) được apply.
+- Automatic discount bị loại bỏ.",
+,,,Kiểm tra apply đồng thời Automatic discount và Boost Upsell tại Cart khi bật combination,,,Kiểm tra apply đồng thời Automatic discount và Boost Upsell tại Cart khi bật combination,"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Automatic discount (Bật combination).
+- Có tồn tại Boost Upsell discounts phù hợp.",,,,,,,,,"1. Thêm product đủ điều kiện ăn cả 2 loại vào cart.
+2. Mở Cart (Page hoặc Drawer).
+3. Kiểm tra total discount được apply.",,- Cả Automatic discount và các Boost Upsell discounts đều được cộng dồn và apply thành công trên Cart.,
+,,,Kiểm tra UI Màn hình Cart không có chỗ apply Manual discount,,,Kiểm tra UI Màn hình Cart không có chỗ apply Manual discount,"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Store có đầy đủ Manual, Auto, Upsell discounts.",,,,,,,,,"1. Thêm product vào cart.
+2. Mở Cart (Page / Drawer).
+3. Kiểm tra block discount.",,"- Cart UI chỉ hiển thị các discount auto (Automatic, Upsell) được apply tự động.
+- Không có input field để nhập Manual discount (chỉ có ở Checkout).",
+,,,Kiểm tra Checkout apply Stack hỗn hợp tất cả các loại discount cùng lúc,,,Kiểm tra Checkout apply Stack hỗn hợp tất cả các loại discount cùng lúc,"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Store active: 5 Manual (Product+Shipping), 1 Automatic, 2 Quantity, 3 Upsell/Bundle. Tất cả đều cho phép combine.",,,,,,,,,"1. Thêm sản phẩm kích hoạt đủ các rule discount trên vào cart.
+2. Vào Checkout, apply 5 Manual codes.
+3. Verify Total payment.",,"- Tổng số discount hiển thị: 5 Manual + 1 Automatic + 1 Quantity (lớn nhất) + 3 Upsell/Bundle = 10 discounts.
+- Hệ thống tính toán chính xác giá trị giảm trừ cộng dồn không lỗi.",
+,,,Kiểm tra hiển thị chi tiết các Stacked discounts trong Order Detail (Dashboard),,,Kiểm tra hiển thị chi tiết các Stacked discounts trong Order Detail (Dashboard),"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Tạo thành công 1 order có sử dụng >3 stacked discounts (vd: 2 manual, 1 auto, 1 upsell).",,,,,,,,,"1. Mở Dashboard PlusBase/ShopBase.
+2. Vào mục Orders, click vào mã order vừa tạo.
+3. Kiểm tra block Show discounts.",,"- Block discount hiển thị đầy đủ chi tiết tên từng discount.
+- Hiển thị đúng số lượng và giá trị giảm trừ khớp với thông tin lúc buyer checkout.",
+,,,Kiểm tra xóa bớt discount đã apply để thay thế discount khác tại Checkout,,,Kiểm tra xóa bớt discount đã apply để thay thế discount khác tại Checkout,"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Store có 6 manual discounts.",,,,,,,,,"1. Tại Checkout, apply đủ 5 manual discount (max giới hạn).
+2. Cố gắng nhập mã thứ 6 (bị lỗi).
+3. Click icon X để remove 1 discount trong list đã apply.
+4. Nhập mã thứ 6 lại.",,"- Step 3: Remove thành công, danh sách còn 4 discounts.
+- Step 4: Apply mã thứ 6 thành công, danh sách quay lại 5 discounts.",
+,,,Kiểm tra ẩn option combine shipping khi tạo Shipping Discount,,,Kiểm tra ẩn option combine shipping khi tạo Shipping Discount,"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Truy cập màn hình Dashboard -> Create Discount.",,,,,,,,,"1. Chọn discount type là 'Free shipping' hoặc Shipping discount.
+2. Kiểm tra các option setting.",,- Option setting 'Combine with shipping discount' bị ẩn đi khỏi UI.,
+,,,Kiểm tra hiện lại option combine shipping khi đổi về Product Discount,,,Kiểm tra hiện lại option combine shipping khi đổi về Product Discount,"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Tại màn hình Create Discount, type đang để 'Free shipping'.",,,,,,,,,"1. Đổi type sang 'Percentage' hoặc 'Fixed amount' (Product discount).
+2. Kiểm tra các option setting.",,- Option setting 'Combine with shipping discount' hiển thị trở lại trên UI.,
+,,,Kiểm tra Checkout không cho phép stack khi Manual discount bị tắt chế độ combination (Disable Stack),,,Kiểm tra Checkout không cho phép stack khi Manual discount bị tắt chế độ combination (Disable Stack),"1. Env:
+- Acc: opay-qe-1@beeketing.net
+2. Setting:
+- Store có 2 manual discount:
+  + Discount A: Tắt combination (Disable Stack)
+  + Discount B: Bật combination (Enable Stack)",,,,,,,,,"1. Thêm product vào cart và đi tới Checkout page.
+2. Apply mã Discount A.
+3. Tiếp tục apply thêm mã Discount B.","Discount A, Discount B","- Tại step 2: Discount A apply thành công.
+- Tại step 3: Hệ thống chặn không cho phép cộng dồn (stack) 2 discount này do Discount A không enable stack. (Thay thế discount cũ bằng discount mới hoặc báo lỗi tùy logic spec).",

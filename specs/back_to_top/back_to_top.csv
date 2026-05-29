@@ -1,0 +1,490 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+96438,1843,SB_WEB_BUILDER_BTTB_03,Verify setting default Back to top button,1,,"Verify setting default Back to top button
+
+","- Mở setting Web Builder dashboard shop: wb-back-to-top.myshopbase.net (front-qe-1@beeketing.net / Phamthu7720@1 )
+
+",1,0,0,0,1,188,96,0,"- Navigate đến Website setting
+
+",,"Hiển thị setting Back to top button ở cuối trong menu setting https://monosnap.com/file/rdoB19xLj8SCZgddPXVqObIeXbpO7c  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào setting Back to top button
+
+",,"Hiển thị setting Back to top default với giá trị mặc định:  
+
++ Toggle switch Enable ""Back to top"" button default OFF  
+
++ Type: Icon only  
+
++ Background: Color 4  
+
++ Margin: 0, 24, 24, 0  
+
+https://monosnap.com/file/69PmzKz7HaCqs4nZQ5alf26qxEfoR7 
+
+",50
+,,,,,,,,,,,,,,,,"Click option Type
+
+",," Hiển thị dropdown 2 option: Icon only và Icon & lable  
+
+ https://monosnap.com/file/WWfL9IzPUeR95uoKid6V2BcBkX6xu7 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào option Icon only
+
+",,"Hiển thị tooltip Icon only
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào option Icon & lable
+
+",,"Hiển thị tooltip Icon & lable
+
+",50
+,,,,,,,,,,,,,,,,"Click vào option Background
+
+",,"Hiển thị setting màu backgroud cho button, mặc định chọn color 4 https://monosnap.com/file/hZpdXygEVIF92LzTFHvOjuBWzUPack 
+
+",50
+96439,1843,SB_WEB_BUILDER_BTTB_04,Verify thay đổi setting Back to top button,0,,"Verify thay đổi setting default Back to top button
+
+","- Mở WB dashboard shop: wb-back-to-top.myshopbase.net (front-qe-1@beeketing.net / Phamthu7720@1 )  
+
+- Navigate đến Website setting -> Chọn setting Back to top button   
+
+- Setting Back to top Button:  
+
++ On toogle ""Back to top button""  
+
++ Type ""Icon & lable""  
+
++ Color ""màu 4""  
+
++ Margin 0,24,24,0
+
+",1,0,0,0,2,188,96,0,"Off toogle Enbale ""Back to top button""
+
+",,"Không hiển thị button Back to top tại preview của WB
+
+",50
+,,,,,,,,,,,,,,,,"On toogle Enbale ""Back to top button""
+
+",,"Hiển thị button Back to top tại preview của WB
+
+",50
+,,,,,,,,,,,,,,,,"Click option Type -> Chọn Type Icon
+
+",,"Hiển thị button Back to top không chứa lable tại preview của WB https://monosnap.com/file/5DfQ6UMtr4Z5G75cEL6EcRyYskVwPZ 
+
+",50
+,,,,,,,,,,,,,,,,"Click option Type -> Chọn Type Icon
+
+",,"Hiển thị button Back to top chứa lable tại preview của WB  
+
+https://monosnap.com/file/A22WXmQ1CYYaz8D7ZhtZPv1SRjpxQ1 
+
+",50
+,,,,,,,,,,,,,,,,"Click option Type -> Chọn color 5
+
+",,"Hiển thị button Back to top tại preview của WB với màu 5
+
+",50
+,,,,,,,,,,,,,,,,"Edit margin back to top button:  
+
++ 0, 0, 0, 0  
+
++ -10,-20,-30,-40  
+
++ 24,30,30,50  
+
++ 220,250,18,250  
+
++ -10, 0, 100,300
+
+",,"- Trên sidebar tự động chuyển setting button Back to top tương ứng:  
+
++ 0, 0, 0, 0  
+
++ 0, 0, 0, 0  
+
++ 24,30,30,50  
+
++ 200, 200, 200, 200  
+
++ 0, 0, 100, 200  
+
+- Hiển thị preview Back to top trên Preview với margin tương ứng với setting
+
+",50
+,,,,,,,,,,,,,,,,"Save -> Đi đến storefront Home page -> Scroll qua screen đầu tiên -> Verify hiển thị tương ứng với setting trên giao diện storefront
+
+",,"Hiển thị button Back to top với các tham số tương ứng với setting trong WB
+
+",50
+96440,1843,SB_WEB_BUILDER_BTTB_05,Verify hiển thị button Back to top button trên giao diện desktop,0,,"Verify hiển thị button Back to top button trên giao diện desktop
+
+","- 1 tab:   
+
++ Mở WB dashboard shop: wb-back-to-top.myshopbase.net (front-qe-1@beeketing.net / Phamthu7720@1 )  
+
++ Navigate đến Website setting -> Chọn setting Back to top button   
+
+Setting Back to top Button:  
+
++ On toogle ""Back to top button""  
+
++ Type ""Icon & lable""  
+
++ Color ""màu 4""  
+
++ Margin 0,24,24,0  
+
+- 1 tab:   
+
+Mở storefront shop: https://wb-back-to-top.myshopbase.net/ 
+
+",1,0,0,0,3,188,96,0,"Off toogle Enbale ""Back to top button""
+
+",,"Không hiển thị button Back to top tại preview của WB
+
+",50
+,,,,,,,,,,,,,,,,"Click Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer
+
+","https://wb-back-to-top.myshopbase.net
+
+","Không hiển thị button Back to top 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Dashboard -> On toggle Enbale ""Back to top button""
+
+",,"Hiển thị button Back to top tại preview của WB
+
+",50
+,,,,,,,,,,,,,,,,"Click Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer
+
+","https://wb-back-to-top.myshopbase.net
+
+","Hiển thị button Back to top 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Dashboard -> Setting type của button Back to top là Icon only -> Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer
+
+",,"- Hiển thị button Back to top không chứa lable https://monosnap.com/file/2mAU7Sq6I2eRAi9KdfqMEr0iAjoodU kích thước 40x40 cách 2 lề phải/dưới 24 px
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Dashboard -> Setting type của button Back to top là Icon & lable -> Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer
+
+",,"- Hiển thị button Back to top chứa lable https://monosnap.com/file/2mAU7Sq6I2eRAi9KdfqMEr0iAjoodU kích thước 40x40 cách 2 lề phải/dưới 24 px
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Dashboard -> Setting background của button Back to top là color 2 -> Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer
+
+",,"- Hiển thị button Back to top với color là màu 2 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Dashboard -> Setting margin -> Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer
+
+","margin: 20,80,100,25
+
+","Hiển thị button Back to top với margin như setting
+
+",50
+96441,1843,SB_WEB_BUILDER_BTTB_06,Verify hiển thị button Back to top button tại tất cả các page trên giao diện desktop khi scroll qua first screen,0,,"Verify hiển thị button Back to top button tại tất cả các page trên giao diện desktop khi scroll qua first screen
+
+","+ Mở WB dashboard shop: wb-back-to-top.myshopbase.net (front-qe-1@beeketing.net / Phamthu7720@1 )  
++ Navigate đến Website setting -> Chọn setting Back to top button   
+Setting Back to top Button:  
++ On toogle ""Back to top button""  
++ Vào setting Styling -> Scroll effects -> **Select Effect: Fade + Bật setting Snap to**
+
+",1,0,0,0,4,188,96,0,"Mở storefront homepage shop
+
+","https://wb-back-to-top.myshopbase.net/   
+
+","Đi đến trang Homepage, không hiển thị button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Scroll qua screen đầu tiên
+
+",,"Hiển thị button Back to top tại Home page
+
+",50
+,,,,,,,,,,,,,,,,"Scroll lên đầu trang
+
+",,"Ẩn button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến trang Collections
+
+","https://wb-back-to-top.myshopbase.net/collections/test 
+
+","Đi đến trang Collections detail, không hiển thị button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Scroll qua screen đầu tiên
+
+",,"Hiển thị button Back to top tại Collections page
+
+",50
+,,,,,,,,,,,,,,,,"Scroll lên đầu trang
+
+",,"Ẩn button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến trang Products
+
+","https://wb-back-to-top.myshopbase.net/products/product-a 
+
+","Đi đến trang Products, không hiển thị button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Scroll qua screen đầu tiên
+
+",,"Hiển thị button Back to top tại Product details page
+
+",50
+,,,,,,,,,,,,,,,,"Scroll lên đầu trang
+
+",,"Ẩn button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Tại Dashboard shop -> Tạo thêm 1 page A -> Mở storefront page A
+
+","https://wb-back-to-top.myshopbase.net/pages/page-a 
+
+","Đi đến page A, không hiển thị button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Scroll qua screen đầu tiên
+
+",,"Hiển thị button Back to top tại page A tại cuối screen, cách lề dưới, lề phải 24 px  
+
+",50
+,,,,,,,,,,,,,,,,"Scroll lên đầu trang
+
+",,"Ẩn button Back to top
+
+",50
+96442,1843,SB_WEB_BUILDER_BTTB_07,Verify vị trí hiển thị + hoạt động button Back to top button trên giao diện desktop,0,,"Verify vị trí hiển thị + hoạt động button Back to top button trên giao diện desktop
+
+","- Mở WB dashboard shop: wb-back-to-top.myshopbase.net (front-qe-1@beeketing.net / Phamthu7720@1 )  
+
+- Navigate đến Website setting -> Chọn setting Back to top button   
+
+- Setting Back to top Button:  
+
+  + On toogle ""Back to top button""  
+
+- Đi đến website settings -> Product -> Enable sticky add to cart  
+
+- Đi đến Apps -> Boost Convert -> Bật popup social proof
+
+",1,0,0,0,5,188,96,0,"Mở storefront products detail
+
+","https://wb-back-to-top.myshopbase.net/products/product-a    
+
+","Đi đến trang products details, không hiển thị button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Scroll qua screen đầu tiên
+
+",,"- Hiển thị popup social proof cuối màn hình bên phải phía trên sticky Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Click x -> Tắt popup social proof 
+
+",,"- Tắt popup social proof   
+
+- Hiển thị button back to top phía trên sticky add to cart với default cách sticky 24 px, cách lề phải 24 px  
+
+https://monosnap.com/file/qLATtIXN6ca05QXpjBZ7mERNEkpeim 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào button Back to top
+
+",,"Scroll đến đầu trang, ẩn button Back to top
+
+",50
+96443,1843,SB_WEB_BUILDER_BTTB_08,Verify hiển thị button Back to top button trên giao diện mobile,0,,"Verify hiển thị button Back to top button trên giao diện mobile
+
+","- 1 tab:   
+
++ Mở WB dashboard shop trên mobile: wb-back-to-top.myshopbase.net (front-qe-1@beeketing.net / Phamthu7720@1 )  
+
++ Navigate đến Website setting -> Chọn setting Back to top button   
+
+Setting Back to top Button:  
+
++ On toogle ""Back to top button""  
+
++ Type ""Icon & lable""  
+
++ Color ""màu 4""  
+
++ Margin 0,24,24,0  
+
+- 1 tab:   
+
+Mở storefront shop: https://wb-back-to-top.myshopbase.net/ 
+
+",0,0,0,0,6,188,96,0,"Off toogle Enbale ""Back to top button"" trong WB -> Switch màn preview sang mobile
+
+",,"Không hiển thị button Back to top tại preview giao diện mobile của WB
+
+",50
+,,,,,,,,,,,,,,,,"Click Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer trên mobile
+
+","https://wb-back-to-top.myshopbase.net
+
+","Không hiển thị button Back to top 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Dashboard -> On toggle Enbale ""Back to top button"" trong WB -> Switch màn preview sang mobile
+
+",,"Hiển thị button Back to top tại preview của WB
+
+",50
+,,,,,,,,,,,,,,,,"Click Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer trên mobile
+
+","https://wb-back-to-top.myshopbase.net
+
+","Hiển thị button Back to top 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Dashboard -> Setting type của button Back to top là Icon only -> Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer trên mobile
+
+",,"- Hiển thị button Back to top không chứa lable https://monosnap.com/file/2mAU7Sq6I2eRAi9KdfqMEr0iAjoodU kích thước 40x40 cách 2 lề phải/dưới 24 px 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Dashboard -> Setting type của button Back to top là Icon & lable -> Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer trên mobile
+
+",,"- Hiển thị button Back to top chứa lable https://monosnap.com/file/2mAU7Sq6I2eRAi9KdfqMEr0iAjoodU kích thước 40x40 cách 2 lề phải/dưới 24 px 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Dashboard -> Setting background của button Back to top là color 2 -> Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer trên mobile
+
+",,"- Hiển thị button Back to top với color là màu 2 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Dashboard -> Setting margin -> Save -> Tại tab mở storefront trang Homepage reload -> Scroll đến footer trên mobile
+
+","margin: 50,50,50,50
+
+","Hiển thị button Back to top với margin như setting cách lề phải, lề dưới 50px
+
+",50
+96444,1843,SB_WEB_BUILDER_BTTB_09,Verify hiển thị button Back to top button tại tất cả các page trên giao diện mobile khi scroll qua first screen,0,,"Verify hiển thị button Back to top button tại tất cả các page trên giao diện mobile khi scroll qua first screen
+
+","+ Mở WB dashboard shop trên giao diện mobile: wb-back-to-top.myshopbase.net (front-qe-1@beeketing.net / Phamthu7720@1 )  
+
++ Navigate đến Website setting -> Chọn setting Back to top button   
+
+Setting Back to top Button:  
+
++ On toogle ""Back to top button"" 
+
+",0,0,0,0,7,188,96,0,"Mở storefront homepage shop trên giao diện mobile
+
+","https://wb-back-to-top.myshopbase.net/   
+
+","Đi đến trang Homepage shop, không hiển thị button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Scroll qua screen đầu tiên
+
+",,"Hiển thị button Back to top tại Home page trên mobile tại cuối screen, cách lề dưới, lề phải 24 px https://monosnap.com/file/5Ml7JdN6DLFVncsFwePyjHNU82MWMM 
+
+",50
+,,,,,,,,,,,,,,,,"Scroll lên đầu trang
+
+",,"Ẩn button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến trang Collections
+
+","https://wb-back-to-top.myshopbase.net/collections/test 
+
+","Đi đến trang Collections detail, không hiển thị button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Scroll qua screen đầu tiên
+
+",,"Hiển thị button Back to top tại Collections page trên mobile tại cuối screen, cách lề dưới, lề phải 24 px https://monosnap.com/file/5Ml7JdN6DLFVncsFwePyjHNU82MWMM   
+
+",50
+,,,,,,,,,,,,,,,,"Scroll lên đầu trang
+
+",,"Ẩn button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến trang Products
+
+","https://wb-back-to-top.myshopbase.net/products/product-a 
+
+","Đi đến trang Products, không hiển thị button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Scroll qua screen đầu tiên
+
+",,"Hiển thị button Back to top tại Products detail page trên mobile tại cuối screen, cách lề dưới, lề phải 24 px https://monosnap.com/file/5Ml7JdN6DLFVncsFwePyjHNU82MWMM     
+
+",50
+,,,,,,,,,,,,,,,,"Scroll lên đầu trang
+
+",,"Ẩn button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Tại Dashboard shop -> Tạo thêm 1 page A -> Mở storefront page A
+
+","https://wb-back-to-top.myshopbase.net/pages/page-a 
+
+","Đi đến page A, không hiển thị button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Scroll qua screen đầu tiên
+
+",,"Hiển thị button Back to top tại page A tại cuối screen, cách lề dưới, lề phải 24 px  
+
+",50
+,,,,,,,,,,,,,,,,"Scroll lên đầu trang
+
+",,"Ẩn button Back to top
+
+",50
+96445,1843,SB_WEB_BUILDER_BTTB_10,Verify vị trí hiển thị + hoạt động button Back to top button trên giao diện mobile,0,,"Verify vị trí hiển thị + hoạt động button Back to top button trên giao diện mobile
+
+","- Mở WB dashboard shop trên mobile: wb-back-to-top.myshopbase.net (front-qe-1@beeketing.net / Phamthu7720@1 )  
+
+- Navigate đến Website setting -> Chọn setting Back to top button   
+
+- Setting Back to top Button:  
+
+  + On toogle ""Back to top button""  
+
+- Đi đến Apps -> Boost Convert -> Bật popup social proof   
+
+- Bật app Upsell  -> bật smart bundles
+
+",0,0,0,0,8,188,96,0,"Mở storefront products detail trên giao diện mobile
+
+","https://wb-back-to-top.myshopbase.net/products/product-a    
+
+","Đi đến trang products details, không hiển thị button Back to top
+
+",50
+,,,,,,,,,,,,,,,,"Scroll qua screen đầu tiên
+
+",,"- Hiển thị popup social proof cuối màn hình bên phải phía trên sticky Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Click x -> Tắt popup social proof 
+
+",,"- Tắt popup social proof   
+
+- Hiển thị button back to top phía trên sticky add to cart với default cách sticky 24 px, cách lề phải 24 px đè lên trên Bundles https://monosnap.com/file/Sz5pjTOMQlnFcLfVg9dijga1SO2XYu 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào button Back to top
+
+",,"Scroll đến đầu trang, ẩn button Back to top
+
+",50

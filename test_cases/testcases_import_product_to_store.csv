@@ -1,0 +1,180 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Import product từ AliExpress thành công,,,Import product từ AliExpress thành công,"Login shop PLB
+Vào Dropship Products > AliExpress products",,,,,,,,,Nhập link sản phẩm Ali vào ô tìm kiếm > Click button Request product,"Link Ali: https://www.aliexpress.us/item/3256804205685447.html",Product được hiển thị với trạng thái đang import - auto refresh trạng thái,1
+,,,,,,,,,,,,,,,,Chờ trạng thái import hoàn tất,,Product hiển thị trạng thái import thành công,2
+,,,,,,,,,,,,,,,,"Click button ""Import to your store""",,Hệ thống chuyển sang màn Import List và hiển thị product vừa import với đầy đủ thông tin: tên - variants - images - giá,3
+,,,Import product từ AliExpress có nhiều variants (Color + Size),,,Import product từ AliExpress có nhiều variants (Color + Size),"Login shop PLB
+Vào Dropship Products > AliExpress products",,,,,,,,,Nhập link sản phẩm Ali có nhiều variants > Click Request product,"Link Ali sản phẩm có nhiều variants (quần áo có Color + Size)",Product hiển thị trạng thái đang import,1
+,,,,,,,,,,,,,,,,Chờ import thành công > Click button "Import to your store",,Chuyển sang màn Import List,2
+,,,,,,,,,,,,,,,,Verify danh sách variants trong Import List,,"Hiển thị đầy đủ tất cả variants với thông tin: tên variant - Cost - Selling price - Compare at price
+Thứ tự variant sắp xếp giống thứ tự bên AliExpress",3
+,,,Import product từ AliExpress với link không hợp lệ,,,Import product từ AliExpress với link không hợp lệ,"Login shop PLB
+Vào Dropship Products > AliExpress products",,,,,,,,,Nhập link không hợp lệ vào ô tìm kiếm > Click Request product,"Link: https://www.aliexpress.us/item/invalid-link-12345",Hiển thị thông báo lỗi: link không hợp lệ hoặc không tìm thấy sản phẩm,1
+,,,Import product từ AliExpress đã tồn tại trong store,,,Import product từ AliExpress đã tồn tại trong store,"Login shop PLB
+Vào Dropship Products > AliExpress products
+Đã import thành công product từ Ali trước đó",,,,,,,,,Nhập lại link của product đã import trước đó > Click Request product,"Link Ali: (product đã import trước đó)",Hiển thị thông báo product đã tồn tại trong store hoặc cho phép import lại,1
+,,,Import product từ AliExpress - sản phẩm hết hàng / ngừng bán,,,Import product từ AliExpress - sản phẩm hết hàng / ngừng bán,"Login shop PLB
+Vào Dropship Products > AliExpress products",,,,,,,,,Nhập link sản phẩm Ali đã hết hàng hoặc bị gỡ > Click Request product,"Link Ali: (sản phẩm đã hết hàng/ngừng bán)",Hiển thị thông báo lỗi: sản phẩm không khả dụng hoặc đã hết hàng,1
+,,,Import product từ AliExpress - link không phải AliExpress,,,Import product từ AliExpress - link không phải AliExpress,"Login shop PLB
+Vào Dropship Products > AliExpress products",,,,,,,,,Nhập link từ website khác (không phải AliExpress) > Click Request product,"Link: https://www.amazon.com/dp/B09V3KXJPB",Hiển thị thông báo lỗi: link không thuộc AliExpress,1
+,,,Import product từ CJ thành công,,,Import product từ CJ thành công,"Login shop PLB
+Vào Dropship Products > CJ products (nếu có)",,,,,,,,,Nhập link sản phẩm CJ vào ô tìm kiếm > Click button Request product,"Link CJ: <cj-product-url>",Product được hiển thị với trạng thái đang import,1
+,,,,,,,,,,,,,,,,Chờ trạng thái import hoàn tất,,Product hiển thị trạng thái import thành công,2
+,,,,,,,,,,,,,,,,"Click button ""Import to your store""",,Hệ thống chuyển sang màn Import List và hiển thị product vừa import với đầy đủ thông tin,3
+,,,Import product từ CJ có nhiều variants,,,Import product từ CJ có nhiều variants,"Login shop PLB
+Vào Dropship Products > CJ products",,,,,,,,,Nhập link sản phẩm CJ có nhiều variants > Click Request product,"Link CJ sản phẩm có nhiều variants",Product hiển thị trạng thái đang import,1
+,,,,,,,,,,,,,,,,Chờ import thành công > Click button "Import to your store",,Chuyển sang màn Import List,2
+,,,,,,,,,,,,,,,,Verify danh sách variants trong Import List,,Hiển thị đầy đủ tất cả variants với thông tin: tên variant - Cost - Selling price - Compare at price,3
+,,,Import product từ CJ với link không hợp lệ,,,Import product từ CJ với link không hợp lệ,"Login shop PLB
+Vào Dropship Products > CJ products",,,,,,,,,Nhập link không hợp lệ > Click Request product,"Link: https://cjdropshipping.com/invalid-product",Hiển thị thông báo lỗi: link không hợp lệ hoặc không tìm thấy sản phẩm,1
+,,,Import product từ CJ đã tồn tại trong store,,,Import product từ CJ đã tồn tại trong store,"Login shop PLB
+Vào Dropship Products > CJ products
+Đã import thành công product từ CJ trước đó",,,,,,,,,Nhập lại link của product đã import trước đó > Click Request product,"Link CJ: (product đã import trước đó)",Hiển thị thông báo product đã tồn tại trong store hoặc cho phép import lại,1
+,,,Import 1 product từ Catalog thành công,,,Import 1 product từ Catalog thành công,"Login shop PLB
+Vào Dropship Products > Catalog",,,,,,,,,Tại màn Catalog > browse danh sách sản phẩm,,"Hiển thị danh sách sản phẩm Catalog với thông tin: tên - số lượt xem - giá - image",1
+,,,,,,,,,,,,,,,,Click chọn 1 sản phẩm từ Catalog,,"Sản phẩm được chọn (checkbox checked) - button ""Import 1 selected products to store"" hiển thị",2
+,,,,,,,,,,,,,,,,"Click button ""Import 1 selected products to store""",,Import thành công và chuyển sang màn Import List - product hiển thị đầy đủ thông tin,3
+,,,Import nhiều products từ Catalog (multi-select),,,Import nhiều products từ Catalog (multi-select),"Login shop PLB
+Vào Dropship Products > Catalog",,,,,,,,,Click chọn nhiều sản phẩm từ Catalog (VD: 3 sản phẩm),"Chọn 3 sản phẩm bất kỳ","Cả 3 sản phẩm được chọn - button hiển thị ""Import 3 selected products to store""",1
+,,,,,,,,,,,,,,,,"Click button ""Import 3 selected products to store""",,Import thành công tất cả 3 sản phẩm và chuyển sang màn Import List,2
+,,,,,,,,,,,,,,,,Verify Import List,,Cả 3 sản phẩm đều hiển thị trong Import List với đầy đủ thông tin,3
+,,,Import product từ Catalog mà không chọn sản phẩm nào,,,Import product từ Catalog mà không chọn sản phẩm nào,"Login shop PLB
+Vào Dropship Products > Catalog",,,,,,,,,Tại màn Catalog > không chọn sản phẩm nào,,"Button ""Import X selected products to store"" không hiển thị hoặc bị disable",1
+,,,Import product từ Catalog đã tồn tại trong store,,,Import product từ Catalog đã tồn tại trong store,"Login shop PLB
+Vào Dropship Products > Catalog
+Đã import thành công 1 product từ Catalog trước đó",,,,,,,,,Chọn lại sản phẩm đã import trước đó,,"Hiển thị thông báo product đã tồn tại hoặc product có trạng thái ""Imported""",1
+,,,Import product từ Private Request thành công,,,Import product từ Private Request thành công,"Login shop PLB
+Vào Dropship Products > Private Request",,,,,,,,,Click button "Create product request" (góc phải trên),,Mở màn Create product request,1
+,,,,,,,,,,,,,,,,Nhập link sản phẩm vào ô "Request product link" > Click button "Send request","Link: https://www.aliexpress.us/item/3256804205685447.html","Chuyển sang trang Product Request - product hiển thị trạng thái Processing",2
+,,,,,,,,,,,,,,,,Tại màn Product Request > chờ product chuyển trạng thái từ Processing sang Available,,Product chuyển sang trạng thái Available - hiển thị Product cost và image sản phẩm,3
+,,,,,,,,,,,,,,,,Tick checkbox chọn product Available > Click button "Import product",,Import thành công,4
+,,,,,,,,,,,,,,,,Verify product trong Import List,,Chuyển sang Import List - product hiển thị đầy đủ: tên - variants - images - giá,5
+,,,Import product từ Private Request đã tồn tại trong store,,,Import product từ Private Request đã tồn tại trong store,"Login shop PLB
+Vào Dropship Products > Product Request
+Đã import product từ Private Request trước đó",,,,,,,,,Chọn lại sản phẩm đã import trước đó > Click Import product,,Hiển thị thông báo product đã tồn tại trong store hoặc cho phép import lại,1
+,,,Verify màn SO detail hiển thị product được import từ AliExpress,,,Verify màn SO detail hiển thị product được import từ AliExpress,"Login shop PLB
+Đã import thành công 1 product từ Ali và add to store",,,,,,,,,Vào Dropship Products > AliExpress products > click vào product đã import,,Màn SO detail hiển thị thông tin product,1
+,,,,,,,,,,,,,,,,Verify Timeline section,,Hiển thị timeline ứng với action import - bao gồm thời gian và trạng thái,2
+,,,,,,,,,,,,,,,,Click vào link imported product trong SO detail,,Navigate đến màn Product detail trong All Products,3
+,,,,,,,,,,,,,,,,Verify thứ tự variant trong Product detail,,Thứ tự variant sắp xếp giống thứ tự bên AliExpress,4
+,,,Verify UI màn Import List - layout tổng thể,,,Verify UI màn Import List - layout tổng thể,"Login shop PLB
+Đã import ít nhất 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Truy cập màn Import List,,"Hiển thị đúng UI:
+- Tiêu đề ""Import List""
+- Text: ""Review & make quick changes before adding these products to your online store. You can also update them at any time later.""
+- Checkbox ""Select all""
+- Button ""Shipping settings"" và ""Add products to store"" (góc phải trên)",1
+,,,,,,,,,,,,,,,,Verify danh sách product cards,,"Mỗi product card hiển thị: image - tên sản phẩm - button ""Add to store"" - link ""Publish to online store"" - bảng variants - dropdown Ship to và Shipping method - button Remove",2
+,,,Verify bảng Variants trong Import List,,,Verify bảng Variants trong Import List,"Login shop PLB
+Đã import 1 product có nhiều variants vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Kiểm tra bảng variants của product card,,"Bảng hiển thị đúng các cột: checkbox - Variants - Group - Cost - Selling price (Change all) - Compare at price (Change all) - P (Profit)",1
+,,,,,,,,,,,,,,,,Verify thông tin từng variant,,Mỗi variant hiển thị đúng: tên variant - icon Group - giá Cost - Selling price - Compare at price,2
+,,,,,,,,,,,,,,,,Verify image cho từng variant,,Mỗi variant hiển thị image tương ứng (không bị trùng hoặc thiếu),3
+,,,Verify không hiển thị tab pricing riêng trong Import List,,,Verify không hiển thị tab pricing riêng trong Import List,"Login shop PLB
+Đã import ít nhất 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Kiểm tra các tab/section trên product card,,Không hiển thị tab pricing riêng biệt - thông tin giá nằm trực tiếp trong bảng variants,1
+,,,Verify warning banner khi product đã được import vào store,,,Verify warning banner khi product đã được import vào store,"Login shop PLB
+Đã import 1 product vào Import List VÀ đã Add to store trước đó
+Vào Dropship Products > Import List",,,,,,,,,Kiểm tra product card của sản phẩm đã add to store,,"Hiển thị warning banner màu cam: ""This product was imported to your store. Please check [Tên product]"" với link đến product trong All Products",1
+,,,,,,,,,,,,,,,,Click vào link tên product trong warning banner,,Navigate đến trang Product detail trong All Products,2
+,,,Verify Import List trạng thái trống (empty state),,,Verify Import List trạng thái trống (empty state),"Login shop PLB
+Không có product nào trong Import List
+Vào Dropship Products > Import List",,,,,,,,,Truy cập màn Import List khi chưa import product nào,,Hiển thị empty state với thông báo hoặc hướng dẫn import product,1
+,,,Edit Selling price cho 1 variant trong Import List,,,Edit Selling price cho 1 variant trong Import List,"Login shop PLB
+Đã import 1 product có variants vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click vào ô Selling price của variant Black > xóa giá cũ > nhập giá mới,"Selling price: $25.99",Ô Selling price được cập nhật thành $25.99,1
+,,,,,,,,,,,,,,,,Click button "Add to store",,Product được add vào store thành công,2
+,,,,,,,,,,,,,,,,Vào All Products > click vào product vừa add > kiểm tra variant Black,,Selling price của variant Black = $25.99 đúng như đã edit,3
+,,,Edit Compare at price cho 1 variant trong Import List,,,Edit Compare at price cho 1 variant trong Import List,"Login shop PLB
+Đã import 1 product có variants vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click vào ô Compare at price của variant Black > nhập giá mới,"Compare at price: $55.99",Ô Compare at price được cập nhật thành $55.99,1
+,,,,,,,,,,,,,,,,Click button "Add to store",,Product được add vào store thành công,2
+,,,,,,,,,,,,,,,,Vào All Products > click vào product > kiểm tra variant Black,,Compare at price của variant Black = $55.99 đúng như đã edit,3
+,,,Change all Selling price hàng loạt cho tất cả variants,,,Change all Selling price hàng loạt cho tất cả variants,"Login shop PLB
+Đã import 1 product có nhiều variants (VD: Black + White) vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click dropdown "Change all" dưới cột Selling price > nhập giá mới,"Selling price Change all: $19.99","Tất cả variants (Black, White) đều được cập nhật Selling price = $19.99",1
+,,,Change all Compare at price hàng loạt cho tất cả variants,,,Change all Compare at price hàng loạt cho tất cả variants,"Login shop PLB
+Đã import 1 product có nhiều variants vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click dropdown "Change all" dưới cột Compare at price > nhập giá mới,"Compare at price Change all: $39.99","Tất cả variants đều được cập nhật Compare at price = $39.99",1
+,,,Edit Selling price với giá trị không hợp lệ (negative),,,Edit Selling price với giá trị không hợp lệ (negative),"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click vào ô Selling price > nhập giá trị âm,"Selling price: -10","Hiển thị lỗi validation hoặc không cho phép nhập giá trị âm",1
+,,,Edit Selling price với giá trị = 0,,,Edit Selling price với giá trị = 0,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click vào ô Selling price > nhập 0,"Selling price: 0","Cho phép nhập 0 hoặc hiển thị warning về giá bán = 0",1
+,,,Edit Selling price với ký tự không phải số,,,Edit Selling price với ký tự không phải số,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click vào ô Selling price > nhập text,"Selling price: abc","Không cho phép nhập ký tự không phải số - field chỉ accept số",1
+,,,Edit Selling price với số rất lớn,,,Edit Selling price với số rất lớn,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click vào ô Selling price > nhập số rất lớn,"Selling price: 999999999","Hệ thống chấp nhận hoặc hiển thị giới hạn giá tối đa",1
+,,,Verify cột Cost là read-only trong Import List,,,Verify cột Cost là read-only trong Import List,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click vào ô Cost của variant,,Ô Cost không cho phép chỉnh sửa (read-only) - giá Cost lấy từ nguồn import,1
+,,,Verify link Learn how Profit Margin is calculated,,,Verify link Learn how Profit Margin is calculated,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click link "Learn how Profit Margin is calculated",,Link mở trang hướng dẫn hoặc tooltip giải thích cách tính Profit Margin,1
+,,,Verify Selling price tự động tính theo Profit Margin,,,Verify Selling price tự động tính theo Profit Margin,"Login shop PLB
+Đã import 1 product từ Ali vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Kiểm tra Selling price và Compare at price được hệ thống tự tính,,"Selling price > Cost (được tự động tính dựa trên Cost + Profit Margin)
+Compare at price > Selling price (nếu có)",1
+,,,Thay đổi Ship to country trong Import List,,,Thay đổi Ship to country trong Import List,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click dropdown "Ship to" > chọn country khác,"Ship to: Vietnam","Dropdown cập nhật thành Vietnam - shipping cost có thể thay đổi tương ứng",1
+,,,Thay đổi Shipping method trong Import List,,,Thay đổi Shipping method trong Import List,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click dropdown "Shipping method" > chọn method khác,"Shipping method: Standard Shipping","Dropdown cập nhật thành Standard Shipping - shipping cost có thể thay đổi tương ứng",1
+,,,Verify Shipping settings button,,,Verify Shipping settings button,"Login shop PLB
+Đã import ít nhất 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click button "Shipping settings" (góc phải trên),,Mở trang hoặc popup Shipping settings cho phép cấu hình shipping mặc định,1
+,,,Select all products trong Import List,,,Select all products trong Import List,"Login shop PLB
+Đã import ít nhất 2 products vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click checkbox "Select all",,Tất cả products trong Import List được chọn (checkbox checked),1
+,,,,,,,,,,,,,,,,Bỏ chọn "Select all",,Tất cả products được bỏ chọn (unchecked),2
+,,,Select/deselect từng variant trong product card,,,Select/deselect từng variant trong product card,"Login shop PLB
+Đã import 1 product có nhiều variants vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click checkbox của variant Black,,Variant Black được chọn,1
+,,,,,,,,,,,,,,,,Click checkbox header của bảng variants,,Tất cả variants được chọn,2
+,,,,,,,,,,,,,,,,Bỏ chọn variant White,,Chỉ variant Black được chọn - variant White bỏ chọn,3
+,,,Remove product khỏi Import List,,,Remove product khỏi Import List,"Login shop PLB
+Đã import ít nhất 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click button "Remove" ở product card,,Hiển thị confirmation popup xác nhận xóa hoặc product bị xóa trực tiếp,1
+,,,,,,,,,,,,,,,,Confirm xóa (nếu có popup),,Product bị xóa khỏi Import List thành công - không còn hiển thị,2
+,,,Add to store 1 product từ Import List,,,Add to store 1 product từ Import List,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click button "Add to store" tại product card,,Hiển thị message thông báo product được import vào store thành công,1
+,,,,,,,,,,,,,,,,Vào Dropship Products > All Products,,Product vừa add hiển thị trong danh sách All Products với đầy đủ: tên - giá - image,2
+,,,,,,,,,,,,,,,,Click vào product để xem Product detail,,"Product detail hiển thị đầy đủ: tên - variants - images - giá - mô tả
+Thông tin giá khớp với giá đã set trong Import List",3
+,,,Add to store nhiều products (bulk action),,,Add to store nhiều products (bulk action),"Login shop PLB
+Đã import ít nhất 2 products vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Click checkbox "Select all" để chọn tất cả products,,Tất cả products được chọn,1
+,,,,,,,,,,,,,,,,"Click button ""Add products to store"" (góc phải trên)",,Hiển thị message thông báo tất cả products được import vào store thành công,2
+,,,,,,,,,,,,,,,,Vào Dropship Products > All Products,,Tất cả products vừa add đều hiển thị trong danh sách All Products,3
+,,,Add to store product đã edit Selling price và Compare at price,,,Add to store product đã edit Selling price và Compare at price,"Login shop PLB
+Đã import 1 product có variants vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Edit Selling price variant Black = $30.99 và Compare at price = $40.29,"Selling price: $30.99 - Compare at price: $40.29",Giá được cập nhật thành công trong Import List,1
+,,,,,,,,,,,,,,,,Click button "Add to store",,Product được add vào store thành công,2
+,,,,,,,,,,,,,,,,Vào All Products > click vào product > kiểm tra variant Black,,"Selling price = $30.99 và Compare at price = $40.29 đúng như đã edit
+Images hiển thị đầy đủ và đúng với sản phẩm gốc",3
+,,,Publish to online store - tick checkbox trước khi Add to store,,,Publish to online store - tick checkbox trước khi Add to store,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Tick checkbox "Publish to online store" tại product card,,Checkbox được checked,1
+,,,,,,,,,,,,,,,,Click button "Add to store",,Product được add vào store với trạng thái Published/Available,2
+,,,,,,,,,,,,,,,,Vào All Products > verify trạng thái product,,Product hiển thị với trạng thái Available/Published,3
+,,,,,,,,,,,,,,,,Mở storefront URL của shop,"<storefront-url>",Product hiển thị trên storefront cho buyer xem được,4
+,,,Add to store KHÔNG tick Publish to online store,,,Add to store KHÔNG tick Publish to online store,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Verify checkbox "Publish to online store" KHÔNG được tick,,Checkbox ở trạng thái unchecked,1
+,,,,,,,,,,,,,,,,Click button "Add to store",,Product được add vào store thành công,2
+,,,,,,,,,,,,,,,,Vào All Products > verify trạng thái product,,Product hiển thị với trạng thái Draft/Unavailable,3
+,,,,,,,,,,,,,,,,Mở storefront URL của shop,"<storefront-url>",Product KHÔNG hiển thị trên storefront,4
+,,,Publish to online store và verify có thể add to cart trên storefront,,,Publish to online store và verify có thể add to cart trên storefront,"Login shop PLB
+Đã import 1 product vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Tick "Publish to online store" > Click "Add to store",,Product được add và publish thành công,1
+,,,,,,,,,,,,,,,,Mở storefront > tìm product vừa publish,"<storefront-url>","Product hiển thị trên storefront với đúng: tên - giá - images - variants",2
+,,,,,,,,,,,,,,,,Click vào product > chọn variant > Click Add to cart,,Add to cart thành công - product xuất hiện trong giỏ hàng với đúng thông tin và giá,3
+,,,Verify product sau Add to store giữ nguyên thứ tự variants,,,Verify product sau Add to store giữ nguyên thứ tự variants,"Login shop PLB
+Đã import 1 product có nhiều variants từ Ali vào Import List
+Vào Dropship Products > Import List",,,,,,,,,Ghi nhận thứ tự variants trong Import List,,Thứ tự variants hiển thị trong Import List,1
+,,,,,,,,,,,,,,,,Click "Add to store" > Vào All Products > click product,,Thứ tự variants trong Product detail giống thứ tự trong Import List và giống bên Ali,2

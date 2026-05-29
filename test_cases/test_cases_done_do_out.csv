@@ -1,0 +1,28 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify FA done multiple DO OUT (Batch) thành công,,,Verify FA done multiple DO OUT (Batch) thành công,Có nhiều DO OUT ở trạng thái Ready.,,,,,,,,,FA chọn nhiều DO OUT > Add to batch.,action: Done batch,Tiến hành done tất cả các DO OUT trong batch.,
+,,,,,,,,,,,,,,,,Done batch trên Odoo.,,Odoo DO chuyển sang Done.,
+,,,,,,,,,,,,,,,,,,SB Fulfillment chuyển sang Fulfilled và có tracking number.,
+,,,Verify FA done batch DO OUT có chứa DO lỗi,,,Verify FA done batch DO OUT có chứa DO lỗi,"Batch có 5 DO lỗi, 295 DO hợp lệ.",,,,,,,,,Done batch trên Odoo.,error_qty: 5,Các DO OUT hợp lệ done thành công.,
+,,,,,,,,,,,,,,,,Kiểm tra trạng thái các DO.,,5 DO bị lỗi sẽ bị skip (không done được) và hiển thị thông báo lỗi tương ứng.,
+,,,Verify luồng call API Đơn vị vận chuyển khi done DO OUT Ready,,,Verify luồng call API Đơn vị vận chuyển khi done DO OUT Ready,DO OUT status = Ready.,,,,,,,,,FA done DO OUT trên Odoo.,status: Ready,Odoo chuyển DO OUT sang Done.,
+,,,,,,,,,,,,,,,,Check request tạo order bên Đơn vị vận chuyển.,,"Request tạo order bên Đơn vị vận chuyển thành công, get về tracking number.",
+,,,,,,,,,,,,,,,,Check SB Dashboard.,,"ShopBase chuyển fulfillment sang Fulfilled, cập nhật tracking.",
+,,,Verify ngoại lệ khi API Đơn vị vận chuyển lỗi,,,Verify ngoại lệ khi API Đơn vị vận chuyển lỗi,DO OUT status = Ready. API Đơn vị vận chuyển down.,,,,,,,,,1. FA done DO OUT trên Odoo.,api_status: error,"1. Hệ thống báo lỗi API.
+2. DO OUT không chuyển sang Done.
+3. ShopBase fulfillment giữ nguyên trạng thái cũ.",
+,,,Verify Done DO OUT (Waiting - Partially ready) cho Order PlusBase,,,Verify Done DO OUT (Waiting - Partially ready) cho Order PlusBase,"Order PlusBase, DO OUT Waiting có ít nhất 1 line item đã reserve.",,,,,,,,,FA done DO OUT.,order_type: PlusBase,Tách phần item chưa reserve ra DO mới (cùng các thuộc tính ship).,
+,,,,,,,,,,,,,,,,Check hệ thống tách DO.,,"DO gốc tiến hành Done, lấy tracking.",
+,,,,,,,,,,,,,,,,Check ShopBase Dashboard.,,ShopBase tách item đã done ra fulfillment riêng và đổi sang Fulfilled.,
+,,,Verify Done DO OUT (Waiting - Partially ready) cho Merchant trả trước đủ Balance,,,Verify Done DO OUT (Waiting - Partially ready) cho Merchant trả trước đủ Balance,"Owner trả trước, Đủ balance. DO OUT Waiting reserve 1 phần.",,,,,,,,,1. FA done DO OUT.,balance: enough,"1. Tách DO thành công.
+2. Tiến hành done DO gốc.",
+,,,Verify Không thể done DO OUT (Waiting) do không đủ điều kiện,,,Verify Không thể done DO OUT (Waiting) do không đủ điều kiện,"Owner trả trước, KHÔNG đủ balance. DO OUT Waiting reserve 1 phần.",,,,,,,,,1. FA done DO OUT (trong DO detail).,balance: not enough,"1. Hiển thị popup Cannot done DO OUT.
+2. Không tách DO.",
+,,,Verify Charge shipping fee khi tính lại (New > Old),,,Verify Charge shipping fee khi tính lại (New > Old),Tất cả DO OUT của order đã done. New shipping fee > old shipping fee.,,,,,,,,,Check tổng shipping fee.,fee_diff: > 0,Hệ thống charge thêm shipping fee chênh lệch.,
+,,,,,,,,,,,,,,,,Check Invoices.,,Merchant trả trước: Invoice status = Paid.,
+,,,,,,,,,,,,,,,,,,Merchant trả sau: Invoice status = Open.,
+,,,Verify Refund shipping fee khi tính lại (New < Old),,,Verify Refund shipping fee khi tính lại (New < Old),Tất cả DO OUT của order đã done. New shipping fee < old shipping fee.,,,,,,,,,Check tổng shipping fee.,fee_diff: < 0,Hệ thống refund shipping fee chênh lệch.,
+,,,,,,,,,,,,,,,,Check Invoices.,,Merchant trả trước: Invoice status = Paid.,
+,,,,,,,,,,,,,,,,,,Merchant trả sau: Invoice status = Open.,
+,,,Verify Tính lại shipping fee khi có DO OUT bị Cancelled,,,Verify Tính lại shipping fee khi có DO OUT bị Cancelled,"1 order có 2 DO OUT: 1 Cancelled, 1 Done.",,,,,,,,,1. Check tổng shipping fee.,do_status: 1 cancelled,"1. Tính tổng phí dựa trên các DO OUT KHÔNG bị cancelled.
+2. Vẫn thực hiện Charge/Refund chênh lệch bình thường.",
+,,,Verify Không thu phí ship cho Order PlusBase,,,Verify Không thu phí ship cho Order PlusBase,"Order PlusBase, tất cả DO OUT đã done. Phí ship thay đổi.",,,,,,,,,1. Check Invoices.,order_type: PlusBase,1. KHÔNG tạo Invoice charge/refund shipping fee (Bỏ qua cho đơn PlusBase).,

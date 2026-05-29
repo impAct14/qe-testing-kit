@@ -1,0 +1,2948 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+66967,1260,SB_PRO_SP_218,[Sbase\_BulkUpdate] Sync Create bulk update thành công khi filter theo `product title` và relation `contains` với action `Remove from collection`,0,,[Sbase\_BulkUpdate] Sync Create bulk update thành công khi filter theo `product title` và relation `contains` với action `Remove from collection`,"-Login on shop test + shop: sbase-manual-collection - acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{ - acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x - Vào màn hình `Products` chọn Bulk update -> `Create an update`",1,0,0,0,50,55,,0,"1. Filter chọn `Product Title` với relation `contains` và Conditon nhập : `Product A`
+2. Action chọn `Remove from collection`
+3. List collection hiển thị: Collection1
+4. Chọn Collection 01
+5. Click button `Preview bulk update`
+6. Verify thông tin hiển thị trong màn `Preview bulk update`
+","* Product A, Product B, Campaign A : nằm trong Collection 01 Với collection 01 là manual
+","1. Chỉ hiển thị các collection được tạo mới với manual
+2. Mở màn hình `Preivew bulk update`
+3. 
+4. Filter: Product title contains `Product A`
+5. Action: Remove from collection
+6. Sample matching products: Product A
+",50
+,,,,,,,,,,,,,,,,"Click on `Start bulk update` chọn `Update`
+
+",,"Đóng màn hình `Preview bulk update` và chuyển sang màn list `Update`
+
+",50
+,,,,,,,,,,,,,,,,"Verify thông tin tại màn hình list `Update` sau khi thực hiên bulk update
+
+",,"Màn list `Update` hiển thị thông tin các cột như sau: - Status: hiển thị icon `done` - Filter: Product title contains `Product A` - Update for : All variant - Action: Remove from collection - Number of updated product : 1 - Create at: `Hiển thị thời gian tạo bulk update`
+
+",50
+,,,,,,,,,,,,,,,,"1. All product -> Sreach product với title `Product A`
+2. Click vào `Product A` để mở Detail
+3. Tại mục `Collection` verify collection của product A
+",,"* Product A không hiển thị Collection 01
+",50
+,,,,,,,,,,,,,,,,"1. All product -> Collection -> Sreach collection 01
+2. Click vào Collection 01 để mở detail
+3. Tai list Product verify Product A
+",,"-Product A không nằm trong list product của Collection 01
+
+",50
+,,,,,,,,,,,,,,,,"1. View Collection 01 ngoài SF
+2. Verify product A trong collection
+",,"-Product A không nằm trong list product của Collection 01
+
+",50
+,,,,,,,,,,,,,,,,"Verify tương tự trong product detail và SF với Product B và campaign A
+
+",,"Product B và Campaign A không được update
+
+",50
+66966,1260,SB_PRO_SP_217,[Sbase\_BulkUpdate] Sync Create bulk update thành công khi filter theo `product title` và relation `contains` với action ` Add to collection`,0,,[Sbase\_BulkUpdate] Create bulk update thành công khi filter theo `product title` và relation `contains` với action ` Add to collection`,"-Login on shop test 
++ shop: sbase-manual-collection
+ - acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x
+
+- Vào màn hình `Products` chọn Bulk update -> `Create an update`
+",1,0,0,0,50,55,,0,"1. Filter chọn `Product Title` với relation `contains` và Conditon nhập : `Product A`
+2. Action chọn `Add to collection`
+3. List collection hiển thị: Collection1
+4. Chọn Collection 01
+5. Click button `Preview bulk update`
+6. Verify thông tin hiển thị trong màn `Preview bulk update`
+","* Product A, Product B, Campaign A : 
+-Collection 01 ( manual)
+* Collection 02 (auto)
+","1. Chỉ hiển thị các collection được tạo mới với manual
+2. Mở màn hình `Preivew bulk update`
+3. 
+4. Filter: Product title contains `Product A`
+5. Action: Add to collection
+6. Sample matching products: Product A
+",50
+,,,,,,,,,,,,,,,,"Click on `Start bulk update` chọn `Update`
+
+",,"Đóng màn hình `Preview bulk update` và chuyển sang màn list `Update`
+
+",50
+,,,,,,,,,,,,,,,,"Verify thông tin tại màn hình list `Update` sau khi thực hiên bulk update
+
+",,"Màn list `Update` hiển thị thông tin các cột như sau:
+- Status: hiển thị icon `done`
+- Filter: Product title contains `Product A`
+- Update for : All variant
+- Action: Add to collection
+- Create at: `Hiển thị thời gian tạo bulk update`
+
+",50
+,,,,,,,,,,,,,,,,"1. All product -> Sreach product với title `Product A`
+2. Click vào `Product A` để mở Detail
+3. Tại mục `Collection` verify collection của product A
+",,"* Product A có collection là Collection 01
+",50
+,,,,,,,,,,,,,,,,"1. All product -> Collection -> Sreach collection 01
+2. Click vào Collection 01 để mở detail
+3. Tai list Product verify Product A
+",,"-Product A có nằm trong list product của Collection 01
+
+",50
+,,,,,,,,,,,,,,,,"1. View Collection 01 ngoài SF
+2. Verify product A trong collection
+",,"-Product A có nằm trong list product của Collection 01
+
+",50
+,,,,,,,,,,,,,,,,"Verify tương tự trong product detail và SF với Product B và campaign A
+
+",,"Product B và Campaign A không được update 
+
+",50
+66210,1260,SB_PRO_SP_229,[Performance] Check sync khi bulk update thông tin nhiều product,0,,,"1. Login shop test:   
++ shop: shopbase-sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+Shop chứa 2000 products có title  ""Edit product""  
+2. Vào màn hình `Products` chọn Bulk update -> `Create an update`",1,0,0,,50,55,,0,"1. Filter chọn `Product Title` với relation `contains` và Conditon nhập : ""Product A""
+2. Action chọn `Change product description to` Nhập description: Update
+3. add thêm action : Click on btn `Add action`
+4. Add tag: Tag\_01
+5. Add collection: Collection\_01
+6. Change price to : 30
+7. Change Product Vendor : Update\_vendor
+8. Change theme template to : Template\_01
+9. Click button `Preview bulk update`
+10. Verify thông tin hiển thị trong màn `Preview bulk update`
+",,"1. Mở màn hình `Preivew bulk update`
+2. 
+3. Filter: Product title contains `Product A`
+4. Action: Change product description to Add tag Add collection Change price to Change Product Vendor Change theme template to
+5. Sample matching products: Product A
+",50
+,,,,,,,,,,,,,,,,"Click on `Start bulk update` chọn `Update  
+Verify thông tin tại màn hình list Update sau khi thực hiên bulk update`",,"Đóng màn hình `Preview bulk update` và chuyển sang màn list `Update`  
+Màn list `Update` hiển thị thông tin các cột như sau: - Status: hiển thị icon `done` - Filter: Product title contains `Product A` - Update for : All variant - Action: Change product description to Add tag Add collection Change price to Change Product Vendor Change theme template to - Number of updated product : 1 - Create at: `Hiển thị thời gian tạo bulk update`",50
+,,,,,,,,,,,,,,,,"1. All campaign -> Sreach product với title  ""Edit product""
+2. Click vào product ""Product A"" để mở Detail
+3. Verify product
+",,Product A hiển thị - Description : Update - tag: Tag\_01 - collection: Collection\_01 - price : 30 - Vendor : Update\_vendor - theme template : Template\_01,50
+,,,,,,,,,,,,,,,,"1. View Product A ngoài SF
+2. Verify product A
+",,Product A hiển thị - Description : Update - tag: Tag\_01 - collection: Collection\_01 - price : 30 - Vendor : Update\_vendor - theme template : Template\_01,50
+,,,,,,,,,,,,,,,,"View Collection\_01 ngoài SF  
+https://shopbase-sync.onshopbase.com/collections/collection-01?from-dashboard=1",,"Collection sync đủ 2000 product , check thời gian sync < 5 phút",50
+66179,1260,SB_PRO_SP_228,[Performance] Check sync khi update thông tin nhiều product,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,,50,55,,0,Click vào checkbox 2000 products,,Tích chọn product thành công. Hiển thị dropdown Action,50
+,,,,,,,,,,,,,,,,"Dropdown action, click vào Edit products option",,Đi đến màn hình Bulk editor : hiển thị đủ thông tin product,50
+,,,,,,,,,,,,,,,,Thực hiện thay đổi thông tin của các trường trong trang Bulk editor rồi Save lại,"[Tilte] = ""Edit product""  
+[Price] =100$",Save edit thành công,50
+,,,,,,,,,,,,,,,,"Vào storefront, search product với title ""Edit product""",,SF hiển thị 2000 products được sync thay đổi thông tin với price = 100$,50
+66178,1260,SB_PRO_SP_227,Check sync khi Create bulk update thành công khi filter theo `Product Tag` với Compare at price,0,,[Sbase\_BulkUpdate] Create bulk update thành công khi filter theo `Product Tag` với Compare at price,"-Login on shop test   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+- Vào màn hình `Products` chọn Bulk update -> `Create an update`",1,0,0,,50,55,,0,"1. Filter chọn `Product Title` với relation
+2. Action chọn Nhập text:
+3. Input: Theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>
+4. Click button `Preview bulk update`
+5. Verify thông tin hiển thị trong màn `Preview bulk update`
+",,"1. Mở màn hình `Preivew bulk update`
+2. Hiển thị các thông tin như khi thực hiện các action theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>
+",50
+,,,,,,,,,,,,,,,,Click on `Start bulk update` chọn `Update`,,Đóng màn hình `Preview bulk update` và quay trở lại màn `Create an Update`,50
+,,,,,,,,,,,,,,,,Verify thông tin tại màn hình list `Update` sau khi thực hiên bulk update,,"Màn list `Update` hiển thị thông tin các cột như sau:   
+- Status: hiển thị icon `done`   
+- Filter: theo link   
+- Update for : All variant   
+- Action: theo link   
+- Number of updated product : theo link   
+- Create at: `Hiển thị thời gian tạo bulk update`  
+Link: Product được update đúng như bulk update theo link  <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>",50
+,,,,,,,,,,,,,,,,"1. All campaign -> Sreach product với titile của product
+2. Click vào  để mở Detail
+3. Tại thông tin của product được update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>,50
+,,,,,,,,,,,,,,,,"1. View Product A ngoài SF
+2. Verify thông tin của product được update
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>,50
+66177,1260,SB_PRO_SP_226,Check sync khi Create bulk update thành công khi filter theo `Product Tag` với price thành công khi filter theo `Product Tag` với price,0,,[Sbase\_BulkUpdate] Create bulk update thành công khi filter theo `Product Tag` với price,"-Login on shop test   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+- Vào màn hình `Products` chọn Bulk update -> `Create an update`",1,0,0,,50,55,,0,"1. Filter chọn `Product Title` với relation
+2. Action chọn Nhập text:
+3. Input: Theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>
+4. Click button `Preview bulk update`
+5. Verify thông tin hiển thị trong màn `Preview bulk update`
+",,"1. Mở màn hình `Preivew bulk update`
+2. Hiển thị các thông tin như khi thực hiện các action theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>
+",50
+,,,,,,,,,,,,,,,,Click on `Start bulk update` chọn `Update`,,Đóng màn hình `Preview bulk update` và quay trở lại màn `Create an Update`,50
+,,,,,,,,,,,,,,,,Verify thông tin tại màn hình list `Update` sau khi thực hiên bulk update,,"Màn list `Update` hiển thị thông tin các cột như sau:   
+- Status: hiển thị icon `done`   
+- Filter: theo link   
+- Update for : All variant   
+- Action: theo link   
+- Number of updated product : theo link   
+- Create at: `Hiển thị thời gian tạo bulk update`  
+Link: Product được update đúng như bulk update theo link  <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>",50
+,,,,,,,,,,,,,,,,"1. All campaign -> Sreach product với titile của product
+2. Click vào  để mở Detail
+3. Tại thông tin của product được update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>,50
+,,,,,,,,,,,,,,,,"1. View Product A ngoài SF
+2. Verify thông tin của product được update
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>,50
+66176,1260,SB_PRO_SP_225,Check sync khi Create bulk update thành công khi filter theo `product title`  với Compare at price,0,,[Sbase\_BulkUpdate] Create bulk update thành công khi filter theo `product title`  với Compare at price,"-Login on shop test   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+- Vào màn hình `Products` chọn Bulk update -> `Create an update`",1,0,0,,50,55,,0,"1. Filter chọn `Product Title` với relation
+2. Action chọn Nhập text:
+3. Input: Theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>
+4. Click button `Preview bulk update`
+5. Verify thông tin hiển thị trong màn `Preview bulk update`
+",,"1. Mở màn hình `Preivew bulk update`
+2. Hiển thị các thông tin như khi thực hiện các action theo link
+3. <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>
+",50
+,,,,,,,,,,,,,,,,Click on `Start bulk update` chọn `Update`,,Đóng màn hình `Preview bulk update` và quay trở lại màn `Create an Update`,50
+,,,,,,,,,,,,,,,,Verify thông tin tại màn hình list `Update` sau khi thực hiên bulk update,,"Màn list `Update` hiển thị thông tin các cột như sau:   
+- Status: hiển thị icon `done`   
+- Filter: theo link   
+- Update for : All variant   
+- Action: theo link   
+- Number of updated product : theo link   
+- Create at: `Hiển thị thời gian tạo bulk update`  
+Link: Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>",50
+,,,,,,,,,,,,,,,,"1. All campaign -> Sreach product với titile của product
+2. Click vào  để mở Detail
+3. Tại thông tin của product được update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>,50
+,,,,,,,,,,,,,,,,"1. View Product A ngoài SF
+2. Verify thông tin của product được update
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>,50
+66144,1260,SB_PRO_SP_224,Check sync khi Create bulk update,0,,[Sbase\_BulkUpdate] Create bulk update thành công khi filter theo `product title`  với Price,"-Login on shop test   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+- Vào màn hình `Products` chọn Bulk update -> `Create an update`",1,0,0,,50,55,,0,"1. Filter chọn `Product Title` với relation
+2. Action chọn Nhập text:
+3. Input: Theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>
+4. Click button `Preview bulk update`
+5. Verify thông tin hiển thị trong màn `Preview bulk update`
+",,"1. Mở màn hình `Preivew bulk update`
+2. Hiển thị các thông tin như khi thực hiện các action theo link
+3. <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>
+",50
+,,,,,,,,,,,,,,,,Click on `Start bulk update` chọn `Update`,,Đóng màn hình `Preview bulk update` và quay trở lại màn `Create an Update`,50
+,,,,,,,,,,,,,,,,Verify thông tin tại màn hình list `Update` sau khi thực hiên bulk update,,"Màn list `Update` hiển thị thông tin các cột như sau:   
+- Status: hiển thị icon `done`   
+- Filter: theo link   
+- Update for : All variant   
+- Action: theo link   
+- Number of updated product : theo link   
+- Create at: `Hiển thị thời gian tạo bulk update`  
+Link: Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>",50
+,,,,,,,,,,,,,,,,"1. All campaign -> Sreach product với titile của product
+2. Click vào  để mở Detail
+3. Tại thông tin của product được update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>,50
+,,,,,,,,,,,,,,,,"1. View Product A ngoài SF
+2. Verify thông tin của product được update
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>,50
+66143,1260,SB_PRO_SP_223,Check sync khi filter product thành công trong màn bulk update,0,,[Sbase\_BulkUpdate] Verify filter product thành công trong màn bulk update,,1,0,0,,50,55,,0,"1. Filter chọn theo link với relation theo link
+2. Action chọn Nhập text:
+3. Input:
+4. Click button `Preview bulk update`
+5. Verify thông tin hiển thị trong màn `Preview bulk update`
+6. link : <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=732535592>
+",,"1. Mở màn hình `Preivew bulk update`
+2. Hiển thị các thông tin như khi thực hiện các action theo link
+3. <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=732535592>
+",50
+66125,1260,SB_PRO_SP_222,Check sync khi Create bulk update thành công khi filter theo `Product Tag`,0,,[Sbase\_BulkUpdate] Create bulk update thành công khi filter theo `Product Tag`,"-Login on shop test   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+- Vào màn hình `Products` chọn Bulk update -> `Create an update`",1,0,0,,50,55,,0,"1. Filter chọn `Product Title` với relation
+2. Action chọn Nhập text:
+3. Input: Theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>
+4. Click button `Preview bulk update`
+5. Verify thông tin hiển thị trong màn `Preview bulk update`
+",,"1. Mở màn hình `Preivew bulk update`
+2. Hiển thị các thông tin như khi thực hiện các action theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>
+",50
+,,,,,,,,,,,,,,,,Click on `Start bulk update` chọn `Update`,,Đóng màn hình `Preview bulk update` và quay trở lại màn `Create an Update`,50
+,,,,,,,,,,,,,,,,Verify thông tin tại màn hình list `Update` sau khi thực hiên bulk update,,"Màn list `Update` hiển thị thông tin các cột như sau:   
+- Status: hiển thị icon `done`   
+- Filter: theo link   
+- Update for : All variant   
+- Action: theo link   
+- Number of updated product : theo link   
+- Create at: `Hiển thị thời gian tạo bulk update`  
+Link: Product được update đúng như bulk update theo link  <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>",50
+,,,,,,,,,,,,,,,,"1. All campaign -> Sreach product với titile của product
+2. Click vào  để mở Detail
+3. Tại thông tin của product được update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>,50
+,,,,,,,,,,,,,,,,"1. View Product A ngoài SF
+2. Verify thông tin của product được update
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1288627699>,50
+66124,1260,SB_PRO_SP_221,Check sync khi Create Bulk update thành công khi filter theo `product title` với Product,0,,[Sbase\_BulkUpdate] Create bulk update thành công khi filter theo `product title`  với Product ,"-Login on shop test   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+- Vào màn hình `Products` chọn Bulk update -> `Create an update`",1,0,0,,50,55,,0,"1. Filter chọn `Product Title` với relation
+2. Action chọn Nhập text:
+3. Input: Theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>
+4. Click button `Preview bulk update`
+5. Verify thông tin hiển thị trong màn `Preview bulk update`
+",,"1. Mở màn hình `Preivew bulk update`
+2. Hiển thị các thông tin như khi thực hiện các action theo link
+3. <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>
+",50
+,,,,,,,,,,,,,,,,Click on `Start bulk update` chọn `Update`,,Đóng màn hình `Preview bulk update` và quay trở lại màn `Create an Update`,50
+,,,,,,,,,,,,,,,,Verify thông tin tại màn hình list `Update` sau khi thực hiên bulk update,,"Màn list `Update` hiển thị thông tin các cột như sau:   
+- Status: hiển thị icon `done`   
+- Filter: theo link   
+- Update for : All variant   
+- Action: theo link   
+- Number of updated product : theo link   
+- Create at: `Hiển thị thời gian tạo bulk update`  
+Link: Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>",50
+,,,,,,,,,,,,,,,,"1. All campaign -> Sreach product với titile của product
+2. Click vào  để mở Detail
+3. Tại thông tin của product được update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>,50
+,,,,,,,,,,,,,,,,"1. View Product A ngoài SF
+2. Verify thông tin của product được update
+",,Product được update đúng như bulk update theo link <https://docs.google.com/spreadsheets/d/1muBzt-tq9Cpnzw_L9OsoNTg-Ufot0qta9AnigVsaAmE/edit#gid=1431603109>,50
+66123,1260,SB_PRO_SP_220,Check sync khi Create Bulk update với nhiều Action,0,,[Create bulk update] Bulk update với nhiều Action,"-Login on shop test   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+- Vào màn hình `Products` chọn Bulk update -> `Create an update`",1,0,0,,50,55,,0,"1. Filter chọn `Product Title` với relation `contains` và Conditon nhập : `Product A`
+2. Action chọn `Change product description to` Nhập description: Update
+3. add thêm action : Click on btn `Add condition`
+4. Add tag: Tag\_01
+5. Add collection: Collection\_01
+6. Change price to : 30
+7. Change Product Vendor : Update\_vendor
+8. Change theme template to : Template\_01
+9. Click button `Preview bulk update`
+10. Verify thông tin hiển thị trong màn `Preview bulk update`
+","* Product A, Product B, Campaign A: Price là 50$
+","1. Mở màn hình `Preivew bulk update`
+2. 
+3. Filter: Product title contains `Product A`
+4. Action: Change product description to Add tag Add collection Change price to Change Product Vendor Change theme template to
+5. Sample matching products: Product A
+",50
+,,,,,,,,,,,,,,,,"Click on `Start bulk update` chọn `Update  
+Verify thông tin tại màn hình list Update sau khi thực hiên bulk update`",,"Đóng màn hình `Preview bulk update` và chuyển sang màn list `Update`  
+Màn list `Update` hiển thị thông tin các cột như sau: - Status: hiển thị icon `done` - Filter: Product title contains `Product A` - Update for : All variant - Action: Change product description to Add tag Add collection Change price to Change Product Vendor Change theme template to - Number of updated product : 1 - Create at: `Hiển thị thời gian tạo bulk update`",50
+,,,,,,,,,,,,,,,,"1. All campaign -> Sreach product với titile `Product A`
+2. Click vào `Product A` để mở Detail
+3. Verify product A
+",,Product A hiển thị - Description : Update - tag: Tag\_01 - collection: Collection\_01 - price : 30 - Vendor : Update\_vendor - theme template : Template\_01,50
+,,,,,,,,,,,,,,,,"1. View Product A ngoài SF
+2. Verify product A
+",,Product A hiển thị - Description : Update - tag: Tag\_01 - collection: Collection\_01 - price : 30 - Vendor : Update\_vendor - theme template : Template\_01,50
+,,,,,,,,,,,,,,,,Verify tương tự trong product detail và SF với Product B và campaign A,,Product B và Campaign A không được update,50
+66114,1260,SB_PRO_SP_219,Check sync khi Clone product Plusbase sang Plusbase,0,,,"1. Login shop test:  
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+1. Shop gốc là shopbase: shop-clone-plusbase01   
+- Product ""Product origin handle exist"": có handle là ""product-origin-handle-exist""  
+- Product ""Product origin""   
+2. Shop đích là shopbase: shop-clone-plusbase02 có:  
+product ""Product origin handle exist"" có handle là ""product-origin-handle-exist""",1,0,0,,50,55,,0,"* Tại màn list product store gốc
+* Tích chọn product ""Product origin handle exist"", ""Product origin""
+* Chọn Action ""Import product to another store""
+",,Hiển thị popup thông tin import https://mockingbot.in/app/ygjzyocx99lkszxko1elviwimtpau#screen=sa6f1b998fd04848eb6846f,50
+,,,,,,,,,,,,,,,,"* Chọn store đích là Shop đích
+* Chọn ""skip product"" khi trùng handle
+* Bỏ tích [keep Product ID tracking]
+* Click ""Import""
+",,"1. Màn list product Shop đích clone thành công 1 product:
+2. Products ""Product origin"" được clone thành công
+3. Product ""Product origin handle exist"" không được clone vì trùng handle
+4. Process hiển thị như sau http://joxi.ru/L21qRYqiwzeJD2
+",50
+,,,,,,,,,,,,,,,,"Tại Shop đích vào màn product detail Products ""Product origin""",,"Shop đích nhận được product: ""Product origin"" - Đầy đủ thông tin giống shop gốc   
+- Handle không bị thay đổi   
+- ID được gen mới  
+- Hiển thị đầy đủ số lượng variant",50
+,,,,,,,,,,,,,,,,"Tại Shop đích view Products ""Product origin"" ở StoreFront",,"Shop đích nhận được product: ""Product origin"" - Đầy đủ thông tin giống shop gốc - Handle không bị thay đổi - ID được gen mới - Hiển thị đầy đủ số lượng variant",50
+,,,,,,,,,,,,,,,,"* Thực hiện clone lại lần nữa như step trên nhưng tích chọn [keep Product ID tracking]
+",,"Tại Shop đích vào màn product detail product ""Product origin"" có hiện thêm Tag ""trackingIdProduct""   
+http://joxi.ru/nAyD9jDi9aZld2",50
+65996,1260,SB_PRO_SP_216,[Dmca] Check sync với Report DMCA platform Printbase,0,,,"1. Login shop test:  
+- acc trên prodtion :  
+Spay  
+[shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin](http://shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin)  
+[scancollection@mailinator.girl-viet.com](mailto:scancollection@mailinator.girl-viet.com) / 123123  
+Smp  
+<https://shop-aut-can-be-deleted-scancoll2.onshopbase.com/>  
+scancollection2@mailinator.girl-viet.com / 123123  
+  
+- acc trên stag : https://stagingdmcapb.stag.myshopbase.net/admin  
+[dmca@mailinator.com](mailto:dmca@mailinator.com)/123456",1,0,0,0,50,55,,0,"Tại màn [Campaign] >Click btn [Create campaign]  
+Hoàn thành các bước tạo ""Camp A""  
+Click button `Launch`
+
+",,"Save Camp thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào lại dashboard, mở màn ""Camp A"" Sửa title thành ""Camp A1"".   
+Click button `Save changes`   
+Tương tự Tạo Camp B1,Camp C1
+
+",,"Save edit product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Mở SF, vào mục dmca report http://joxi.ru/zANXEY9C1aqBpm
+
+",<https://stagingdmcasb.stag.myshopbase.net/policies/ip/form>,"Nhập thông tin report product A1,B1,C1 thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [Account Manager] - [DMCA]
+
+
+Click: ""Edit"" dmca report vừa tạo Tại trường `Product Status` chọn ""Approved""
+
+
+Kéo xuống mục Reported product: Camp A1 mục ""Approve"" chọn `Not yet reviewed` Camp B1 mục ""Approve"" chọn `Approved` Camp C1 mục ""Approve"" chọn `Disapproved`
+
+
+Click ""Update""
+
+",,"Lưu DMCA report thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Hiển thị Product moderation của ""Camp A1"" , ""Camp B1"" với thông tịn: Type = TM Risk = Red Status = new Sau 12h Camp A1,B1 bị xóa và có mail thông báo xóa cho merchant  
+  
+Gửi mail R1 và TM3 sau khi xóa theo template: https://docs.google.com/document/d/1JJs3-U9idR3ASP4chMXEno-C3m-Giy23drHcBOJ-4\_g/edit#heading=h.n8kibx4smjuh
+
+",50
+65995,1260,SB_PRO_SP_215,[Dmca] Check sync với Report DMCA platform Plusbase,0,,,"1. Login shop test:  
+- acc trên prodtion :  
+Spay  
+[shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin](http://shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin)  
+[scancollection@mailinator.girl-viet.com](mailto:scancollection@mailinator.girl-viet.com) / 123123  
+Smp  
+<https://shop-aut-can-be-deleted-scancoll2.onshopbase.com/>  
+scancollection2@mailinator.girl-viet.com / 123123  
+  
+- acc trên stag : https://stagingdmcapb.stag.myshopbase.net/admin  
+[dmca@mailinator.com](mailto:dmca@mailinator.com)/123456",1,0,0,0,50,55,,0,"Tại màn [All products] >Click btn[Add product] Nhập Title: `Product A` Click button `Save changes`
+
+",,"Save Product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào lại dashboard, mở màn ""Product A"" Sửa title thành ""Product A1"". Click button `Save changes` Tương tự Tạo product B1,product C1
+
+",,"Save edit product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Mở SF, vào mục dmca report http://joxi.ru/zANXEY9C1aqBpm
+
+",<https://stagingdmcasb.stag.myshopbase.net/policies/ip/form>,"Nhập thông tin report product A1,B1,C1 thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [Account Manager] - [DMCA]
+
+
+Click: ""Edit"" dmca report vừa tạo Tại trường `Product Status` chọn ""Approved""
+
+
+Kéo xuống mục Reported product: Prodict A1 mục ""Approve"" chọn `Not yet reviewed` Prodict B1 mục ""Approve"" chọn `Approved` Prodict C1 mục ""Approve"" chọn `Disapproved`
+
+
+Click ""Update""
+
+",,"Lưu DMCA report thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Hiển thị Product moderation của ""Product A1"" , ""Product B1"" với thông tịn: Type = TM Risk = Red Status = new Sau 12h product A1,B1 bị xóa và có mail thông báo xóa cho merchant Gửi mail R1 và TM3 sau khi xóa theo template: https://docs.google.com/document/d/1JJs3-U9idR3ASP4chMXEno-C3m-Giy23drHcBOJ-4\_g/edit#heading=h.n8kibx4smjuh
+
+",50
+65994,1260,SB_PRO_SP_214,[Dmca] Check sync với Report DMCA platform Shopbase,0,,,,1,0,0,0,50,55,,0,"Tại màn [All products] >Click btn[Add product] Nhập Title: `Product A` Click button `Save changes`
+
+",,"Save Product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào lại dashboard, mở màn ""Product A"" Sửa title thành ""Product A1"". Click button `Save changes` Tương tự Tạo product B1,product C1
+
+",,"Save edit product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Mở SF, vào mục dmca report http://joxi.ru/zANXEY9C1aqBpm
+
+",<https://stagingdmcasb.stag.myshopbase.net/policies/ip/form>,"Nhập thông tin report product A1,B1,C1 thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [Account Manager] - [DMCA]
+
+
+Click: ""Edit"" dmca report vừa tạo Tại trường `Product Status` chọn ""Approved""
+
+
+Kéo xuống mục Reported product: Prodict A1 mục ""Approve"" chọn `Not yet reviewed` Prodict B1 mục ""Approve"" chọn `Approved` Prodict C1 mục ""Approve"" chọn `Disapproved`
+
+
+Click ""Update""
+
+",,"Lưu DMCA report thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Hiển thị Product moderation của ""Product A1"" , ""Product B1"" với thông tịn: Type = TM Risk = Red Status = new Sau 12h product A1,B1 bị xóa và có mail thông báo xóa cho merchant Gửi mail R1 và TM3 sau khi xóa theo template: https://docs.google.com/document/d/1JJs3-U9idR3ASP4chMXEno-C3m-Giy23drHcBOJ-4\_g/edit#heading=h.n8kibx4smjuh
+
+",50
+65993,1260,SB_PRO_SP_213,"[Dmca] Check sync khi search product, scan high risk rule platform Spay",0,,,"1. Login shop test:  
+- acc trên prodtion :  
+Spay  
+[shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin](http://shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin)  
+[scancollection@mailinator.girl-viet.com](mailto:scancollection@mailinator.girl-viet.com) / 123123  
+Smp  
+<https://shop-aut-can-be-deleted-scancoll2.onshopbase.com/>  
+scancollection2@mailinator.girl-viet.com / 123123  
+  
+- acc trên stag : https://stagingdmcapb.stag.myshopbase.net/admin  
+[dmca@mailinator.com](mailto:dmca@mailinator.com)/123456",1,0,0,0,50,55,,0,"Tại màn [All products] >Click btn[Add product] Nhập Title: `Product A` Click button `Save changes`
+
+",,"Save Product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [TOS violation review] , [Search Products]
+
+
+Click: ""Expand filter options"" Nhập Title ""Product A"" Tích ""Platform type"" là ""Spay"" Click ""Filter""
+
+","<https://hive.stag.shopbase.net/admin/tos-violation-review/search?created_at_min=1657324800&created_at_max=1657497599&limit=72&platforms=printbase&sort_mode=DESC&sort_field=id&package_ids=33,34,75:>","Hiển thị kết quả chứa ""Product A"" tạo ở step trên
+
+",50
+,,,,,,,,,,,,,,,,"Vào lại dashboard, mở màn ""Product A"" Sửa title thành ""Product B"". Click button `Save changes`
+
+",,"Save edit product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [TOS violation review] , [Search Products]
+
+
+Click: ""Expand filter options"" Nhập Title ""Product B"" Tích ""Platform type"" là ""Spay"" Click ""Filter""
+
+",,"Hiển thị kết quả chứa ""Product B"" tạo ở step trên
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [High risk rules] Click ""Add new"" Nhập thông tin tạo rule. Click ""Create""
+
+","[Key word] : ""Product A""  
+[Platform] : Spay  
+[Apply for]: Product  
+[Violation Type]: TradeMark  
+[Risk Level]: Red","Tạo rule thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Không hiện Product moderation nào của ""Product A""
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [High risk rules] Click ""Add new"" Nhập thông tin tạo rule. Click ""Create""
+
+","[Key word] : ""Product B""  
+[Platform] : spay  
+[Apply for]: Product  
+[Violation Type]: TradeMark  
+[Risk Level]: Red","Tạo rule thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Hiển thị Product moderation của ""Product B"" chỉ của platform SMP. Sau 30 phút product B bị xóa và có mail thông báo xóa cho merchant
+
+",50
+65992,1260,SB_PRO_SP_212,"[Dmca] Check sync khi search product, scan high risk rule platform SMP",0,,,"1. Login shop test:  
+- acc trên prodtion :  
+Spay  
+[shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin](http://shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin)  
+[scancollection@mailinator.girl-viet.com](mailto:scancollection@mailinator.girl-viet.com) / 123123  
+Smp  
+<https://shop-aut-can-be-deleted-scancoll2.onshopbase.com/>  
+scancollection2@mailinator.girl-viet.com / 123123  
+  
+- acc trên stag : https://stagingdmcapb.stag.myshopbase.net/admin  
+[dmca@mailinator.com](mailto:dmca@mailinator.com)/123456",1,0,0,0,50,55,,0,"Tại màn [All products] >Click btn[Add product] Nhập Title: `Product A` Click button `Save changes`
+
+",,"Save Product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [TOS violation review] , [Search Products]
+
+
+Click: ""Expand filter options"" Nhập Title ""Product A"" Tích ""Platform type"" là ""SMP"" Click ""Filter""
+
+","<https://hive.stag.shopbase.net/admin/tos-violation-review/search?created_at_min=1657324800&created_at_max=1657497599&limit=72&platforms=printbase&sort_mode=DESC&sort_field=id&package_ids=33,34,75:>","Hiển thị kết quả chứa ""Product A"" tạo ở step trên
+
+",50
+,,,,,,,,,,,,,,,,"Vào lại dashboard, mở màn ""Product A"" Sửa title thành ""Product B"". Click button `Save changes`
+
+",,"Save edit product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [TOS violation review] , [Search Products]
+
+
+Click: ""Expand filter options"" Nhập Title ""Product B"" Tích ""Platform type"" là ""SMP"" Click ""Filter""
+
+",,"Hiển thị kết quả chứa ""Product B"" tạo ở step trên
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [High risk rules] Click ""Add new"" Nhập thông tin tạo rule. Click ""Create""
+
+","[Key word] : ""Product A""  
+[Platform] : SMP  
+[Apply for]: Product  
+[Violation Type]: Scam  
+[Risk Level]: Black","Tạo rule thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Không hiện Product moderation nào của ""Product A""
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [High risk rules] Click ""Add new"" Nhập thông tin tạo rule. Click ""Create""
+
+","[Key word] : ""Product B""  
+[Platform] : SMP  
+[Apply for]: Product  
+[Violation Type]: Scam  
+[Risk Level]: Black","Tạo rule thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Hiển thị Product moderation của ""Product B"" chỉ của platform SMP. Sau 30 phút product B bị xóa và có mail thông báo xóa cho merchant
+
+",50
+65991,1260,SB_PRO_SP_211,"[Dmca] Check sync khi search product, scan high risk rule platform Plusbase",0,,,"1. Login shop test:  
+- acc trên prodtion :  
+Spay  
+[shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin](http://shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin)  
+[scancollection@mailinator.girl-viet.com](mailto:scancollection@mailinator.girl-viet.com) / 123123  
+Smp  
+<https://shop-aut-can-be-deleted-scancoll2.onshopbase.com/>  
+scancollection2@mailinator.girl-viet.com / 123123  
+  
+- acc trên stag : https://stagingdmcapb.stag.myshopbase.net/admin  
+[dmca@mailinator.com](mailto:dmca@mailinator.com)/123456",1,0,0,0,50,55,,0,"Tại màn [All products] >Click btn[Add product] Nhập Title: `Product A` Click button `Save changes`
+
+",,"Save Product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [TOS violation review] , [Search Products]
+
+
+Click: ""Expand filter options"" Nhập Title ""Product A"" Tích ""Platform type"" là ""Plusbase"" Click ""Filter""
+
+","<https://hive.stag.shopbase.net/admin/tos-violation-review/search?created_at_min=1657324800&created_at_max=1657497599&limit=72&platforms=printbase&sort_mode=DESC&sort_field=id&package_ids=33,34,75:>","Hiển thị kết quả chứa ""Product A"" tạo ở step trên
+
+",50
+,,,,,,,,,,,,,,,,"Vào lại dashboard, mở màn ""Product A"" Sửa title thành ""Product B"". Click button `Save changes`
+
+",,"Save edit product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [TOS violation review] , [Search Products]
+
+
+Click: ""Expand filter options"" Nhập Title ""Product B"" Tích ""Platform type"" là ""Plusbase"" Click ""Filter""
+
+",,"Hiển thị kết quả chứa ""Product B"" tạo ở step trên
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [High risk rules] Click ""Add new"" Nhập thông tin tạo rule. Click ""Create""
+
+","[Key word] : ""Product A""  
+[Platform] : Plusbase  
+[Apply for]: Product  
+[Violation Type]: TradeMark  
+[Risk Level]: Yellow","Tạo rule thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Không hiện Product moderation nào của ""Product A""
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [High risk rules] Click ""Add new"" Nhập thông tin tạo rule. Click ""Create""
+
+","[Key word] : ""Product B""  
+[Platform] : Plusbase  
+[Apply for]: Product  
+[Violation Type]: TradeMark  
+[Risk Level]: Yellow","Tạo rule thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Hiển thị Product moderation của ""Product B"" chỉ của platform Plusbase. Sau 48h product B bị xóa và có mail thông báo xóa cho merchant
+
+",50
+65990,1260,SB_PRO_SP_210,"[Dmca] Check sync khi search product, scan high risk rule platform Printbase",0,,,"1. Login shop test:  
+- acc trên prodtion :  
+Spay  
+[shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin](http://shop-aut-can-be-deleted-sb-scancoll.onshopbase.com/admin)  
+[scancollection@mailinator.girl-viet.com](mailto:scancollection@mailinator.girl-viet.com) / 123123  
+Smp  
+<https://shop-aut-can-be-deleted-scancoll2.onshopbase.com/>  
+scancollection2@mailinator.girl-viet.com / 123123  
+  
+- acc trên stag : https://stagingdmcapb.stag.myshopbase.net/admin  
+[dmca@mailinator.com](mailto:dmca@mailinator.com)/123456",1,0,0,0,50,55,,0,"Tại màn [Campaign] >Click btn [Create campaign] Hoàn thành các bước tạo ""Camp A"" Click button `Launch`
+
+",,"Tạo ""Camp A"" thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [TOS violation review] , [Search Products]
+
+
+Click: ""Expand filter options"" Nhập Title ""Camp A"" Tích ""Platform type"" là ""Printbase"" Click ""Filter""
+
+","<https://hive.stag.shopbase.net/admin/tos-violation-review/search?created_at_min=1657324800&created_at_max=1657497599&limit=72&platforms=printbase&sort_mode=DESC&sort_field=id&package_ids=33,34,75:>","Hiển thị kết quả chứa ""Camp A"" tạo ở step trên
+
+",50
+,,,,,,,,,,,,,,,,"Vào lại dashboard, mở màn ""Camp A"" Sửa title thành ""Camp B"". Click button `Save changes`
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [TOS violation review] , [Search Products]
+
+
+Click: ""Expand filter options"" Nhập Title ""Camp B"" Tích ""Platform type"" là ""Printbase"" Click ""Filter""
+
+",,"Hiển thị kết quả chứa ""Camp B"" tạo ở step trên
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [High risk rules] Click ""Add new"" Nhập thông tin tạo rule. Click ""Create""
+
+","[Key word] : ""Camp A""  
+[Platform] : Printbase  
+[Apply for]: Product  
+[Violation Type]: Scam  
+[Risk Level]: Red","Tạo rule thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Không hiện Product moderation nào của ""Camp A""
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [High risk rules] Click ""Add new"" Nhập thông tin tạo rule. Click ""Create""
+
+","[Key word] : ""Camp B""  
+[Platform] : Printbase  
+[Apply for]: Product  
+[Violation Type]: Scam  
+[Risk Level]: Red","Tạo rule thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Hiển thị Product moderation của ""Camp B"" chỉ của platform Printbase. Sau 12h Camp B bị xóa và có mail thông báo xóa cho merchant
+
+",50
+65989,1260,SB_PRO_SP_209,"[Dmca] Check sync khi search product, scan high risk rule platform Shopbase",0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q",1,0,0,0,50,55,,0,"Tại màn [All products] >Click btn[Add product] Nhập Title: `Product A` Click button `Save changes`
+
+",,"Save Product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [TOS violation review] , [Search Products]
+
+
+Click: ""Expand filter options"" Nhập Title ""Product A"" Tích ""Platform type"" là ""Shopbase"" Click ""Filter""
+
+",,"Hiển thị kết quả chứa ""Product A"" tạo ở step trên
+
+",50
+,,,,,,,,,,,,,,,,"Vào lại dashboard, mở màn ""Product A"" Sửa title thành ""Product B"". Click button `Save changes`
+
+",,"Save edit product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào link hive, mục [TOS violation review] - [Search Products]
+
+
+Click: ""Expand filter options"" Nhập Title ""Product B"" Tích ""Platform type"" là ""Shopbase"" Click ""Filter""
+
+",,"Hiển thị kết quả chứa ""Product B"" tạo ở step trên
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [High risk rules] Click ""Add new"" Nhập thông tin tạo rule. Click ""Create""
+
+","[Key word] : ""Product A""  
+[Platform] : Shopbase  
+[Apply for]: Product  
+[Violation Type]: TradeMark  
+[Risk Level]: Black","Tạo rule thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Không hiện Product moderation nào của ""Product A""
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [High risk rules] Click ""Add new"" Nhập thông tin tạo rule. Click ""Create""
+
+","[Key word] : ""Product B""  
+[Platform] : Shopbase  
+[Apply for]: Product  
+[Violation Type]: TradeMark  
+[Risk Level]: Black","Tạo rule thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào mục [TOS violation review] - [Product moderation list]
+
+",,"Hiển thị Product moderation của ""Product B"" chỉ của platform Shopbase. Sau 30 phút product B bị xóa và có mail thông báo xóa cho merchant
+
+",50
+65988,1260,SB_PRO_SP_208,Check sync khi import product tick chọn override,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q",1,0,0,0,50,55,,0,"1. Vào màn hình `Products>All products` sau đó click Btn `Import`
+",,"Hiển thị popup như WF: https://i.imgur.com/M1cVONr.png
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vào Btn `Choose file` sau đó upload file import, và tick chọn override
+",file: <https://drive.google.com/drive/u/0/folders/1L61lZzww0WB2X2LLtNZOwh4BhwKOJ3Qw> ,"Upload file thành công
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vào Btn `Upload file`
+",,"Hiển thị popup có dạng:
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vào `Uplload file`
+",,"Hiển thị popup có dạng : https://i.imgur.com/Y05EjSB.png
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vào Btn `OK`
+",,"Hiển thị màn hình list product
+
+",50
+,,,,,,,,,,,,,,,,"1. Check hiển thị process ở popup import
+",,"Import `Completed` và hiển thị đủ số lượng product https://i.imgur.com/EhFBZ1A.png
+
+",50
+,,,,,,,,,,,,,,,,"1. Check hiển thị ảnh product ở màn hình list product
+",,"Đảm bảo những product có link ảnh work hiển thị đầy đủ, và số lượng product không thay đổi so với trước khi import
+
+",50
+,,,,,,,,,,,,,,,,"1. Mở màn hình product detail và check hiển thị ảnh product
+",,"Hiển thị đầy đủ ảnh product trong màn hình product detail
+
+",50
+,,,,,,,,,,,,,,,,"1. Check hiển thị ảnh variant
+",,"Đảm bảo những link ảnh variant đang work đều hiển thị đầy đủ
+
+",50
+,,,,,,,,,,,,,,,,"1. Check gửi mail sau khi import thành công
+",,"Sau khi import thành công, check mail có dạng https://i.imgur.com/xoZg0KK.png
+
+",50
+65987,1260,SB_PRO_SP_207,Check sync khi import product,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q",1,0,0,0,50,55,,0,"1. Vào màn hình `Products>All products` sau đó click Btn `Import`
+",,"Hiển thị popup như WF: https://i.imgur.com/M1cVONr.png
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vào Btn `Choose file` sau đó upload file import
+",,"Upload file thành công
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vào Btn `Upload file`
+",,"Hiển thị popup có dạng: https://i.imgur.com/XDukfcR.png
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vào `Uplload file`
+",,"Hiển thị popup có dạng : https://i.imgur.com/Y05EjSB.png
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vào Btn `OK`
+",,"Hiển thị màn hình list product
+
+",50
+,,,,,,,,,,,,,,,,"1. Check hiển thị process ở popup import
+",,"Hiển thị popup có dạng : https://i.imgur.com/HVNTQsY.png
+
+",50
+,,,,,,,,,,,,,,,,"1. Check số lượng product ở màn hình list product và check hiển thị ảnh product
+",,"Hiển thị 1 product: https://i.imgur.com/TlXbdIP.png
+
+",50
+,,,,,,,,,,,,,,,,"1. Mở màn hình product detail của sản phẩm `Example T-shirt` sau đó check hiển thị ảnh variant
+",,"Hiển thị đầy đủ số lượng ảnh variant: https://i.imgur.com/WmYyR5G.png
+
+",50
+,,,,,,,,,,,,,,,,"1. Check hiển thị số lượng ảnh product trong màn hình product detail
+",,"Hiển thị 12 ảnh product https://monosnap.com/file/bJXuzELJV9cDQyim36qzsoVRnm1LIb
+
+",50
+,,,,,,,,,,,,,,,,"1. Check gửi mail sau khi import thành công
+",,"Sau khi import thành công, check mail có dạng https://i.imgur.com/xoZg0KK.png
+
+",50
+,,,,,,,,,,,,,,,,"1. View products ngoài SF sau đó Check hiển thị ảnh products và ảnh variant ngoài SF
+",,"Đảm bảo những link ảnh product và ảnh variant đang hoạt động đều hiển thị đầy đủ ngoài SF
+
+",50
+65986,1260,SB_PRO_SP_206,Check sync khi Clone Campaign Printbase sang Shopbase,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+- Shop gốc là Printbase : shop-clone-printbase01   
+- Shop đích là shopbase : shop-clone-shopbase02",1,0,0,0,50,55,,0,"Clone chọn ""Skip product"" khi trùng handle các product sau - Campaign origin - Campaign origin handle exist
+
+",,"Clone thành công 1 product. Process hiển thị ""Completed"" Imported 1/2 products. Skip 1 product
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra thông tin product được clone ở dashboard
+
+",,"Thông tin ảnh, price,variant.. của product sau được clone giống ở Shop gốc
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra thông tin product được clone ở StoreFront
+
+",,"Thông tin ảnh, price,variant.. của product sau được clone giống ở Shop gốc
+
+",50
+,,,,,,,,,,,,,,,,"* Thực hiện clone lại lần nữa như step trên nhưng tích chọn [keep Product ID tracking]
+",,"Tại Shop đích vào màn product detail có hiện thêm Tag ""trackingIdProduct"" http://joxi.ru/nAyD9jDi9aZld2
+
+",50
+65985,1260,SB_PRO_SP_205,Check sync khi Clone Campaign Shopbase sang Shopbase,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+- Shop gốc là shopbase : shop-clone-shopbase01   
+- Shop đích là shopbase: shop-clone-shopbase02",1,0,0,0,50,55,,0,"Clone chọn ""Skip product"" khi trùng handle các product sau - Campaign origin - Campaign origin handle exist
+
+",,"Clone thành công 1 product. Process hiển thị ""Completed"" Imported 1/2 products. Skip 1 product
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra thông tin product được clone ở dashboard
+
+",,"Shop đích nhận được product được clone: ""Campaign origin"" - Đầy đủ thông tin giống shop gốc - Số lượng Artwork không bị thiếu hoặc thừa (sau khi import thì artwork đi kèm với camp bao gồm các file png và psd được clone sang và xuất hiện trong Artwork Library) - Artwork không bị vỡ hay lỗi - Handle không bị thay đổi - ID được gen mới - Hiển thị đầy đủ các variant
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra thông tin product được clone ở StoreFront
+
+",,"Thông tin ảnh, price,variant.. của product sau được clone giống ở Shop gốc
+
+",50
+,,,,,,,,,,,,,,,,"* Thực hiện clone lại lần nữa như step trên nhưng tích chọn [keep Product ID tracking]
+",,"Tại Shop đích vào màn product detail có hiện thêm Tag ""trackingIdProduct"" http://joxi.ru/nAyD9jDi9aZld2
+
+",50
+65984,1260,SB_PRO_SP_204,Check sync khi Clone product Shopbase sang Shopbase,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+1. Shop gốc là shopbase: shop-clone-shopbase01   
+- Product ""Product origin handle exist"": có handle là ""product-origin-handle-exist""  
+- Product ""Product origin""   
+2. Shop đích là shopbase: shop-clone-shopbase02 có:  
+product ""Product origin handle exist"" có handle là ""product-origin-handle-exist""",1,0,0,0,50,55,,0,"* Tại màn list product store gốc
+* Tích chọn product ""Product origin handle exist"", ""Product origin""
+* Chọn Action ""Import product to another store""
+",,"Hiển thị popup thông tin import https://mockingbot.in/app/ygjzyocx99lkszxko1elviwimtpau#screen=sa6f1b998fd04848eb6846f
+
+",50
+,,,,,,,,,,,,,,,,"* Chọn store đích là Shop đích
+* Chọn ""skip product"" khi trùng handle
+* Bỏ tích [keep Product ID tracking]
+* Click ""Import""
+",,"1. Màn list product Shop đích clone thành công 1 product:
+2. Products ""Product origin"" được clone thành công
+3. Product ""Product origin handle exist"" không được clone vì trùng handle
+4. Process hiển thị như sau http://joxi.ru/L21qRYqiwzeJD2
+",50
+,,,,,,,,,,,,,,,,"Tại Shop đích vào màn product detail Products ""Product origin""
+
+",,"Shop đích nhận được product: ""Product origin"" - Đầy đủ thông tin giống shop gốc - Handle không bị thay đổi - ID được gen mới - Hiển thị đầy đủ số lượng variant
+
+",50
+,,,,,,,,,,,,,,,,"Tại Shop đích view Products ""Product origin"" ở StoreFront
+
+",,"Shop đích nhận được product: ""Product origin"" - Đầy đủ thông tin giống shop gốc - Handle không bị thay đổi - ID được gen mới - Hiển thị đầy đủ số lượng variant
+
+",50
+,,,,,,,,,,,,,,,,"* Thực hiện clone lại lần nữa như step trên nhưng tích chọn [keep Product ID tracking]
+",,"Tại Shop đích vào màn product detail product ""Product origin"" có hiện thêm Tag ""trackingIdProduct"" http://joxi.ru/nAyD9jDi9aZld2
+
+",50
+65977,1260,SB_PRO_SP_197,Check sync collection khi sort Manual - Move to position,0,,Check sync collection khi sort Manual - Move to position,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+Đã tạo cam ""Collection auto"" có chứa product đang theo thứ tự Product\_01, Product\_02, Product\_03 ",1,0,0,0,50,55,,0,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Manual ""
+3. Chọn Product\_03
+4. Click ""Move to position"" > 1
+5. Click btn [Refresh]
+",,"Verify hiển thị danh sách product hiển thị theo thứ tự Product\_03, Product\_01, Product\_02
+
+",50
+,,,,,,,,,,,,,,,,"1. Check thứ tự product trong collection ""Collection auto"" trên SF
+",,"SF : verify thứ tự danh sách product theo thứ tự Product\_03, Product\_01, Product\_02
+
+",50
+65976,1260,SB_PRO_SP_196,Check sync collection khi sort Manual - Move to position,0,,Check sync collection khi sort Manual - Move to position,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+Đã tạo cam ""Collection auto"" có chứa product đang theo thứ tự Product\_01, Product\_02, Product\_03 ",1,0,0,0,50,55,,0,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Manual ""
+3. Chọn Product\_03
+4. Click ""Move to position"" > 1
+5. Click btn [Refresh]
+",,"Verify hiển thị danh sách product hiển thị theo thứ tự Product\_03, Product\_01, Product\_02
+
+",50
+,,,,,,,,,,,,,,,,"1. Check thứ tự product trong collection ""Collection auto"" trên SF
+",,"SF : verify thứ tự danh sách product theo thứ tự Product\_03, Product\_01, Product\_02
+
+",50
+65975,1260,SB_PRO_SP_195,Check sync collection khi sort Manual - Move to buttom,0,,Check sync collection khi sort Manual - Move to buttom,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+Đã tạo cam ""Collection auto"" có chứa product đang theo thứ tự Product\_01, Product\_02, Product\_03.... Product 100",1,0,0,0,50,55,,0,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Manual ""
+3. Chọn Product\_02, Product\_01
+4. Click ""Move to buttom""
+5. Click btn [Refresh]
+",,"Verify hiển thị danh sách product hiển thị theo thứ tự Product\_03, Product\_01,Product\_02
+
+",50
+,,,,,,,,,,,,,,,,"1. Check thứ tự product trong collection ""Collection auto"" trên SF
+",,"SF : verify thứ tự danh sách product theo thứ tự Product\_03, Product\_01,Product\_02
+
+",50
+,,,,,,,,,,,,,,,,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Manual ""
+3. Chọn > 50 product
+4. Click ""Move to buttom""
+5. Click btn [Refresh]
+",Chọn 99 product,"Verify hiển thị danh sách product hiển thị theo thứ tự producy 100, product 1, product 2, ... product 99
+
+",50
+65974,1260,SB_PRO_SP_194,Check sync collection khi sort Manual - Move top,0,,Check sync collection khi sort Manual - Move top,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+Đã tạo cam ""Collection auto"" có chứa product đang theo thứ tự Product\_01, Product\_02, Product\_03 ",1,0,0,0,50,55,,0,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Manual ""
+3. Chọn Product\_03
+4. Click ""Move to top""
+5. Click btn [Refresh]
+",,"Verify hiển thị danh sách product hiển thị theo thứ tự Product\_03, Product\_01, Product\_02
+
+",50
+,,,,,,,,,,,,,,,,"1. Check thứ tự product trong collection ""Collection auto"" trên SF
+",,"SF : verify thứ tự danh sách product theo thứ tự Product\_03, Product\_01, Product\_02
+
+",50
+65973,1260,SB_PRO_SP_193,Check sync collection khi sort Oldest,0,,Check sync collection khi sort Oldest,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+Đã tạo cam ""Collection auto"" có chứa product Product\_01, Product\_02, Product\_03 ",1,0,0,0,50,55,,0,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Oldest""
+3. Click btn [Refresh]
+",,"Verify hiển thị danh sách product theo thứ tự Oldest==> theo thời gian tạo từ product cũ tới mới
+
+",50
+,,,,,,,,,,,,,,,,"1. Check thứ tự product trong collection ""Collection auto"" trên SF
+",,"SF : verify thứ tự danh sách product theo thứ tự Oldest
+
+",50
+65972,1260,SB_PRO_SP_192,Check sync collection khi sort Newest,0,,Check sync collection khi sort Newest,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+Đã tạo cam ""Collection auto"" có chứa product Product\_01, Product\_02, Product\_03 ",1,0,0,0,50,55,,0,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Newest""
+3. Click btn [Refresh]
+",,"Verify hiển thị danh sách product theo thứ tự Newest ==> theo thời gian tạo product từ mới nhất
+
+",50
+,,,,,,,,,,,,,,,,"1. Check thứ tự product trong collection ""Collection auto"" trên SF
+",,"SF : verify thứ tự danh sách product theo thứ tự Newest
+
+",50
+65971,1260,SB_PRO_SP_191,Check sync collection khi sort Lowest price,0,,Check sync collection khi sort Lowest price,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+Đã tạo cam ""Collection auto"" có chứa product Product\_01, Product\_02, Product\_03 ",1,0,0,0,50,55,,0,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Lowest price ""
+3. Click btn [Refresh]
+",,"Verify hiển thị danh sách product theo thứ tự Lowest price
+
+",50
+,,,,,,,,,,,,,,,,"1. Check thứ tự product trong collection ""Collection auto"" trên SF
+",,"SF : verify thứ tự danh sách product theo thứ tự Lowest price
+
+",50
+65970,1260,SB_PRO_SP_190,Check sync collection khi sort Highest price,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+Đã tạo cam ""Collection auto"" có chứa product Product\_01, Product\_02, Product\_03 ",1,0,0,0,50,55,,0,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Highest price ""
+3. Click btn [Refresh]
+",,"Verify hiển thị danh sách product theo thứ tự Highest price
+
+",50
+,,,,,,,,,,,,,,,,"1. Check thứ tự product trong collection ""Collection auto"" trên SF
+",,"SF : verify thứ tự danh sách product theo thứ tự Highest price
+
+",50
+65969,1260,SB_PRO_SP_189,Check sync collection khi sort Product title Z-A,0,,Check sync collection khi sort Product title Z-A,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+Đã tạo cam ""Collection auto"" có chứa product Product\_01, Product\_02, Product\_03 ",1,0,0,0,50,55,,0,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Product title Z-A""
+3. Click btn [Refresh]
+",,"Verify hiển thị danh sách product theo thứ tự Z-A Product\_03, Product\_02 Product\_01
+
+",50
+,,,,,,,,,,,,,,,,"1. Check thứ tự product trong collection ""Collection auto"" trên SF
+",,"SF : verify thứ tự danh sách product theo thứ tự Z-A
+
+",50
+65968,1260,SB_PRO_SP_188,Check sync collection khi sort Product title A-Z,0,,Check sync collection khi sort Product title A-Z,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q  
+  
+Đã tạo cam ""Collection auto"" có chứa product Product\_01, Product\_02, Product\_03",1,0,0,0,50,55,,0,"1. Vào collection detail ""Collection auto""
+2. Chọn sort ""Product title A-Z""
+3. Click btn [Refresh]
+",,"Verify hiển thị danh sách product theo thứ tự A-Z Product\_01, Product\_01, Product\_03 ..
+
+",50
+,,,,,,,,,,,,,,,,"1. Check thứ tự product trong collection ""Collection auto"" trên SF
+",,"SF : verify thứ tự danh sách product theo thứ tự A-Z
+
+",50
+65967,1260,SB_PRO_SP_187,[Sync Product - Performance] Check sync đủ product trong TH collection nhiều product,0,,[Sync Product - Performance] Check sync đủ product trong TH collection nhiều product,"\*\*\* Đã tạo collection auto B có 200 producs với condition  
+1. Any condition Product tag > contains > test Có 100 product có price <50 và không có tag  
+1. Login shop test:  
++ shop: sbase-manual-collection  
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{  
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+2. Tại Menu: Chọn [Collections] > Click collection name [Collection B]",1,0,0,0,50,55,,0,"Update condition cho collection B 1. Any condition Product tag > contains > test Product price > is less than > 50
+
+",,"Verify SL product trong collection B hiển thị product có tag chứa test hoặc giá product nhỏ hơn 50 Tổng số product trong collection 300 products
+
+",50
+65966,1260,SB_PRO_SP_186,[Sync Product - Collection auto] Check product được bulk update để thỏa mãn condition của collection auto,0,,[Sync Product - Collection auto] Check product được bulk update để thỏa mãn condition của collection auto,"\*\* Đã tạo collection auto A với condition   
+1. All condition   
+2. Product tag > is equal to > Shopbase Product tiltle > contains > Product Product price > is equal to > 70 Product auto X có data:   
++ Tag : Test  
++ Vendor: shopbase   
++ product price : 70   
+1. Login shop test:   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{  
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+2. Tại Menu: Chọn Products",1,0,0,0,50,55,,0,"1. Tạo bulk update cho product auto X thành công Action : Add tag > Shopbase
+2. Check collection trong ""Product auto X"" detail
+",,"Collection trong product hiển thị có ""Collection auto A""
+
+",50
+,,,,,,,,,,,,,,,,"1. Check product trong ""Collection auto A"" detail
+",,"PList product trong collection trong đó có "" Product auto X ""
+
+",50
+,,,,,,,,,,,,,,,,"1. Open collection ""Collection auto A trên SF
+",,"SF : Hiển thị list danh sách product trong collection trong có có producut "" Product auto X"" Check thứ tự sort trong product trong collection sắp xếp đúng
+
+",50
+65965,1260,SB_PRO_SP_185,[Sync Product - Collection auto] Check product được import từ file CSV thỏa mãn condition của collection auto,0,,[Sync Product - Collection auto] Check product được import từ file CSV thỏa mãn condition của collection auto,"\*\*\*Đã tạo collection auto A với condition   
+1. All condition   
+2. Product tag > is equal to > Shopbase Product tiltle > contains > Product Product price > is equal to > 70 File import product CSV A có product : Product auto C có data:   
++ Tag : Shopbase   
++ Vendor: shopbase   
++ product price : 70  
+1. Login shop test:   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+2. Tại Menu: Chọn Products",1,0,0,0,50,55,,0,"1. Vào List product
+2. import CSV A thành công
+3. Open detail "" product auto C"" vừa import thành công
+4. Check collection trong product
+",,"Hiển thị collection : Collection auto A
+
+",50
+,,,,,,,,,,,,,,,,"1. Check collection detail ""Collection auto A""
+",,"Hiển thị list product thỏa mãn điều kiện condition trong có có product "" Product auto C""
+
+",50
+,,,,,,,,,,,,,,,,"1. Open collection ""Collection auto A trên SF
+",,"SF : Hiển thị list danh sách product trong collection trong có có producut "" Product auto C"" Check thứ tự sort trong product trong collection sắp xếp đúng
+
+",50
+65964,1260,SB_PRO_SP_184,[Sync Product - Collection auto] Check mutil condition trong collection auto,0,,[Sync Product - Collection auto] Check mutil condition trong collection auto,"\* Tạo mới product  
+- Product auto A có data:   
++ Tag : Shopbase   
++ Vendor: shopbase   
++ product price : 70   
+- Product auto B có data   
++ Tag : ABC   
++ vendor : product   
+1. Login shop test:   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{  
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x",1,0,0,0,50,55,,0,"Collection auto : Collection auto A 1. All condition 2. Update conditon: Product tag > is equal to > Shopbase Add thêm condition: Product tiltle > contains > Product Add thêm condition: Product price > is equal to > 70
+
+",,"Hiển thị tất cả các sp có product tag = Shopbase và product tile chứa Product và product price = 70 Product auto A thuộc collection
+
+",50
+,,,,,,,,,,,,,,,,"Collection auto 1. Any condition 2. Update conditon: Product tag > is equal to > Shopbase Add thêm condition: Product tiltle > contains > Product Add thêm condition: Product price > is equal to > 70
+
+",,"Hiển thị tất cả các sp có product tag = Shopbase hoặc product tile chứa Product hoặc product price = 70 Product auto A và Product auto B thuộc Collection
+
+",50
+65963,1260,SB_PRO_SP_183,[Sync product - Collection auto] Remove product ra ngoài collection auto rule Title từ edit tile product,0,,[Sync product - Collection auto] Remove product ra ngoài collection auto rule Title từ edit tile product,"Shop đã có  
+- Collection auto: ""Collection auto X""   
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase   
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type   
+product price > is equals to > 50   
+compare at price > is equals to > 50   
+weight > is equals to > 50  
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Product ""shopbase 02"" chỉ thỏa mãn điều kiện product Title  
+  
+1. Login shop test:   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{  
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x",1,0,0,0,50,55,,0,"1. Open product ""shopbase 02"" detail
+2. input [Title]
+3. Save product
+",,"Verify product detail không hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection không có product ""test product "" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" không có product ""test product""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65962,1260,SB_PRO_SP_182,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [Inventory stock] từ edit product,0,,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [Inventory stock] từ edit product,"Shop đã có  
+- Collection auto: ""Collection auto X""   
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase product tag > contains > test Tag product vendor > contains > test vendor product type > contains > test type product price > is equals to > 50 compare at price > is equals to > 50 weight > is equals to > 50 inventory stock > is equals to > 50 variant title > is equals to > Hoodie   
+- Tạo các product thuộc :Collection auto X""   
++ Test sync inventory stock : chỉ thỏa mãn điều kiện [Inventory stock]   
+1. Login shop test:   
++ shop: sbase-manual-collection   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x  
+2. Tại Menu: Chọn Products >> Click colection name [Test sync inventory stock",1,0,0,0,50,55,,0,"1. Open product""Test sync inventory stock"" detail 2.input [Inventory stock]
+2. Save product
+",,"Verify product detail không hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection không có product ""Test sync inventory stock"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" không có product ""Test sync inventory stock"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65961,1260,SB_PRO_SP_181,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [Weight] từ edit product,0,,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [Weight] từ edit product,"\*\*\* Shop đã có  
+- Collection auto: ""Collection auto X""   
++ mutil rule : any conditions  
++ Rule : product Title > contains> shopbase product tag > contains > test Tag product vendor > contains > test vendor product type > contains > test type product price > is equals to > 50 compare at price > is equals to > 50 weight > is equals to > 50 inventory stock > is equals to > 50 variant title > is equals to > Hoodie   
+- Tạo các product thuộc :Collection auto X""   
++ Test sync weight : chit thỏa mãn điều kiện [Weight]   
+1. Login shop test: + shop: sbase-manual-collection  
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: Pn!af{DO?5>AA1x   
+2. Tại Menu: Chọn Products >> Click colection name [Test sync weight]",1,0,0,0,50,55,,0,"1. Open product ""Test sync compare at"" detail 2.input [Weight]
+2. Save product
+",,"Verify product detail không hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection không có product ""Test sync weight"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" không có product ""Test sync weight"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65960,1260,SB_PRO_SP_180,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [Compare at price] từ edit product,0,,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [Compare at price] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Tạo các product thuộc :Collection auto X""   
++ Test sync compare at : chỉ thỏa mãn điều kiện [Compare at price] ",1,0,0,0,50,55,,0,"1. Open product ""Test sync compare at"" detail
+2. input [Compare at price]
+3. Save product
+",,"Verify product detail không hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection không có product ""Test sync compare at"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" không có product ""Test sync compare at"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65959,1260,SB_PRO_SP_179,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [product price] từ edit product,0,,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [product price] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Tạo các product thuộc :Collection auto X""   
++ Test sync product price : chỉ thỏa mãn điều kiện [product price] ",1,0,0,0,50,55,,0,"1. Open product ""Test sync product price"" detail 2.input [product price]
+2. Save product
+",,"Verify product detail không hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection không có product ""Test sync product price"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" không có product ""Test sync product price"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65958,1260,SB_PRO_SP_178,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [variant title] từ edit product,0,,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [variant title] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Tạo các product thuộc :Collection auto X""   
++ Test sync variant : chỉ thỏa mãn điều kiện [variant title] ",1,0,0,0,50,55,,0,"1. Open product ""Test sync variant"" detail
+2. edit variant Hoodie thành Unisex Tshirt
+3. Save product
+",,"Verify product detail không hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection không có product ""Test sync variant"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" không có product ""Test sync variant"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65957,1260,SB_PRO_SP_177,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [product type] từ edit product,0,,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [product type] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Tạo các product thuộc :Collection auto X""   
++ Test sync type : chỉ thỏa mãn điều kiện [ product type] ",1,0,0,0,50,55,,0,"1. Open product ""Test sync type"" detail
+2. input [Type] : null
+3. Save product
+",,"Verify product detail không hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection không có product ""Test sync type"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" không có product ""Test sync type"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65956,1260,SB_PRO_SP_176,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [product vendor] từ edit product,0,,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [product vendor] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Tạo các product thuộc :Collection auto X""   
++ Test sync vendor : chỉ thỏa mãn điều kiện [product vendor]",1,0,0,0,50,55,,0,"1. Open product ""Test sync vendor"" detail
+2. input [Vendor] null
+3. Save product
+",,"Verify product detail không hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection không có product ""Test sync vendor"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" không có product ""Test sync vendor""   
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65955,1260,SB_PRO_SP_175,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [product tag] từ edit product,0,,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [product tag] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Tạo product thuộc :Collection auto X""   
++ Test sync Tag : chỉ thỏa mãn điều kiện [product Tag] ",1,0,0,0,50,55,,0,"1. Open product ""Test sync Tag"" detail
+2. delete [Tag]
+3. Save product
+",,"Verify product detail không hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection không có product ""Test sync Tag"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" không có product ""Test sync Tag""   
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65954,1260,SB_PRO_SP_174,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [product title] từ edit tile product,0,,[Sync product - Collection auto] Remove product ra khỏi collection auto rule [product title] từ edit tile product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Tạo các product thuộc :Collection auto X"" + Shopbase : chỉ thỏa mãn 1 điều kiện [product title] ",1,0,0,0,50,55,,0,"1. Open product ""Shopbase"" detail
+2. input [Title]
+3. Save product
+",,"Verify product detail không hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection không có product ""Test sync"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" không có product ""Test sync ""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65953,1260,SB_PRO_SP_173,[Sync product - Collection auto] Add product vào collection auto rule [Inventory stock] từ edit product,0,,[Sync product - Collection auto] Add product vào collection auto rule [Inventory stock] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Product ""Test sync inventory stock"" không có trong trong collection ""Collection auto X"" ",1,0,0,0,50,55,,0,"1. Open product""Test sync inventory stock"" detail 2.input [Inventory stock]
+2. Save product
+",,"Verify product detail hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection có product ""Test sync inventory stock"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" có product ""Test sync inventory stock"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65952,1260,SB_PRO_SP_172,[Sync product - Collection auto] Add product vào collection auto rule [Weight] từ edit product,0,,[Sync product - Collection auto] Add product vào collection auto rule [Weight] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+ - Product ""Test sync weight"" không có trong trong collection ""Collection auto X""",1,0,0,0,50,55,,0,"1. Open product ""Test sync compare at"" detail 2.input [Weight]
+2. Save product
+",,"Verify product detail hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection có product ""Test sync weight"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" có product ""Test sync weight"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65951,1260,SB_PRO_SP_171,[Sync product - Collection auto] Add product vào collection auto rule [Compare at price] từ edit product,0,,[Sync product - Collection auto] Add product vào collection auto rule [Compare at price] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Product ""Test sync compare at"" không có trong trong collection ""Collection auto X""",1,0,0,0,50,55,,0,"1. Open product ""Test sync compare at"" detail 2.input [Compare at price]
+2. Save product
+",,"Verify product detail hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection có product ""Test sync compare at"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" có product ""Test sync compare at"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65950,1260,SB_PRO_SP_170,[Sync product - Collection auto] Add product vào collection auto rule [product price] từ edit product,0,,[Sync product - Collection auto] Add product vào collection auto rule [product price] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Product ""Test sync product price"" không có trong trong collection ""Collection auto X""",1,0,0,0,50,55,,0,"1. Open product ""Test sync product price"" detail 2.input [product price]
+2. Save product
+",,"Verify product detail hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection có product ""Test sync product price"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" có product ""Test sync product price"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65949,1260,SB_PRO_SP_169,[Sync product - Collection auto] Add product vào collection auto rule [variant title] từ edit product,0,,[Sync product - Collection auto] Add product vào collection auto rule [variant title] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Product ""Test sync variant"" không có trong trong collection ""Collection auto X"" ",1,0,0,0,50,55,,0,"1. Open product ""Test sync variant"" detail
+2. add variant
+3. Save product
+",,"Verify product detail hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection có product ""Test sync variant"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" có product ""Test sync variant"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65948,1260,SB_PRO_SP_168,[Sync product - Collection auto] Add product vào collection auto rule [product type] từ edit product,0,,[Sync product - Collection auto] Add product vào collection auto rule [product type] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie  
+- Product ""Test sync type"" không có trong trong collection ""Collection auto X""",1,0,0,0,50,55,,0,"1. Open product ""Test sync type"" detail
+2. input [Type]
+3. Save product
+",,"Verify product detail hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection có product ""Test sync type"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" có product ""Test sync type"" Thứ tự product hiển thị như trong Dashboard
+
+",50
+65947,1260,SB_PRO_SP_167,[Sync product - Collection auto] Add product vào collection auto rule [product vendor] từ edit product,0,,[Sync product - Collection auto] Add product vào collection auto rule [product vendor] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase  
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type  
+product price > is equals to > 50  
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie   
+- Product ""Test sync vendor"" không có trong trong collection ""Collection auto X"" ",1,0,0,0,50,55,,0,"1. Open product ""Test sync vendor"" detail
+2. input [Vendor]
+3. Save product
+",,"Verify product detail hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection có product ""Test sync vendor"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" có product ""Test sync vendor""   
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65946,1260,SB_PRO_SP_166,[Sync product - Collection auto] Add product vào collection auto rule [product tag] từ edit product,0,,[Sync product - Collection auto] Add product vào collection auto rule [product tag] từ edit product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""  
+ + mutil rule : any conditions   
++ Rule : product Title > contains> shopbase   
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type   
+product price > is equals to > 50   
+compare at price > is equals to > 50   
+weight > is equals to > 50  
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie   
+- Product ""Test sync Tag"" không có trong trong collection ""Collection auto X"" ",1,0,0,0,50,55,,0,"1. Open product ""Test sync Tag"" detail
+2. input [Tag]
+3. Save product
+",,"Verify product detail hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection có product ""Test sync Tag"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" có product ""Test sync Tag""   
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65945,1260,SB_PRO_SP_165,[Sync product - Collection auto] Add product vào collection auto rule [product title] từ edit tile product,0,,[Sync product - Collection auto] Add product vào collection auto rule [product title] từ edit tile product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- Collection auto: ""Collection auto X""   
++ mutil rule : any conditions   
++ Rule : product Title > contains> shopbase   
+product tag > contains > test Tag   
+product vendor > contains > test vendor   
+product type > contains > test type   
+product price > is equals to > 50   
+compare at price > is equals to > 50   
+weight > is equals to > 50   
+inventory stock > is equals to > 50   
+variant title > is equals to > Hoodie   
+- Product ""Test sync A"" không có trong trong collection ""Collection auto X"" ",1,0,0,0,50,55,,0,"1. Open product ""Test sync A"" detail
+2. input [Title]
+3. Save product
+",,"Verify product detail hiển thị Collection ""Collection auto X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection auto X"" detail
+",,"Verify danh sách product trong collection có product ""shopbase 01"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection auto X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection auto X"" có product ""shopbase 01 ""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65944,1260,SB_PRO_SP_164,[Sync product - Collection manual ]Remove product ra khỏi collection manual từ delete product,0,,[Sync product - Collection manual ]Remove product ra khỏi collection manual từ delete product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- collection manual : ""Collection manual X""   
+- Product ""Test sync B"" thuộc ""Collection manual X"" ",1,0,0,0,50,55,,0,"1. Vào màn hình product list
+2. Tìm kiếm product ""Test sync product B"" và xóa product
+3. Open Collection ""Collection manual X"" detail
+",,"Verify list product trong collection không có product ""Test sync B"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. View collection trên SF
+",,"Storefront : Hiển thị trong collection ""Collection manual X"" không có product ""Test sync B""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65943,1260,SB_PRO_SP_163,[Sync product - Collection manual] Remove product ra khỏi collection manual từ action remove collection ngoài list product,0,,[Sync product - Collection manual] Remove product ra khỏi collection manual từ action remove collection ngoài list product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- collection manual : ""Collection manual X""   
+- Product ""Test sync B"" không thuộc ""Collection manual X"" ",1,0,0,0,50,55,,0,"1. Vào list product
+2. Tìm kiếm product và select product ""Test sync B""
+3. Chọn action ""Add to collection""
+4. Chọn collection cần add "" Collection manual X""
+5. Save thành công
+6. Open product detail ""Test sync B"" detail
+",,"Không hiển thị collection ""Collection manual X"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"1. Open Collection ""Collection manual X"" detail
+",,"Verify list product trong collection không có product ""Test sync B"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. View collection trên SF
+",,"Storefront : Hiển thị trong collection ""Collection manual X"" không có product ""Test sync B""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65942,1260,SB_PRO_SP_162,[Sync product - Collection manual ] Remove product ra khỏi collection manual từ bulk update,0,,[Sync product - Collection manual ] Remove product ra khỏi collection manual từ bulk update,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- collection manual : ""Collection manual X""   
+- Product ""Test sync A"" không thuộc ""Collection manual X"" ",1,0,0,0,50,55,,0,"1. Vào Products > Bulk update
+2. Click Filter: Product title > Is equal to > Test sync A
+3. Action : Remove from collection > Collection manual X
+4. Bulk update thành công
+5. Open Collection ""Collection manual X"" detail
+",,"Verify list product trong collection không có product ""Test sync A"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. View collection trên SF
+",,"Storefront : Hiển thị trong collection ""Collection manual X"" không có product ""Test sync A""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+,,,,,,,,,,,,,,,,"1. Dashboard : mở product detail ""Test sync A"" Check collection trong product
+",,"Không hiển thị collection ""Collection manual X"" trong product detail
+
+",50
+65941,1260,SB_PRO_SP_161,[Sync product - Collection manual ] Remove product ra khỏi collection manual từ collection detail,0,,[Sync product - Collection manual ] Remove product ra khỏi collection manual từ collection detail,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- collection manual : ""Collection manual X""   
+- Product ""Test sync A"" không thuộc ""Collection manual X"" ",1,0,0,0,50,55,,0,"1. Open collection manual ""Collection manual X"" 2.Xóa product ""Test sync A"" trong list product của collection
+2. Click btn [Refresh]
+",,"Verify list product trong collection không có product ""Test sync A"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. View collection trên SF
+",,"Storefront : Hiển thị trong collection ""Collection manual X"" không có product ""Test sync A""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+,,,,,,,,,,,,,,,,"1. Dashboard : mở product detail ""Test sync A"" Check collection trong product
+",,"Không hiển thị collection ""Collection manual X"" trong product detail
+
+",50
+65940,1260,SB_PRO_SP_160,[Sync product - Collection manual ] Remove product ra khỏi collection manual từ product detail,0,,[Sync product - Collection manual ] Remove product ra khỏi collection manual từ product detail,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- collection manual : ""Collection manual X""   
+- Product ""Test sync A"" không thuộc ""Collection manual X"" ",1,0,0,0,50,55,,0,"1. Open product ""Test sync A"" detail
+2. Xóa collection ""Collection manual X"" vào trong product
+3. Save product
+",,"Trong product detail không hiển thị Collection ""Collection manual X""
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection manual X"" detail
+",,"Verify danh sách product trong collection không có product "" Test sync A"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection manual X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection manual X"" không có product ""Test sync A""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65939,1260,SB_PRO_SP_159,[Sync product - Collection manual] Add product vào collection manual từ add collection ngoài list product,0,,[Sync product - Collection manual] Add product vào collection manual từ add collection ngoài list product,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- collection manual : ""Collection manual X""   
+- Product ""Test sync A"" không thuộc ""Collection manual X"" ",1,0,0,0,50,55,,0,"1. Vào list product
+2. Tìm kiếm product và select product ""Test sync A""
+3. Chọn action ""Add to collection""
+4. Chọn collection cần add "" Collection manual X""
+5. Save thành công
+6. Open product detail ""Test sync A"" detail
+",,"Hiển thị collection ""Collection manual X"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"1. Open Collection ""Collection manual X"" detail
+",,"Verify list product trong collection có product ""Test sync A"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. View collection trên SF
+",,"Storefront : Hiển thị trong collection ""Collection manual X"" thêm product ""Test sync A""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65938,1260,SB_PRO_SP_158,[Sync product - Collection manual] Add product vào collection manual từ bulk update,0,,[Sync product - Collection manual] Add product vào collection manual từ bulk update,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- collection manual : ""Collection manual X""   
+- Product ""Test sync A"" không thuộc ""Collection manual X"" ",1,0,0,0,50,55,,0,"1. Vào Products > Bulk update
+2. Click Filter: Product title > Is equal to > Test sync A
+3. Action : Add to collection > Collection manual X
+4. Bulk update thành công
+5. Open Collection ""Collection manual X"" detail
+",,"Verify list product trong collection có product ""Test sync A"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. View collection trên SF
+",,"Storefront : Hiển thị trong collection ""Collection manual X"" thêm product ""Test sync A""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+,,,,,,,,,,,,,,,,"1. Dashboard : mở product detail ""Test sync A"" Check collection trong product
+",,"Hiển thị collection ""Collection manual X"" trong product detail
+
+",50
+65937,1260,SB_PRO_SP_157,[Sync product - Collection manual ]Add product vào collection manual từ collection detail,0,,[Sync product - Collection manual ]Add product vào collection manual từ collection detail,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- collection manual : ""Collection manual X""   
+- Product ""Test sync A"" không thuộc ""Collection manual X"" ",1,0,0,0,50,55,,0,"1. Open collection manual ""Collection manual X""
+2. Add thêm product ""Test sync A"" vào collection
+3. Click btn [Refresh]
+",,"Verify list product trong collection có product ""Test sync A"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. View collection trên SF
+",,"Storefront : Hiển thị trong collection ""Collection manual X"" thêm product ""Test sync A""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+,,,,,,,,,,,,,,,,"1. Dashboard : mở product detail ""Test sync A"" Check collection trong product
+",,"Hiển thị collection ""Collection manual X"" trong product detail
+
+",50
+65936,1260,SB_PRO_SP_156,[Sync product - Collection manual ] Add product vào collection từ product detail,0,,[Sync product - Collection manual ] Add product vào collection từ product detail,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- collection manual : ""Collection manual X""   
+- Product ""Test sync A"" không thuộc ""Collection manual X"" ",1,0,0,0,50,55,,0,"1. Open product ""Test sync A"" detail
+2. Add collection ""Collection manual X"" vào trong product
+3. Save product
+",,"Trong product detail hiển thị thêm ""Collection manual X"" vừa được add thêm http://joxi.ru/52a9e7lclDRV72
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection manual X"" detail
+",,"Hiển thị trong danh sách product thêm product "" Test sync A"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection manual X"" trên SF
+",,"Storefront : Hiển thị trong collection ""Collection manual X"" thêm product ""Test sync A""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+65935,1260,SB_PRO_SP_155,[Sync product - Collection manual ]TH add collection manual trong product detail,0,,[Sync product - Collection manual ]TH add collection manual trong product detail,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Shop đã có   
+- collection manual : ""Collection manual X""   
+- Product ""Test sync A"" không thuộc ""Collection manual X""   
+- Đang trong màn hình "" Product A"" detail",1,0,0,0,50,55,,0,"1. add collection ""Collection manual X"" vào trong product
+2. Save product
+",,"Trong product detail hiển thị thêm ""Collection manual X"" vừa được add thêm http://joxi.ru/52a9e7lclDRV72
+
+",50
+,,,,,,,,,,,,,,,,"1. List collection > open ""Collection manual X"" detail
+",,"Hiển thị trong danh sách product thêm product "" Test sync A"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"1. Open "" Collection manual X"" trên SF
+",,"SF : Hiển thị trong collection ""Collection manual X"" thêm product ""Test sync A""  
+và thứ tự product hiển thị như trong Dashboard
+
+",50
+65934,1260,SB_PRO_SP_154,Check sync trường Vendors,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.  
+Filter theo trường Vendors = ""shopbase""   
+Click ""Done""
+
+","Vendors = ""shopbase""","Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.  
+Filter theo nhiều Vendors   
+Click ""Done""
+
+","Vendors = ""shopbase"", ""printbase""","Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail   
+Edit trường Vendors = ""shopbase1""   
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Vendors = ""shopbase1""  
+Click ""Done""
+
+","Vendors = ""shopbase""","Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65933,1260,SB_PRO_SP_153,Check sync trường Variant SKU,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.   
+Filter theo trường Variant SKU chọn Contains = ""ProductSKU""  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Variant SKU Contains = ""ProductSKU""
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Variant SKU chọn ""Doesn't contain"" = ""ProductSKU"" Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Variant SKU ""Doesn't contain"" = ""ProductSKU""
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail   
+Edit Variant SKU thành ""Product""  
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Variant SKU chọn Contains = ""Product""  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65932,1260,SB_PRO_SP_152,Check sync trường Variant price,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.   
+Filter theo trường ""Variant price"" Equal to = 10   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Variant price"" More than = 10  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Variant price"" Les than = 10   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail   
+Edit trường ""Variant price"" = 15  
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Variant price"" Equal to = 15   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65931,1260,SB_PRO_SP_151,Check sync trường Variant inventory quantity,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.   
+Filter theo trường ""Variant inventory quantity"" Equal to = 10   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Variant inventory quantity"" More than = 10  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Variant inventory quantity"" Les than = 10   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail   
+Edit trường ""Variant inventory quantity"" = 15  
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Variant inventory quantity"" Equal to = 15   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65930,1260,SB_PRO_SP_150,Check sync trường Variant name,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.   
+Filter theo trường Variant name chọn Contains = ""Product varriant"" Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Variant name Contains = ""Product varriant""
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Variant name chọn ""Doesn't contain"" = ""Product varriant""   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Variant name ""Doesn't contain"" = ""Product varriant""
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail   
+Edit Variant name thành ""Product""   
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.  
+Filter theo trường Variant name chọn Contains = ""Product""   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65929,1260,SB_PRO_SP_149,Check sync trường Variant inventory tracker,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.  
+Filter theo trường Variant inventory tracker= yes   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Variant inventory tracker= yes
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Variant inventory tracker = no  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Variant inventory tracker = no
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail   
+Edit set Variant inventory tracker = ""Don't track inventory""   
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Variant inventory tracker = no   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65928,1260,SB_PRO_SP_148,Check sync trường Variant image,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.  
+Filter theo trường Variant image= Has image   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Variant image= Has image
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Variant image = Doesn't have image   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Variant image = Doesn't have image
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail   
+Edit xóa hết Variant image   
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Variant image = Doesn't have image   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65927,1260,SB_PRO_SP_147,Check sync trường Variant compare at price,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.   
+Filter theo trường ""Variant compare at price"" Equal to = 10  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Variant compare at price"" More than = 10   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Variant compare at price"" Les than = 10  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail  
+Edit trường ""Variant compare at price"" = 15  
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Variant compare at price"" Equal to = 15  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65926,1260,SB_PRO_SP_146,Check sync trường Variant barcode,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.  
+Filter theo trường Variant barcode chọn Contains = ""POD01""   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Variant barcode chọn Doesn't contain = ""POD01"" Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Variant barcode = Doesn't contain = ""POD01""
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail  
+Edit Variant barcode thành ""POD02""   
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Variant barcode: Contains = ""02""   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65925,1260,SB_PRO_SP_145,Check sync trường Title,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.   
+Filter theo trường Title: Contains = ""Product""   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Title= Contains
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.  
+Filter theo trường Title = Doesn't contain = ""Product""   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Title = Doesn't contain = ""Product""
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail   
+Edit Title thành ""Product 02""  
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.  
+Filter theo trường Title: Contains = ""02""  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 02""
+
+",50
+65924,1260,SB_PRO_SP_144,Check sync trường Product tags,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter. Filter theo trường Product tags = ""hoodie""  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter. Filter theo nhiều Product tags  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail Edit trường Product tags = ""hoodie""  
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter. Filter theo trường Product tags = ""hoodie""  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65923,1260,SB_PRO_SP_143,Check sync trường Product type,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter. Filter theo trường Product type = ""Polo""  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter. Filter theo nhiều Product type  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail Edit trường Product type = ""Polo""   
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter. Filter theo trường Product type = ""Polo""   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65922,1260,SB_PRO_SP_142,Check sync trường Image,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.   
+Filter theo trường image= Has image   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có image= Has image
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường image = Doesn't have image   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có image = Doesn't have image
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail  
+Edit xóa hết image   
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.  
+Filter theo trường image = Doesn't have image  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65921,1260,SB_PRO_SP_141,Check sync trường Custom option,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter.   
+Filter theo trường Custom option= yes  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Custom option= yes
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Custom option = no  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Custom option = no
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail   
+Edit xóa hết Custom option   
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Custom option = no  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65920,1260,SB_PRO_SP_140,Check sync trường Cost per item,0,,,"Login shop test: + shop: shopbase\_sync - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q Tại Menu: Chọn Products >chọn [All products]""",1,0,0,0,50,42,,0,"Click Filter.   
+Filter theo trường ""Cost per item"" Equal to = 10  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Cost per item"" More than = 10  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.  
+Filter theo trường ""Cost per item"" Les than = 10   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail   
+Edit trường ""Cost per item"" = 15  
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường ""Cost per item"" Equal to = 15   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65919,1260,SB_PRO_SP_139,Check sync trường Collection,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter. Filter theo trường Collection = ""Shirt""   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Click X bỏ data filter
+
+",,"Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter. Filter theo nhiều collection  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product đúng data filter
+
+",50
+,,,,,,,,,,,,,,,,"Scroll danh sách collection
+
+",,"Mỗi lần load được 50 collections  Sau khi scroll tiếp thì load được 50 collections  collection tiếp theo 
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail  
+Edit trường Collection = ""Shirt"" Click ""  
+Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.  
+Filter theo trường Collection = ""Shirt""  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65918,1260,SB_PRO_SP_138,"Check sync trường Available on Search Engine, Sitemap files",0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter. Filter theo trường Available on Search Engine, Sitemap files = yes  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Available on Search Engine, Sitemap files= yes
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail  
+Edit trường Available on Search Engine, Sitemap files = no   
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter.   
+Filter theo trường Available on Search Engine, Sitemap files = no  
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65917,1260,SB_PRO_SP_137,Check sync trường Available on Online Store,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click Filter. Filter theo trường Available on Online Store = yes   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có Available on Online Store = yes
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Product 01"" vào màn product detail Edit trường Available on Online Store = no  
+Click ""Save changes""
+
+",,"Save edit thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click Filter. Filter theo trường Available on Online Store = no   
+Click ""Done""
+
+",,"Filter thành công & đóng sizebar filter List product hiển thị product có ""Product 01""
+
+",50
+65916,1260,SB_PRO_SP_136,Sync khi Edit products,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click vào checkbox 1 product
+
+",,"Tích chọn product thành công. Hiển thị dropdown Action
+
+",50
+,,,,,,,,,,,,,,,,"Dropdown action, click vào Edit products option
+
+",,"Đi đến màn hình Bulk editor : hiển thị đủ thông tin product
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện thay đổi thông tin của các trường trong trang Bulk editor rồi Save lại
+
+",,"Save thành công
+
+",50
+,,,,,,,,,,,,,,,,"Search product by title on storefront
+
+",,"Màn hình search page, product detail page hiển thị đúng thông tin vửa edit
+
+",50
+,,,,,,,,,,,,,,,,"Tương tự các step trên, click  vào checkbox 100 products . Thực hiện thay đổi thông tin của các trường trong trang Bulk editor rồi Save lại",,Save edit thành công,50
+,,,,,,,,,,,,,,,,Search product by title on storefront,,"Màn hình search page, product detail page hiển thị đúng thông tin vửa edit",50
+65915,1260,SB_PRO_SP_135,Sync khi Make products avaliable,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click vào checkbox 5 product Unavailable
+
+",,"Tích chọn product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Action rồi chọn option Make products avaliable > Click Make products avaliable button
+
+",,Hiển thị message Published 5 products Product chuyển status từ unavaliable  --> avaliable Hiển thị số lượng = 5 avaliable  trên tab All product,50
+,,,,,,,,,,,,,,,,"Kiểm tra dữ liệu tại 2 tab:  Available products / Unavailable products
+
+",,"Các product được hiển thị tại tab Available  tại màn hình Products
+
+",50
+,,,,,,,,,,,,,,,,"Open Store Front. Search product vừa avaliable
+
+",,"Hiển thị sp trên SF
+
+",50
+65914,1260,SB_PRO_SP_134,Sync khi Make products unavaliable,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Import product on file  : <https://docs.google.com/spreadsheets/d/10ZzotJaj9daze6VF_ms2-X_1nYTJx1Rb9zkneNlEMTc/edit#gid=387576305> thành công  
+3. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Click vào checkbox 5 product Available
+
+",,"Tích chọn product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Action rồi chọn option Make products Unavaliable > Click Make products unavaliable button
+
+",,"Hiển thị message Published 5 products Product chuyển status từ avaliable --> unavaliable   
+Hiển thị số lượng product = 5 có tag Unavaliable ngay dưới tên product trên tab All product",50
+,,,,,,,,,,,,,,,,"Kiểm tra dữ liệu tại 2 tab: Available products / Unavailable products
+
+",,"Các product được hiển thị tại tab Unavailable  tại màn hình Products
+
+",50
+,,,,,,,,,,,,,,,,"Open Store Front. Search product vừa Unavaliable
+
+",,"Hiển thị message : Your search for ""{product\_name}"" did not yield any results. Không hiển thị sp trên SF
+
+",50
+65913,1260,SB_PRO_SP_133,Verify search product,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Search name product: like
+
+",Keyword : Unisex,"Hiển thị tất cả tên Product có chứa Unisex
+
+",50
+,,,,,,,,,,,,,,,,"Search name product: equal
+
+",Keyword : Unisex T-shirt,"Chỉ hiển thị product có tên là Unisex T-shirt
+
+",50
+,,,,,,,,,,,,,,,,"Search name product: not exist
+
+",Nhập tên product không tồn tại trong list product,"Hiển thị list product trống
+
+",50
+,,,,,,,,,,,,,,,,"Edit title product "" Unisex T-shirt"" thành ""Unisex Tank"".   
+Back màn list search lại
+
+",Keyword : Unisex Tank,"Hiển thị tất cả tên Product có chứa Unisex Tank
+
+",50
+65912,1260,SB_PRO_SP_132,Sync khi Delete products,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Tại Menu: Chọn Products >chọn [All products]"" Select n product (n là số lượng product)
+
+","1 product   
+5 product   
+all product","Product được select tương ứng với 1 hoặc 5 hoặc all product
+
+",1
+,,,,,,,,,,,,,,,,Click button Action Choose Delete selected products option > Click Delete button,,"Delete thành công product được chọn, hiển thị message ""
+
+Deleting n products on the background. Please refresh after a few minutes"" (n là số lượng product)  
+Tổng số product giảm đi 1 đơn vị
+",2
+,,,,,,,,,,,,,,,,"Open Store Front > Tại thanh search. Search product after delete
+
+",,"Hiển thị message : Your search for ""{product\_name}"" did not yield any results. Không hiển thị sp trên SF
+
+",50
+65911,1260,SB_PRO_SP_131,Check sync khi Duplicate product,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]  
+3. Product A với  
+- Title: `Product A`   
+- Description: `Description`   
+- Media: add url `https://vimeo.com/713797842`   
+- Pricing   
++ Price: 50   
++ Compare at price: 70   
++ Cost per item: 20   
+- Invertory + SKU: PH-AP-UnisexT-shirt-White-S-251857 + Barcode: products\_84821215 + Inventory : Don't track inventory   
+- Product availability` tích với: + Online store listing pages + Search Engine Bot Crawlers, Sitemap files   
+- Organization + Vendor: Product + Vender: Shopbase + Tags: all-over-print",1,0,0,0,50,42,,0,"1. Tại màn [All products] > sreach product vơi title `Product A`
+2. Click vào product A để mở detail
+",,"Hiển thị màn product A detail
+
+",50
+,,,,,,,,,,,,,,,,"1. Click button [Dupicate]
+2. Checkbox [Duplicate product medias]
+3. input Provide a name for your new product : Product B
+4. tick Duplicate product medias
+5. Click button [Duplicate]
+",,"Duplicate thành công Mở màn product detail của Product B
+
+",50
+,,,,,,,,,,,,,,,,"Verify Product info on product B
+
+",,"Product B hiển thị các thông tin giống product gốc là Product A: - Title: `Product B` - Description: `Description` - Media: add url `https://vimeo.com/713797842` - Pricing + Price: 50 + Compare at price: 70 + Cost per item: 20 - Invertory + SKU: PH-AP-UnisexT-shirt-White-S-251857 + Barcode: products\_84821215 + Inventory : Don't track inventory - Product availability` tích với: + Online store listing pages + Search Engine Bot Crawlers, Sitemap files - Organization + Vendor: Product + Vender: Shopbase + Tags: all-over-print
+
+",50
+,,,,,,,,,,,,,,,,"Verify product B info on SF
+
+",,"Hiển thị đủ thông tin trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,Search product by title on storefront,,Product displayed in result search page,50
+65910,1260,SB_PRO_SP_130,Sync khi Edit product thành công,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Tại màn [All products] Click vào màn product detail ""Product A""
+
+",,"Vào màn Product detail
+
+",50
+,,,,,,,,,,,,,,,,"Edit thông tin cho các trường thành - Title: `Product B` - Description: `Description Product B` - Media: add url `https://img.btdmp.com/10255/10255112/products/1638173832429.png` - Pricing + Price: 70 + Compare at price: 100 + Cost per item:30 - Invertory + SKU: UnisexT-shirt-White + Barcode: + Inventory : Don't track inventory - Product availability`tích với: 
++ Online store listing pages
++ Search Engine Bot Crawlers, Sitemap files
+- Organization
++ Product type: Product
++ Vender: Printbase
++ Tags: cotton
+2. Click button`Save changes`
+
+",,"Save Product thành công
+
+",50
+,,,,,,,,,,,,,,,,"1. Click icon `View`
+2. Verify Product ngoài SF
+",,"1. View product ngoài SF
+2. Thông tin product B hiển thị :
+3. Title: `Product B`
+4. Description: `Description Product B`
+5. Media: add url `https://img.btdmp.com/10255/10255112/products/1638173832429.png`
+6. Pricing
+7. Price: 70
+8. Compare at price: 100
+9. Cost per item:30
+10. Invertory
+11. SKU: UnisexT-shirt-White
+12. Barcode:
+13. Inventory : Don't track inventory
+14. Product availability` tích với:
+15. Online store listing pages
+16. Search Engine Bot Crawlers, Sitemap files
+17. Organization
+18. Product type: Product
+19. Vender: Printbase
+20. Tags: cotton
+",50
+,,,,,,,,,,,,,,,,"Search product by title on storefront
+
+",,"Product displayed in result search page
+
+",50
+65909,1260,SB_PRO_SP_129,Sync khi Add product thành công,0,,,"1. Login shop test:   
++ shop: shopbase\_sync   
+- acc trên prodtion : ""shopbase@beeketing.net"" / pass: ;|Xh!Hz&Hgh0/m{   
+- acc trên stag : ""shopbase@beeketing.net"" / pass: 7#d2L9b3SuuA\*%Q   
+2. Tại Menu: Chọn Products >chọn [All products]",1,0,0,0,50,42,,0,"Tại màn [All products] >Click btn[Add product]
+
+",,"Vào màn Product detail
+
+",50
+,,,,,,,,,,,,,,,,"1. Nhập thông tin cho các trường:
+2. Title: `Product A`
+3. Description: `Description`
+4. Media: add url `https://vimeo.com/713797842`
+5. Pricing
+6. Price: 50
+7. Compare at price: 70
+8. Cost per item: 20
+9. Invertory
+10. SKU: PH-AP-UnisexT-shirt-White-S-251857
+11. Barcode:
+12. Inventory : Don't track inventory
+13. Product availability` tích với:
+14. Online store listing pages
+15. Search Engine Bot Crawlers, Sitemap files
+16. Organization
+17. Product type: Product
+18. Vender: Shopbase
+19. Tags: all-over-print
+20. Click button `Save changes`
+",,"Save Product thành công
+
+",50
+,,,,,,,,,,,,,,,,"1. Click icon `View`
+2. Verify Product ngoài SF
+",,"1. View product ngoài SF
+2. Thông tin product A hiển thị :
+3. Title: `Product A`
+4. Description: `Description`
+5. Ảnh main là ảnh thumb của video `https://vimeo.com/713797842`
+6. Pricing
+7. Price: 50
+8. Compare at price: 70
+9. Cost per item: 20
+10. Invertory
+11. SKU:
+12. Barcode:
+13. Organization
+14. Product type: Product
+15. Vender: Shopbase
+16. Tags: all-over-print
+",50
+,,,,,,,,,,,,,,,,"Search product by title on storefront
+
+",,"Product displayed in result search page
+
+",50

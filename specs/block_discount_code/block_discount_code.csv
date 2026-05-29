@@ -1,0 +1,1735 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+97907,1871,SB_BDC_01,Check trạng thái mặc định khi kéo block discount vào web builder trang Product page,0,,"Check trạng thái mặc định khi kéo block discount vào web builder trang Product page
+
+","- Shop: au-block-discount.myshopbase.net   
+- Acc: front-qe-1@beeketing.net / Front@123  
+- Login dashboard -> Customize theme v3, page Product A  
+- Đã tạo Discount:  
++ 1 discount manual: DISCOUNT10 - giảm 10$  
++ 1 discount automatic: DISCOUNT5% - giảm 5%  
+- Product A thoải mãn điều kiện hiển thị tất cả các discount
+
+",1,0,0,0,1,188,346,0,"1. Click Insert panel -> Search block Discount
+
+",,"- Hiển thị block Discount trong Insert panel
+
+",50
+,,,,,,,,,,,,,,,,"2. Kéo thả block Discount vào webfront trang Home page -> Check data block discount tại Sidebar
+
+","                      
+
+","*Add block Discount vào webfront với các giá trị mặc định:  
+    + Tab Design:  
+  - Discount item:  
+    Layout: Ticket  
+   Lable color: Color 5  
+   Content color: Color 5  
+   Background = None  
+   Border: None  
+  - Common:  
+   Align = căn giữa  
+   Width = Auto  
+   Background = None   
+   Border = Small  
+   Opacity = 100  
+   Radius = 0  
+   Shadow = None  
+   Padding = 0,0,0,0   
+   Margin = 0,0,0,0  
+   + Tab Content:  
+  - Discount of: Specific product  
+  - Select product: Product A  
+  - Show collected discount: Bật* Mặc định mở tab Design
+
+",50
+,,,,,,,,,,,,,,,,"3. Check hiển thị block Discount tại webfront
+
+",,"Hiển thị tất cả các item trong block Discount dạng Ticket trong đó thứ tự hiển thị lần lượt:  
++ DISCOUNT5% tự động select, hiển thị nội dung discount 5% OFF  
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10  
+https://prnt.sc/AaW4NGd3iefe 
+
+",50
+97908,1871,SB_BDC_02,Check hiển thị Block Discount trường hợp có nhiều discount,0,,"Check hiển thị Block Discount trường hợp có nhiều discount 
+
+","- Shop: au-block-discount.myshopbase.net   
+- Acc: front-qe-1@beeketing.net / Front@123  
+- Login dashboard -> Customize theme v3, page Product A  
+- Đã tạo Discount theo thứ tự:  
++ 1 discount manual: DISCOUNT10 - giảm 10$  
++ 1 discount manual: SUMMER - giảm 10%  
++ 1 discount manual: GITF - buy product A tặng product B free  
++ 1 discount manual: FREESHIPPING  
++ 1 discount automatic: DISCOUNT5% - giảm 5%  
+- Product A thoải mãn điều kiện hiển thị tất cả các discount
+
+",0,0,0,0,2,188,346,0,"1. Click Insert panel -> Search block Discount
+
+",,"- Hiển thị block Discount trong Insert panel
+
+",50
+,,,,,,,,,,,,,,,,"2. Kéo thả block Discount vào webfront trang Home page -> Check data block discount tại Sidebar
+
+","                      
+
+","*Add block Discount vào webfront với các giá trị mặc định:  
+    + Tab Design:  
+  - Discount item:  
+    Layout: Ticket  
+   Lable color: Color 5  
+   Content color: Color 5  
+   Background = #000000  
+   Border: Small  
+  - Common:  
+   Align = căn giữa  
+   Width = Auto  
+   Background = None   
+   Border = Small  
+   Opacity = 100  
+   Radius = 0  
+   Shadow = None  
+   Padding = 0,0,0,0   
+   Margin = 0,0,0,0  
+   + Tab Content:  
+  - Discount of: Specific product  
+  - Select product: Product A  
+  - Show collected discount: Bật* Mặc định mở tab Design
+
+",50
+,,,,,,,,,,,,,,,,"3. Check hiển thị block Discount tại webfront
+
+",,"Hiển thị tất cả các item discount trong block Discount dạng Ticket trong đó thứ tự hiển thị lần lượt:  
++ DISCOUNT5% tự động select, hiển thị nội dung discount 5% OFF  
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10  
++ SUMMER không tự select, hiển thị button Copy, hiển thị:  SAVE $10  
++ GIFT: không tự select, hiển thị button Copy, hiển thị:  BUY PRODUCT A GET PRODUCT B FOR FREE  
++ FREESHIPPING: không tự select, hiển thị button Copy, hiển thị:  FREESHIPPING  
+https://prnt.sc/AaW4NGd3iefe 
+
+",50
+97909,1871,SB_BDC_03,Check hiển thị Block Discount trường hợp 1 discount apply cho nhiều product,0,,"Check hiển thị Block Discount trường hợp 1 discount apply cho nhiều product
+
+","- Shop: au-block-discount.myshopbase.net   
+- Acc: front-qe-1@beeketing.net / Front@123  
+- Login dashboard -> Customize theme v3  
+- Đã tạo Discount theo thứ tự:  
++ 1 discount manual: DISCOUNT10 - giảm 10$ - apply to: product A, B,C  
+- Product A thoải mãn điều kiện hiển thị tất cả các discount
+
+",0,0,0,0,3,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product page - source product A
+
+",,"- Hiển thị block Discount trong Insert panel
+
+",50
+,,,,,,,,,,,,,,,,"2. Check data block discount tại Sidebar
+
+","                      
+
+","   + Tab Content:  
+  - Discount of: Specific product  
+  - Select product: Product A  
+  - Show collected discount: Bật
+
+",50
+,,,,,,,,,,,,,,,,"3. Check hiển thị block Discount tại webfront
+
+",,"Hiển thị tất cả các block Discount dạng Ticket trong đó thứ tự hiển thị lần lượt:
+
+
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10
+
+",50
+,,,,,,,,,,,,,,,,"4. Đổi data source là product B
+
+",,"- Tại tab content:   
+  Discount of: Specific product  
+  Select product: Product B  
+  Show collected discount: Bật  
+- Tại webfront: Hiển thị  block Discount dạng Ticket :  
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10
+
+",50
+,,,,,,,,,,,,,,,,"5. Đổi data source là product C
+
+",,"- Tại tab content:   
+  Discount of: Specific product  
+  Select product: Product C  
+  Show collected discount: Bật  
+- Tại webfront: Hiển thị  block Discount dạng Ticket :  
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10
+
+",50
+,,,,,,,,,,,,,,,,"6. Đổi data source là product D
+
+",,"- Tại tab content:   
+  Discount of: Specific product  
+  Select product: Product D  
+  Show collected discount: Bật  
+- Tại webfront: Hiển thị  block Discount dạng Ticket dạng missing data:  
+KHÔNG hiển thị DISCOUNT10 
+
+",50
+97910,1871,SB_BDC_04,Check hiển thị Block Discount trường hợp không có product nào thỏa mãn điều kiện discount,0,,"Check hiển thị Block Discount trường hợp không có product nào thỏa mãn điều kiện discount
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Login dashboard -> Customize theme v3  
+
+- Đã tạo Discount theo thứ tự:  
+
++ 1 discount manual: DISCOUNT10 - giảm 10$ - apply to: product C
+
+",1,0,0,0,4,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product page - source product A
+
+",,"- Hiển thị block Discount trong Insert panel dạng missing data:  
+
+https://prnt.sc/8nT5poT5IHd6  
+
+",50
+,,,,,,,,,,,,,,,,"2. Đổi data source là product B
+
+",,"- Hiển thị block Discount trong Insert panel dạng missing data:  
+
+https://prnt.sc/8nT5poT5IHd6 
+
+",50
+97911,1871,SB_BDC_05,Verify thứ tự hiển thị discount trong block discount,0,,"Verify thứ tự hiển thị discount trong block discount
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Đã tạo Discount:  
+
++ 1 discount manual: DISCOUNT10 - giảm 10$ - inactive  
+
++ 1 discount automatic: DISCOUNT5% - giảm 5% - active  
+
++ 1 quantity discount: SOCIAL - mua 2 sản phẩm giảm 3% - chỉ dành cho Specific customer: front-qe-1@beeketing.net  
+
++ 1 discount manual: mua X get Y - mua product A tặng product B - publish  
+
++ 1 discount manual: WELCOME - giảm 10% đơn hàng đầu tiên - áp dụng từ ngày {today+1}  
+
+- Product A thoải mãn điều kiện hiển thị tất cả các discount
+
+",1,0,0,0,5,188,346,0,"1. Login dashboard -> Customize theme v3, page Product, source Product A -> Insert panel -> Kéo thả block Discount vào webfront trang Product detail product A -> Save
+
+",,"- Hiển thị block discount tại webfront với data source là Product A  
+
+- Hiển thị discount theo đúng thứ tự: Discount automatic > Discount manual > Discount chưa thỏa mãn điều kiện để apply  
+
+ + DISCOUNT5% - tự động select  
+
+ + Buy X get Y  
+
+ + WELCOME
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Đi đến cart page -> Add product A vào cart -> Kéo thả block discount vào cart page
+
+",,"- Hiển thị block discount tại webfront với data source là Product in cart  
+
+- Hiển thị discount theo đúng thứ tự: Discount automatic > Discount manual > Discount chưa thỏa mãn điều kiện để apply  
+
+ + DISCOUNT5% - tự động select  
+
+ + Buy X get Y  
+
+ + WELCOME
+
+",50
+,,,,,,,,,,,,,,,,"4. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"5. Đi đến trang Checkout  -> Kéo thả block discount vào cart page
+
+",,"- Hiển thị block discount tại webfront với data source là Product in cart  
+
+- Hiển thị discount theo đúng thứ tự: Discount automatic > Discount manual > Discount chưa thỏa mãn điều kiện để apply  
+
+ + DISCOUNT5% - tự động select  
+
+ + Buy X get Y  
+
+ + WELCOME
+
+",50
+,,,,,,,,,,,,,,,,"6. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+97912,1871,SB_BDC_06,Check trạng thái mặc định khi kéo block discount vào web builder trang Cart page và Checkout page,0,,"Check trạng thái mặc định khi kéo block discount vào web builder trang Cart page và Checkout page
+
+","- Shop: au-block-discount.myshopbase.net   
+- Acc: front-qe-1@beeketing.net / Front@123  
+- Login dashboard -> Customize theme v3, page cart  
+- Đã tạo Discount:  
++ 1 discount manual: DISCOUNT10 - giảm 10$  
++ 1 discount automatic: DISCOUNT5% - giảm 5%  
+- Product A thoải mãn điều kiện hiển thị tất cả các discount  
++ Đã add product A vào cart
+
+",0,0,0,0,6,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Cart page -> Check data block discount tại Sidebar
+
+",,"*Add block Discount vào webfront với các giá trị mặc định:  
+    + Tab Design:  
+  - Discount item:  
+    Layout: Ticket  
+   Lable color: Color 5  
+   Content color: Color 5  
+   Background = #000000  
+   Border: Small  
+  - Common:  
+   Align = căn giữa  
+   Width = Auto  
+   Background = None   
+   Border = Small  
+   Opacity = 100  
+   Radius = 0  
+   Shadow = None  
+   Padding = 0,0,0,0   
+   Margin = 0,0,0,0  
+   + Tab Content:  
+  - Discount of: Specific product  
+  - Select product: Product A  
+  - Show collected discount: Bật* Mặc định mở tab Design
+
+",50
+,,,,,,,,,,,,,,,,"2. Check hiển thị block Discount tại webfront
+
+",,"Hiển thị tất cả các block Discount dạng Ticket trong đó thứ tự hiển thị lần lượt:  
++ DISCOUNT5% tự động select, hiển thị nội dung discount 5% OFF  
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10  
+https://prnt.sc/AaW4NGd3iefe 
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Checkout page -> Check data block discount tại Sidebar
+
+",,"*Add block Discount vào webfront với các giá trị mặc định:  
+    + Tab Design:  
+  - Discount item:  
+    Layout: Ticket  
+   Lable color: Color 5  
+   Content color: Color 5  
+   Background = #000000  
+   Border: Small  
+  - Common:  
+   Align = căn giữa  
+   Width = Auto  
+   Background = None   
+   Border = Small  
+   Opacity = 100  
+   Radius = 0  
+   Shadow = None  
+   Padding = 0,0,0,0   
+   Margin = 0,0,0,0  
+   + Tab Content:  
+  - Discount of: Specific product  
+  - Select product: Product A  
+  - Show collected discount: Bật* Mặc định mở tab Design
+
+",50
+,,,,,,,,,,,,,,,,"4. Check hiển thị block Discount tại webfront
+
+",,"Hiển thị tất cả các block Discount dạng Ticket trong đó thứ tự hiển thị lần lượt:  
++ DISCOUNT5% tự động select, hiển thị nội dung discount 5% OFF, tag Collected https://prnt.sc/TQsQCEyMfmCI   
++ DISCOUNT10 không tự select, hiển thị label Copy, hiển thị:  SAVE $10  
+Tự động apply discount 5% vào order  
+https://prnt.sc/AaW4NGd3iefe 
+
+",50
+97913,1871,SB_BDC_07,Check trạng thái mặc định khi kéo block discount vào web builder trang source của section không phải là 1 product cụ thể,0,,"Check trạng thái mặc định khi kéo block discount vào web builder trang source của section không phải là 1 product cụ thể
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Login dashboard -> Customize theme v3, page Contact us  
+
+- Đã tạo Discount:  
+
++ 1 discount manual: DISCOUNT10 - giảm 10$  
+
++ 1 discount automatic: DISCOUNT5% - giảm 5%
+
+",1,0,0,0,7,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Contact us -> Check data block discount tại Sidebar
+
+",,"Add block Discount vào webfront với các giá trị mặc định:  
+
++ Tab Design:  
+
+  - Discount item:  
+
+    Layout: Ticket  
+
+   Lable color: Color 5  
+
+   Content color: Color 5  
+
+   Background = #000000  
+
+   Border: Small  
+
+  - Common:  
+
+   Align = căn giữa  
+
+   Width = Auto  
+
+   Background = None   
+
+   Border = Small  
+
+   Opacity = 100  
+
+    Radius = 0  
+
+  Shadow = None  
+
+  Padding = 0,0,0,0   
+
+ Margin = 0,0,0,0  
+
+   + Tab Content:  
+
+  - Discount of: Specific product  
+
+  - Select product: Product A  
+
+  - Show collected discount: Bật
+
+",50
+,,,,,,,,,,,,,,,,"2. Check hiển thị block Discount tại webfront
+
+",,"Hiển thị tất cả các block Discount dạng missing data https://prnt.sc/awLJ7vAjrBZv   
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Home page -> Check data block discount tại Sidebar
+
+",,"*Add block Discount vào webfront với các giá trị mặc định:  
+
+    + Tab Design:  
+
+  - Discount item:  
+
+    Layout: Ticket  
+
+   Lable color: Color 5  
+
+   Content color: Color 5  
+
+   Background = #000000  
+
+   Border: Small  
+
+  - Common:  
+
+   Align = căn giữa  
+
+   Width = Auto  
+
+   Background = None   
+
+   Border = Small  
+
+   Opacity = 100  
+
+   Radius = 0  
+
+   Shadow = None  
+
+   Padding = 0,0,0,0   
+
+   Margin = 0,0,0,0  
+
+   + Tab Content:  
+
+  - Discount of: Specific product  
+
+  - Select product: Product A  
+
+  - Show collected discount: Bật* Mặc định mở tab Design
+
+",50
+,,,,,,,,,,,,,,,,"4. Check hiển thị block Discount tại webfront
+
+",,"Hiển thị tất cả các block Discount dạng missing data https://prnt.sc/Z0BbLCsAq6l7 
+
+",50
+97914,1871,SB_BDC_08,Verify hiển thị block Discount với data Source là Specific product,0,,"Verify hiển thị block Discount với data Source là Specific product 
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, collection 1 chứa product A, collection 2 chứa product B  
+
+- Login dashboard -> Customize theme v3, page Product page, source Product A  
+
+- Đã tạo Discount:  
+
++ 1 discount manual: DISCOUNT10 - giảm 10$ - apply to: entire order
+
+",1,0,0,0,8,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A -> Check hiển thị block discount tại webfront
+
+",,"- Hiển thị items trong block Discount:  
+
+  + DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10
+
+
+- Không hiển thị data product B
+
+",50
+,,,,,,,,,,,,,,,,"2. Vào dashboard shop -> Discount  -> Change discount DISCOUNT10 apply to Specfic collection ->  Select collection là Collection 1 chứa product A  -> Vào lại WB customize page Product, source product A -> Check hiển thị block discount tại webfront
+
+",,"Hiển thị tất cả các block Discount:  
+
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10
+
+",50
+,,,,,,,,,,,,,,,,"3. Vào dashboard shop -> Discount  -> Change discount DISCOUNT10 apply to Specfic collection ->  Select collection là Collection 2 KHÔNG chứa product A  -> Vào lại WB customize page Product, source product A -> Check hiển thị block discount tại webfront
+
+",,"Hiển thị tất cả các block Discount chứa discount dạng missing data https://prnt.sc/awLJ7vAjrBZv 
+
+",50
+,,,,,,,,,,,,,,,,"4. Vào dashboard shop -> Discount  -> Change discount DISCOUNT10 apply to Specfic product ->  Select product A  -> Vào lại WB customize page Product, source product A -> Check hiển thị block discount tại webfront
+
+",,"Hiển thị tất cả các block Discount:  
+
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10
+
+",50
+,,,,,,,,,,,,,,,,"5. Vào dashboard shop -> Discount  -> Change discount DISCOUNT10 apply to Specfic product ->  Select product B  -> Vào lại WB customize page Product, source product A -> Check hiển thị block discount tại webfront
+
+",,"Hiển thị tất cả các block Discount chứa discount dạng missing data https://prnt.sc/awLJ7vAjrBZv 
+
+",50
+97915,1871,SB_BDC_09,Verify hiển thị block Discount với data Source là Products in cart,0,,"Verify hiển thị block Discount với data Source là Products in cart 
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, product B  
+
+- Login dashboard -> Customize theme v3, page Cart page, đã add product A,B vào cart  
+
+- Đã tạo Discount:  
+
++ 1 discount manual: DISCOUNT10 - giảm 10$ - apply to: specific product: product A  
+
++ 1 discount manual: DISCOUNT5% - giảm 5% - apply to: specific product: product B, A  
+
++ 1 discount auto: DISCOUNT10AT - giảm 10$ - apply to: specific product: product C
+
+
+- Các discount không tích không combine với các discount khác
+
+",1,0,0,0,9,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Cart page -> Save ->  Đi đến storefront ->  Add product A vào cart -> Check hiển thị block discount tại cart page
+
+",,"- Hiển thị tất cả các block Discount:  
+
+    + DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10
+
+
+- Không hiển thị data product B trong cart
+
+",50
+,,,,,,,,,,,,,,,,"2. Add thêm product B vào cart -> Check hiển thị block discount tại Cart page
+
+",,"Hiển thị tất cả các block Discount:  
+
++ DISCOUNT5% tự động select, hiển thị nội dung discount 5% OFF, label Collected https://prnt.sc/TQsQCEyMfmCI    
+
++ DISCOUNT10 không tự select, hiển thị label Copy, hiển thị:  SAVE $10  
+
+Tự động apply discount 5% vào order  
+
+https://prnt.sc/AaW4NGd3iefe  
+
+",50
+,,,,,,,,,,,,,,,,"3. Add thêm product C vào cart -> Check hiển thị block discount tại Cart page 
+
+",,"Hiển thị tất cả các block Discount:  
+
++ DISCOUNT10AT tự động select, hiển thị nội dung discount SAVE $10, label Collected https://prnt.sc/TQsQCEyMfmCI    
+
++ DISCOUNT10 không tự select, hiển thị label Copy, hiển thị:  SAVE $10  
+
++ DISCOUNT5% không tự select, hiển thị label Copy, hiển thị:  5% OFF  
+
+Tự động apply discount $10  
+
+https://prnt.sc/AaW4NGd3iefe  
+
+",50
+97916,1871,SB_BDC_10,Verify hiển thị block Discount với data Source là All products,0,,"Verify hiển thị block Discount với data Source là All products 
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, B, C  
+
+- Login dashboard -> Customize theme v3, page Product page, source Product A  
+
+- Đã tạo Discount:  
+
++ 1 discount manual: DISCOUNT10 - giảm 10$ - apply to: entire order
+
+",1,0,0,0,10,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A -> Check hiển thị block discount tại webfront
+
+",,"Hiển thị tất cả các block Discount:  
+
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product B -> Check hiển thị block discount tại webfront
+
+",,"Hiển thị tất cả các block Discount:  
+
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product C -> Check hiển thị block discount tại webfront
+
+",,"Hiển thị tất cả các block Discount:  
+
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10
+
+",50
+97917,1871,SB_BDC_11,Verify hiển thị block Discount với khi Bật/Tắt toogle switch Show apply discount,0,,"Verify hiển thị block Discount với khi Bật/Tắt toogle switch Show apply discount
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, product B  
+
+- Login dashboard -> Customize theme v3, page Cart page, đã add product A,B vào cart  
+
+- Đã tạo Discount:  
+
++ 1 discount manual: DISCOUNT10 - giảm 10$ - apply to: Entire order  
+
++ 1 discount manual: DISCOUNT5% - giảm 5% - apply to: Entire order  
+
++ 1 discount auto: DISCOUNT10AT - giảm 10$ - apply to: Entire order
+
+",1,0,0,0,11,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A 
+
+",,"Add block Discount vào webfront với các giá trị mặc định:
+
+
++ Tab Content:  
+
+- Data of: Specifc product  
+
+- Select product: Rỗng  
+
+- Show collected discount: Bật
+
+",50
+,,,,,,,,,,,,,,,,"2. Check hiển thị block Discount tại webfront
+
+",,"Hiển thị tất cả các block Discount dạng Ticket trong đó thứ tự hiển thị lần lượt:  
+
++ DISCOUNT5% tự động select, hiển thị nội dung discount 5% OFF  
+
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10  
+
++ DISCOUNTAT không tự select, hiển thị label Copy, hiển thị:  SAVE $10  
+
+https://prnt.sc/AaW4NGd3iefe 
+
+",50
+,,,,,,,,,,,,,,,,"3. Tại sidebar, OFF toogle switch Show apply discount
+
+",,"Ẩn những discount đang tự động select, hiển thị tất cả các block Discount dạng Tag trong đó thứ tự hiển thị lần lượt:  
+
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10  
+
++ DISCOUNTAT không tự select, hiển thị label Copy, hiển thị:  SAVE $10  
+
+https://prnt.sc/AaW4NGd3iefe  
+
+",50
+,,,,,,,,,,,,,,,,"4. Click Copy 1 discount manual
+
+","DISCOUNT10
+
+","- Copy thành công, vẫn hiển thị discount manual đó trên block discount  
+
+- Hiển thị tất cả các block Discount dạng Ticket chưa được select discount, trong đó thứ tự hiển thị lần lượt:  
+
++ DISCOUNT10 không tự select, hiển thị button Copy, hiển thị:  SAVE $10  
+
++ DISCOUNTAT không tự select, hiển thị label Copy, hiển thị:  SAVE $10
+
+",50
+97918,1871,SB_BDC_12,Check các settings common ở tab Design của block Discount,0,,"Check các settings common ở tab Design của block Discount
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, product B  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Đã tạo Discount:  
+
++ 1 discount manual: DISCOUNT10 - giảm 10$ - apply to: Entire order  
+
++ 1 discount manual: DISCOUNT5% - giảm 5% - apply to: Entire order  
+
++ 1 discount auto: DISCOUNT10AT - giảm 10$ - apply to: Entire order
+
+",1,0,0,0,12,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A -> Check hiển thị block discount tại webfront
+
+",,"Add block Discount vào webfront với các giá trị mặc định:  
+
++ Tab Design:  
+
+  - Discount item:  
+
+   Layout: Ticket  
+
+   Lable color: Color 5  
+
+   Content color: Color 5  
+
+   Background = #000000  
+
+   Border: Small  
+
+  - Common:  
+
+   Align = căn giữa  
+
+   Width = Auto  
+
+   Background = None   
+
+   Border = Small  
+
+   Opacity = 100  
+
+    Radius = 0  
+
+    Shadow = None  
+
+    Padding = 0,0,0,0   
+
+    Margin = 0,0,0,0  
+
++ Tab Content:  
+
+- Data of: Specific product  
+
+- Select product: Product A  
+
+- Show collected discount: Bật
+
+",50
+,,,,,,,,,,,,,,,,"2. Chuyển qua tab Design -> Thay đổi setting với data
+
+","- Align: left  
+
+- Width: 200%  
+
+- Background: Color 5  
+
+- Border: M  
+
+- Opacity: 25%  
+
+- Radius: 99  
+
+- Shadow: Soft  
+
+- Margin: 10, 10, 10, 10  
+
+- Padding: 5, 5, 5, 5
+
+","Block hiển thị đúng với các thông số đã thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Save + Check Preview/SF
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"4. Thay đổi setting với data
+
+","- Align: Right  
+
+- Width: 100%  
+
+- Background: upload Image  
+
+- Border: M  
+
+- Opacity: 70%  
+
+- Radius: 56  
+
+- Shadow: Hard  
+
+- Margin: 64, 32, 64, 32  
+
+- Padding: 10, 84, 10, 84
+
+","Block hiển thị đúng với các thông số đã thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"5. Click Save + Check Preview/SF
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"6. Thay đổi setting với data
+
+","- Align: Center  
+
+- Width: 200px  
+
+- Background: Custom color  
+
+- Border: L  
+
+- Opacity: 99%  
+
+- Radius: 1  
+
+- Shadow: None  
+
+- Margin: 200, 100, 200, 100  
+
+- Padding: 50, 100, 50, 100
+
+","Block hiển thị đúng với các thông số đã thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"5. Click Save + Check Preview/SF
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+97919,1871,SB_BDC_13,Check các settings Discount item ở tab Design của block Discount layout Ticket,0,,"Check các settings Discount item ở tab Design của block Discount layout Ticket
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, product B  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Đã tạo Discount:  
+
++ 1 discount manual: DISCOUNT10 - giảm 10$ - apply to: Entire order  
+
++ 1 discount manual: DISCOUNT5% - giảm 5% - apply to: Entire order  
+
++ 1 discount auto: DISCOUNT10AT - giảm 10$ - apply to: Entire order
+
+",1,0,0,0,13,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A -> Check hiển thị block discount tại webfront
+
+",,"Add block Discount vào webfront với các giá trị mặc định:  
+
++ Tab Design:  
+
+  - Discount item:  
+
+   Layout: Ticket  
+
+   Lable color: Color 5  
+
+   Content color: Color 5  
+
+   Background = #000000  
+
+   Border: Small
+
+",50
+,,,,,,,,,,,,,,,,"2. Chuyển qua tab Design -> Thay đổi setting với data
+
+","   Layout: Ticket  
+
+   Corner radius: Sharp  
+
+   Arrow: Inside  
+
+   Loop: ON  
+
+   Enable silder: ON  
+
+   Lable color: Color 1  
+
+   Content color: Color 2  
+
+   Background = None  
+
+   Border: M
+
+","- Block hiển thị đúng với các thông số đã thay đổi  
+
+- Radius từng discount dạng Sharp  
+
+- Arrow Inside  
+
+https://prnt.sc/h6\_pztk1DnZc 
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Arrow đến Discount cuối cùng -> Click Arrow
+
+",,"- Quay về Arrow đầu tiên  
+
+- Hiển thị arrow 2 đầu
+
+",50
+,,,,,,,,,,,,,,,,"4. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"5. Chuyển qua tab Design -> Thay đổi setting với data
+
+","   Layout: Ticket  
+
+   Corner radius: Smooth  
+
+   Arrow: Edge  
+
+   Loop: OFF  
+
+   Lable color: #FFFFF   
+
+   Content color: #00000  
+
+   Background = Upload  
+
+   Border: L
+
+","- Block hiển thị đúng với các thông số đã thay đổi  
+
+- Radius từng discount dạng Sharp  
+
+- Arrow Inside: Edge  
+
+https://prnt.sc/QCLrdr-dN7ZE 
+
+",50
+,,,,,,,,,,,,,,,,"6. Click Arrow đến Discount cuối cùng 
+
+",,"Ẩn Arrow bên phải
+
+",50
+,,,,,,,,,,,,,,,,"7. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"8. Chuyển qua tab Design -> Thay đổi setting với data
+
+","   Layout: Ticket  
+
+   Corner radius: Rounded  
+
+   Arrow: Outside  
+
+   Loop: ON  
+
+   Lable color: Color 5  
+
+   Content color: #FFFFF   
+
+   Background = Custom color  
+
+   Border: S
+
+","- Block hiển thị đúng với các thông số đã thay đổi  
+
+- Radius từng discount dạng Rounded  
+
+-   Arrow: Outside   
+
+https://prnt.sc/l3hN-41CTJSP 
+
+",50
+,,,,,,,,,,,,,,,,"7.  Click Arrow đến Discount cuối cùng -> Click Arrow
+
+",,"- Quay về Arrow đầu tiên  
+
+- Hiển thị arrow 2 đầu
+
+",50
+,,,,,,,,,,,,,,,,"10. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+97920,1871,SB_BDC_14,Check resize của block Discount layout Ticket,0,,"Check resize của block Discount layout Ticket
+
+","- Shop: au-block-discount.myshopbase.net   
+- Acc: front-qe-1@beeketing.net / Front@123  
+- Shop có product A, product B  
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+- Đã tạo Discount:  
++ 1 discount manual: DISCOUNT10 - giảm 10$ - apply to: Entire order  
++ 1 discount manual: DISCOUNT5% - giảm 5% - apply to: Entire order  
++ 1 discount auto: DISCOUNT10AT - giảm 10$ - apply to: Entire order
+
+",1,0,0,0,14,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A -> Edit layout Discount dạng Ticket
+
+",,"Add block Discount vào webfront với layout Ticket
+
+",50
+,,,,,,,,,,,,,,,,"2. Resize block nhỏ dần đến khi không resize tiếp được
+
+",,"- Thu nhỏ block Discount + item trong block, giữ nguyên height, chỉ tăng width  
+- Khi không resize tiếp được, width của item = min width item = 280 px  
+- Item fill block  
+- Trường hợp Width block nhỏ hơn min width của tổng các item thì clip và hiện arrow slider  
+https://prnt.sc/h6jtbsLBXg\_h 
+
+",50
+,,,,,,,,,,,,,,,,"3. Resize to dần block discount
+
+",,"- Tăng dần block Discount + item trong block, giữ nguyên height, chỉ tăng width  
+- Khi không resize tiếp được, width của item = max width item = 600 px  
+- Item fill block  
+- Trường hợp Width block nhỏ hơn min width của tổng các item thì clip và hiện arrow slider  
+https://prnt.sc/h6jtbsLBXg\_h   
+
+",50
+,,,,,,,,,,,,,,,,"4. Resize đến khi width block vượt quá width của các item
+
+",,"- Ẩn arrow  
+- Thêm khoảng trống phía bên phải các item  
+https://prnt.sc/Eb9OzPdw6A6U 
+
+",50
+97921,1871,SB_BDC_15,Verify hiển thị Discount type - value tại block Discount type Precentage,0,,"Verify hiển thị Discount type - value tại block Discount type Precentage
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, product B  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo 1 discount manual: DISCOUNT10 - giảm 10% - apply to: Entire order
+
+",1,0,0,0,15,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket, hiển thị tên discount: OFF10%, discount chưa được select, hover vào hiển thị Click to copy code  
+
+https://prnt.sc/H-G8\_0IpOgof 
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+97922,1871,SB_BDC_16,Verify hiển thị Discount type - value tại block Discount type Amount,0,,"Verify hiển thị Discount type - value tại block Discount type Amount
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, product B  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo 1 discount manual: DISCOUNT10 - giảm 10% - apply to: Entire order
+
+",1,0,0,0,16,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket, hiển thị tên discount: SAVE 5$, discount chưa được select, hover vào hiển thị Click to copy code  
+
+https://prnt.sc/H-G8\_0IpOgof 
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Đổi global switch trên storefront sang Việt Nam -> Check hiển thị content discount 
+
+",,"Hiển thị tên discount: SAVE {currency\_sign}{value} ở đây là SAVE đ124.950
+
+",50
+97923,1871,SB_BDC_17,Verify hiển thị Discount type - value tại block Discount type FREESHIPPING,0,,"Verify hiển thị Discount type - value tại block Discount type FREESHIPPING
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, product B  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo 1 discount manual: FREE SHIPPING - FREE SHIPPING - apply to: Entire order
+
+",1,0,0,0,17,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket, hiển thị tên discount: FREE SHIPPING, discount chưa được select, hover vào hiển thị Click to copy code  
+
+https://prnt.sc/H-G8\_0IpOgof 
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+97924,1871,SB_BDC_18,Verify hiển thị Discount type - value tại block Discount type type BUY X GET Y,0,,"Verify hiển thị Discount type - value tại block Discount type type BUY X GET Y
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, product B  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo 1 discount manual: BUY 1 product A GET 1 product B Free-BUY X GET Y - apply to: Entire order
+
+",1,0,0,0,18,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket, hiển thị tên discount: BUY 1 Product A GET 1 Product B FOR FREE, discount chưa được select, hover vào hiển thị Click to copy code  
+
+https://prnt.sc/H-G8\_0IpOgof 
+
+",50
+,,,,,,,,,,,,,,,,"2. Vào dashboard -> Discount -> Edit discount BUY X get Y -> Save 
+
+","Change:  BUY 2 product A GET 1 product B off 50%
+
+","Edit discount thành công
+
+",50
+,,,,,,,,,,,,,,,,"3. Vào wb -> Customize block Discount
+
+",,"Hiển thị discount vừa add dạng Ticket, hiển thị tên discount: BUY 2 Product A GET 1 Product B FOR 50% OFF, discount chưa được select, hover vào hiển thị Click to copy code  
+
+https://prnt.sc/t7LgRZlZaMz2 
+
+",50
+,,,,,,,,,,,,,,,,"4. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+97925,1871,SB_BDC_19,Verify hiển thị Fixed text theo condition - value tại block Discount Fixed text theo condition,0,,"Verify hiển thị Discount type - value tại block Fixed text theo condition
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A, product B  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo 1 discount manual: DISCOUNT10 - giảm 10% - apply to: Entire order - Minimum requirement: None
+
+",1,0,0,0,19,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket, hiển thị tên discount: OFF10% When purchase the product, discount chưa được select, hover vào hiển thị Click to copy code  
+
+https://prnt.sc/uf5R7V14DnAL 
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+97926,1871,SB_BDC_20,Verify hiển thị Fixed text theo condition - value tại block Discount Min purchase amount,0,,"Verify hiển thị Discount type - value tại block Min purchase amount
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A 30$, product B 40$  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo 1 discount manual: DISCOUNT10 - giảm 10% - apply to: Entire order - Minimum requirement: Min purchase amount = 50$
+
+",1,0,0,0,20,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket, hiển thị tên discount: OFF10% When purchase 50$, discount chưa được select, hover vào hiển thị Click to copy code  
+
+https://prnt.sc/uf5R7V14DnAL 
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A -> Apply discount
+
+",,"Hiển thị apply không thành công
+
+",50
+,,,,,,,,,,,,,,,,"4. Thêm product B vào cart => Checkout product A+B -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+97927,1871,SB_BDC_21,Verify hiển thị Fixed text theo condition - value tại block Discount Min purchase items,0,,"Verify hiển thị Fixed text theo condition - value tại block Discount Min purchase items
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A 30$, product B 40$  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo 1 discount manual: DISCOUNT10 - giảm 10% - apply to: Entire order - Minimum requirement: Minimum quatity of items = 2
+
+",1,0,0,0,21,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket, hiển thị tên discount: OFF10% When purchase 2 items , discount chưa được select, hover vào hiển thị Click to copy code  
+
+https://prnt.sc/Z9HOP6On0QSV  
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A -> Apply discount
+
+",,"Hiển thị apply không thành công
+
+",50
+,,,,,,,,,,,,,,,,"4. Thêm product B vào cart => Checkout product A+B -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+97928,1871,SB_BDC_22,Verify hiển thị Discount Free shipping với điều kiện Discount Apply to All country,0,,"Verify hiển thị Discount Free shipping với điều kiện Discount Apply to All country
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A 30$, product B 40$  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo 1 discount manual: FREE SHIPPING - apply to All country
+
+",1,0,0,0,22,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket, hiển thị tên discount: FREE SHIPPING, Apply to all country, discount chưa được select, hover vào hiển thị Click to copy code  
+
+https://prnt.sc/U4w7xzooxSPG   
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A với country là United States -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+,,,,,,,,,,,,,,,,"4. Đổi country sang Vietnam -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+97929,1871,SB_BDC_23,Verify hiển thị Discount với điều kiện Discount Apply to Entire order,0,,"Verify hiển thị Discount với điều kiện Discount Apply to Entire order
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A 30$, product B 40$  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo discount DISCOUNT10% apply to Entire order
+
+",1,0,0,0,23,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket,hiển thị tên discount: 10% OFF,  Apply to entire order, discount chưa được select, hover vào hiển thị Click to copy code  
+
+https://prnt.sc/U4w7xzooxSPG     
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+,,,,,,,,,,,,,,,,"4.  Checkout product B -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+97930,1871,SB_BDC_24,Verify hiển thị Discount với điều kiện Discount Apply to Specific collections,0,,"Verify hiển thị Discount với điều kiện Discount Apply to Specific collections
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A thuộc Collection 1, product B thuộc Collection 2  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo discount DISCOUNT10% apply to Specific collections: Collections 1
+
+",1,0,0,0,24,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket,hiển thị tên discount: 10% OFF,  Apply to collections 1, discount chưa được select, hover vào hiển thị Click to copy code   
+
+https://prnt.sc/U4w7xzooxSPG    
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+,,,,,,,,,,,,,,,,"4. Add thêm product B vào cart -> Checkout với product A +B -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+,,,,,,,,,,,,,,,,"5. Xóa product A ra khỏi Cart -> Checkout với product B -> Appy discount
+
+",,"Apply không thành công discount
+
+",50
+97931,1871,SB_BDC_25,Verify hiển thị Discount với điều kiện Discount Apply to Specific product,0,,"Verify hiển thị Discount với điều kiện Discount Apply to Specific product
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A thuộc Collection 1, product B thuộc Collection 2  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo discount DISCOUNT10% apply to Specific product: product A
+
+",1,0,0,0,25,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket,hiển thị tên discount: 10% OFF,  Apply to Product A, discount chưa được select, hover vào hiển thị Click to copy code   
+
+https://prnt.sc/U4w7xzooxSPG    
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+,,,,,,,,,,,,,,,,"4. Add thêm product B vào cart -> Checkout với product A +B -> Apply discount
+
+",,"Apply thành công discount
+
+",50
+,,,,,,,,,,,,,,,,"5. Xóa product A ra khỏi Cart -> Checkout với product B -> Appy discount
+
+",,"Apply không thành công discount
+
+",50
+97932,1871,SB_BDC_26,Verify hiển thị Discount với điều kiện Limit 1 use per customer,0,,"Verify hiển thị Discount với điều kiện Limit 1 use per customer
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A thuộc Collection 1, product B thuộc Collection 2  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo discount DISCOUNT10% apply to Entire order, Usage limit = Limit 1 use per customer
+
+",1,0,0,0,26,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket,hiển thị tên discount: 10% OFF,  Apply to Product A, discount chưa được select, hover vào hiển thị Click to copy code   
+
+https://prnt.sc/ZAMwLUiPoJu-   
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A với user A -> Apply discount -> Checkout
+
+",,"Apply thành công discount, checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"4. Checkout product A với user A -> Apply discount -
+
+",,"Apply không thành công discount, thông báo discount invalid
+
+",50
+97933,1871,SB_BDC_27,Verify hiển thị Discount với điều kiện Limit no of times this discount can be used,0,,"Verify hiển thị Discount với điều kiện Limit no of times this discount can be used
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A thuộc Collection 1, product B thuộc Collection 2  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo discount DISCOUNT10% apply to Entire order, Usage limit = Limit 2 times this discount can be used
+
+",1,0,0,0,27,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket,hiển thị tên discount: 10% OFF,   Only 2 uses left, discount chưa được select, hover vào hiển thị Click to copy code   
+
+https://prnt.sc/ZAMwLUiPoJu-   
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A với user A -> Apply discount -> Checkout
+
+",,"Apply thành công discount, checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"4. Checkout product A với user A -> Apply discount 
+
+",,"Apply thành công discount, checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"5. Checkout product A với user A -> Apply discount 
+
+",,"Apply không thành công discount, thông báo discount invalid
+
+",50
+97934,1871,SB_BDC_28,Verify hiển thị Discount với điều kiện Active date có end date,0,,"Verify hiển thị Discount với điều kiện Active date có end date
+
+","- Shop: au-block-discount.myshopbase.net   
+
+- Acc: front-qe-1@beeketing.net / Front@123  
+
+- Shop có product A thuộc Collection 1, product B thuộc Collection 2  
+
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+
+- Tạo discount DISCOUNT10% apply to Entire order, set start date = 2024-4-10 0:0:0, end date: 2024-4-21 0 0:0:0 
+
+",1,0,0,0,28,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng Ticket,hiển thị tên discount: 10% OFF,   Expried: April 21, 2024, discount chưa được select, hover vào hiển thị Click to copy code   
+
+https://prnt.sc/ZAMwLUiPoJu-   
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A với user A -> Apply discount -> Checkout
+
+",,"Apply thành công discount, checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"4. Vào dashboard  -> Edit ngày hết hạn của discount là ngày đã qua -> Đi đến storefront -> Check hiển thị discount trong block discount
+
+",,"Vẫn hiển thị discount
+
+",50
+,,,,,,,,,,,,,,,,"5. Click Copy discount -> Checkout product A với user A -> Apply discount -> Checkout
+
+",,"Apply không thành công discount, thông báo discount invalid
+
+",50
+97935,1871,SB_BDC_29,Verify hiển thị Discount với điều kiện Active date không có end date,0,,"Verify hiển thị Discount với điều kiện Active date không có end date
+
+","- Shop: au-block-discount.myshopbase.net   
+- Acc: front-qe-1@beeketing.net / Front@123  
+- Shop có product A thuộc Collection 1, product B thuộc Collection 2  
+- Login dashboard -> Customize theme v3, page Product, source Product A  
+- Tạo discount DISCOUNT10% apply to Entire order, set start date = 2024-4-10 0:0:0
+
+",0,0,0,0,29,188,346,0,"1. Click Insert panel -> Search block Discount -> Kéo thả block Discount vào webfront trang Product detail product A
+
+",,"Hiển thị discount vừa add dạng List, hiển thị tên discount: 10% OFF,  không hiển thị thông tin ngày hết hạn, discount chưa được select, hover vào hiển thị Click to copy code   
+https://prnt.sc/ZAMwLUiPoJu-   
+
+",50
+,,,,,,,,,,,,,,,,"2. Click Save + Check Preview/SF 
+
+",,"Block hiển thị đúng như ở webfront
+
+",50
+,,,,,,,,,,,,,,,,"3. Click Copy discount -> Checkout product A với user A -> Apply discount -> Checkout
+
+",,"Apply thành công discount, checkout thành công
+
+",50
+97940,1871,SB_BDC_30,Verify không hiển thị code inactive/ private/chỉ dành cho specific customers trong block discount,0,,"Verify không hiển thị code inactive/ private/chỉ dành cho specific customers trong block discount
+
+","- Shop: au-block-discount.myshopbase.net   
+- Acc: front-qe-1@beeketing.net / Front@123  
+- Đã tạo Discount:  
++ 1 discount manual: DISCOUNT10 - giảm 10$ - inactive  
++ 1 discount automatic: DISCOUNT5% - giảm 5% - private  
++ 1 quantity discount: mua 2 sản phẩm giảm 3% - chỉ dành cho Specific customer: front-qe-1@beeketing.net  
++ 1 discount manual: mua X get Y - mua product A tặng product B - publish  
+- Product A thoải mãn điều kiện hiển thị tất cả các discount
+
+",1,0,0,0,30,188,346,0,"1. Login dashboard -> Customize theme v3, page Product, source Product A -> Insert panel -> Kéo thả block Discount vào webfront trang Product detail product A -> Save
+
+",,"- Hiển thị block discount tại webfront với data source là Product A  
+- Chỉ hiển thị discount publish trong block discount: discount buy X get Y
+
+",50
+,,,,,,,,,,,,,,,,"3. Add product A vào cart -> Apply discount code inactive
+
+",,"- Không apply được discount  
+- Hiển thị thông báo discount invalid
+
+",50
+,,,,,,,,,,,,,,,,"4.  Add product A vào cart -> Apply discount code private
+
+",,"- Apply discount code thành công 
+
+",50
+,,,,,,,,,,,,,,,,"5.  Add product A vào cart -> Apply discount code chỉ dành cho Specific customer
+
+",customer: not-valid@qa.team,"- Không apply được discount
+
+",50
+,,,,,,,,,,,,,,,,"6. Đi đến trang cart -> Nhập thông tin customer thỏa mãn điều kiện hiển thị discount -> Apply discount
+
+","customer: front-qe-1@beeketing.net
+
+","- Apply discount code thành công 
+
+",50
+97942,1871,SB_BDC_32,Verify apply thành công discount code từ block discount không sử dụng stack discount,0,,"Verify  apply thành công discount code từ block discount không sử dụng stack discount
+
+","- Shop: au-block-discount.myshopbase.net   
+- Acc: front-qe-1@beeketing.net / Front@123  
+- Shop có product A giá 20$, product B: 1$  
+- Login dashboard -> Customize theme v3, page Product, source Product A -> Add block discount vào trang Checkout  
+- Đã tạo Discount:  
++ 1 discount manual: DISCOUNT10 - giảm 10$ - inactive  
++ 1 discount automatic: 5PERCENT - giảm 5% - active  
++ 1 discount manual: mua X get Y - mua product A tặng product B - publish  
++ 1 discount manual: WELCOME - giảm 10% đơn hàng đầu tiên - áp dụng từ ngày {today-1}  
+- Product A thoải mãn điều kiện hiển thị tất cả các discount
+
+",1,0,0,0,32,188,346,0,"1. Đi đến storefront -> Add product A,B vào cart -> Checkout
+
+",,"- Hiển thị block discount tại trang Checkout với data source là Product in cart  
+- Hiển thị discount theo đúng thứ tự: Discount automatic > Discount manual > Discount chưa thỏa mãn điều kiện để apply  
+ + 5PERCENT - tự động select - giảm 1$  
+ + Buy X get Y  
+ + WELCOME
+
+",50
+,,,,,,,,,,,,,,,,"2. Click code trong discount item WELCOME
+
+",,"- Copy code -> Hiển thoast thông báo ""Discount code was copied to clipbard"" trong 3s  
+- Sau 3s trở về trạng thái hiện code và button Copy như cũ
+
+",50
+,,,,,,,,,,,,,,,,"3. Paste discount vào text field discount -> Apply
+
+",,"Apply **KHÔNG** thành công, hiển thị discount là WELCOME không sử dụng được cùng với discount automatic
+
+",50
+,,,,,,,,,,,,,,,,"4. Bỏ tích discount automatic đi, paste discount vào field discount -> Apply
+
+",,"Apply thành công, hiển thị discount là WELCOME - value discount: 2$
+
+",50
+,,,,,,,,,,,,,,,,"5. Click code trong discount item BUY X GET Y
+
+",,"- Copy code -> Hiển thoast thông báo ""Discount code was copied to clipbard"" trong 3s  
+- Sau 3s trở về trạng thái hiện code và button Copy như cũ
+
+",50
+,,,,,,,,,,,,,,,,"6. Paste discount vào text field discount -> Apply
+
+",,"- Apply không thành công, hiển thị discount là WELCOME - value discount:2$   
+- Hiển thị text báo không apply được discount,  tự động select discount có value cao nhất https://prnt.sc/pxbnCG\_XMZjs 
+
+",50
+,,,,,,,,,,,,,,,,"7. Nhập thông tin mua hàng -> Click button Place your order
+
+",,"- Checkout thành công  
+- Hiển thị discount code vừa nhập tại thankyou page: https://prnt.sc/VsS0N\_EDPZNH 
+
+",50
+,,,,,,,,,,,,,,,,"8. Đi vào order detail trong dashboard -> Check thông tin order vừa tạo
+
+",,"- Hiển thị đúng thông tin trên order detail như thông tin trong trang Thank you oage  
+- Hiển thị discount code đúng với discount code đã nhập: https://prnt.sc/vEuo46ob8ezC 
+
+",50
+,,,,,,,,,,,,,,,,"9. Đi đến menu Marketing & Sales -> Discounts -> Click discount WELCOME
+
+",,"- Tăng đúng perfomance với các thông tin:  
++ Tổng sale  
++ Số user sử dụng  
+https://prnt.sc/moPTAe78Z3xM 
+
+",50
+,,,,,,,,,,,,,,,,"10. Click back đến màn Discount list  -> Click discount BUY X GET Y
+
+",,không tăng perfomance,50
+,,,,,,,,,,,,,,,,"11. Back ra menu Discounts -> Automatic discount ->  Click discount 5PERCENT
+
+",,Không tăng perfomance,50
+97943,1871,SB_BDC_33,Verify apply thành công discount code từ block discount sử dụng stack discount,0,,"Verify  apply thành công discount code từ block discount sử dụng stack discount
+
+","- Shop: au-block-discount.myshopbase.net   
+- Acc: front-qe-1@beeketing.net / Front@123  
+- Shop có product A giá 20$, product B: 1$  
+- Login dashboard -> Customize theme v3, page Product, source Product A -> Add block discount vào trang Checkout  
+- Đã tạo Discount:  
++ 1 discount manual: DISCOUNT10 - giảm 10$ - inactive  
++ 1 discount automatic: 5PERCENT - giảm 5% - active - Click Combinations discount: Product discount  
++ 1 discount manual: WELCOME - giảm 10% đơn hàng đầu tiên - Click Combinations discount: Product discount  
+- Product A thoải mãn điều kiện hiển thị tất cả các discount
+
+",1,0,0,0,33,188,346,0,"1. Đi đến storefront -> Add product A vào cart -> Checkout
+
+",,"- Hiển thị block discount tại trang Checkout với data source là Product in cart  
+- Hiển thị discount theo đúng thứ tự: Discount automatic > Discount manual > Discount chưa thỏa mãn điều kiện để apply  
+ + 5PERCENT - tự động select - giảm 1$  
+ + Buy X get Y  
+ + WELCOME  
+https://prnt.sc/0Q9VtZFKzAN1 
+
+",50
+,,,,,,,,,,,,,,,,"2. Click code trong discount item WELCOME
+
+",,"- Copy code -> Hiển thoast thông báo ""Discount code was copied to clipbard"" trong 3s  
+- Sau 3s trở về trạng thái hiện code và button Copy như cũ
+
+",50
+,,,,,,,,,,,,,,,,"3. Paste discount vào text field discount -> Apply
+
+",,"Apply thành công, hiển thị discount là WELCOME . Hiển thị discount block gồm 2 discount:  
+- WELCOME: giảm -2$  
+- 5PERCENT : giảm -1$
+
+",50
+,,,,,,,,,,,,,,,,"7. Nhập thông tin mua hàng -> Click button Place your order
+
+",,"- Checkout thành công  
+- Hiển thị discount code vừa nhập tại thankyou page: https://prnt.sc/cn4ppAYF8pwk 
+
+",50
+,,,,,,,,,,,,,,,,"8. Đi vào order detail trong dashboard -> Check thông tin order vừa tạo
+
+",,"- Hiển thị đúng thông tin trên order detail như thông tin trong trang Thank you oage  
+- Hiển thị discount code đúng với discount code đã nhập: https://prnt.sc/WV-qn7oB5Scx 
+
+",50
+,,,,,,,,,,,,,,,,"9. Đi đến menu Marketing & Sales -> Discounts -> Click discount WELCOME
+
+",,"- Tăng đúng perfomance với các thông tin:  
++ Tổng sale: +1  
++ Số user sử dụng: +2$  
+https://prnt.sc/c\_TH6J5mTxTs 
+
+",50
+,,,,,,,,,,,,,,,,"10. Back ra menu Discounts -> Automatic discount ->  Click discount 5PERCENT 
+
+",,"- Tăng đúng perfomance với các thông tin:  
++ Tổng sale: +1  
++ Số user sử dụng: +1 $  
+https://prnt.sc/Pk\_r18ARTACU 
+
+",50
+98212,1871,SB_BDC_34,Verify discount code từ block discount trên giao diện mobile,0,,"Verify discount code từ block discount trên giao diện mobile
+
+","- Tạo các discount:  
+
++ SAVE10: discount type = amount, value: 10$  
+
++ FIX5: discount type = percentage, value: 5%  
+
++ Buy2Aget1B  
+
++ Freeshing khi ship đến Vietnam
+
+",1,0,0,0,50,188,,0,"Đi đến các page khác trong shop (Checkout page, Home page, Blog,...)
+
+",,"Hiển thị block discount code
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến trang Product page
+
+",,"Hiển thị block discount code
+
+",50
+,,,,,,,,,,,,,,,,"Click vào code trên discount
+
+",,"Hiển thị thông báo đã copy discount
+
+",50
+,,,,,,,,,,,,,,,,"Click vào vị trí bất kì trên 1 discount
+
+",,"Show popup hiển thị tất cả discount
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến trang checkout -> Paste discount vào form checkout -> Apply
+
+",,"Apply discount thành công
+
+",50

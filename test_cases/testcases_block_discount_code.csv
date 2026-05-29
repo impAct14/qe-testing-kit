@@ -1,0 +1,32 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra Vị trí và Visibility Rule trong Insert Panel,,,Kiểm tra Vị trí và Visibility Rule trong Insert Panel,Web Builder,,,,,,,,,Mở Insert Panel tại Product Page.,Insert Panel,Block nằm đúng trong mục 'Product' tại Insert Panel.,
+,,,,,,,,,,,,,,,,Tìm kiếm block 'Discount code' trong mục 'Product'.,,"Block chỉ xuất hiện tại Product, Cart, Checkout pages; ẩn tại các trang khác.",
+,,,,,,,,,,,,,,,,Chuyển sang Home Page và kiểm tra lại.,,,
+,,,Kiểm tra Quy tắc Lọc dữ liệu và Placeholder,,,Kiểm tra Quy tắc Lọc dữ liệu và Placeholder,Web Builder,,,,,,,,,Kéo block vào trang không hỗ trợ (VD: Contact Us).,Inclusion/Exclusion,Hiện placeholder 'Missing data' ở trang không hỗ trợ trong WB.,
+,,,,,,,,,,,,,,,,"Tạo các loại mã: Manual Public / Non-Public, Specific Customers, Inactive để check lọc.",,Chỉ hiển thị mã Manual Public và Automatic Active ngoài Storefront.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront (phải ẩn block ở trang không hỗ trợ).,,,
+,,,Kiểm tra hiển thị Format Text và Countries,,,Kiểm tra hiển thị Format Text và Countries,Sidebar Open,,,,,,,,,"1. Kiểm tra text Percentage, Fixed, Buy X get Y.
+2. Kiểm tra Free shipping: All Country (Apply to this product), 1 Country (Name), Nhiều Countries (Number).
+3. Nhấn Save và verify hiển thị các đoạn text này ngoài Storefront.",Formats,1. Hiển thị chính xác từng câu chữ theo đúng quy định ngoài SF.,
+,,,Kiểm tra hiển thị Điều kiện và Ẩn hiện Optionals,,,Kiểm tra hiển thị Điều kiện và Ẩn hiện Optionals,Sidebar Open,,,,,,,,,"1. Check text Min requirement (Amount/Items).
+2. Check ẩn hiện Usage limit và End date khi không thiết lập.
+3. Nhấn Save và verify hiển thị ngoài Storefront.",Conditions,1. Hiển thị đúng text điều kiện hoặc ẩn hoàn toàn các field không có cấu hình ngoài SF.,
+,,,Kiểm tra Thứ tự hiển thị và Toggle Show Collected,,,Kiểm tra Thứ tự hiển thị và Toggle Show Collected,Sidebar Content,,,,,,,,,"1. Quan sát thứ tự mã.
+2. Tắt toggle 'Show collected discount'.
+3. Nhấn Save và verify hiển thị ngoài Storefront.",Display Settings,"1. Mã Collected luôn đứng trước. Khi tắt toggle, mã Collected biến mất trên cả WB và SF.",
+,,,Kiểm tra Layout 'Discount item' (Tag/Ticket/List),,,Kiểm tra Layout 'Discount item' (Tag/Ticket/List),Sidebar Design,,,,,,,,,"Chuyển Layout sang 'Ticket', 'Tag' và 'List'.",Layout Selection,Ticket: Có hình răng cưa đặc trưng.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront cho từng loại.,,Tag: Thẻ nhỏ gọn.,
+,,,,,,,,,,,,,,,,,,List: Hiển thị dạng danh sách theo hàng.,
+,,,,,,,,,,,,,,,,,,Giao diện ngoài SF khớp hoàn toàn với Web Builder.,
+,,,Kiểm tra Color Settings cho Discount Item,,,Kiểm tra Color Settings cho Discount Item,Sidebar Design,,,,,,,,,"1. Thay đổi 'Label color', 'Content color', 'Background' của item.
+2. Nhấn Save và verify hiển thị ngoài Storefront.",Colors,"1. Màu sắc của text chính, text phụ và nền item cập nhật chính xác trên SF.",
+,,,Kiểm tra Border và Spacing của Discount Item,,,Kiểm tra Border và Spacing của Discount Item,Sidebar Design,,,,,,,,,Thiết lập 'Border' cho item.,Item Styles,Viền item hiển thị đúng trên SF.,
+,,,,,,,,,,,,,,,,Thay đổi khoảng cách giữa các item.,,Các item cách nhau đúng khoảng cách quy định ngoài SF.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,,
+,,,Kiểm tra Common Designs (Khối bao ngoài),,,Kiểm tra Common Designs (Khối bao ngoài),Sidebar Design,,,,,,,,,"1. Thay đổi Align, Width, Background, Border, Shadow, Radius của toàn khối.
+2. Nhấn Save và verify hiển thị ngoài Storefront.",Common Settings,1. Toàn bộ block Discount Code áp dụng đúng các thiết lập khung bao ngoài trên SF.,
+,,,Kiểm tra Padding và Margin,,,Kiểm tra Padding và Margin,Sidebar Design,,,,,,,,,"1. Thay đổi Padding và Margin (4 chiều).
+2. Nhấn Save và verify hiển thị ngoài Storefront.",Spacing,1. Khoảng cách trong và ngoài của block co giãn chính xác ngoài SF.,
+,,,Kiểm tra Tương tác Copy mã Manual,,,Kiểm tra Tương tác Copy mã Manual,Storefront,,,,,,,,,1. Click 'Copy' trên mã Manual.,Copy Action,"1. Mã được copy vào clipboard, nút chuyển sang trạng thái 'Copied'.",
+,,,Kiểm tra Quy tắc Lọc trùng (Deduplication) và Cart Change,,,Kiểm tra Quy tắc Lọc trùng (Deduplication) và Cart Change,Storefront,,,,,,,,,"1. Giỏ hàng có nhiều sản phẩm chung 1 mã giảm giá.
+2. Xóa sản phẩm ra khỏi giỏ hàng.",Deduplication,1. Không hiển thị trùng lặp mã. Danh sách cập nhật động theo cart.,

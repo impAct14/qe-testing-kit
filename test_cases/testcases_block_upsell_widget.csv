@@ -1,0 +1,41 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check dữ liệu mặc định khi add block Upsell Widget,,,Check dữ liệu mặc định khi add block Upsell Widget,1. Đang ở màn hình Web Builder.,,,,,,,,,"Click vào icon ""+"" (Insert panel) để tìm kiếm block ""Upsell Widget"".",N/A,Block hiển thị đúng vị trí.,
+,,,,,,,,,,,,,,,,Thực hiện kéo block vào vị trí mong muốn trên Preview (Canvas).,,"Tại sidebar, hiển thị đúng dòng text: ""To customize product cards, go to Products in Website settings."" kèm link dẫn.",
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị mặc định của block tại Builder.,,,
+,,,,,,,,,,,,,,,,Cuộn xuống cuối sidebar kiểm tra thông điệp hướng dẫn.,,,
+,,,Check thiết lập 6 loại Offer (Type),,,Check thiết lập 6 loại Offer (Type),N/A,,,,,,,,,"1. Tại tab Content, lần lượt thay đổi dropdown Type:
+   - Best sellers
+   - Recently viewed
+   - Cart recommendations
+   - Handpicked products
+   - Who bought this also bought
+   - Products from same collections
+2. Nhấn Save và verify hiển thị ngoài Storefront cho từng loại.",N/A,1. Storefront hiển thị đúng tập hợp sản phẩm theo logic của từng loại Type đã chọn.,
+,,,"Check thiết lập General Items (Spacing, Items per page, Text color)",,,"Check thiết lập General Items (Spacing, Items per page, Text color)",N/A,,,,,,,,,"1. Tại tab Design, mở accordion ""ITEMS"".
+2. Thay đổi giá trị Spacing (VD: 20).
+3. Thay đổi giá trị Items per page (VD: 8).
+4. Chọn màu sắc mới trong Text color picker.
+5. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,"1. Khoảng cách, số lượng hiển thị và màu sắc văn bản được cập nhật chính xác đồng bộ ngoài Storefront.",
+,,,Check thiết lập Layout Grid (Sub-settings),,,Check thiết lập Layout Grid (Sub-settings),Layout = Grid,,,,,,,,,"1. Tại tab Design, accordion ""ITEMS"", chọn Layout là Grid.
+2. Tại mục LAYOUT hiện ra bên dưới, lần lượt chọn Size Card: Small và Large.
+3. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,1. Giao diện chuyển sang Grid. Kích thước Card thay đổi chính xác ngoài Storefront.,
+,,,Check thiết lập Layout Carousel (Sub-settings),,,Check thiết lập Layout Carousel (Sub-settings),Layout = Carousel,,,,,,,,,"1. Tại tab Design, accordion ""ITEMS"", chọn Layout là Carousel.
+2. Kiểm tra các sub-settings:
+   - Chọn Number Of Row (VD: 2).
+   - Chọn Size Card (Small/Large).
+   - Toggle ON/OFF Arrows và Slide Nav.
+3. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,"1. Giao diện chuyển sang dạng trượt. Hiển thị đúng số hàng, kích thước card và các nút điều hướng ngoài Storefront.",
+,,,Check các thiết lập trong accordion COMMON,,,Check các thiết lập trong accordion COMMON,N/A,,,,,,,,,"1. Mở accordion ""COMMON"".
+2. Thay đổi: Align, Width, Height, Background, Border, Opacity, Radius, Shadow, Padding, Margin.
+3. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,1. Block áp dụng style chính xác trên cả Builder và Storefront.,
+,,,Check các thao tác trên Quick Bar (Toolbar),,,Check các thao tác trên Quick Bar (Toolbar),N/A,,,,,,,,,Click vào block Upsell Widget trên Canvas để hiện Quick Bar.,N/A,Hide: Block ẩn khỏi Preview.,
+,,,,,,,,,,,,,,,,Click chọn icon con mắt (Hide).,,"Save as template: Hiển thị popup, lưu thành công báo Toast message.",
+,,,,,,,,,,,,,,,,"Click chọn icon ""Save as template"".",,Duplicate/Delete hoạt động bình thường.,
+,,,,,,,,,,,,,,,,"Tại popup ""Save block as template"":
+   - Nhập tên vào ô ""Template name"".
+   - Chọn hoặc nhập Library mới.
+   - Nhập Tags (optional).
+   - Tick chọn Store type bất kì.
+   - Click button ""Save"".",,,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị Toast message thông báo thành công.,,,
+,,,,,,,,,,,,,,,,Thực hiện Duplicate và Delete block bản sao.,,,

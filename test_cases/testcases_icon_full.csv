@@ -1,0 +1,35 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check hiển thị UI default khi thêm mới Icon block,,,Check hiển thị UI default khi thêm mới Icon block,"- Customize website builder active
+- Đã add section A",,,,,,,,,"Từ Insert Panel, kéo thả Icon block vào webfront",,Webfront hiển thị Icon block với icon 'Done' mặc định.,
+,,,,,,,,,,,,,,,,Click vào Icon block để mở sidebar,,"Các setting default:
+- Content: Icon 'Done', Action 'Select'.
+- Design: Color 'Color 3', Align 'Center', Width '24px', Opacity '100', Radius '0', Padding/Margin '0'.",
+,,,,,,,,,,,,,,,,Kiểm tra các giá trị default ở tab Content và Design,,,
+,,,Check search và chọn icon từ thư viện Stock icon,,,Check search và chọn icon từ thư viện Stock icon,- Block đang ở trạng thái default,,,,,,,,,Click trường Icon ở tab Content,"Keyword: ""home""",Hiển thị list icon liên quan đến keyword.,
+,,,,,,,,,,,,,,,,"Tại tab Stock icon, nhập keyword vào thanh search",,Webfront cập nhật hiển thị đúng icon đã chọn.,
+,,,,,,,,,,,,,,,,Click chọn 1 icon trong list kết quả,,,
+,,,Check upload icon cá nhân tại tab Your icon,,,Check upload icon cá nhân tại tab Your icon,- Block đang ở trạng thái default,,,,,,,,,Click trường Icon ở tab Content,"File: ""custom-logo.svg""","Upload thành công, icon hiển thị trong list Your icon.",
+,,,,,,,,,,,,,,,,Chọn tab Your icon,,Webfront hiển thị đúng icon SVG vừa upload.,
+,,,,,,,,,,,,,,,,Click button Upload và chọn file SVG từ máy tính,,,
+,,,,,,,,,,,,,,,,Chọn icon vừa upload,,,
+,,,Check resize width Icon block (Min limit 12px),,,Check resize width Icon block (Min limit 12px),- Block đang ở trạng thái default,,,,,,,,,Kéo handle trên webfront để thu nhỏ icon hết mức,"Width: 10, 100",Không thể thu nhỏ hơn 12px (Code limit fontSize min 12).,
+,,,,,,,,,,,,,,,,Nhập giá trị Width ở side bar < 12,,"Khi thay đổi Width, Height tự động thay đổi theo để giữ tỷ lệ 1:1.",
+,,,,,,,,,,,,,,,,Nhập giá trị Width ở side bar = 100,,Ngoài SF hiển thị size khớp với Builder.,
+,,,Check thay đổi màu sắc và căn lề (Align),,,Check thay đổi màu sắc và căn lề (Align),- Block đang ở trạng thái default,,,,,,,,,"Tại tab Design, thay đổi Color","Color: Red, Align: Right",Icon đổi sang màu đỏ.,
+,,,,,,,,,,,,,,,,Thay đổi Align (Trái/Giữa/Phải),,Icon di chuyển vị trí căn lề chính xác trên webfront và ngoài SF.,
+,,,,,,,,,,,,,,,,Lưu và kiểm tra ngoài SF,,,
+,,,Check action: Open a link,,,Check action: Open a link,- Block đang ở trạng thái default,,,,,,,,,"Tại tab Content, chọn Action = Open a link","URL: ""https://google.com""",Icon hoạt động như một link.,
+,,,,,,,,,,,,,,,,Nhập URL và bật toggle New tab,,Click mở đúng trang google.com trong tab mới.,
+,,,,,,,,,,,,,,,,Save và click icon ngoài SF,,,
+,,,Check action: Go to section (Scroll nội trang),,,Check action: Go to section (Scroll nội trang),- Trang có Section B ở dưới cùng,,,,,,,,,"1. Tại tab Content, chọn Action = Go to section
+2. Chọn Target section là Section B
+3. Save và click icon ngoài SF",Target: Section B,"1. Click vào icon, trang tự động scroll mượt mà xuống vị trí Section B.",
+,,,Check các commerce actions (Add to cart/Checkout),,,Check các commerce actions (Add to cart/Checkout),"- Store có sản phẩm, Section có kết nối data",,,,,,,,,"1. Chọn Action = Go to checkout hoặc Add to cart (nếu có)
+2. Save và click icon ngoài SF",,1. Click vào icon thực hiện đúng hành động commerce (Thêm vào giỏ hoặc nhảy đến trang thanh toán).,
+,,,"Check hiển thị style (Border, Radius, Shadow, Opacity)",,,"Check hiển thị style (Border, Radius, Shadow, Opacity)",- Block đang ở trạng thái default,,,,,,,,,"Chỉnh sửa các thông số Design: Border (Solid), Radius (10), Shadow (Drop), Opacity (50)",,Icon hiển thị đầy đủ các hiệu ứng style đã set.,
+,,,,,,,,,,,,,,,,Kiểm tra webfront và ngoài SF,,Opacity 50% làm icon hiển thị mờ đi chính xác.,
+,,,Check mở nhanh cài đặt từ Quick bar,,,Check mở nhanh cài đặt từ Quick bar,- Block đã có trên webfront,,,,,,,,,"1. Click vào icon trên webfront để hiện Quick bar
+2. Click vào icon 'Change icon' trên Quick bar",,1. Sidebar tự động chuyển sang tab Content và mở popup chọn icon.,
+,,,Check hiển thị icon khi di chuyển qua lại giữa các page,,,Check hiển thị icon khi di chuyển qua lại giữa các page,- Website có nhiều page,,,,,,,,,"1. Set icon trên Home page
+2. Chuyển sang Page A rồi back lại Home page
+3. Kiểm tra hiển thị ngoài SF",,"1. Icon hiển thị ổn định, không bị mất style hoặc sai lệch kích thước khi điều hướng.",

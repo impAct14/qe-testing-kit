@@ -1,0 +1,64 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check setting mặc định khi add block Paragraph,,,Check setting mặc định khi add block Paragraph,Shop đã active theme Website Builder,,,,,,,,,"1. Tại màn hình Customize, chọn Add block Paragraph
+2. Thực hiện drag & drop block vào Webfront
+3. Check các setting mặc định tại Sidebar và Preview",N/A,"- Tại preview: Hiển thị nội dung mặc định 'Edit your paragraph here', Font-size: Paragraph 1, Tag: <p>
+- Tại Sidebar: Width/Height: Auto, Background/Border: None, Opacity: 100%, Padding/Margin: 0.",
+,,,Check hiển thị text khi gõ nhiều khoảng trắng và xuống dòng (white-space),,,Check hiển thị text khi gõ nhiều khoảng trắng và xuống dòng (white-space),Block Paragraph đã được add,,,,,,,,,"1. Double click vào block để edit content
+2. Gõ text có nhiều khoảng trắng liên tiếp giữa các từ và nhấn Enter xuống dòng nhiều lần
+3. Save và check hiển thị ngoài SF",N/A,Ngoài SF hiển thị đúng số lượng khoảng trắng và các dòng trống như đã input (do sử dụng class white-space-pre-wrap).,
+,,,Check hiển thị khi input chuỗi ký tự dài không có khoảng trắng (word-break),,,Check hiển thị khi input chuỗi ký tự dài không có khoảng trắng (word-break),Block Paragraph đã được add,,,,,,,,,"1. Double click vào block để edit content
+2. Dán 1 chuỗi ký tự cực dài không có dấu cách (ví dụ 100 chữ 'a')
+3. Check hiển thị text so với border của block",Chuỗi: aaaaaaaaaa... (100+ ký tự),"Text tự động xuống dòng khi chạm viền block, không bị tràn ra ngoài khung (do sử dụng class wrap-break-word).",
+,,,Check dán nội dung từ clipboard (Text format,,,Check dán nội dung từ clipboard (Text format, ảnh,,,,,,,,, bullet),Block Paragraph đang ở chế độ edit,"1. Copy đoạn text có format (Bold, Color) từ nguồn bên ngoài và dán vào block
+2. Copy 1 file ảnh và dán vào block
+3. Check hiển thị bullet khi dán text có list",
+,,,Check đồng bộ setting Align giữa Sidebar và Quickbar,,,Check đồng bộ setting Align giữa Sidebar và Quickbar,Block Paragraph được chọn,,,,,,,,,"1. Tại Sidebar, thay đổi Align thành 'Center'
+2. Check icon Align trên Quickbar
+3. Thay đổi Align trên Quickbar thành 'Right'
+4. Check lại icon trên Sidebar",Align: Center / Right,Setting Align được đồng bộ chính xác giữa Sidebar và Quickbar.,
+,,,Check nhân bản block (Duplicate block),,,Check nhân bản block (Duplicate block),Block Paragraph được chọn,,,,,,,,,1. Click vào icon 'Duplicate' trên thanh Quickbar setting,N/A,Tạo ra 1 block mới y hệt block cũ nằm ngay bên dưới. Thay đổi nội dung block mới không ảnh hưởng block cũ.,
+,,,Check ẩn/hiện block Paragraph (Hide icon),,,Check ẩn/hiện block Paragraph (Hide icon),Block Paragraph được chọn,,,,,,,,,"1. Click vào icon 'Hide' (hình mắt gạch chéo) trên Quickbar
+2. Check hiển thị tại preview và ngoài SF
+3. Thực hiện hiện lại block từ Layer panel",N/A,Block bị ẩn đi tại preview và không hiển thị ngoài SF. Sau khi unhide block hiển thị lại bình thường.,
+,,,Check di chuyển thứ tự block (Arrow Up/Down),,,Check di chuyển thứ tự block (Arrow Up/Down),Row có nhiều block,,,,,,,,,"1. Click vào icon mũi tên lên/xuống trên thanh Quickbar của block Paragraph
+2. Check vị trí block",N/A,Block thay đổi thứ tự hiển thị (lên trên hoặc xuống dưới) so với các block khác trong cùng row.,
+,,,Check setting Hyperlink (Open in new tab),,,Check setting Hyperlink (Open in new tab),Block Paragraph đang ở chế độ edit,,,,,,,,,"1. Bôi đen 1 đoạn text và click icon Link
+2. Nhập URL và bật toggle 'Open in new tab' = ON
+3. Save và check click link ngoài SF",URL: https://google.com,Khi click vào link ngoài SF hệ thống mở trang đích ở một tab mới.,
+,,,Check auto listing (Bullet/Number) và Tab thụt lề,,,Check auto listing (Bullet/Number) và Tab thụt lề,Block Paragraph đang ở chế độ edit,,,,,,,,,"1. Chọn icon Bullet trên Quickbar
+2. Nhập text và nhấn Enter
+3. Nhấn phím Tab tại dòng mới",N/A,"Nhấn Enter tự động nhảy bullet mới. Nhấn Tab thực hiện thụt đầu dòng (Nested list), không làm mất bullet.",
+,,,Check kết hợp nhiều loại Text Decorations,,,Check kết hợp nhiều loại Text Decorations,Đoạn text đã được bôi đen,,,,,,,,,"1. Click chọn đồng thời Bold + Italic + Underline cho vùng text
+2. Click bỏ chọn 1 thuộc tính",N/A,Áp dụng đồng thời nhiều style lên text. Khi bỏ chọn 1 thuộc tính thì text mất style tương ứng.,
+,,,Check bộ chỉnh màu HEX và validation mã màu,,,Check bộ chỉnh màu HEX và validation mã màu,Đoạn text đã được bôi đen,,,,,,,,,"1. Click icon Color trên Quickbar
+2. Chọn màu từ bảng màu preset
+3. Nhập mã HEX custom: #FF5733
+4. Nhập mã HEX sai định dạng: 'XYZ'",HEX: #FF5733,Mã HEX đúng: text đổi màu tương ứng. Mã HEX sai: hệ thống tự động trả về màu trắng #FFFFFF hoặc màu trước đó.,
+,,,Check width/height block tự động resize theo nội dung,,,Check width/height block tự động resize theo nội dung,Block Paragraph được chọn,,,,,,,,,"1. Setting Height = Auto
+2. Nhập thêm nhiều dòng text vào block
+3. Thực hiện xóa bớt các dòng text",N/A,Chiều cao của block tự động tăng/giảm theo số lượng dòng text thực tế.,
+,,,Check setting Tag SEO (h1-h6,,,Check setting Tag SEO (h1-h6, p),,,,,,,,,Block Paragraph được chọn,"1. Tại Sidebar, thay đổi Tag từ <p> thành <h3>
+2. Save và Inspect HTML ngoài SF",Tag: <h3>,
+,,,Check hiển thị Variable Input ({{shop.name}}),,,Check hiển thị Variable Input ({{shop.name}}),Block Paragraph đang ở chế độ edit,,,,,,,,,"1. Gõ ký tự '{{' để trigger dropdown variable
+2. Chọn biến 'Shop Name'
+3. Save và check hiển thị ngoài SF",Biến: {{shop.name}},Ngoài SF hiển thị đúng tên thật của shop thay vì hiển thị chuỗi placeholder {{shop.name}}.,
+,,,Check setting Background (Color/Image) và Opacity,,,Check setting Background (Color/Image) và Opacity,Block Paragraph được chọn,,,,,,,,,"1. Upload ảnh background cho block
+2. Điều chỉnh Opacity của Background Color",N/A,Hiển thị đúng ảnh background. Màu overlay thay đổi độ đậm nhạt theo thanh trượt Opacity.,
+,,,Check setting Border và Radius cho block,,,Check setting Border và Radius cho block,Block Paragraph được chọn,,,,,,,,,"1. Setting Border: size 2px, style Solid, Color Red
+2. Điều chỉnh Radius = 10px",Border: 2px Solid,Block hiển thị viền đỏ và bo góc đúng như setting.,
+,,,Check hiển thị Shadow presets,,,Check hiển thị Shadow presets,Block Paragraph được chọn,,,,,,,,,"1. Chọn từng loại shadow preset: Soft, Medium, Strong
+2. Check preview",N/A,Đổ bóng hiển thị đúng theo preset đã chọn.,
+,,,Check hiển thị khi setting Padding và Margin,,,Check hiển thị khi setting Padding và Margin,Block Paragraph được chọn,,,,,,,,,"1. Setting Padding 4 cạnh = 20px
+2. Setting Margin 4 cạnh = 20px",N/A,Padding: text bị đẩy vào trong so với viền block. Margin: block bị đẩy ra xa so với các thành phần xung quanh.,
+,,,Check thao tác bôi đen text (Double click,,,Check thao tác bôi đen text (Double click, Triple click),,,,,,,,,Block Paragraph có text,"1. Double click vào 1 từ
+2. Triple click vào vùng trống trong block",N/A,
+,,,Check bảo mật XSS Injection qua content,,,Check bảo mật XSS Injection qua content,N/A,,,,,,,,,"1. Thực hiện inject mã script <script>alert(1)</script> vào content qua API hoặc editor
+2. Check hiển thị ngoài SF",Data: <script>alert(1)</script>,Mã script không được thực thi. Hệ thống tự động sanitize hoặc render dưới dạng plain text.,
+,,,Check đồng bộ font style với Website style (Override OFF),,,Check đồng bộ font style với Website style (Override OFF),Setting Website style,,,,,,,,,"1. Thay đổi font size của Paragraph 1 trong Website style
+2. Check block đang dùng style P1 (Override = OFF)",N/A,Font size của block tự động cập nhật theo thay đổi của Website style.,
+,,,Check Override Website style (Override ON),,,Check Override Website style (Override ON),Block Paragraph được chọn,,,,,,,,,"1. Bật toggle 'Override Website style' = ON
+2. Thay đổi font size riêng cho block này",N/A,Chỉ block hiện tại thay đổi font size. Các block Paragraph khác trong trang không bị ảnh hưởng.,
+,,,Check link đến các trang Policy (Refund,,,Check link đến các trang Policy (Refund, Privacy...),,,,,,,,,Setting Hyperlink,"1. Chọn 'Go to page' -> Danh mục 'Policy' -> Chọn 'Refund Policy'
+2. Click link ngoài SF",N/A,
+,,,Check logic map font style và tag trên Desktop vs Mobile,,,Check logic map font style và tag trên Desktop vs Mobile,Nút toggle Device,,,,,,,,,"1. Tại Desktop, chọn font style là Heading 1
+2. Switch sang Mobile và check Tag HTML",N/A,Thẻ tag vẫn giữ là <h1> trên cả 2 thiết bị (đổi font style trên mobile không làm đổi tag).,

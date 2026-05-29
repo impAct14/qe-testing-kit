@@ -1,0 +1,43 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify Default UI & Visibility,,,Verify Default UI & Visibility,Web Builder,,,,,,,,,Kéo thả block Navigator Tag vào trang.,Default state,"Default value:
+- Label = none
+- Show = Collection
+- Data source = none",
+,,,,,,,,,,,,,,,,Kiểm tra giao diện mặc định.,,Block sẽ hiện placeholder Collections title,
+,,,Verify Data Source Selection (Product/Blog Post),,,Verify Data Source Selection (Product/Blog Post),Sidebar Open,,,,,,,,,Click vào trường 'Data Source'.,Search & Select,Popup hiển thị đúng danh sách dữ liệu từ shop.,
+,,,,,,,,,,,,,,,,Tìm kiếm và chọn một Product cụ thể (nếu Show=Collections) hoặc Blog Post (nếu Show=Blog).,,Block nạp dữ liệu thành công và hiển thị các tags tương ứng.,
+,,,,,,,,,,,,,,,,Kiểm tra thông báo cảnh báo khi thực hiện thay đổi Data Source.,,Hiển thị thông báo cảnh báo khi thay đổi Data Source theo Spec.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,Ngoài Storefront hiển thị đúng dữ liệu đã chọn.,
+,,,Verify Content Settings: Show Collections vs Blog,,,Verify Content Settings: Show Collections vs Blog,Sidebar Open,,,,,,,,,"Tại tab Content, đổi 'Show' giữa 'collections' và 'blog'.",Toggle Show,'collections': Hiển thị danh sách các collection chứa sản phẩm/post.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,'blog': Hiển thị chủ đề blog liên quan.,
+,,,,,,,,,,,,,,,,,,Storefront hiển thị chính xác theo cấu hình đã chọn.,
+,,,Verify Label Text Input & Character Limit,,,Verify Label Text Input & Character Limit,Sidebar Open,,,,,,,,,Nhập văn bản vào ô 'Label' (VD: 'Related collection').,Manual text,Tiêu đề block trên Preview cập nhật chính xác nội dung nhập.,
+,,,,,,,,,,,,,,,,Thử nhập văn bản dài hơn 100 ký tự.,,Hệ thống tự động giới hạn ở mức 100 ký tự.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,Ngoài Storefront hiển thị đúng Label vừa nhập.,
+,,,Verify Navigator Tag Type Display,,,Verify Navigator Tag Type Display,Sidebar Open,,,,,,,,,"Chỉnh sửa 'Navigator tag type' với 3 tùy chọn:
+- Only tag name
+- Tag name + image (Left)
+- Tag name + image (Top)",Type toggle,Only tag name: Chỉ hiển thị text title.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront cho từng loại.,,"Left: Ảnh bên trái, chữ bên phải.",
+,,,,,,,,,,,,,,,,,,"Top: Ảnh phía trên, chữ phía dưới.",
+,,,,,,,,,,,,,,,,,,Toàn bộ style hiển thị ngoài Storefront khớp 100% với Web Builder.,
+,,,Verify Sync Data from Dashboard,,,Verify Sync Data from Dashboard,Dashboard Open,,,,,,,,,"1. Thay đổi Title hoặc Image của Collection/Blog trong Dashboard.
+2. Quay lại Web Builder và nhấn Save (để cập nhật config if needed).
+3. Verify thông tin Title/Thumbnail trên tag cập nhật đúng ngoài Storefront.",Dashboard Edit,1. Thông tin Title/Thumbnail trên tag ngoài Storefront cập nhật đúng theo dữ liệu mới nhất.,
+,,,Verify Item Size & Shape Styles,,,Verify Item Size & Shape Styles,Sidebar Design,,,,,,,,,Thay đổi 'Item size' giữa 'Small' và 'Large'.,Style toggle,Kích thước tag co giãn đúng thiết kế.,
+,,,,,,,,,,,,,,,,"Thay đổi 'Shape' giữa 'Square', 'Rounded', 'Pill'.",,Hình dạng tag áp dụng chính xác cho cả ảnh và viền tag.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,Storefront cập nhật style mới thành công.,
+,,,Verify Label Position & Alignment,,,Verify Label Position & Alignment,Sidebar Design,,,,,,,,,Chỉnh 'Label position' giữa 'Left' và 'Top'.,Align toggle,Position Left: Tiêu đề và Tags nằm cùng hàng.,
+,,,,,,,,,,,,,,,,Thay đổi 'Align' của block (Trái/Giữa/Phải).,,Position Top: Tiêu đề nằm trên Tags.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify ngoài Storefront.,,Align áp dụng đúng cho cả khối.,
+,,,,,,,,,,,,,,,,,,Storefront hiển thị đúng vị trí và căn lề.,
+,,,Verify Colors & Background Settings,,,Verify Colors & Background Settings,Sidebar Design,,,,,,,,,"Chỉnh sửa 'Text color', 'Background', 'Border', 'Radius'.",Color picker,Các màu sắc và đường viền áp dụng chính xác lên từng item tag.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,Ngoài Storefront hiển thị đúng các màu sắc và style đã chọn.,
+,,,Verify Mobile View Responsiveness,,,Verify Mobile View Responsiveness,Mobile View,,,,,,,,,"1. Chuyển sang chế độ Mobile.
+2. Kiểm tra việc xếp chồng và kích thước hiển thị.",Mobile Mode,"1. Giao diện tối ưu cho màn hình nhỏ, các tag hiển thị rõ ràng, không bị tràn hay vỡ layout.",
+,,,Verify Scroll Arrows for Overflow Tags,,,Verify Scroll Arrows for Overflow Tags,3+ tags added,,,,,,,,,Thêm nhiều tags cho đến khi vượt quá chiều rộng khối.,Scroll action,Nút mũi tên xuất hiện khi có nội dung tràn.,
+,,,,,,,,,,,,,,,,Kiểm tra sự xuất hiện của nút mũi tên (Arrows).,,Danh sách tags cuộn mượt mà khi tương tác.,
+,,,,,,,,,,,,,,,,Click Arrows hoặc vuốt ngang để cuộn.,,,
+,,,Verify Navigation on Tag Click,,,Verify Navigation on Tag Click,Storefront,,,,,,,,,1. Click vào một tag bất kỳ.,SF Click,1. Điều hướng chính xác đến trang Collection hoặc Blog tương ứng.,
+,,,Verify Resize Logic & Clipping,,,Verify Resize Logic & Clipping,Web Builder,,,,,,,,,"1. Resize chiều rộng block: 191px, 150px, 100px.
+2. Nhấn Save và verify hiển thị nút Arrows/Clipping ngoài Storefront.",Resize handle,"1. Khi thu hẹp ngoài SF, nội dung tự động chuyển sang chế độ cuộn (scroll) thay vì bị cắt mất chữ.",

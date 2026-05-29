@@ -1,0 +1,1248 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+70942,1348,SB_PRO_test_262,Verify product page trường hợp - Chọn option Automatically choose the first variant - Tích checkbox Exclude some options... và chọn 1 option name đối với campaign chưa base chỉ có 1 option 1 value,1,,,"1. Login shop print base   
+2. Tạo campaign Achứa 2 base [Vneck tshirt ] và base [Baseball Cap]  
+3. Từ Menu, Chọn Online store> Chọn Preferances> Chọn option Automatically choose the first variant  > Tích checkbox Exclude some options.. >Input option name = `Size > Save`
+
+",0,0,0,0,50,55,,0,"Open campaign  Aon SF 
+
+",,"Hiển thị đúng campaign A: show phần variant : Select vào các variant   
++Color: Blue  
++Style: Vneck thirt   
+- Không select vào Size 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add to cart 
+
+",,"Show mesage báo phải select Size 
+
+",50
+,,,,,,,,,,,,,,,,"Mở lại product page cảu campaign A> Chọn Style[Baseball Cap] 
+
+",,"Hiển thị đúng mockup của base [Baseball Cap] và enable button [Add to cart]
+
+",50
+,,,,,,,,,,,,,,,,Click [Art to cart ],,Art to cart thành công ,50
+,,,,,,,,,,,,,,,,"Quay lại trang Admin shop: Từ Menu, Chọn Online store> Chọn Preferances> Chọn option Automatically choose the first variant  > Tích checkbox Exclude some options.. >Xóa option name = `Size > Save`> View Campaign A on SF ",,"Hiển thị đúng campaign : show phần variant : Select vào các variant   
++Color: Blue  
++Style: Vneck thirt   
+-  Size: S ",50
+,,,,,,,,,,,,,,,, Chọn Style[Baseball Cap] ,,Hiển thị đúng mockup của base [Baseball Cap] và enable button [Add to cart],50
+,,,,,,,,,,,,,,,,Click [Art to cart ],,Art to cart thành công ,50
+68964,1348,SB_PRO_test_261,Verify variant detail khi mở từ link product/variant,1,,"Verify variant detail khi mở từ link product/variant
+
+","Shop:  au-product-variant đang setting trong theme phần image theo [Only from the selected variant]
+
+",0,0,0,0,50,55,,0," Mở link product chứa tham số ?variant={id\_variant}
+
+","https://au-product-variant.onshopbase.com/products/product-image-6?variant=1000009471549351
+
+","Hiển thị trang product page SF của product [Product image 6]  
+-Variant: Highlight vào option value của option name:  
++Size: M  
++Color: White  
++Style: Uni  
+- Preview Image là ảnh Image2, category hieernt hị 2 ảnh Image2 và Image3
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn variant [M/White/Vnec]
+
+",,"-Variant: Highlight vào option value của option name:  
++Size: M  
++Color: White  
++Style: Vnec  
+- Preview Image là ảnh Image3, category hiển thị 2 ảnh Image3 và Image4
+
+",50
+,,,,,,,,,,,,,,,,"Mở link product không chứa tham số ?variant={id\_variant}
+
+","https://au-product-variant.onshopbase.com/products/product-image-6 
+
+","Hiển thị trang product page SF của product [Product image 6]  
+-Variant: Highlight vào option value của option name:  
++Size: S  
++Color: Blue  
++Style: Uni  
+- Preview Image là ảnh Image5, category hiển thị ảnh Image5
+
+",50
+68963,1348,SB_PRO_test_260,Verify product page trường hợp - Chọn option Do not select any variant as default,1,,"Verify product page trường hợp - Chọn option Do not select any variant as default
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q  
+   
+2. Từ Menu, Chọn Online store> Chọn Preferances> Chọn option [Do not select any variant as default]   
+ Note: Shop tồn tại [Product image 6] setting variant theo Group ( Size) gồm các Group  
+-Group (S):   
++ variant S/Blue/Uni  
++ variant S/Blue/Vnec  
++ variant S/White/Uni   
++ variant S/White/Vnec   
+-Group (M):   
++ variant M/Blue/Uni   
++ variant M/Blue/Vnec  
++ variant M/White/Uni   
++ variant M/White/Vnec 
+
+",0,0,0,0,50,55,,0,"Open SF > search product name > Click on product name > Verify variant default
+
+",,"Hiển thị trang product page của product  [Product image 6]  
+-- Không hiển thị variant default  
+- Không highlight vào bất kỳ option value nào của option name Size , Color và Style 
+
+",50
+,,,,,,,,,,,,,,,,"Click button [Add to cart]
+
+",,"Focus + báo lỗi ""Please select a/an {option name}"" ở dưới variant bị thiếu value
+
+",50
+,,,,,,,,,,,,,,,,"Select variant [S/Blue/Vnec]> Click [Add to cart]
+
+",,"Add to cart thành công variant [S/Blue/Vnec]
+
+",50
+68962,1348,SB_PRO_test_259,Verify product page trường hợp - Chọn option Automatically choose the first variant - Tích checkbox Exclude some options... và chọn nhiều option name,1,,"Verify product page trường hợp - Chọn option Automatically choose the first variant - Tích checkbox Exclude some options... và chọn nhiều option name
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. Từ Menu, Chọn Online store> Chọn Preferances> Chọn option Automatically choose the first variant  > Tích checkbox Exclude some options.. >Input option name = `Size&nbsp;,&nbsp;Color`  
+ Note: Shop tồn tại [Product image 6] setting variant theo Group ( Size) gồm các Group  
+-Group (S):   
++ variant S/Blue/Uni  
++ variant S/Blue/Vnec  
++ variant S/White/Uni   
++ variant S/White/Vnec   
+-Group (M):   
++ variant M/Blue/Uni   
++ variant M/Blue/Vnec  
++ variant M/White/Uni   
++ variant M/White/Vnec 
+
+",0,0,0,0,50,55,,0,"Open SF > search product name > Click on product name > Verify variant default
+
+",,"Hiển thị trang product page của product  [Product image 6]  
+-- Không hiển thị variant default  
+-Không highlight vào bất kỳ option value nào của option name Size và option name Color  
+-Highlight vào option value của option name:  
++Style: Uni
+
+",50
+,,,,,,,,,,,,,,,,"Dashboard, tại field [ Exclude some options from auto selection] , Xóa option name [Color] > Input option name [Style] > Save
+
+",,"Show message[ Saving success]
+
+",50
+,,,,,,,,,,,,,,,,"Open SF > search product name > Click on product name > Verify variant default
+
+",,"Hiển thị trang product page của product  [Product image 6]  
+-- Không hiển thị variant default  
+-Không highlight vào bất kỳ option value nào của option name Size và Style   
+-Highlight vào option value của option name:  
++Color: Blue
+
+",50
+,,,,,,,,,,,,,,,,"Click button[Add to cart]
+
+",,"Focus + báo lỗi ""Please select a/an {option name}"" ở dưới variant bị thiếu value
+
+",50
+,,,,,,,,,,,,,,,,"Dashboard, tại field [ Exclude some options from auto selection]] > Input option name [Color] > Save
+
+",,"Show message [ Saving success]
+
+",50
+,,,,,,,,,,,,,,,,"Open SF > search product name > Click on product name > Verify variant default
+
+",,"Hiển thị trang product page của product  [Product image 6]  
+-- Không hiển thị variant default  
+- Không highlight vào bất kỳ option value nào của option name Size , Color và Style 
+
+",50
+,,,,,,,,,,,,,,,,"Click button[Add to cart]
+
+",,"Focus + báo lỗi ""Please select a/an {option name}"" ở dưới variant bị thiếu value
+
+",50
+68961,1348,SB_PRO_test_258,Verify product page trường hợp - Chọn option Automatically choose the first variant - Tích checkbox Exclude some options... và chọn 1 option name,1,,"Verify product page trường hợp - Chọn option Automatically choose the first variant - Tích checkbox Exclude some options... và chọn 1 option name
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. Từ Menu, Chọn Online store> Chọn Preferances> Chọn option Automatically choose the first variant  > Tích checkbox Exclude some options.. >Input option name = `Size`  
+ Note: Shop tồn tại [Product image 6] setting variant theo Group ( Size) gồm các Group  
+-Group (S):   
++ variant S/Blue/Uni  
++ variant S/Blue/Vnec  
++ variant S/White/Uni   
++ variant S/White/Vnec   
+-Group (M):   
++ variant M/Blue/Uni   
++ variant M/Blue/Vnec  
++ variant M/White/Uni   
++ variant M/White/Vnec 
+
+",0,0,0,0,50,55,,0,"Open SF > search product name > Click on product name
+
+","Product name : [Product image 6]
+
+","Hiển thị trang product page của product  [Product image 6]
+
+",50
+,,,,,,,,,,,,,,,,"Verify variant default
+
+",,"- Không hiển thị variant default  
+-Không highlight vào bất kỳ option value nào của option name Size  
+-Highlight vào option value của option name:  
++Color: Blue  
++Style: Uni
+
+",50
+,,,,,,,,,,,,,,,,"Click button[Add to cart]
+
+",,"Focus + báo lỗi ""Please select a/an size"" ở dưới variant bị thiếu value
+
+",50
+,,,,,,,,,,,,,,,,"Dashboard, tại field [ Exclude some options from auto selection] , Xóa option name [Size] > Input option name [Color] > Save
+
+",,"Show message `&nbsp;Saving&nbsp;success`
+
+",50
+,,,,,,,,,,,,,,,,"Open SF > search product name > Click on product name > Verify variant default
+
+",,"Hiển thị trang product page của product  [Product image 6]  
+-- Không hiển thị variant default  
+-Không highlight vào bất kỳ option value nào của option name Color  
+-Highlight vào option value của option name:  
++Size: S  
++Style: Uni
+
+",50
+,,,,,,,,,,,,,,,,"Click button[Add to cart]
+
+",,"Focus + báo lỗi ""Please select a/an color"" ở dưới variant bị thiếu value
+
+",50
+,,,,,,,,,,,,,,,,"Dashboard, tại field [ Exclude some options from auto selection] , Xóa option name [Color] > Input option name [Style] > Save
+
+",,"Show message `&nbsp;Saving&nbsp;success`
+
+",50
+,,,,,,,,,,,,,,,,"Open SF > search product name > Click on product name > Verify variant default
+
+",,"Hiển thị trang product page của product  [Product image 6]  
+-- Không hiển thị variant default  
+-Không highlight vào bất kỳ option value nào của option name Style  
+-Highlight vào option value của option name:  
++Size: S  
++Color: Blue
+
+",50
+,,,,,,,,,,,,,,,,"Click button[Add to cart]
+
+",,"Focus + báo lỗi ""Please select a/an style"" ở dưới variant bị thiếu value
+
+",50
+68960,1348,SB_PRO_test_257,Verify product page trường hợp - Chọn option Automatically choose the first variant - Không tích checkbox Exclude some options..,1,,"Verify product page trường hợp - Chọn option Automatically choose the first variant - Không tích checkbox Exclude some options..
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. Từ Menu, Chọn Online store> Chọn Preferances> Chọn option Automatically choose the first variant  > Không tích checkbox Exclude some options..  
+ Note: Shop tồn tại [Product image 6] setting variant theo Group ( Size) gồm các Group  
+-Group (S):   
++ variant S/Blue/Uni  
++ variant S/Blue/Vnec  
++ variant S/White/Uni   
++ variant S/White/Vnec   
+-Group (M):   
++ variant M/Blue/Uni   
++ variant M/Blue/Vnec  
++ variant M/White/Uni   
++ variant M/White/Vnec 
+
+",0,0,0,0,50,55,,0,"Open SF > search product name > Click on product name
+
+","Product name : [Product image 6]
+
+","Hiển thị trang product page của product  [Product image 6]
+
+",50
+,,,,,,,,,,,,,,,,"Verify variant default
+
+",,"Variant default là variant đầu tiên của product: (S, Blue, Uni)  
+Highlight vào option value của từng option name:  
+Size: S  
+Color: Blue  
+Style: Uni
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện add cart -> checkout
+
+",,"Check out thành công
+
+",50
+68959,1348,SB_PRO_test_256,Verify trường nhập option name của mục Exclude some options from auto selection,0,,"Verify trường nhập option name của mục Exclude some options from auto selection
+
+","1. Login shop   
+
+- shop: au-product-variant  
+
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q  
+
+2. Từ Menu, Chọn Online store> Chọn Preferances> Verify content block ""Default variant selection""
+
+",0,0,0,0,50,55,,0,"Verify place holder 
+
+",,"Hiển thị ""Separate options with comma""
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các option name
+
+","Size, Color
+
+","Hiển thị các option name tương ứng là size , color
+
+",50
+,,,,,,,,,,,,,,,,"Xoá các option name
+
+",,"Option name được xoá ngay lập tức
+
+",50
+,,,,,,,,,,,,,,,,"Mỗi khi có sự thay đổi, verify hiển thị button Save. Click button Save mỗi khi có thay đổi
+
+",,"- Button Save hiển thị ngay lập tức mỗi khi có thay đổi  
+
+- Setting được thay đổi thành công
+
+",50
+68958,1348,SB_PRO_test_255,Verify UI default block `` Default variant selection``,1,,"Verify UI default block `&nbsp;Default&nbsp;variant&nbsp;selection`
+
+","1. Login shop   
+
+- shop: au-product-variant  
+
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+",0,0,0,0,50,55,,0,"Từ Menu, Chọn Online store> Chọn Preferances> Verify content block ""Default variant selection""
+
+",,"-Hiển thị đúng content như wf: https://mockingbot.in/app/6gy5apsk0rskr0lq1g6s420lh5omim#screen=s2B6F3D15D21628578574241 
+
+
+- Mặc định: Luôn chọn option ""Automatically choose the first variant in the variant list as the default selection"".
+
+
+- Tích checkbox ""Exclude some options from auto selection""
+
+
+- Mặc định exclude option Size: https://prnt.sc/1qgrs1a
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon (i) ở Default variant selection
+
+",,"Hiển thị tooltip là ảnh demo product https://mockingbot.in/app/6gy5apsk0rskr0lq1g6s420lh5omim#screen=s9C91FE509F1628563750771 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon (i) ở Exclude some options from auto selection
+
+",,"Hiển thị tooltip như wf: https://mockingbot.in/app/6gy5apsk0rskr0lq1g6s420lh5omim#screen=s9C91FE509F1628563750771 
+
+",50
+,,,,,,,,,,,,,,,,"Login shop Printbase >  Chọn Online store> Chọn Preferances> Verify content block ""Default variant selection
+
+","Login shop   
+
+- shop: shop-clone-printbase01  
+
+ - acc trên production : """"""""shopbase@beeketing.net"""""""" / pass: Q(f!3Kx+6n;?Us%F  
+
+- acc trên stag : """"""""shopbase@beeketing.net"""""""" / pass: =7#d2L9b3SuuA\*%Q
+
+","- Hiển thị đúng content như wf: https://mockingbot.in/app/6gy5apsk0rskr0lq1g6s420lh5omim#screen=s2B6F3D15D21628578574241 
+
+
+-Mặc định: Luôn chọn option ""Automatically choose the first variant in the variant list as the default selection"".
+
+
+- Không tích checkbox ""Exclude some options from auto selection""
+
+
+- Disable field nhập option name
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon (i) ở Default variant selection
+
+",,"Hiển thị tooltip là ảnh demo product https://mockingbot.in/app/6gy5apsk0rskr0lq1g6s420lh5omim#screen=s9C91FE509F1628563750771 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon (i) ở Exclude some options from auto selection
+
+",,"Hiển thị tooltip như wf: https://mockingbot.in/app/6gy5apsk0rskr0lq1g6s420lh5omim#screen=s9C91FE509F1628563750771 
+
+",50
+68957,1348,SB_PRO_test_254,Verify hiển thị ảnh on SF khi setting chọn [Only from the variant group],1,,"Verify hiển thị ảnh on SF khi setting chọn [Only from the variant group] 
+
+","1. Login shop   
+
+- shop: au-product-variant  
+
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. CHọn Online Store > chọn Customize theme > chọn Setting> Chọn Product> Tại [Image list] , chọn [Only from the variant group ] > Chọn Radio [Select variants by clicking their images] > Save
+
+
+3. Tại Menu> chọn All products> Click product name [Product image 6 ]""  
+
+Note: Product [Product image 6] Đã có :  
+
++ image : Image1, Image2, Image3, Image4, Image5  
+
+Shop đang để theo Group ( Size) gồm các Group  
+
+-Group (S):   
+
++ variant S/Blue/Uni (Image5)  
+
++ variant S/Blue/Vnec (Image5)  
+
++ variant S/White/Uni được selected các ảnh Image2, Image3  
+
++ variant S/White/Vnec được selected các ảnh Image1, Image3  
+
+-Group (M):   
+
++ variant M/Blue/Uni   
+
++ variant M/Blue/Vnec  
+
++ variant M/White/Uni được selected các ảnh Image2, Image3  
+
++ variant M/White/Vnec được selected các ảnh Image3, Image4
+
+",0,0,0,0,50,55,,0,"Click button View > verify info  product on SF
+
+",,"- Hiển thị trang product page detail của [Product image 6]  với :  
+
+- Variant: mặc định chọn option Size [S]  
+
+-Category image: Show list ảnh của group Size S : Image1, Image2, Image3, Image5
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn variant M/White
+
+",,"Ảnh preview scroll đến ảnh đầu tiên ( Image 2)   
+
+-Category chỉ show ảnh ( Image2, Image 3 và Image4)  là ảnh được assign cho các variant của Group M 
+
+",50
+,,,,,,,,,,,,,,,,"Tại trang product detail ở dashboard, chọn [Group your variants by this option] thành [Color] > Save
+
+",,"Liist variant cũng đc nhóm lại theo 2 Group theo Color:  
+
+- Group Blue [Blue/S/Uni, Blue/S/Vnec, Blue/M/Uni, Blue/M/Vnec]  
+
+- Group White [White/S/Uni, White/S/Vnec, White/M/Uni, White/M/Vnec]
+
+",50
+,,,,,,,,,,,,,,,,"Click button View
+
+",,"- Hiển thị trang product page detail của [Product image 6]  với :  
+
+- Variant: mặc định chọn option Color [Blue]  
+
+-Category image: Show list ảnh của group Color [Blue] : Image5
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn variant S/White
+
+",,"Ảnh preview scroll đến ảnh đầu tiên ( Image 1)   
+
+-Category chỉ show ảnh (Image1, Image2 và Image3 , Image4)  là ảnh được assign cho các variant của Group White 
+
+",50
+,,,,,,,,,,,,,,,,"Tại trang product detail ở dashboard, chọn [Group your variants by this option] thành [Style] > Save
+
+",,"List variant cũng đc nhóm lại theo 2 Group theo Style:  
+
+- Group Uni [Uni/S/Blue, Uni/S/White, Uni/M/Blue, Uni/M/White]  
+
+- Group Vnec [Vnec/S/Blue, Vnec/S/White, Vnec/M/Blue, Vnec/M/White]
+
+",50
+,,,,,,,,,,,,,,,,"Click button View
+
+",,"- Hiển thị trang product page detail của [Product image 6]  với :  
+
+- Variant: mặc định chọn option Style [Uni]  
+
+-Category image: Show list ảnh của group Style [Uni] : Image2 và Image3 , Image5
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn variant Style [Vnec]
+
+",,"Ảnh preview scroll đến ảnh đầu tiên ( Image1)   
+
+-Category chỉ show ảnh (Image 1, Image3 , Image4 , Image5)  là ảnh được assign cho các variant của Group Style Vnec 
+
+",50
+68956,1348,SB_PRO_test_253,Verify hiển thị ảnh on SF khi setting chọn [Only from the selected variant],1,,"Verify hiển thị ảnh on SF khi setting chọn [Only from the selected variant] 
+
+","1. Login shop   
+
+- shop: au-product-variant  
+
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. CHọn Online Store > chọn Customize theme > chọn Setting> Chọn Product> Tại [Image list] , chọn [Only from the selected variant ] > Chọn Radio [Select variants by clicking their images] > Save
+
+
+ 3. Tại Menu> chọn All products> Click product name [Product image 6 ]""  
+
+Note: Product [Product image 6] Đã có :  
+
++ image : Image1, Image2, Image3, Image4, Image5  
+
+Shop đang để theo Group ( Size) gồm các Group  
+
+-Group (S):   
+
++ variant S/Blue/Uni (Image5)  
+
++ variant S/Blue/Vnec (Image5)  
+
++ variant S/White/Uni được selected các ảnh Image2, Image3  
+
++ variant S/White/Vnec được selected các ảnh Image1, Image3  
+
+-Group (M):   
+
++ variant M/Blue/Uni   
+
++ variant M/Blue/Vnec  
+
++ variant M/White/Uni được selected các ảnh Image2, Image3  
+
++ variant M/White/Vnec được selected các ảnh Image3, Image4
+
+",0,0,0,0,50,55,,0,"Click button View > verify info  product on SF
+
+",,"- Hiển thị trang product page detail của [Product image 4]  với show toàn bộ ảnh của product theo thứ tự image trong dashboard :   Image1, Image2, Image3, Image4, Image5
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn variant  S/White/Uni
+
+",,"Ảnh preview scroll đến ảnh đầu tiên ( Image 2) của variant (S/White/Uni)  
+
+-Category chỉ show ảnh được assign ( Image2 và Image3) của variant (S/White/Uni)
+
+",50
+,,,,,,,,,,,,,,,," Click chọn variant M/White/Vnec 
+
+",,"Ảnh preview scroll đến ảnh đầu tiên ( Image 3) của variant (S/White/Uni)  
+
+-Category chỉ show ảnh được assign ( Image3 và Image4) của variant (S/White/Uni)
+
+",50
+68955,1348,SB_PRO_test_252,Verify hiển thị ảnh on SF khi setting chọn All photo,1,,"Verify hiển thị ảnh on SF khi setting chọn All photo
+
+","1. Login shop   
+
+- shop: au-product-variant  
+
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. CHọn Online Store > chọn Customize theme > chọn Setting> Chọn Product> Tại [Image list] , chọn [All photos] > Chọn Radio [Select variants by clicking their images] > Save
+
+
+ 3. Tại Menu> chọn All products> Click product name [Product image 6 ]""  
+
+Note: Product [Product image 6] Đã có :  
+
++ image : Image1, Image2, Image3, Image4, Image5  
+
+Shop đang để theo Group ( Size) gồm các Group  
+
+-Group (S):   
+
++ variant S/Blue/Uni (Image5)  
+
++ variant S/Blue/Vnec (Image5)  
+
++ variant S/White/Uni được selected các ảnh Image2, Image3  
+
++ variant S/White/Vnec được selected các ảnh Image1, Image3  
+
+-Group (M):   
+
++ variant M/Blue/Uni   
+
++ variant M/Blue/Vnec  
+
++ variant M/White/Uni được selected các ảnh Image2, Image3  
+
++ variant M/White/Vnec được selected các ảnh Image3, Image4
+
+",0,0,0,0,50,55,,0,"Click button View > verify info  product on SF
+
+",,"- Hiển thị trang product page detail của [Product image 4]  với show toàn bộ ảnh của product theo thứ tự image trong dashboard :   Image1, Image2, Image3, Image4, Image5
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn variant M/Blue/Vnec
+
+",,"đứng yên ở ảnh hiện tại 
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn variant S/White/Uni
+
+",,"Ảnh preview scroll đến ảnh đầu tiên ( Image 2) của variant (S/White/Uni)  
+
+-Category vẫn show đủ all ảnh của product
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Image1 
+
+",,"Variant S/White/Vnec auto được chọn
+
+",50
+68954,1348,SB_PRO_test_251,Verify hiển thị bộ đếm ảnh của variant sau khi bỏ tick ảnh trên popup [Select variant media] or xoá ảnh,1,,"Verify hiển thị bộ đếm ảnh của variant sau khi bỏ tick ảnh trên popup [Select variant media]
+
+","1. Login shop   
+
+- shop: au-product-variant  
+
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. Tại Menu> chọn All products> Click product name [Product image 3]""  
+
+Note: Product [Product image 2] Đã có :  
+
++ image : Image1, Image2, Image3, Image4   
+
++ variant S/Blue gồm cả 4 ảnh  và có chỉ số là +3 trên ảnh  
+
++ variant S/White gồm Image 2 và Image3 và có chỉ số là +1 trên ảnh
+
+",0,0,0,0,50,55,,0,"Tick on check box của variant S/White > Chọn Action> Chọn Update media files > Bỏ tick Image1 > Save
+
+",," variant S/White show ảnh default là ảnh Image 2 và có chỉ số là +2 trên ảnh
+
+",50
+,,,,,,,,,,,,,,,,"Tick on check box của all variant > Chọn Action> Chọn Update media files 
+
+",,"Show popup [Select variant medias] gồm 4 ảnh : Image1, Image2, Image3, Image4 và chỉ tick những image chung của all variant 
+
+",50
+,,,,,,,,,,,,,,,,"Bỏ tick Image3 > Save
+
+",,"- variant S/White show ảnh default là ảnh Image 2 và có chỉ số là +1 trên ảnh  
+
+- variant S/Blue show ảnh default là ảnh Image 2 và  không có chỉ số  trên ảnh
+
+",50
+,,,,,,,,,,,,,,,,"Click icon xóa Image3 tại phần Media
+
+",,"Image3 được xóa khỏi product   
+
+- -variant S/White show ảnh default là ảnh Image 2 và không có chỉ số trên ảnh
+
+",50
+68953,1348,SB_PRO_test_250,Select thành công nhiều ảnh cho nhiều variant or group variant,1,,"Select thành công nhiều ảnh cho nhiều variant or group variant  
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. Tại Menu> chọn All products> Click product name [Product image 2]""  
+Note: Product [Product image 2] Đã có :  
++ image : Image1, Image2, Image3, Image4  
++group variant ( Size): Group(S) gồm ( S/White, S/Blue) và Group(M) gồm ( M/White, M/Blue)
+
+",0,0,0,0,50,55,,0,"Tick check box các variant > Chọn Action> Chọn Update media files 
+
+","variant: S/Blue và M/White
+
+","SHow popup [Select variant medias] gồm 4 ảnh : Image1, Image2, Image3, Image4 
+
+",50
+,,,,,,,,,,,,,,,,"Tick chọn ảnh cho  variant > Click [Save]
+
+","Image1, Image4
+
+","-Popup [Select variant medias] đóng lại   
+ - Tại variant: S/Blue và M/White  đều show ảnh default là ảnh Image 1 và có chỉ số là +1 trên ảnh 
+
+",50
+,,,,,,,,,,,,,,,,"Tick check box của Group(S) > Chọn Action> Chọn Update media files > Tick on các Image > Save
+
+","Image2, Image3
+
+","-Popup [Select variant medias] đóng lại   
+ - Tại Group S :    
++ variant S/Blue show ảnh default là ảnh Image 1 và có chỉ số là +3 trên ảnh  
++ variant S/White show ảnh default là ảnh Image 2 và có chỉ số là +1 trên ảnh 
+
+",50
+68952,1348,SB_PRO_test_249,Verify UI Upload ảnh cho variant khi product chưa có image,1,,"Verify UI Upload ảnh cho variant  khi product chưa có image 
+
+","1. Login shop   
+
+- shop: au-product-variant  
+
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. Tại Menu> chọn All products> Click product name [Product image 1]""  
+
+Note: Product [Product image 1] chưa có ảnh nào và có các variant S,M
+
+",0,0,0,0,50,55,,0,"Verify hiển thị image của variant 
+
+",,"Khi variant chưa có image thì sẽ ahow ảnh default như này https://monosnap.com/file/coUF4Mhm0767K7ynRXtlsOVmQWbevE 
+
+",50
+,,,,,,,,,,,,,,,,"Tại variant S , Click image default > verify popup
+
+",,"Show popup [Select variant medias]  ko có ảnh nào , button [Add image] enable  như ảnh 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add image > select image > Save
+
+","Image: Image 1, Image 2
+
+","-Popup [Select variant medias] đóng lại   
+
+ -2 ảnh vừa upload sẽ được hiển thị ở mục Media ( 2/500)  
+
+ - Variant vẫn chưa có ảnh 
+
+",50
+,,,,,,,,,,,,,,,,"Tại variant S , Click image default > verify popup
+
+",,"Show popup [Select variant medias]  gồm 2 ảnh  (Image 1, Image 2) đã uplaod ở trên 
+
+",50
+,,,,,,,,,,,,,,,,"Select 2 ảnh [Image 1, Image 2] > Click button Save
+
+",,"-Popup [Select variant medias] đóng lại   
+
+ - Variant S:  Hiển thị ảnh default là ảnh Image 1 và có chỉ số là +1 trên ảnh 
+
+",50
+,,,,,,,,,,,,,,,,"Tại variant M, Click image default > verify popup
+
+",,"Show popup [Select variant medias]  gồm 2 ảnh  (Image 1, Image 2) và chưa được tick
+
+",50
+,,,,,,,,,,,,,,,,"Select Image 2  > Click button Save
+
+",,"-Popup [Select variant medias] đóng lại   
+
+ - Variant M :  Hiển thị ảnh default là ảnh Image 2  
+
+",50
+68951,1348,SB_PRO_test_248,Verify edit option variant thành công,1,,"Verify edit option variant thành công
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. Tại Menu> chọn All products  
+ Note: product name [Product edit option] đã có các variant:  
+-Group S : (S/White, S/Blue)  
+-Group M: (M/White, M/Blue)  
+-Group L: (L/White, L/Blue)
+
+",0,0,0,0,50,55,,0,"
+Search and Click product name > Click button [Edit options] > Edit option name [Size] > Xóa option value  > Click button [Save]
+","product name :[Product edit option]  
+
+
+new\_option\_name: Test  
+option value: M
+","  
+Edit thành công thành option name [Test ]  
+- number all variant  = Variants (4 / 500)
+
+",50
+,,,,,,,,,,,,,,,,"Click button  [Edit options] > Click button [Add another option] > để trống option value > Click button [Save]
+
+",,"Show message [ Title can't be blank]
+
+",50
+,,,,,,,,,,,,,,,," Input option name [Size] > Input option value > Click button [Save] on popup >Click button [Save change]
+
+","Option name: Style  
+Option value: Style1
+
+","  
+- Số lượng variant của product là 4/500  
+-- Variant:   
++ Test: [""S"",  ""L""]  
++ Color: [""White"", ""Blue""]  
++ Style: [""Style1""]
+
+",50
+,,,,,,,,,,,,,,,,"Click buton [View] > verify thông tin product on SF
+
+",,"đi tới trang product page của product name   
+[Product edit option]  với variant :  
+-  Test : S, L  
+-Color:  White, Blue  
+-Style: Style1
+
+",50
+68950,1348,SB_PRO_test_247,Verify Reorder variant thành công cho product,1,,"Verify Reorder variant thành công cho product  
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q  
+2. Tại Menu> chọn All products> Click product name [1 option]  
+Note:   
++ product [1 option] coc 1 option name [Size] : [S, M, L]  
++ product [2 option] có 2 option name [Size] : [S, M, L] và [Color] : [Green, Blue]  
++ product [ 3 option] có 3 option name [Size] : [S, M, L] và [Color] : [Green, Blue] và [Style]: [Unisex, Tank]
+
+",0,0,0,0,50,55,,0,"Click [Reorder variants] 
+
+",,"Hiển thị popup [Reorder variants and options] show chỉ có option name [Size] gồm [S, M, L]
+
+",50
+,,,,,,,,,,,,,,,,"Drag and drop S và L 
+
+",,"CHo phép drag and drop và thứ tự Option name Size trên popup là : L, M, S
+
+",50
+,,,,,,,,,,,,,,,,"Click button [Save] on popup > verify thứ tư variant ở trang product detail
+
+",," Show message [Order of product variants saved] và thứ tự Option name Size ở trang product detail là : L, M, S
+
+",50
+,,,,,,,,,,,,,,,,"Click button View > verify info  product on SF
+
+",," thứ tự Option name Size on SF là : L, M, S
+
+",50
+,,,,,,,,,,,,,,,,"Tại Menu, chọn All products> click product name[2 option] > Click [Reorder variants]
+
+",,"Hiển thị popup [Reorder variants and options] show 2 option name:  
++ [Size] gồm [S, M, L]  
++ [Color] : [Green, Blue]
+
+",50
+,,,,,,,,,,,,,,,,"Drag and drop S và L > Drag and drop Green và Blue> Drag Size và Color
+
+",,"CHo phép drag and drop và thứ tự Option name và các option value ở product detail là : 
+
+
++ [Color] : [ Blue, Green]  
++ [Size] :  [L, M, S]
+
+",50
+,,,,,,,,,,,,,,,,"Click button View > verify info  product on SF
+
+",,"Thứ tự Option name và các option value ở SF là : 
+
+
++ [Color] : [ Blue, Green]  
++ [Size] :  [L, M, S]
+
+",50
+,,,,,,,,,,,,,,,,"Tại Menu, chọn All products> click product name[ 3 option] > Click [Reorder variants]
+
+",,"Hiển thị popup [Reorder variants and options] show 3 option name:  
++ [Size] gồm [S, M, L]  
++ [Color] : [Green, Blue]  
++  [Style]: [Unisex, Tank]
+
+",50
+,,,,,,,,,,,,,,,,"Drag and drop S và L > Drag and drop Green và Blue> Drag Size và Color
+
+",,"CHo phép drag and drop và thứ tự Option name và các option value ở product detail là : 
+
+
++ [Color] : [ Blue, Green]  
++ [Size] :  [L, M, S]  
++ [Style]: [Unisex, Tank]
+
+",50
+,,,,,,,,,,,,,,,,"Click button View > verify info  product on SF
+
+",,"Thứ tự Option name và các option value ở SF là : 
+
+
++ [Color] : [ Blue, Green]  
++ [Size] :  [L, M, S]  
++  [Style]: [Unisex, Tank]
+
+",50
+68949,1348,SB_PRO_test_246,Verify Duplicate thành công for product chỉ có nhiều option name,1,,"Verify Duplicate thành công for product chỉ có nhiều option name 
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q  
+2. Tại Menu> chọn All products> Click product name [Product change price]
+
+",0,0,0,0,50,55,,0,"Select checkbox 1 variant > Click button Action > chọn [... in another Size]
+
+","variant: [S/ White]
+
+","Hiển thị popup Duplicate variant với show field [Size for duplicated variants]
+
+",50
+,,,,,,,,,,,,,,,,"Edit các filed [Size for duplicated variants] > Click button [Save] on popup > Verify price của variant
+
+","[Size for duplicated variants] = L
+
+","Show message [Duplicating variants in Size L completed] và Hiển thị thêm Group L với variant L
+
+",50
+,,,,,,,,,,,,,,,,"Select checkbox 1 variant > Click button Action > chọn [... in another Color]
+
+","variant: [S/ White]
+
+","Hiển thị popup Duplicate variant với show field [Color for duplicated variants]
+
+",50
+,,,,,,,,,,,,,,,,"Edit các filed [Color for duplicated variants] > Click button [Save] on popup > Verify price của variant
+
+","[Color for duplicated variants] =Green
+
+","Show message [Duplicating variants in Color Green completed] và Hiển thị thêm variant S/Green ở Group S
+
+",50
+,,,,,,,,,,,,,,,,"Click [Group your variants by this option] > Chọn Color
+
+",,"List variant sẽ được hiển thị theo từng group color
+
+",50
+,,,,,,,,,,,,,,,,"Select checkbox của Group White > Click button Action > chọn [... in another Color] > Edit các filed [Size for duplicated variants] > Click button [Save] on popup
+
+","[Size for duplicated variants] = Test
+
+","Show message [Duplicating variants in Color test completed] và Hiển thị thêm Group Test 
+
+",50
+,,,,,,,,,,,,,,,,"Click button View > verify info  product on SF
+
+",,"Đi tơi trang product page detail on SF của product [Product edit varian]  
+ - Option Size :   S, M, L   
+ - Option Color: White, Green, Red, Blue
+
+",50
+68948,1348,SB_PRO_test_245,Verify Duplicate variant thành công for product 2 option name,1,,"Verify Duplicate thành công for product có 2 option name 
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q  
+2. Tại Menu> chọn All products> Click product name [Product change price]
+
+",0,0,0,0,50,55,,0,"Search and Click product name  > Select checkbox 1 variant 
+
+","product name= Duplicate 2option  
+variant: [S/White] 
+
+","Select variant thành công và show text [1 selected]
+
+",50
+,,,,,,,,,,,,,,,,"Click button [Action] > chọn [... in another Size] > Edit filed [Size for duplicated variants] > Click button [Save] on popup > Verify variant
+
+","[Size for duplicated variants] = L
+
+","- Show message :[Duplicating variants in Size L completed]  
+- number all variant  = Variants (5 / 500)  
+- Variant:   
++ Size: [""S"", ""M"", ""L""]  
++ Color: [""White"", ""Black""]
+
+",50
+,,,,,,,,,,,,,,,,"Select checkbox của Group S > Click button [Action] > chọn [... in another Size] > Edit filed [Size for duplicated variants] > Click button [Save] on popup
+
+","[Size for duplicated variants] = XL
+
+","- Show message :[Duplicating variants in Size XL completed]  
+- number all variant  = Variants (7 / 500)  
+- Variant:   
++ Size: [""S"", ""M"", ""L"", ""XL""]  
++ Color: [""White"", ""Black""]
+
+",50
+,,,,,,,,,,,,,,,,"Click button View > verify info  product on SF
+
+",,"Đi tơi trang product page detail on SF của product [Duplicate 2option]  
+ -Variant: Hiển thị đủ và đúng option name với các option value tương ứng là :  
++ Size : S,M,L,XL  
++Color: White,Black
+
+",50
+68947,1348,SB_PRO_test_244,Verify Duplicate failed for variant,1,,"Verify Duplicate failed for variant 
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. Tại Menu> chọn All products
+
+",0,0,0,0,50,55,,0,"Search and Click product name  > Select checkbox 1 variant 
+
+","product name= Duplicate 2option  
+variant: [S/Red/Unisex] 
+
+","Select variant thành công và show text [1 selected]
+
+",50
+,,,,,,,,,,,,,,,,"Click button [Action] > chọn [... in another Size] > Edit filed [Size for duplicated variants] > Click button [Save] on popup
+
+","[Size for duplicated variants] = S
+
+","- Show message [ Failed duplicating 1 variant]   
+- number all variant không đổi = Variants (4 / 500)
+
+",50
+,,,,,,,,,,,,,,,,"Select checkbox all  variant >  Click button [Action]
+
+",,"Action Duplicate bị disable khi chọn tất cả variant https://imgur.com/a/x8a32Lo
+
+",50
+68946,1348,SB_PRO_test_243,Change price thành công for variant từ list action,1,,"Change price thành công for variant  từ list action
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q  
+  
+2. Tại Menu> chọn All productsClick product name [Product change price], [Product change price] có 20 variants
+
+",1,0,0,0,50,55,,0,"Search and click product name [Product change price] > Select checkbox 1 variant 
+
+","Group: S  
+Variant: S/White/Uni",Select variant thành công và show text [1 selected],1
+,,,,,,,,,,,,,,,,scroll xuống list variant bên dưới sao cho btn Action out viewport,,Btn action được sticky lên đầu page https://imgur.com/pIkOEIF,2
+,,,,,,,,,,,,,,,,scroll lên trên list variant sao cho btn Action out viewport,,Không hiển thị sticky của btn Action,3
+,,,,,,,,,,,,,,,,"Click button [Action] > chọn [Change price] > Edit filed [New price] > Click button [Save] on popup > Verify price của variant
+
+","[Price] =25,
+
+","Price của  variant  [S/White/Uni] trong group S được update =25
+
+",4
+,,,,,,,,,,,,,,,,"Select checkbox của Group varriant >  Click button [Action] > chọn [Change price] > Edit filed [Price] > Click button [Save changes]
+
+","Group : S  
+[Price] =30","Price của  all variant thuộc  group M  được update =30
+
+",5
+68945,1348,SB_PRO_test_242,Edit thành công variant tại màn bulk editor,1,,"Edit thành công variant tại màn bulk editor
+
+","1. Login shop   
+
+- shop: au-product-variant  
+
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. Tại Menu> chọn All products> Click product name [Product edit variant]
+
+",0,0,0,0,50,55,,0,"Select checkbox 1 variant > Click button Action > chọn Edit variants
+
+","variant: [S/Red/Unisex] 
+
+","Đi đến trang Bulk Editor hiển thị 1 row variant [S/Red/Unisex]
+
+",50
+,,,,,,,,,,,,,,,,"Edit các filed [Price], [Compare at price] > Click button [Save changes]
+
+","[Price] =20, [Compare at price] =30
+
+","Show message [Variants was successfully saved]
+
+",50
+,,,,,,,,,,,,,,,,"Select checkbox của Group M >  Click button Action > chọn Edit variants
+
+",,"Đi đến trang Bulk Editor hiển thị tất variant size M 
+
+",50
+,,,,,,,,,,,,,,,,"Edit các filed [Price], [Compare at price] > Click button [Save changes]
+
+","[Price] =150, [Compare at price] =20
+
+","Show message [ Variants was successfully saved]
+
+",50
+,,,,,,,,,,,,,,,,"Back lại màn product detail > Click button View > verify info  product on SF
+
+",,"Đi tơi trang product page detail on SF của product [Product edit variant`]  
+
+ -Variant [S/Red/Unisex]  : [Price] =20, [Compare at price] =30  
+
+-Các variant size M sẽ có [Price] =15, [Compare at price] =20
+
+",50
+68944,1348,SB_PRO_test_241,Edit thành công variant tại màn variant detail,1,,"Edit thành công variant tại màn variant  detail
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q  
+2. Tại Menu> chọn All products  
+Nếu product đã được map sizechart thì cho ra khỏi fs ""plb\_disable\_edit\_size"" để có thể edit size
+
+",0,0,0,0,50,55,,0,"Search and Click product name  > Click icon [Edit] tại dòng của variant > Edit các filed >  Click button [Save changes 
+
+","product name [Product edit variant]  
+-variant: [S/Blue/Uni] 
+
+
+""value\_size"": ""XL"",
+""value\_color"": ""Black"",  
+ ""price"": ""20"",
+ ""compare\_at\_price"": ""30"",
+ ""sku"": ""SKU-test"",
+  ""bar\_code"": ""test""","Show message [Variant has been updated successfully!]   
+variant :
+
+
+
+""size"": [""XL"", ""S"", ""M"", ""L""],
+ ""color"": [""Black"", ""White"", ""Blue""]
+",50
+,,,,,,,,,,,,,,,,"Back lại màn product detail > Click button View > Verify info  product on SF
+
+",,"Đi tơi trang product page detail on SF của product [Product edit variant]  
+ -Variant: 
+
+
+
+""size"": ""XL,L,S,M"",  
+ ""color"": ""Black,White,Blue""  
+- Hiển thị size guide, update variant đã edit name vào size guide tương ứng với product đã được map sizechart
+",50
+68943,1348,SB_PRO_test_240,Delete thành công variant,1,,"Delete thành công variant
+
+","1. Login shop   
+- shop: au-product-variant  
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q  
+2. Tại Menu> chọn All products
+
+",0,0,0,0,50,55,,0,"Click product name [Product delete]> Click icon thùng rác tại variant  > Click button [Delete] on popup [Delete variant ]
+
+",[S/White/Uni],"Show message báo xóa thành công[ Deleted variant]  
+- tổng số variant của product = ""Variants (11 / 500)""
+
+
+  
+ 
+
+",50
+,,,,,,,,,,,,,,,,"Click check box 1 variant của Group [M] > Click Action> Chọn [Delete variant] >Click button [Delete] on popup [Delete variant ]
+
+",variant: M/White/Uni,"- tổng số variant của product = ""Variants (10 / 500)""  
+
+
+",50
+,,,,,,,,,,,,,,,,"Click check box của Group [M] > Click Action> Chọn [Delete variant] >Click button [Delete] on popup [Delete variant ]
+
+",,"- tổng số variant của product = ""Variants (7 / 500)""  
+- Variant:   
+
+
+
+
+
+
+""size"": [""S"", ""L""],
+ ""color"": [""White"", ""Blue""],
+  ""Style"": [""Uni"", ""Vnec""]
+
+
+",50
+,,,,,,,,,,,,,,,,"
+Verify hiển thị thông tin product on SF
+",,"Đi tơi trang product page detail on SF của product [Product 3 option name]  
+ Variant : 
+
+
+""size"": [""S"", ""L""],
+ ""color"": [""White"", ""Blue""],
+  ""Style"": [""Uni"", ""Vnec""]",50
+68938,1348,SB_PRO_test_235,Verify UI màn add variant theo wf,1,,"Verify UI màn add variant theo wf 
+
+","1. Login shop   
+
+- shop: au-product-variant  
+
+ - acc trên production : ""shopbase@beeketing.net"" / pass: Q(f!3Kx+6n;?Us%F  
+
+ - acc trên stag : ""shopbase@beeketing.net"" / pass: =7#d2L9b3SuuA\*%Q
+
+
+2. Tại Menu> chọn All products> Click Add product> Input Title là [Product test UI]
+
+",0,0,0,0,50,55,,0,"Click text ""Add variant"" > Verify giá trị mặc định 2 trường Option name và Option value
+
+",,"- Hiển thị mục Option name và Option value  
+
+-Option name: Size   
+
+-Option value: place holder ""Separate options with comma""
+
+",50
+,,,,,,,,,,,,,,,,"Click button [Add another option]
+
+",,"Hiển thị thêm 1 dòng Option name và Option valu
+
+",50
+,,,,,,,,,,,,,,,,"Click icon [Xoá]
+
+",,"Xoá dòng Option name và Option value ngay lập tức
+
+",50
+,,,,,,,,,,,,,,,,"Click text [Cancel]
+
+",,"Ẩn các mục Option name và Option value
+
+",50
+,,,,,,,,,,,,,,,,"Click text [Add varian] > Xoá giá trị mặc định ""Size"" ở trường Option name > Để trống trường Option value > Click button [Save change] ở thanh Save bar
+
+",,"Báo message save thành công nhưng sẽ không có variant nào được tạo
+
+",50

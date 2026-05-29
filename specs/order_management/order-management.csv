@@ -1,0 +1,568 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+95049,131,SB_PLB_ORD_35,Verify order detail trong store template,0,,Verify order detail trong store template,"Shop test:   
+Dev: luong-plusbase.myshopbase.net  
+Prodtest: luong-plb-09-prodtest.onshopbase.com  
+prod: uong-plusbase-prod.onshopbase.com  
+Acc: [shopbase1@beeketing.net](mailto:shopbase1@beeketing.net)  
+PW: [Share account test Sho... | OCG Docs](https://docs.ocg.to/books/quality-engineering-%28old%29/page/share-account-test-shopbase/6120)  
+Store template: https://docs.google.com/spreadsheets/d/1n3rWEhNDxSa9Xb1SUd8UKD822UOAEy5j8QteaV77McM/edit#gid=128129709",0,0,0,,50,,,0,Open SF > Create order,,Checkout order thành công,50
+,,,,,,,,,,,,,,,,Login store template > view order detail ,,"Hiển thị đúng thông tin : product info, customer info, profit  
+Tại section Merchant :   
+
+Shop domain hiển thị domain onshopbase  
+checkout domain hiển thị public domain.
+
+",50
+92023,131,SB_PLB_ORD_34,Verify hiển thị log approved trên template store khi approve order,0,,Verify hiển thị  log approved trên template store khi approve order,"Shop template order plusbase  
+Dev: [http://plusbase-template-dev.myshopbase.net/  
+Acc: qa@beeketing.net/123456  
+  
+Prod-test:](http://plusbase-template-dev.myshopbase.net/)  
+<https://plusbase-templateprodtest.onshopbase.com/admin> Acc: [qas@beeketing.net/123456](mailto:qas@beeketing.net/123456)  
+  
+Prod:  
+[template-store.onshopbase.com](http://template-store.onshopbase.com/) Acc: [qas@beeketing.net/123456](mailto:qas@beeketing.net/123456)  
+  
+Shop merchant plusbase   
+dev: [https://luong-plusbase.myshopbase.net/  
+  
+prod-test: https://luong-plb-09-prodtest.onshopbase.com/](https://luong-plusbase.myshopbase.net/)  
+  
+Prod: [https://luong-plusbase-prod.onshopbase.com/  
+  
+Acc: shopbase1@beeketing.net](https://luong-plusbase-prod.onshopbase.com/)  
+Pw: [Share account test Sho... | OCG Docs](https://docs.ocg.to/books/quality-engineering/page/share-account-test-shopbase/6120)",0,0,0,,50,285,,0,Login shop plusbase > Create order,,Tạo order thành công,50
+,,,,,,,,,,,,,,,,login shop template plusbase >View detail order vừa tạo> Click Actions > Approve order,,Hiển thị log approved order trong section Activity,50
+54362,131,SB_PLB_ORD_30,Verify không approve được khi capture payment chưa thành công (manually hoặc automatically),0,,Verify không approve được khi capture payment chưa thành công (manually hoặc automatically),,0,0,0,,50,183,,0,1. Tạo order A,,,50
+,,,,,,,,,,,,,,,,2.  Cancel order A khi chưa payment chưa được capture,,2. Order chuyển sang Pending,50
+,,,,,,,,,,,,,,,,3.  Select order A và Approve order A,,3. Hiển thị mess lỗi: `Error: Cannot approve orders`,50
+47242,131,SB_PLB_ORD_29,Verify tax combo theo setting shop template,0,,,Verify tax combo theo setting shop template,0,0,0,,50,183,,0,1. Tính tax cho order combo,,"1.1 Order combo sẽ được xem như product line item và ưu tiên tính overrides >State>Country  
+1.2 Chỉ tính tax của line item thoả mãn setting",50
+47029,131,SB_PLB_ORD_28,Verify user có/không trong FS 'tax\_for\_plusbase\_nov\_2021',0,,Verify user có/không trong FS 'tax\_for\_plusbase\_nov\_2021',,0,0,0,,50,183,,0,"1. User trong FS   
+2.",,"1.1 Hiển thị Tax line ngoài trang checkout và trong shop template  
+1.2 Order tính tax theo rate shop đã set  
+2 Không hiển thị tax line, không bị tính tax",50
+44914,131,SB_PLB_ORD_27,Verify select all order tab Need to approve,0,,Verify select all order tab Need to approve,Có 2005 order ở tab Need to approve,0,0,0,,50,183,,0,Vào Orders list > Chọn tab Need to approve,,"Hiển thị list orders thỏa mãn tất cả các điều kiện :  
+
+* Thời gian từ lúc tạo order > 6h
+* Approve status = Unapproved
+* Fulfillment status = Unfulfilled
+* Payment status = authorized/ paid/ pending/ partially paid/ partially refund/ payment in process
+",50
+,,,,,,,,,,,,,,,,check vào checkbox all order,,Hiển thị hypelink Select all 2005 orders,50
+,,,,,,,,,,,,,,,,Click vào hypelink,,Show 2005 orders selected,50
+,,,,,,,,,,,,,,,,Bỏ chọn checkbox 5 order,,Hiển thị hypelink Select all 2000 orders,50
+,,,,,,,,,,,,,,,,Click vào hypelink Select all 2000 orders,,Show 2000 orders selected,50
+43769,131,SB_PLB_ORD_26,Verify timeline / activities khi thực hiện action với order có variant combo,1,,Verify timeline / activities khi thực hiện action với order có variant combo,,0,0,0,0,50,183,,0,"1. Tạo order với variant là combo
+",,,50
+,,,,,,,,,,,,,,,,"1. Thực hiện cancel / refund lineitem combo
+",,,50
+,,,,,,,,,,,,,,,,"1. Check timeline, activites của order
+",,"* Order timeline: log lại action refund. Phần refund items hiển thị combo line item và quantity bị refunded.
+* Activity log: log lại action refund. Phần refund items hiển thị các unit line items và quantity bị refunded.
+
+
+https://mockingbot.in/app/j8fvr1h0bbbknjpv7s71v395rpbwqb#screen=sCA1658B55A1620358253141
+
+",50
+43768,131,SB_PLB_ORD_25,Verify data order khi checkout với cổng thanh toán là Paypal,1,,Verify data order khi checkout với cổng thanh toán là Paypal,,0,0,0,0,50,183,,0,"1. Checkout với variant combo, dùng cổng thanh toán Paypal
+",,,50
+,,,,,,,,,,,,,,,,"1. Check data order sau khi checkout
+",,"Order chứa các thông tin lineitem và được tính profit
+
+",50
+43767,131,SB_PLB_ORD_24,Verify data order khi checkout với product PPC là variant combo,1,,Verify data order khi checkout với product PPC là variant combo,Config sp PPC là sp có variant combo,1,0,0,0,50,183,,0,"1. Checkout variant combo, add PPC là variant thường
+",,,50
+,,,,,,,,,,,,,,,,"1. Check data order detail sau khi checkout
+",,"Order chứa các lineitem combo và lineitem PPC
+Profit được tính đúng theo công thức
+
+",50
+43766,131,SB_PLB_ORD_23,Verify data order khi checkout với product PPC là variant thường,1,,Verify data order khi checkout với product PPC là variant thường,Config sp PPC là sp có variant thường,1,0,0,0,50,183,,0,"1. Checkout variant combo, add PPC là variant thường
+",,,50
+,,,,,,,,,,,,,,,,"1. Check data order detail sau khi checkout
+",,"Order chứa các lineitem combo và lineitem PPC
+Profit được tính đúng theo công thức
+
+",50
+43765,131,SB_PLB_ORD_22,Verify hold multi order có chứa variant combo,1,,,,1,0,0,0,50,183,,0,"1. Tạo khoảng 10 orders đều có chứa variant combo
+",,,50
+,,,,,,,,,,,,,,,,"1. Select 10 orders
+",,,50
+,,,,,,,,,,,,,,,,"1. Chọn Actions >> Hold order
+",,"Order được chuyển sang tab Hold và trong order detail có tag On hold
+
+",50
+43764,131,SB_PLB_ORD_21,Verify hold order có chứa variant combo,1,,,,0,0,0,0,50,183,,0,"1. Tạo order với variant là combo
+",,,50
+,,,,,,,,,,,,,,,,"1. Chọn Actions >> Hold orders
+",,Order được chuyển sang tab Hold và trong order detail có tag On hold,50
+43763,131,SB_PLB_ORD_20,Verify approved multi order có chứa variant combo,1,,Verify approved multi order có chứa variant combo,,1,0,0,0,50,183,,0,"1. Tạo khoảng 10 orders đều có chứa variant combo
+",,,50
+,,,,,,,,,,,,,,,,"1. Select 10 orders
+",,,50
+,,,,,,,,,,,,,,,,"1. Chọn Actions >> Approved order
+",,,50
+43762,131,SB_PLB_ORD_19,Verify approved orders có chứa variant combo,1,,Verify approved orders có chưa variant combo,Order đã được tính profit,0,0,0,0,50,183,,0,"1. Tạo order với variant là combo
+",,,50
+,,,,,,,,,,,,,,,,"1. Vào store template, select order cách search order name
+",,,50
+,,,,,,,,,,,,,,,,"1. Chọn Actions >> Approved order
+",,"Order chuyển:
+Payment status sang Paid
+Approved status: Approved
+
+",50
+43761,131,SB_PLB_ORD_18,Verify data filter order,1,,Verify data filter order,,1,0,0,0,50,183,,0,"1. Vào màn Orders
+",,,50
+,,,,,,,,,,,,,,,,"1. Click More filters
+",,"Có thêm filter Have combo variant có 2 giá trị Yes, No 
+
+",50
+,,,,,,,,,,,,,,,,"Select Yes >> Apply
+
+",,"Show ra các order có chứa lineitem là combo
+
+",50
+,,,,,,,,,,,,,,,,"Select No >> Apply
+
+",,"Show ra các order không có chứa lineitem là combo
+
+",50
+43760,131,SB_PLB_ORD_17,Verify data tooltip khi hover vào tag trong combo,1,,Verify data tooltip khi hover vào lineitem trong combo,,1,0,0,0,50,183,,0,"1. Vào order detail, hover vào lineitem của combo
+",,"Hiển thị tooltip ""Part of combo line item {combo\_name}, {price\_combo x quantity} ""
+
+",50
+43759,131,SB_PLB_ORD_16,Verify tag của các lineitem combo trong order,1,,Verify tag của các lineitem combo trong order,,1,0,0,0,50,183,,0,"1. Vào order detail, check tag của các lineitem trong combo
+",,"Các lineitem được gắn tag Combo, như design
+
+",50
+43758,131,SB_PLB_ORD_15,Verify Shipping fee khi checkout order có variant là combo và product được markup shipping fee,1,,Verify Shipping fee khi checkout order có variant là combo và product được markup shipping fee,"""Order có variant là combo Set of 3 (Black + 2Gray + Pink)
+Weight của các variant:
+Black = 0.2
+Gray=0.3
+Pink=0.4
+
+- First item Black: 2, Gray: 3, Pink: 4
+- Additional item Black: 1, Gray:2, Pink:3",1,0,0,0,50,183,,0,"1. Select combo Set of 3 (Black + 2Gray + Pink), rồi checkout đến màn Shipping infor
+",,,50
+,,,,,,,,,,,,,,,,"1. Verify shipping fee ở màn checkout
+",,"* shipping fee = First item fee + additional item(s) fee = 9
+First item = 4
+Additional item = 1+2\*2 = 5
+",50
+43757,131,SB_PLB_ORD_14,Verify Shipping fee khi checkout order có variant là combo và product không markup shipping fee,1,,Verify Shipping fee khi checkout order có variant là combo và product không markup shipping fee,"Order có variant là combo Set of 3 (Black + 2Gray + Pink)
+Weight của các variant:
+Black = 0.2
+Gray=0.3
+Pink=0.4
+
+- Công thức tính shipping method có giá nhỏ nhất: 12\*weight + 13",1,0,0,0,50,183,,0,"1. Select combo Set of 3 (Black + 2Gray + Pink), rồi checkout đến màn Shipping infor
+",,,50
+,,,,,,,,,,,,,,,,"1. Verify shipping fee ở màn checkout
+",,"* shipping fee = First item fee + additional item(s) fee
+First item = 0.4*12 + 13 = 17.8
+Additional item = (0.2*12)+2*(0.3*12) = 9.6
+",50
+43756,131,SB_PLB_ORD_13,Verify Shipping fee của order khi có variant là combo,1,,Verify Shipping fee của order khi có variant là combo,Order có variant là combo Set of 3 (Black + 2Gray + Pink) Weight của các variant: Black = 0.2 Gray=0.3 Pink=0.4 - Công thức tính shipping method có giá nhỏ nhất: 12\*weight + 13,1,0,0,0,50,183,,0,"1. Vào order detail, check shipping fee của order
+",,"* Định danh variant có weight lớn nhất là `First item` thuộc combo
+* Các variant còn lại trong combo là `Additional item`
+
+
+Cụ thể: Shipping fee = shipping odoo - shipping markup Trong đó: - shipping odoo = First item fee + additional item(s) fee   
+First item = 0.4\*1*2 + 13 = 17.8   
+Additional item = (0.2\**12+13)+2*(0.3\**12+13) = 15.4+33.2=48.6  
+Tham khảo case tính shipping fee: https://test-hub.ocg.to/admin/th/case/22006/change/?\_changelist\_filters=module\_\_pk\_\_exact%3D125%26include\_submodules%3D1%26collections\_\_pk\_\_exact%3D1
+
+",50
+43755,131,SB_PLB_ORD_12,Verify data product cost của order khi có variant là combo,1,,Verify data product cost của order khi có variant là combo,"Order có variant là combo Set of 3 (Black + 2Gray + Pink)
+Product cost của 
+Black = 2
+Gray=3
+Pink=4",1,0,0,0,50,183,,0,"1. Vào order detail, check Product cost của order
+",,"Product cost = 2+2\*3+4=12
+
+",50
+43754,131,SB_PLB_ORD_11,Verify data profit order khi có variant là combo,1,,Verify data profit order khi có variant là combo,Order có variant là combo Set of 3 (Black + 2Gray + Pink),1,0,0,0,50,183,,0,"1. Vào order detail
+",,,50
+,,,,,,,,,,,,,,,,"1. Verify profit order
+",,"Các thông tin profit của order được hiển thị đúng theo công thức tính profit đã có trước đó
+https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=1551082322
+
+",50
+43753,131,SB_PLB_ORD_10,Verify data lineitem của order khi có variant là combo ở shop template,1,,Verify data lineitem của order khi có variant là combo,"Order có variant là combo Set of 3 (Black + 2Gray + Pink) 
+trong đó Black đc fulfill rồi, Gray processing, Pink unfulfill",1,0,0,0,50,183,,0,"1. Vào order detail
+",,"Order tách ra làm 3 lineitem:
+Black quantity = 1
+Gray quantity = 2
+Pink quantity = 1
+tương ứng với status của từng lineitem
+
+",50
+43752,131,SB_PLB_ORD_9,Check data order của user ngoài fs:`plusbase\_create\_combo`,1,,Check data order của user ngoài fs:`plusbase\_create\_combo` ,,0,0,0,0,50,183,,0,"1. Vào 1 order detail của user
+",,"Order hiển thị variant bình thường như trước
+
+",50
+43705,131,SB_PLB_ORD_8,Verify mass approve action,0,,Verify mass approve action,,0,0,0,0,50,183,,0,"Vào shop template > Orders > select Row per page = 50
+
+",,,50
+,,,,,,,,,,,,,,,,"Ở tab Need to approve (có 198 order) > chọn ""ORDER"" > click ""select all 198 orders""
+
+",,"Hiển thị: 198 orders selected
+
+",50
+,,,,,,,,,,,,,,,,"Click Action: Approve order
+
+",,"* Approve order thành công > order chuyển qua tab Need to fulfill
+* Ở Need to approve không còn order cần approve
+",50
+43704,131,SB_PLB_ORD_7,Verify approve all order selected,0,,Verify aprove order từng page,,0,0,0,0,50,183,,0,"Vào shop template > Orders 
+
+",,,50
+,,,,,,,,,,,,,,,,"Ở tab Need to approve (có 198 order) > select checkbox all ""ORDER""
+
+",,"Hiển thị: 198 orders selected
+
+",50
+,,,,,,,,,,,,,,,,"Click button: Select 198 order
+
+",,,50
+,,,,,,,,,,,,,,,,Click Action: Approve order,,"* Approve order thành công > 198 order chuyển qua tab Need to fulfill
+* Ở Need to approve chỉ còn hiển thị: 0 order
+",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+43703,131,SB_PLB_ORD_6,Verify hiển thị Mass approve action,0,,Verify hiển thị Mass approve action,"Store ở trong FS: ""mass\_approve\_order\_SBFF""",0,0,0,0,50,183,,0,"Vào shop template > Orders > select Row per page = 50
+
+",,,50
+,,,,,,,,,,,,,,,,"Ở tab Need to approve (có 198 order) > select ""ORDER""
+
+",,"Hiển thị như wf https://www.figma.com/file/NhFuRZMRRMZOmJXL7Hxvtk/Sprint?node-id=635%3A107 - Hiển thị: 50 orders selected - Hiển thị: Select all 198 orders
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Select all 198 order""
+
+",,"Hiển thị như wf https://www.figma.com/file/NhFuRZMRRMZOmJXL7Hxvtk/Sprint?node-id=635%3A109 - Hiển thị 198 orders selected
+
+",50
+,,,,,,,,,,,,,,,,"Click ""clear""
+
+",,"* Hiển thị: 50 orders selected
+* Hiển thị: Select all 198 orders
+",50
+43702,131,SB_PLB_ORD_5,Verify tab approve order ngoài FS,0,,Verify approve order ngoài FS,"Store không ở trong FS: ""mass\_approve\_order\_SBFF""",0,0,0,0,50,183,,0,"Vào shop template > Orders > select Row per page = 50
+
+",,,50
+,,,,,,,,,,,,,,,,"Ở tab Need to approve (có 198 order) > chọn ""ORDER""
+
+",,"Hiển thị: 50 orders selected
+
+",50
+,,,,,,,,,,,,,,,,"Click Action: Approve order
+
+",,"Order chuyển qua tab Need to fulfill
+
+",50
+43631,131,SB_PLB_ORD_4,Verify hold multiple order,1,,Verify hold multiple order,,0,0,0,0,50,183,,0,"Search multiple order
+
+",,"Show các order theo list filter trong order list
+
+",50
+,,,,,,,,,,,,,,,,"Click Actions > Hold order
+
+",,"Hold thành công multiple order
+
+",50
+43630,131,SB_PLB_ORD_3,Verify clear filter,1,,Verify clear filter,,0,0,0,0,50,183,,0,"Vào shop template > order list
+
+",,"Ko hiển thị btn Clear filter
+
+",50
+,,,,,,,,,,,,,,,,"Click btn Search multi orders
+
+",,,50
+,,,,,,,,,,,,,,,,"Input value tìm kiếm > click Done
+
+",,"Show các order theo list filter trong order list
+
+",50
+,,,,,,,,,,,,,,,,Verify btn Clear filter,,Hiển thị btn Clear filter,50
+,,,,,,,,,,,,,,,,Click btn Clear filter,,"Reset các data tìm kiếm về default, hiển thị all order trong list",50
+43629,131,SB_PLB_ORD_2,Verify filter maximum order,1,,Verify filter maximum order,,0,0,0,0,50,183,,0,"Input lớn hơn 150 order
+
+",,"Tự động validate cho search 150 order
+
+",50
+43628,131,SB_PLB_ORD_1,Verify filter multi order plusbase in shop template,1,,Verify filter multi order plusbase in shop template,Trong fs `search\_multi\_order\_sbff`,0,0,0,0,50,183,,0,"Vào store template plusbase
+
+",,"Hiển thị btn Search multi orders và Clear filter 
+
+",50
+,,,,,,,,,,,,,,,,"Click btn Search multi orders
+
+",,"Show popup Search by 
+
+",50
+,,,,,,,,,,,,,,,,"Input multiple order name/ orderid vào ô search (cách nhau bởi dấu ,)
+
+",,,50
+,,,,,,,,,,,,,,,,"Click btn Done
+
+",,"Show các order theo list filter trong order list
+
+",50
+13451,131,SB_PLB_AL_16,Verify khi tạo claim request,1,,Verify khi tạo claim request,,0,0,0,0,50,183,,0,"1. Tạo a claim request cho order
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập vào order detail>> log activity
+",,"1. Hiển thị log với nội dung:""{User} sent claim request. Preferred solution: Resend`. Button`View claim`""
+",50
+13450,131,SB_PLB_AL_15,Verify khi cancel fulfillment,1,,Verify khi cancel fulfillment,,0,0,0,0,50,183,,0,"1. Checkout order từ store của merchant
+",,,50
+,,,,,,,,,,,,,,,,"1. Fulfill order ở trạng thái paid
+",,,50
+,,,,,,,,,,,,,,,,"1. Fulfill thành công
+",,,50
+,,,,,,,,,,,,,,,,"1. Cancel fulfillment
+",,,50
+,,,,,,,,,,,,,,,,"1. Vào log activity
+",,"1. Hiển thị log với nội dung:""{User} cancel fulfillment request for fulfillment SBFF6-6659-F1
+",50
+13449,131,SB_PLB_AL_14,Verify fulfil order success,1,,Verify fulfil order success,,0,0,0,0,50,183,,0,"1. Checkout order từ store của merchant
+",,,50
+,,,,,,,,,,,,,,,,"1. Fulfill order ở trạng thái paid
+",,,50
+,,,,,,,,,,,,,,,,"1. Fulfill thành công
+",,,50
+,,,,,,,,,,,,,,,,"1. Vào log activity
+",,"1. Hiển thị log với nội dung:""{User} sent fulfillment request successfully
+",50
+13448,131,SB_PLB_AL_13,Verify edit shipping address,1,,Verify edit shipping address,,0,0,0,0,50,183,,0,Checkout order từ store của merchant,"- Shipping address:   
+
+Name: QA Shopbase  
+Address: HN Banner  Rd  
+Apartment: 130 TP  
+City: Los Angeles  
+Zipcode: 90001  
+State: California  
+Country: United States  
+Phone: 0328170554
+
+",Checkout thành công.,50
+,,,,,,,,,,,,,,,,Login store template > Orders > Search order > Edit shipping address của order,"- Shipping address:   
+
+Name: QA Shopbase  
+Address: 814 Mission & Street  
+Apartment: 130 TP  
+City: Los Angeles  
+Zipcode: 90001  
+State: California  
+Country: United States  
+Phone: 0328170554
+
+","- Edit address thành công.  
+- Shipping address được đổi thành:   
+QA Shopbase  
+814 Mission & Street  
+130 TP  
+Los Angeles  
+90001  
+California  
+United States  
+0328170554",50
+,,,,,,,,,,,,,,,,Verify Timeline and Activity,,"- Timeline: PlusBase updated the shipping address for this order   
+- Activity:Hiển thị log với nội dung:  
+""{User} update shipping address   
+\*\*Old shipping address\*\*  
+QA Shopbase  
+HN Banner  Rd  
+130 TP  
+Los Angeles  
+90001  
+California  
+United States  
+0328170554  
+\*\*New shipping address\*\*  
+QA Shopbase  
+814 Mission & Street  
+130 TP  
+Los Angeles  
+90001  
+California  
+United States  
+0328170554",50
+13447,131,SB_PLB_AL_12,Verify khi cancel line order ở trạng thái authozied,1,,Verify khi cancel line order ở trạng thái authozied,,0,0,0,0,50,183,,0,"1. Checkout order từ store của merchant
+",,,50
+,,,,,,,,,,,,,,,,"1. Cancel order line ở trạng thái Authozied
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity
+",,"1{User} canceled partially this authorized order` cho trường hợp cancel line item authorized. Khi mở rộng activity log thì hiện:
+Refunded items:
+ - . Quantity: x Line item {line\_item\_name}
+ - Quantity: y Line item {line\_item\_name}.
+
+",50
+13446,131,SB_PLB_AL_11,Verify khi cancel All order ở trạng thái authozied,1,,Verify khi cancel All order ở trạng thái authozied,,0,0,0,0,50,183,,0,"1. Checkout order từ store của merchant
+",,,50
+,,,,,,,,,,,,,,,,"1. Cancel All order ở trạng thái Authozied
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity
+",,"1. Hiển thị log với nội dung:""`user đăng nhập} canceled this order.Status: Authorized --> Void.`
+",50
+13445,131,SB_PLB_AL_10,Verify khi ops refund không dùng quantity,1,,Verify khi ops refund không dùng quantity,,0,0,0,0,50,183,,0,"1.Truy cập store template
+
+",,,50
+,,,,,,,,,,,,,,,,"1. Refund cho order không dùng quantity
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity
+",,"1. Hiển thị log với nội dung:""`{User} refund this order. Refund amount to merchant: ${tổng số tiền refund cho merchant}. Refund amount to buyer: ${tổng số tiền refund cho buyer}`
+",50
+13444,131,SB_PLB_AL_9,Verify khi ops refund có quantity cho order,1,,Verify khi ops refund có quantity cho order,,0,0,0,0,50,183,,0,"1.Truy cập store template
+
+",,,50
+,,,,,,,,,,,,,,,,"1. Refund cho order có nhập quantity
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity
+",,"1. Hiển thị log với nội dung:""``{User} refund {số item1} item(s) of product {tên sản phẩm+variant1}. {User} refund {số item2} item(s) of product {tên sản phẩm+variant2}. Refund amount to merchant: ${tổng số tiền refund cho merchant}. Refund amount to buyer: ${tổng số tiền refund cho buyer}
+",50
+13443,131,SB_PLB_AL_8,Verify khi ops cancel order,1,,Verify khi ops cancel order ,,0,0,0,0,50,183,,0,"1.Truy cập store template
+
+",,,50
+,,,,,,,,,,,,,,,,"1. Cancel order thành công
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity
+",,"1. Hiển thị log với nội dung:""`{User} canceled this order. Refund amount to merchant: ${tổng số tiền refund cho merchant}. Refund amount to buyer: ${Tổng số tiền refund cho buyer}`
+",50
+13442,131,SB_PLB_AL_7,Verify khi import tracking number cho toàn bộ SKU trong order,1,,Verify khi import tracking number cho toàn bộ SKU trong order,,0,0,0,0,50,183,,0,"1. Import tracking number từ store merchant
+",,,50
+,,,,,,,,,,,,,,,,"1. Order được import được nhập tracking cho toàn bộ SKU của order
+",,,50
+,,,,,,,,,,,,,,,,"1. Import thành công
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity""
+",,"1.Hiển thị log activity có nội dung""{User} import tracking number {tracking\_number2} for order {order\_name}""
+
+",50
+13440,131,SB_PLB_AL_5,Verify hold order,1,,Verify hold order,,0,0,0,0,50,183,,0,"1. Checkout order từ store của merchant
+",,,50
+,,,,,,,,,,,,,,,,"1. Hold order
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity""
+",,"1. Hiển thị log activity có nội dung:""`{Username đăng nhập} hold this order""
+2. Time""
+",50
+13439,131,SB_PLB_AL_4,Verify manual approve order,1,,Verify manual approve order,,0,0,0,0,50,183,,0,"1. Checkout order từ store của merchant
+",,Checkout thành công,50
+,,,,,,,,,,,,,,,,"1. Manul capture order
+",,"Order có status:  
++ Approve status = Approved  
++ Payment status = Paid",50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity
+",,"1. Hiển thị log activity có nội dung:""`A {{amount}} {{currency}} payment was processed via {{gateway}}""
+2. Time""
+3. Hiển thị log activity có nội dung ""{Username đăng nhập} approve this order.` ""
+",50
+13438,131,SB_PLB_AL_3,Verify auto approve order,1,,Verify auto approve order ,,0,0,0,0,50,183,,0,"1. Checkout order từ store của merchant
+",,,50
+,,,,,,,,,,,,,,,,"1. Order auto approve thành công
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity""
+",,"1. Hiển thị log activity có nội dung:""""`A {{amount}} {{currency}} payment was processed via {{gateway}}
+2. Time""""
+3. Hiển thị log activity có nội dung """"PlusBase automatically approve this order`""""
+",50
+13437,131,SB_PLB_AL_2,Verify capture order thất bại,1,,Verify capture order thất bại,,0,0,0,0,50,183,,0,"1. Checkout order từ store của merchant
+",,,50
+,,,,,,,,,,,,,,,,"1. Cature order fail
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity""
+",,"1.Hiển thị log activity có nội dung:""PlusBase failed to capture payment for this order. Reason: {Failed reason}`""
++ Time 
+
+",50
+13436,131,SB_PLB_AL_1,Verify capture order thành công,1,,Verify capture order thành công,,0,0,0,0,50,183,,0,"1. Checkout order từ store của merchant
+",,,50
+,,,,,,,,,,,,,,,,"1. Chuyển Order về trạng thái Paid trên store template ( Auto approve hoặc manual approve)
+",,,50
+,,,,,,,,,,,,,,,,"1. Truy cập order detail >> vào log activity
+",,"1. Hiển thị log activity có nội dung:""`A {{amount}} {{currency}} payment was processed via {{gateway}}""
+2. Time
+",50
+84505,131,SB_PLB_ORD_31,Verify action approve đối với order có payment status là voided,0,,"Verify action approve đối với order có payment status là voided
+
+","Account:  
+
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-skip-quotation.myshopbase.net  
+
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-skip-quotation-prodtest.onshopbase.com   
+
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-skip-quotation.onshopbase.com   
+
+Go to storefront
+
+",0,0,0,0,100,75,,0,"Search product > Add to cart > checkout > Vào store template > Vào order detail > More actions > Cancel order > Nhập data cancel hết order vừa tạo > Click button ""Cancel""
+
+","Product: 2022 Spring and Summer New Women's High Waist Elastic Classic Ladies Mopping Denim Sexy Slim Solid Color Washed Flared Pants
+
+","Hiển thị order status: Cancel  
+
+Hiển thị payment status: Voided
+
+",50
+,,,,,,,,,,,,,,,,"More action > Approve order
+
+",,"Không approved thành công order  
+
+Hiển thị pop-up: Cannot approve order
+
+",50
+84506,131,SB_PLB_ORD_32,Verify action approve đối với order có payment status là pending,0,,"Verify action approve đối với order có payment status là pending
+
+","Account:  
+
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-skip-quotation.myshopbase.net  
+
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-skip-quotation-prodtest.onshopbase.com   
+
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-skip-quotation.onshopbase.com   
+
+Go to storefront
+
+",0,0,0,0,101,75,,0,"Search product > Add to cart > checkout > Vào store template > Vào order detail 
+
+","Product: 2022 Spring and Summer New Women's High Waist Elastic Classic Ladies Mopping Denim Sexy Slim Solid Color Washed Flared Pants
+
+","Hiển thị order approved status: unapproved   
+
+Hiển thị payment status: authorized
+
+",50
+,,,,,,,,,,,,,,,,"Update db payment status của order về pending > More actions > Approve order
+
+",,"Không approved thành công order  
+
+Hiển thị pop-up: Cannot approve order
+
+",50
+84507,131,SB_PLB_ORD_33,Verify action approve đối với order capture fail trên cổng,0,,"Verify action approve đối với order capture fail trên cổng
+
+","Account:  
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-skip-quotation.myshopbase.net  
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-skip-quotation-prodtest.onshopbase.com   
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-skip-quotation.onshopbase.com   
+Go to storefront
+
+",0,0,0,0,102,75,,0,"Search product > Add to cart > checkout > Vào store template > Vào order detail 
+
+","Product: 2022 Spring and Summer New Women's High Waist Elastic Classic Ladies Mopping Denim Sexy Slim Solid Color Washed Flared Pants
+
+","Hiển thị order approved status: unapproved   
+Hiển thị payment status: authorized
+
+",50
+,,,,,,,,,,,,,,,,"Cancel order trên cổng > More actions > Approve order
+
+",,"Không approved thành công order  
+Hiển thị pop-up: Cannot approve order  
+Payment status: Pending
+
+",50

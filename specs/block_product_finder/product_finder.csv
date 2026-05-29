@@ -1,0 +1,1183 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+95813,1836,SB_WEB_BUILDER_LB_PDF_10,[Product finder] Verify trạng thái default khi add mới block Product finder,0,,"[Product finder] Verify trạng thái default khi add mới block Product finder
+
+","Shop Shopbase name: shop-test-product-finder     
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+Shop publish theme V3   
+Mở theme V3 > home page > Insert panel > block Product finder ở Navigation
+
+",1,0,0,0,1,168,,0,"Add block Product finder vào blank section
+
+",,"Hiển thị block Product finder  ở vị trí vừa add block  
+Hiển thị UI default của block : Dropdown
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF không hiển thị Example option  
+SF hiển thị button của product finder  
+
+
+",50
+,,,,,,,,,,,,,,,,"WB : Switch sang mobile
+
+",,"Hiển thị UI default của block trên mobile : {bổ sung sau}
+
+",50
+,,,,,,,,,,,,,,,,"Tab design > chọn layout Step by step
+
+",,"Hiển thị UI default của layout : {bổ sung sau}
+
+",50
+,,,,,,,,,,,,,,,,Nhấn save > click preview button,,"SF không hiển thị Example option  
+SF hiển thị button của product finder",50
+,,,,,,,,,,,,,,,,"WB : Switch sang mobile
+
+",,"Hiển thị UI default của block trên mobile với layout : Step by step
+
+",51
+95814,1836,SB_WEB_BUILDER_LB_PDF_11,[Product finder] Verify UI tab content block Product finder,0,,"[Product finder] Verify UI tab content block Product finder
+
+","Shop Shopbase name: shop-test-product-finder     
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+Shop publish theme V3 , ở home page có block Product finder đã được thêm một filter custom option 1 và filter price  
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,2,168,,0,"Mở tab content
+
+",,"Hiển thị UI như : https://drive.google.com/file/d/1y03XfuqVIBaG2OyUFRrhVWUS80kQWoZ9/view?usp=drivesdk  
+Product finder’s options  
+Match product finder's options with filter for buyers to easily find items they prefer.  
++ Add filter option  
+Button label  
+Set up filter options in Navigation / Filter
+
+",50
+,,,,,,,,,,,,,,,,Click Navigation / Filter,,Mở tab mới : page filter trong dashboard /admin/menus,51
+,,,,,,,,,,,,,,,,"Click Add filter option
+
+",,"Hiển thị tất cả filter options có trong shop : https://drive.google.com/file/d/1IBJVPWbGkRNSPvJ1ucXMJJ-\_p1CXO6S-/view?usp=drivesdk
+
+",52
+,,,,,,,,,,,,,,,,"Click Add filter 1
+
+",,"Hiển thị popup filter value Hiển thị tất cả value của filter  https://drive.google.com/file/d/1O3N9DrEvPZXw-2xRctZBkLrbrQm-Svf4/view?usp=drivesdk 
+
+",53
+,,,,,,,,,,,,,,,,Hover vào Multi-select ,,"Hiển thị tooltip : For each filter option, buyers can choose more than 1 filter values ",54
+,,,,,,,,,,,,,,,,"Search > Click Add filter price
+
+",,"Không hiển thị filter value  
+Hiển thị UI như :  https://drive.google.com/file/d/1uGszrAUPpXEaH\_f4nnb6\_aZKegXWcCGV/view?usp=drivesdk    
+Show filter value  
+With the filter value set to ""price"", there's no need to select a value. Instead, It will display an input form for users to fill in
+
+",55
+95815,1836,SB_WEB_BUILDER_LB_PDF_12,[Product finder] Verify UI tab design block Product finder,0,,"[Product finder] Verify UI tab design block Product finder
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder đã được thêm một filter custom option 1 và filter price  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,3,168,,0,"Mở tab design
+
+",,"Hiển thị UI như : https://drive.google.com/file/d/1tp\_ADtAqVeEtTOgCoRylq0LTovbx\_A-\_/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Chọn layout Dropdown
+
+",,"Hiển thị UI : https://drive.google.com/file/d/1t2KZrclJAOFnNA3ofgl\_z7FuD\_cGdCs6/view?usp=drivesdk  
+
+Label color : 3  
+
+Shape:   
+
+Toggle Multi-select
+
+",50
+,,,,,,,,,,,,,,,,"Click shape
+
+",,"Hiển thị UI : https://drive.google.com/file/d/1zJ28OfUYxg2z4Wo0CdXuHF7p-1\_8GxHC/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Chọn layout Step by step
+
+",,"Hiển thị UI : https://drive.google.com/file/d/15NIf3Dkgm5P-HhvnHigN\_Bf\_\_WcqdfCS/view?usp=drivesdk  
+
+Label color : 3  
+
+Shape:  
+
+Toggle Multi-select
+
+",50
+,,,,,,,,,,,,,,,,"Click shape
+
+",,"Hiển thị UI : https://drive.google.com/file/d/1zJ28OfUYxg2z4Wo0CdXuHF7p-1\_8GxHC/view?usp=drivesdk
+
+",50
+95816,1836,SB_WEB_BUILDER_LB_PDF_13,[Product finder] Verify setting Button label tại tab content của block Product finder,0,,"[Product finder] Verify setting Button label tại tab content của block Product finder
+
+","Shop Shopbase name: shop-test-product-finder     
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+Shop publish theme V3 , ở home page có block Product finder có 2 filter options  
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,4,168,,0,"Click button label trong WB
+
+",,"Không redirect sang page filter detail, ở lại page home
+
+",50
+,,,,,,,,,,,,,,,,"
+Layout dropdown > Edit button label
+","1. Rỗng  
+2. ký tự đặc biệt !!#$  
+3. 200 ký tự
+
+","Button hiển thị đúng text đã nhập:   
+1. Rỗng  
+2. ký tự đặc biệt !!#$  
+3. 200 ký tự
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save, click preview button
+
+","1. Rỗng  
+2. ký tự đặc biệt !!#$  
+3. 200 ký tự
+
+","SF hiển thị block có button  
+1. Rỗng  
+2. ký tự đặc biệt !!#$  
+3. 200 ký tự
+
+",50
+,,,,,,,,,,,,,,,,"Click button label block Product finder
+
+",,"Redirect đến trang all products vs đúng filters
+
+",50
+,,,,,,,,,,,,,,,,Layout Step by step > Click btn continue > Edit button label,"1. Rỗng  
+2. ký tự đặc biệt !!#$  
+3. 200 ký tự","Button hiển thị đúng text đã nhập:   
+1. Rỗng  
+2. ký tự đặc biệt !!#$  
+3. 200 ký tự",50
+,,,,,,,,,,,,,,,,"Nhấn save, click preview button > Click btn continue","1. Rỗng  
+2. ký tự đặc biệt !!#$  
+3. 200 ký tự ","SF hiển thị block có button  
+1. Rỗng  
+2. ký tự đặc biệt !!#$  
+3. 200 ký tự",50
+,,,,,,,,,,,,,,,,Click button label block Product finder,,Redirect đến trang all products vs đúng filters,50
+95817,1836,SB_WEB_BUILDER_LB_PDF_14,[Product finder] Verify select filter tại tab content của block Product finder,0,,"[Product finder] Verify select filter tại tab content của block Product finder
+
+","Shop Shopbase name: shop-test-product-finder     
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+Shop publish theme V3 , ở home page có block Product finder  
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,5,168,,0,"Mở tab content > Click Add filter option
+
+",,"Hiển thị popup search filter, gồm search bar và list các filter sắp xếp đúng thứ tự trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,"Nhập vào search box kí tự không match với filter nào 
+
+","xyz
+
+","Hiển thị No search result http://joxi.ru/8AnZNo1iKQ5qxA
+
+",50
+,,,,,,,,,,,,,,,,"Nhập vào search box kí tự có match với filter 
+
+","Filter
+
+","Hiển thị list các Filter chứa kí tự vừa nhập:    
+- Filter 1    
+- Filter 2    
+- Filter 3    
+- Filter 4
+
+",50
+,,,,,,,,,,,,,,,,"Select filter
+
+","- Filter 1  
+
+","- Hiển thi Filter 1 và value đầu tiên của filter  
+- Mỗi Filter có các icon Edit, Delete & dnd http://joxi.ru/LmGZpeOiZzqeMr   
+- Hiển thị Btn Add filter option
+
+",50
+,,,,,,,,,,,,,,,,"Select các filter cho Filter list
+
+","- Filter 2    
+- Filter 3    
+- Filter 4
+
+","- Web front hiển thị 4 Filter theo thứ tự select   
+- Btn Add filter option biến mất  
+- Hiển thị text: ""You've reached the maximum limit for adding Filter option.""
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save, click preview button
+
+",,"SF hiển thị block Filter list như web front:    
+- hiển thị 4 Filter theo thứ tự select  
+- hiển thị đúng value đã chọn của từng filter
+
+",50
+95818,1836,SB_WEB_BUILDER_LB_PDF_15,"[Product finder] Verify edit, delete, dnd filter của block Product finder",0,,"[Product finder] Verify edit, delete, dnd filter của block Product finder
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder có 2 filter options  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,6,168,,0,"Click button edit của filter 1 > edit Label > save
+
+","1. không chứa ký tự   
+
+2. chứa ký tự đặc biệt !@##   
+
+3. > 100 ký tự
+
+","WB Hiển thị đúng filter label như đã edit  
+
+1. không chứa ký tự   
+
+2. chứa ký tự đặc biệt !@##   
+
+3. > 100 ký tự
+
+",50
+,,,,,,,,,,,,,,,,"DnD vị trí filter 2 và filter 3
+
+",,"Web front + side bar: đổi chỗ 2 filter 2 & 3
+
+",50
+,,,,,,,,,,,,,,,,"Click button delete của filter 4
+
+",,"Web front + side bar: không hiển thị filter 4 nữa
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save, click preview button
+
+",,"SF hiển thị block Product finder như web front:    
+
+1. hiển thị filter 1 với content:  
+
+2. đổi chỗ 2 filter 2 & 3  
+
+3. BlockProduct finder không hiển thị filter 4  
+
+",50
+,,,,,,,,,,,,,,,,"Click button label block Product finder
+
+",,"Redirect đến trang all products vs đúng filters
+
+",50
+95819,1836,SB_WEB_BUILDER_LB_PDF_16,[Product finder] Verify select filter value của block Product finder,0,,"[Product finder] Verify select filter value của block Product finder
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,7,168,,0,"Mở tab content > Click Add filter 1
+
+",,"- Hiển thị popup search filter value, gồm search bar và list các filter value của filter 1 sắp xếp đúng thứ tự trong dashboard  
+
+- Default chọn value đầu tiên
+
+",50
+,,,,,,,,,,,,,,,,"Nhập vào search box kí tự không match với filter value nào 
+
+","xyz
+
+","Hiển thị No search result http://joxi.ru/8AnZNo1iKQ5qxA
+
+",50
+,,,,,,,,,,,,,,,,"Nhập vào search box kí tự có match với filter 
+
+","Filter
+
+","Hiển thị list các Filter value chứa kí tự vừa nhập:    
+
+- Filter value 1    
+
+- Filter value 2    
+
+- Filter value 3    
+
+- Filter value 4
+
+",50
+,,,,,,,,,,,,,,,,"Select 10 filter value
+
+",,"Chọn được tối đa 10 value
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save, click preview button
+
+",,"SF hiển thị:   
+
+Filter 1 hiển thị đúng 10 value như trong WB
+
+",50
+95820,1836,SB_WEB_BUILDER_LB_PDF_17,[Product finder] Verify edit filter value của block Product finder,0,,"[Product finder] Verify edit filter value của block Product finder
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder có filter 1 với 4 value  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,8,168,,0,"tab content > Click edit filter 1 > uncheck tất cả filter value
+
+",,"Web front + side bar:   
+
+Không thành công , luôn check value cuối cùng
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save, click preview button
+
+",,"SF hiển thị:   
+
+Filter 1 hiển thị đúng 1 value như trong WB
+
+",50
+,,,,,,,,,,,,,,,,"WB - filter 1 > select thêm 4 filter value khác
+
+",,"Web front + side bar:   
+
+Filter 1 hiển thị đúng 5 value như đã chọn
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save, click preview button
+
+",,"SF hiển thị:   
+
+Filter 1 hiển thị đúng 5 value như đã chọn trong WB
+
+",50
+95821,1836,SB_WEB_BUILDER_LB_PDF_18,[Product finder] Verify edit tab design của block Product finder layout Dropdown,0,,"[Product finder] Verify edit tab design của block Product finder layout Dropdown
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder có 4 filter mỗi filter có 1-10 value độ đài ngắn khác nhau với 1 filter price  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,9,168,,0,"Mở tab design > Set 1 bộ data với layout = Dropdown  
+
+Nhấn save, click preview button
+
+","Layout = Dropdown  
+
+Label color : 3  
+
+Shape: Square  
+
+Toggle Multi-select : off
+
+
+- Align: Center    
+
+- Width: 100%    
+
+- Background: none    
+
+- Border: None    
+
+- Opacity: 100    
+
+- Radius: 0    
+
+- Shadow: none    
+
+- Padding: 0    
+
+- Margin: 0
+
+","Block Product finder hiển thị như đã setting https://www.figma.com/file/V1zl0nLto6Ay5qJnOnNOX2/Block-Product-Finder?type=design&node-id=67459-12453&mode=design&t=KF3D9NwY1ssZHrlU-4
+
+",50
+,,,,,,,,,,,,,,,,"Click mở filter Price
+
+",,"Hiển thị giống data đã setting ở tab design https://drive.google.com/file/d/1ZrCi4jaGrvJm6vN7yu7K12qfwIB2FNNQ/view
+
+",50
+,,,,,,,,,,,,,,,,"Mở tab design > Set 1 bộ data với layout = Dropdown  
+
+Nhấn save, click preview button
+
+","Layout = Dropdown  
+
+Label color : 5  
+
+Shape: Rounded  
+
+Toggle Multi-select : off
+
+
+- Align: Center    
+
+- Width: 100%    
+
+- Background: none    
+
+- Border: None    
+
+- Opacity: 100    
+
+- Radius: 0    
+
+- Shadow: none    
+
+- Padding: 0    
+
+- Margin: 0""
+
+","Block Product finder hiển thị như đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Click mở filter Price
+
+",,"Hiển thị giống data đã setting ở tab design https://drive.google.com/file/d/1ZrCi4jaGrvJm6vN7yu7K12qfwIB2FNNQ/view
+
+",50
+,,,,,,,,,,,,,,,,"Mở tab design > Set 1 bộ data với layout = Dropdown  
+
+Nhấn save, click preview button
+
+","Layout = Dropdown  
+
+Label color : 5  
+
+Shape: pill  
+
+Toggle Multi-select : on
+
+
+- Align: Center    
+
+- Width: 100%    
+
+- Background: none    
+
+- Border: None    
+
+- Opacity: 100    
+
+- Radius: 0    
+
+- Shadow: none    
+
+- Padding: 0    
+
+- Margin: 0
+
+","Block Product finder hiển thị như đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Click mở filter Price
+
+",,"Hiển thị giống data đã setting ở tab design https://drive.google.com/file/d/1ZrCi4jaGrvJm6vN7yu7K12qfwIB2FNNQ/view
+
+",50
+,,,,,,,,,,,,,,,,"Click  mở filter 1 > chọn 2 value
+
+",,"Chọn thành công 2 value cuat filter 1
+
+",50
+,,,,,,,,,,,,,,,,"WB : Switch sang mobile
+
+",,"Block Product finder hiển thị như đã setting
+
+",50
+95822,1836,SB_WEB_BUILDER_LB_PDF_19,[Product finder] Verify edit tab design của block Product finder layout Step by step,0,,"[Product finder] Verify edit tab design của block Product finder layout Step by step
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder có 4 filter mỗi filter có 1-10 value độ đài ngắn khác nhau với 1 filter price  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,10,168,,0,"Mở tab design > Set 1 bộ data với layout = Step by step  
+
+Nhấn save, click preview button
+
+","Layout = Step by step  
+
+Label color : 3  
+
+Shape: Square  
+
+Toggle Multi-select : off
+
+
+- Align: Center    
+
+- Width: 100%    
+
+- Background: none    
+
+- Border: None    
+
+- Opacity: 100    
+
+- Radius: 0    
+
+- Shadow: none    
+
+- Padding: 0    
+
+- Margin: 0
+
+","Block Product finder hiển thị như đã setting https://www.figma.com/file/V1zl0nLto6Ay5qJnOnNOX2/Block-Product-Finder?type=design&node-id=67459-12453&mode=design&t=KF3D9NwY1ssZHrlU-4
+
+",50
+,,,,,,,,,,,,,,,,"Click mở filter Price
+
+",,"Hiển thị giống data đã setting ở tab design https://drive.google.com/file/d/1ZrCi4jaGrvJm6vN7yu7K12qfwIB2FNNQ/view
+
+",50
+,,,,,,,,,,,,,,,,"Mở tab design > Set 1 bộ data với layout = Step by step  
+
+Nhấn save, click preview button
+
+","Layout = Step by step  
+
+Label color : 5  
+
+Shape: Rounded  
+
+Toggle Multi-select : off
+
+
+- Align: Center    
+
+- Width: 100%    
+
+- Background: none    
+
+- Border: None    
+
+- Opacity: 100    
+
+- Radius: 0    
+
+- Shadow: none    
+
+- Padding: 0    
+
+- Margin: 0""
+
+","Block Product finder hiển thị như đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Click mở filter Price
+
+",,"Hiển thị giống data đã setting ở tab design https://drive.google.com/file/d/1ZrCi4jaGrvJm6vN7yu7K12qfwIB2FNNQ/view
+
+",50
+,,,,,,,,,,,,,,,,"Mở tab design > Set 1 bộ data với layout = Step by step  
+
+Nhấn save, click preview button
+
+","Layout = Step by step  
+
+Label color : 5  
+
+Shape: pill  
+
+Toggle Multi-select : on
+
+
+- Align: Center    
+
+- Width: 100%    
+
+- Background: none    
+
+- Border: None    
+
+- Opacity: 100    
+
+- Radius: 0    
+
+- Shadow: none    
+
+- Padding: 0    
+
+- Margin: 0
+
+","Block Product finder hiển thị như đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Click mở filter Price
+
+",,"Hiển thị giống data đã setting ở tab design https://drive.google.com/file/d/1ZrCi4jaGrvJm6vN7yu7K12qfwIB2FNNQ/view
+
+",50
+,,,,,,,,,,,,,,,,"Click  mở filter 1 > chọn 2 value
+
+",,"Chọn thành công 2 value cuat filter 1
+
+",50
+,,,,,,,,,,,,,,,,"WB : Switch sang mobile
+
+",,"Block Product finder hiển thị như đã setting
+
+",50
+95823,1836,SB_WEB_BUILDER_LB_PDF_20,[Product finder] Verify resize block Product finder với các layout,0,,"[Product finder] Verify resize block Product finder với các layout
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder có 4 filter mỗi filter có 1-10 value độ đài ngắn khác nhau với 1 filter price  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,11,168,,0,"Với layout = Dropdown, resize width block >= 180 x 4 
+
+","set width = 410px
+
+","Web front & SF:    
+
+Hiển thị đầy đủ cả 4 dropdown layout dọc các1 field có width > 180px  
+
+Dropdown và button: Fill
+
+",50
+,,,,,,,,,,,,,,,,"Edit width block Product finder < 180 x 4 
+
+","700 px
+
+","Web front & SF:    
+
+Hiển thị đầy đủ cả 4 dropdown layout dọc Khi 1 field có width <180px  
+
+Dropdown và button: Fill
+
+",50
+,,,,,,,,,,,,,,,,"Edit width block Product finder < 180
+
+","150 px
+
+","Web front & SF:    
+
+Hiển thị đầy đủ cả 4 dropdown layout dọc Khi 1 field có width <180px  
+
+Dropdown và button: Fill
+
+",50
+,,,,,,,,,,,,,,,,"Edit width block Product finder < 120
+
+","100 px
+
+","Web front & SF:    
+
+Block product filder , từng filter bị clip content
+
+",50
+,,,,,,,,,,,,,,,,"Với layout = Step by step, resize width block >= 220px 
+
+","1000 px
+
+","Web front & SF:    
+
+Hiển thị đầy đủ cả tất cả tag ( value của filter )
+
+",50
+,,,,,,,,,,,,,,,,"Edit width block Product finder >= 220px 
+
+","300px
+
+","Web front & SF:    
+
+Hiển thị đầy đủ cả tất cả tag ( value của filter ) , các tag xuống dòng vừa với width block
+
+",50
+,,,,,,,,,,,,,,,,"Edit width block Product finder <  220px 
+
+",,"Web front & SF:    
+
+block bị clip content
+
+",50
+95824,1836,SB_WEB_BUILDER_LB_PDF_21,[Product finder] Verify chỉnh sửa setting quick bar của block,0,,"[Product finder] Verify chỉnh sửa setting quick bar của block
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder có 4 filter mỗi filter có 1-10 value độ đài ngắn khác nhau với 1 filter price  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,12,168,,0,"Click vào block, click Hide
+
+",,"Block được ẩn đi, preview và Sf hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Action Bar -> Layer -> Section chứa block -> Click hiển thị lại block
+
+",,"Block hiển thị ra, preview và Sf hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, click duplicate (hoặc Ctrl+D)
+
+",,"Block được duplicate đúng giá trị đang hiển thị, preview và SF hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, Delete
+
+",,"Block bị xóa mất đi, preview và SF hiển thị tương ứng
+
+",50
+95825,1836,SB_WEB_BUILDER_LB_PDF_22,[Product finder] Verify chỉnh sửa xóa filter option trong dashboard,0,,"[Product finder] Verify chỉnh sửa xóa filter option trong dashboard
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder có 4 filter: filter color , filter custom 1  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,13,168,,0,"Mở trang filter trong dashboard > xóa filter
+
+","filter custom 1
+
+","Xóa filter thành công
+
+",50
+,,,,,,,,,,,,,,,,"Menu products > all products > xóa tất cả product có variant Color
+
+",,"Xóa product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Mở WB > block product finder
+
+",,"Web front vẫn hiển thị  filter color , filter custom 1
+
+",50
+,,,,,,,,,,,,,,,,"click preview button
+
+",,"SF không hiển thị hiển thị  filter color , filter custom 1
+
+",50
+,,,,,,,,,,,,,,,,"click button find a gift
+
+",,"Redirect đến trang all products vs đúng filters
+
+",50
+95826,1836,SB_WEB_BUILDER_LB_PDF_23,[Product finder] Verify chỉnh sửa xóa filter value trong dashboard,0,,"[Product finder] Verify chỉnh sửa xóa filter value trong dashboard
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder có 4 filter: filter color , filter custom 1  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,14,168,,0,"Mở trang filter trong dashboard > filter custom 1 > xóa value 1 của filter
+
+","filter custom 1
+
+","Xóa filter value thành công
+
+",50
+,,,,,,,,,,,,,,,,"Menu products > all products > xóa tất cả product có variant Color > white
+
+",,"Xóa product thành công
+
+",50
+,,,,,,,,,,,,,,,,"Mở WB > block product finder
+
+",,"Web front vẫn hiển thị  filter color - value white, filter custom 1 - value 1
+
+",50
+,,,,,,,,,,,,,,,,"click preview button
+
+",,"SF không hiển thị filter color - value white, filter custom 1 - value 1
+
+",50
+,,,,,,,,,,,,,,,,"click button find a gift
+
+",,"Redirect đến trang all products vs đúng filters
+
+",50
+95827,1836,SB_WEB_BUILDER_LB_PDF_24,[Product finder] Verify search product khi bật Multi-select,0,,"[Product finder] Verify block Product finder khi bật Multi-select
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có 4 block Product finder có 1- 4 filter  
+
+Mở theme V3 > home page> chọn block Product finder
+
+",1,0,0,0,15,168,,0,"Setting layout dropdown > Mở SF > chọn 2 value của mỗi filter > click btn search
+
+","1. block Product finder có 1 filter  
+
+2. block Product finder có 2 filter  
+
+3. block Product finder có 3 filter  
+
+4. block Product finder có 4 filter
+
+","Redirect đến trang all products vs đúng filters
+
+",50
+,,,,,,,,,,,,,,,,"Setting layout Step by step > Mở SF > chọn 2 value của mỗi filter > click btn search
+
+","1. block Product finder có 1 filter  
+
+2. block Product finder có 2 filter  
+
+3. block Product finder có 3 filter  
+
+4. block Product finder có 4 filter
+
+","Redirect đến trang all products vs đúng filters
+
+",50
+95828,1836,SB_WEB_BUILDER_LB_PDF_25,[Product finder] Verify search product khi bật Multi-select trên Mobile,0,,"[Product finder] Verify block Product finder khi bật Multi-select Mobile
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có 4 block Product finder có 1- 4 filter  
+
+Mở theme V3 > home page> chọn block Product finder  
+
+Trang all products trong WB setting filter in drawer + infinite load
+
+",1,0,0,0,16,168,,0,"Setting layout dropdown > Mở SF > chọn 2 value của mỗi filter > click btn search
+
+","1. block Product finder có 1 filter  
+
+2. block Product finder có 2 filter  
+
+3. block Product finder có 3 filter  
+
+4. block Product finder có 4 filter
+
+","Redirect đến trang all products vs đúng filters
+
+",50
+,,,,,,,,,,,,,,,,"Setting layout Step by step > Mở SF > chọn 2 value của mỗi filter > click btn search
+
+","1. block Product finder có 1 filter  
+
+2. block Product finder có 2 filter  
+
+3. block Product finder có 3 filter  
+
+4. block Product finder có 4 filter
+
+","Redirect đến trang all products vs đúng filters
+
+",50
+95829,1836,SB_WEB_BUILDER_LB_PDF_26,[Product finder] Verify search product khi không bật Multi-select,0,,"[Product finder] Verify block Product finder khi không bật Multi-select
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có 4 block Product finder có 1- 4 filter  
+
+Mở theme V3 > home page> chọn block Product finder  
+
+Trang all products trong WB setting filter top + paging
+
+",1,0,0,0,17,168,,0,"Setting layout dropdown > Mở SF > chọn 2 value của mỗi filter 
+
+","1. block Product finder có 1 filter  
+
+2. block Product finder có 2 filter  
+
+3. block Product finder có 3 filter  
+
+4. block Product finder có 4 filter
+
+","Không chọn đc 2 value cho 1 filter
+
+",50
+,,,,,,,,,,,,,,,,"click btn search
+
+",,"Redirect đến trang all products vs đúng filters
+
+",50
+,,,,,,,,,,,,,,,,"Setting layout Step by step > Mở SF > chọn 2 value của mỗi filter 
+
+","1. block Product finder có 1 filter  
+
+2. block Product finder có 2 filter  
+
+3. block Product finder có 3 filter  
+
+4. block Product finder có 4 filter
+
+","Không chọn đc 2 value cho 1 filter
+
+",50
+,,,,,,,,,,,,,,,,"click btn search
+
+",,"Redirect đến trang all products vs đúng filters
+
+",50
+95830,1836,SB_WEB_BUILDER_LB_PDF_27,[Product finder] Verify search product khi không bật Multi-select trên Mobile,0,,"[Product finder] Verify block Product finder khi không bật Multi-select trên Mobile
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có 4 block Product finder có 1- 4 filter  
+
+Mở theme V3 > home page> chọn block Product finder  
+
+Trang all products trong WB setting filter left + paging
+
+",1,0,0,0,18,168,,0,"Setting layout dropdown > Mở SF > chọn 2 value của mỗi filter 
+
+","1. block Product finder có 1 filter  
+
+2. block Product finder có 2 filter  
+
+3. block Product finder có 3 filter  
+
+4. block Product finder có 4 filter
+
+","Không chọn đc 2 value cho 1 filter
+
+",50
+,,,,,,,,,,,,,,,,"click btn search
+
+",,"Redirect đến trang all products vs đúng filters
+
+",50
+,,,,,,,,,,,,,,,,"Setting layout Step by step > Mở SF > chọn 2 value của mỗi filter 
+
+","1. block Product finder có 1 filter  
+
+2. block Product finder có 2 filter  
+
+3. block Product finder có 3 filter  
+
+4. block Product finder có 4 filter
+
+","Không chọn đc 2 value cho 1 filter
+
+",50
+,,,,,,,,,,,,,,,,"click btn search
+
+",,"Redirect đến trang all products vs đúng filters
+
+",50
+95831,1836,SB_WEB_BUILDER_LB_PDF_28,[Product finder] Verify search product với filter price block Product finder,0,,"[Product finder] Verify block Product finder với filter price
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có 4 block Product finder có filter size và filter price , có bật multi select  
+
+Mở theme V3 > home page> chọn block Product finder  
+
+Trang all products trong WB setting filter in drawer + infinite load
+
+",1,0,0,0,19,168,,0,"Setting layout dropdown > Mở SF > Chọn value filter price > search
+
+","block chỉ có filter price  
+
+1.  value  $ 1-10  
+
+2. value  $ < 10   
+
+3. value  $ > 10 
+
+","Redirect đến trang all products vs đúng filter   
+
+1.  value  $ 1-10  
+
+2. value  $ < 10   
+
+3. value  $ > 10 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn value filter price > search
+
+","block có filter size & filter price  
+
+value size S  &  $ 1-10
+
+","Redirect đến trang all products vs đúng filter  size S và $ 1-10
+
+",50
+,,,,,,,,,,,,,,,,"Setting layout Step by step > Mở SF > Chọn value filter price > search
+
+","block chỉ có filter price  
+
+value  $ 1-10
+
+","Redirect đến trang all products vs đúng filter $ 1-10
+
+",50
+,,,,,,,,,,,,,,,,"Chọn value filter price > search
+
+","block có filter size & filter price  
+
+value size S , M  &  $ 1-10
+
+","Redirect đến trang all products vs đúng filter  size S , M và $ 1-10
+
+",50
+95832,1836,SB_WEB_BUILDER_LB_PDF_29,[Product finder] Verify filter price của block Product finder khi thay đổi currency,0,,"[Product finder] Verify block Product finder với filter price khi thay đổi currency  
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có 4 block Product finder có filter size và filter price , có bật multi select  
+
+Mở theme V3 > home page> chọn block Product finder  
+
+Shop có current cy VND , và tệ , USD
+
+",1,0,0,0,20,168,,0,"Mở block product finder > mở filter price
+
+",,"Currency đang hiển thị là USD
+
+",50
+,,,,,,,,,,,,,,,,"Mở block Global swicher > chọn Currency  là VND  > Mở block product finder > mở filter price 
+
+",,"Currency đang hiển thị là VND
+
+",50
+,,,,,,,,,,,,,,,,"Chọn value filter price > search
+
+","value  VND 1-10
+
+","Redirect đến trang all products vs đúng filter VND
+
+",50
+,,,,,,,,,,,,,,,,"Mở block Global swicher > chọn Currency  là tệ > Mở block product finder > mở filter price 
+
+",,"Currency đang hiển thị là tệ
+
+",50
+,,,,,,,,,,,,,,,,"Chọn value filter price > search
+
+","value  tệ 1-10
+
+","Redirect đến trang all products vs đúng filter tệ
+
+",50
+95833,1836,SB_WEB_BUILDER_LB_PDF_30,[Product finder] Verify block product finder với shop > 5000 products,0,,"[Product finder] Verify block product finder với shop > 5000 products
+
+","Shop Shopbase name: shop-test-product-finder     
+
+Acc: dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+Shop có nhiều product và có tất cả các loại filter & custom filter theo tag  
+
+Shop publish theme V3 , ở home page có block Product finder  - multi select  
+
+Mở theme V3 > home page> chọn block Product finder  
+
+Shop có > 5000 products
+
+",1,0,0,0,21,168,,0,"block product finder > tab content >  add filter 
+
+","1. filter size  
+
+2. filter color   
+
+3. filter custom 1
+
+","1. không thêm được filter size  
+
+2. không thêm được  filter color   
+
+3. thêm thành công filter custom 1
+
+",50
+,,,,,,,,,,,,,,,,"click btn preview
+
+",,"Chỉ hiển thị filter custom
+
+",50
+,,,,,,,,,,,,,,,,"Chọn value filter custom
+
+","value 1 
+
+","Redirect đến trang all products vs đúng filter
+
+",50
+,,,,,,,,,,,,,,,,"Chọn value filter custom
+
+","chọn tất cả value
+
+","Redirect đến trang all products vs đúng filter
+
+",50

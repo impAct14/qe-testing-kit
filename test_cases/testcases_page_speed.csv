@@ -1,0 +1,16 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify Google Page Speed score for Mobile & Desktop,,,Verify Google Page Speed score for Mobile & Desktop,1. Page sử dụng các built-in blocks & sections tiêu chuẩn.,,,,,,,,,"1. Truy cập https://pagespeed.web.dev/.
+2. Nhập URL Storefront của page cần test.
+3. Chạy phân tích cho cả Mobile và Desktop.",Storefront URL,1. Cả hai chỉ số Mobile và Desktop đều đạt vùng Xanh (90-100).,
+,,,Verify nội dung được render phía Server (SSR),,,Verify nội dung được render phía Server (SSR),N/A,,,,,,,,,"1. Mở trang Storefront.
+2. View Page Source (Ctrl+U).
+3. Tìm kiếm nội dung text của các section/block (trừ Checkout form).",N/A,1. Nội dung text của các block/section phải xuất hiện trực tiếp trong Source HTML (đã được SSR).,
+,,,Verify hiển thị Loading Placeholder cho ảnh/video,,,Verify hiển thị Loading Placeholder cho ảnh/video,1. Môi trường mạng chậm (Throttling).,,,,,,,,,"1. Load trang Storefront.
+2. Quan sát các khu vực ảnh/video đang tải.",N/A,1. Hiển thị Loading spinner hoặc Skeleton shimmer effect đúng theo design trước khi ảnh/video hiện ra.,
+,,,Verify định dạng và kích thước ảnh (WebP & Sizing),,,Verify định dạng và kích thước ảnh (WebP & Sizing),N/A,,,,,,,,,"Mở Inspect (F12) -> tab Network -> Filter ""Img"".",N/A,"Cột Type phải là ""webp"".",
+,,,,,,,,,,,,,,,,"Kiểm tra cột ""Type"" và kích thước ảnh.",,Kích thước ảnh (Dimensions) phải khớp hoặc tối ưu theo size box hiển thị trên UI.,
+,,,Verify Lazy loading và Loading Priority,,,Verify Lazy loading và Loading Priority,1. Page có > 4 sections.,,,,,,,,,Load trang và kiểm tra thứ tự tải ảnh trong Network tab.,N/A,Ảnh trong 4 section đầu tiên được ưu tiên load trước.,
+,,,,,,,,,,,,,,,,Scroll xuống các section phía dưới.,,Các ảnh ở section phía dưới được Lazy load (chỉ tải khi scroll tới).,
+,,,Verify cơ chế Hydrate Checkout form khi tương tác,,,Verify cơ chế Hydrate Checkout form khi tương tác,N/A,,,,,,,,,"1. Load trang có chứa Checkout form.
+2. Kiểm tra Network/Main thread (không load/execute JS của checkout ngay).
+3. Thực hiện scroll hoặc click vào trang.",N/A,1. Checkout form chỉ bắt đầu hydrate (load JS/logic) sau khi có tương tác đầu tiên của người dùng.,

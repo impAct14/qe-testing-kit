@@ -1,0 +1,2711 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+98759,1474,SB_CL_SPC_40,[Sync product-collection auto] Verify product trong collection sau khi edit product,1,42,[Sync product-collection auto] Verify product trong collection sau khi edit product,"- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection 1 : Collection auto  
++ mutil rule : any conditions    
++ Rule :     
+-product Title > contains> shopbase  
+- Collection 2: Collection manual",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+- Click button ""Add product""  
+- Nhập thông tin product theo cột Product trong file data  
+- Click button ""Save changes""","- title: ""Product varant title 1"",      
+- description: ""Made from 100% heavyweight cotton, this is the ultimate basic T-shirt."",      
+- image\_name: ""Logo1.jpg"",      
+- vendor: ""Uniqlo"",      
+- price: ""10"",      
+- compare\_at\_price: ""20"",  
+- variant : ""Hoodie""",Create product thành công,50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections -> Search collection -> Add collection cho product -> Save",Collection manual,Add thành công collection vào product,50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection manual  
+- Open collection detai",,"Product được add vào collection thành công, hiển thị trong list product",50
+,,,,,,,,,,,,,,,,View collection ngoài SF,,Hiển thi product trong collection ngoài SF,50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product : Product varant title 1  
+- Open product detail -> Edit tilte product -> Save 
+
+",- Edit title: Product varant title 1 shopbase,Edit thành công product,50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections",,Hiển thi collection auto đã được add vào product,50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai",,"Product được add vào collection thành công, hiển thị trong list product  
+product được add vào collection theo rule Product title",50
+,,,,,,,,,,,,,,,,View collection ngoài SF,,Hiển thi Product trong collection ngoài SF,50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection manual  
+- Open collection detai",,"Product được add vào collection thành công, hiển thị trong list product",50
+,,,,,,,,,,,,,,,,"Sau khi add product vào collection đợi khoảng 30p 
+
+
+- đi đến màn Collections list: /admin/collections  
+- search collection : Collection manual  
+- Open collection detai
+
+",,"Product được add vào collection thành công, hiển thị trong list product",50
+,,,,,,,,,,,,,,,,View collection ngoài SF,,Hiển thi Product trong collection ngoài SF,50
+95607,1474,SB_CL_SPC_31,[Sync product - Collection auto] Verify auto sync products với số lượng lớn vào collection type = auto,0,,verify auto sync product với số lượng lớn vào collection type = auto,"- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Shop có nhiều products với title contains 'shopbase', >100 product có product tag = 'test tag', > 100 products có product vendor = 'test vendor', product type = 'test type', product price > 12",0,0,0,,50,42,,0,"Tại dashboard, đi đến Collection page (url link: {{shop\_domain}}/admin/collections ) -> click btn Created collection  
+=> input data  
+=> click btn Save","data input:   
+- title: Collection auto  
+- Collection type: Automated  
+- Conditions: bất kỳ   
+-> ví dụ:   
+ + product title - contains - 'shopbase'  
+ + product tag - is equal to - test tag   
+ + product price - is greater than - 10","Tạo collection thành công, hiển thị message 'Created collection successfully!'",50
+,,,,,,,,,,,,,,,,kiểm tra hiển thị product,,"- List product hiển thị thỏa mãn condition đã tạo   
+- số lượng product hiển thị đủ tương ứng với condition",50
+83629,1474,SB_CL_SPC_28,[Sync product - Collection auto] Check sync product vào collection auto rule [Inventory stock]],0,,"[Sync product - Collection auto] Check sync product vào collection auto rule [Inventory stock]]
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection : Collection auto  
++ mutil rule : any conditions    
++ Rule :     
+-product Title > contains> shopbase 01    
+-product tag > contains > test Tag     
+-product vendor > contains > test vendor     
+-product type > contains > test type     
+-product price > is equals to > 50     
+compare at price > is equals to > 50     
+-weight > is equals to > 50     
+-inventory stock > is equals to > 50     
+-variant title > is equals to > Hoodie  
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+- Click button ""Add product""  
+- Nhập thông tin product theo cột Product trong file data  
+- Click button ""Save changes""
+
+","- title: ""Product Inventory stock 1"",      
+- description: ""Made from 100% heavyweight cotton, this is the ultimate basic T-shirt."",      
+- image\_name: ""Logo1.jpg"",      
+- vendor: ""Uniqlo"",      
+- price: ""10"",      
+- compare\_at\_price: ""20"",  
+- Inventory stock: ""70""
+
+","Create product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto"" trong product detail  
+Không cho phép xóa collection  
+https://www.screencast.com/t/mfLTlpu0ClfU 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+","- Collection : Collection auto
+
+","Product được add vào collection thành công, hiển thị trong list product  
+product được add vào collection theo rule Product title
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: Prdouct 1  
+- Open product detai  
+- Edit value theo cột Data edit trong file data  
+- Click button [Save changes]
+
+","Inventory stock = 0
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Không hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Open product detai  
+- Edit value theo cột Data revert edit trong file data  
+- Click button [Save changes]
+
+","Inventory stock = 0
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được hiển thị trong collection
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Click bttn [Actions]   
+- Click ""Delete se,ected products"" > Click button Delete
+
+",,"Delete product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+83628,1474,SB_CL_SPC_27,[Sync product - Collection auto] Check sync product vào collection auto rule [ Weight],0,,"[Sync product - Collection auto] Check sync product vào collection auto rule [ Weight]
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection : Collection auto  
++ mutil rule : any conditions    
++ Rule :     
+-product Title > contains> shopbase 01    
+-product tag > contains > test Tag     
+-product vendor > contains > test vendor     
+-product type > contains > test type     
+-product price > is equals to > 50     
+compare at price > is equals to > 50     
+-weight > is equals to > 50     
+-inventory stock > is equals to > 50     
+-variant title > is equals to > Hoodie  
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+- Click button ""Add product""  
+- Nhập thông tin product theo cột Product trong file data  
+- Click button ""Save changes""
+
+","- title: ""product Weight 1"",      
+- description: ""Made from 100% heavyweight cotton, this is the ultimate basic T-shirt."",      
+- image\_name: ""Logo1.jpg"",      
+- vendor: ""Uniqlo"",      
+- price: ""10"",      
+- compare\_at\_price: ""20""   
+- weight: ""70""
+
+","Create product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto"" trong product detail  
+Không cho phép xóa collection  
+https://www.screencast.com/t/mfLTlpu0ClfU 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+","- Collection : Collection auto
+
+","Product được add vào collection thành công, hiển thị trong list product  
+product được add vào collection theo rule Product title
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: Prdouct 1  
+- Open product detai  
+- Edit value theo cột Data edit trong file data  
+- Click button [Save changes]
+
+","Weight = 0
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Không hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Open product detai  
+- Edit value theo cột Data revert edit trong file data  
+- Click button [Save changes]
+
+","Weight = 50
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được hiển thị trong collection
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Click bttn [Actions]   
+- Click ""Delete se,ected products"" > Click button Delete
+
+",,"Delete product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+83627,1474,SB_CL_SPC_26,[Sync product - Collection auto] Check sync product vào collection auto rule [Compare at price],0,,"[Sync product - Collection auto] Check sync product vào collection auto rule [Compare at price]
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection : Collection auto  
++ mutil rule : any conditions    
++ Rule :     
+-product Title > contains> shopbase 01    
+-product tag > contains > test Tag     
+-product vendor > contains > test vendor     
+-product type > contains > test type     
+-product price > is equals to > 50     
+compare at price > is equals to > 50     
+-weight > is equals to > 50     
+-inventory stock > is equals to > 50     
+-variant title > is equals to > Hoodie  
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+- Click button ""Add product""  
+- Nhập thông tin product theo cột Product trong file data  
+- Click button ""Save changes""
+
+","- title: ""product compare at price 1"",      
+- description: ""Made from 100% heavyweight cotton, this is the ultimate basic T-shirt."",      
+- image\_name: ""Logo1.jpg"",      
+- vendor: ""Uniqlo"",      
+- price: ""10"",      
+- compare\_at\_price: ""50"" 
+
+","Create product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto"" trong product detail  
+Không cho phép xóa collection  
+https://www.screencast.com/t/mfLTlpu0ClfU 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+","- Collection : Collection auto
+
+","Product được add vào collection thành công, hiển thị trong list product  
+product được add vào collection theo rule Product title
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: Prdouct 1  
+- Open product detai  
+- Edit value theo cột Data edit trong file data  
+- Click button [Save changes]
+
+","Compare at price = 0
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Không hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Open product detai  
+- Edit value theo cột Data revert edit trong file data  
+- Click button [Save changes]
+
+","Compare at price = 50
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được hiển thị trong collection
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Click bttn [Actions]   
+- Click ""Delete se,ected products"" > Click button Delete
+
+",,"Delete product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+83626,1474,SB_CL_SPC_25,[Sync product - Collection auto] Check sync product vào collection auto rule [product price],0,,"[Sync product - Collection auto] Check sync product vào collection auto rule [product price]
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection : Collection auto  
++ mutil rule : any conditions    
++ Rule :     
+-product Title > contains> shopbase 01    
+-product tag > contains > test Tag     
+-product vendor > contains > test vendor     
+-product type > contains > test type     
+-product price > is equals to > 50     
+compare at price > is equals to > 50     
+-weight > is equals to > 50     
+-inventory stock > is equals to > 50     
+-variant title > is equals to > Hoodie  
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+- Click button ""Add product""  
+- Nhập thông tin product theo cột Product trong file data  
+- Click button ""Save changes""
+
+","- title: ""Product price 1"",      
+- description: ""Made from 100% heavyweight cotton, this is the ultimate basic T-shirt."",      
+- image\_name: ""Logo1.jpg"",      
+- vendor: ""Uniqlo"",      
+- price: ""70"",      
+- compare\_at\_price: ""20"" 
+
+","Create product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto"" trong product detail  
+Không cho phép xóa collection  
+https://www.screencast.com/t/mfLTlpu0ClfU 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+","- Collection : Collection auto
+
+","Product được add vào collection thành công, hiển thị trong list product  
+product được add vào collection theo rule Product title
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: Prdouct 1  
+- Open product detai  
+- Edit value theo cột Data edit trong file data  
+- Click button [Save changes]
+
+","Price = 0
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Không hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Open product detai  
+- Edit value theo cột Data revert edit trong file data  
+- Click button [Save changes]
+
+","Price = 50
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được hiển thị trong collection
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Click bttn [Actions]   
+- Click ""Delete se,ected products"" > Click button Delete
+
+",,"Delete product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+83625,1474,SB_CL_SPC_24,[Sync product - Collection auto] Check sync product vào collection auto rule [variant title],0,,"[Sync product - Collection auto] Check sync product vào collection auto rule [variant title]
+
+","- shop: sbase-manual-collection     
+
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+
+- Collection : Collection auto  
+
++ mutil rule : any conditions    
+
++ Rule :     
+
+-product Title > contains> shopbase 01    
+
+-product tag > contains > test Tag     
+
+-product vendor > contains > test vendor     
+
+-product type > contains > test type     
+
+-product price > is equals to > 50     
+
+compare at price > is equals to > 50     
+
+-weight > is equals to > 50     
+
+-inventory stock > is equals to > 50     
+
+-variant title > is equals to > Hoodie  
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+
+- Click button ""Add product""  
+
+- Nhập thông tin product theo cột Product trong file data  
+
+- Click button ""Save changes""
+
+","- title: ""Product varant title 1"",      
+
+- description: ""Made from 100% heavyweight cotton, this is the ultimate basic T-shirt."",      
+
+- image\_name: ""Logo1.jpg"",      
+
+- vendor: ""Uniqlo"",      
+
+- price: ""10"",      
+
+- compare\_at\_price: ""20"",  
+
+- variant : ""Hoodie""
+
+","Create product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+
+- Check block Collections
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto"" trong product detail  
+
+Không cho phép xóa collection  
+
+https://www.screencast.com/t/mfLTlpu0ClfU 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+
+- search collection : Collection auto  
+
+- Open collection detai
+
+","- Collection : Collection auto
+
+","Product được add vào collection thành công, hiển thị trong list product  
+
+product được add vào collection theo rule Product title
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+
+- search product: Prdouct 1  
+
+- Open product detai  
+
+- Edit value theo cột Data edit trong file data  
+
+- Click button [Save changes]
+
+","Variant = T-shirt
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+
+- Check block Collections
+
+",,"Tại field [Collections]: Không hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+
+- search collection : Collection auto  
+
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+
+- search product  
+
+- Open product detai  
+
+- Edit value theo cột Data revert edit trong file data  
+
+- Click button [Save changes]
+
+","Variant = Hoodie
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+
+- Check block Collections
+
+",,"Tại field [Collections]: hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+
+- search collection : Collection auto  
+
+- Open collection detai
+
+",,"Product được hiển thị trong collection
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+
+- search product  
+
+- Click bttn [Actions]   
+
+- Click ""Delete se,ected products"" > Click button Delete
+
+",,"Delete product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+
+- search collection : Collection auto  
+
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+83624,1474,SB_CL_SPC_23,[Sync product - Collection auto] Check sync product vào collection auto rule [product type],0,,"[Sync product - Collection auto] Check sync product vào collection auto rule [product type]
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection : Collection auto  
++ mutil rule : any conditions    
++ Rule :     
+-product Title > contains> shopbase 01    
+-product tag > contains > test Tag     
+-product vendor > contains > test vendor     
+-product type > contains > test type     
+-product price > is equals to > 50     
+compare at price > is equals to > 50     
+-weight > is equals to > 50     
+-inventory stock > is equals to > 50     
+-variant title > is equals to > Hoodie  
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+- Click button ""Add product""  
+- Nhập thông tin product theo cột Product trong file data  
+- Click button ""Save changes""
+
+","- title: ""Product type1"",      
+- description: ""Made from 100% heavyweight cotton, this is the ultimate basic T-shirt."",      
+- image\_name: ""Logo1.jpg"",      
+- vendor: ""Uniqlo"",      
+- price: ""10"",      
+- compare\_at\_price: ""20"",  
+- Product type: ""test type""
+
+","Create product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto"" trong product detail  
+Không cho phép xóa collection  
+https://www.screencast.com/t/mfLTlpu0ClfU 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+","- Collection : Collection auto
+
+","Product được add vào collection thành công, hiển thị trong list product  
+product được add vào collection theo rule Product title
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: Prdouct 1  
+- Open product detai  
+- Edit value theo cột Data edit trong file data  
+- Click button [Save changes]
+
+","Type= Test sync type
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Không hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Open product detai  
+- Edit value theo cột Data revert edit trong file data  
+- Click button [Save changes]
+
+","Type= test type
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được hiển thị trong collection
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Click bttn [Actions]   
+- Click ""Delete se,ected products"" > Click button Delete
+
+",,"Delete product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+83622,1474,SB_CL_SPC_22,[Sync product - Collection auto] Check sync product vào collection auto rule [product tag],0,,"[Sync product - Collection auto] Check sync product vào collection auto rule [product tag]
+
+","- shop: sbase-manual-collection     
+
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+
+- Collection : Collection auto  
+
++ mutil rule : any conditions    
+
++ Rule :     
+
+-product Title > contains> shopbase 01    
+
+-product tag > contains > test Tag     
+
+-product vendor > contains > test vendor     
+
+-product type > contains > test type     
+
+-product price > is equals to > 50     
+
+compare at price > is equals to > 50     
+
+-weight > is equals to > 50     
+
+-inventory stock > is equals to > 50     
+
+-variant title > is equals to > Hoodie  
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+
+- Click button ""Add product""  
+
+- Nhập thông tin product theo cột Product trong file data  
+
+- Click button ""Save changes""
+
+","- title: ""Product tag 1"",      
+
+- description: ""Made from 100% heavyweight cotton, this is the ultimate basic T-shirt."",      
+
+- image\_name: ""Logo1.jpg"",      
+
+- vendor: ""Uniqlo"",      
+
+- price: ""10"",      
+
+- compare\_at\_price: ""20"",  
+
+- tag:  ""test Tag""
+
+","Create product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+
+- Check block Collections
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto"" trong product detail  
+
+Không cho phép xóa collection  
+
+https://www.screencast.com/t/mfLTlpu0ClfU 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+
+- search collection : Collection auto  
+
+- Open collection detai
+
+","- Collection : Collection auto
+
+","Product được add vào collection thành công, hiển thị trong list product  
+
+product được add vào collection theo rule Product title
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+
+- search product: Prdouct 1  
+
+- Open product detai  
+
+- Edit value theo cột Data edit trong file data  
+
+- Click button [Save changes]
+
+","Tag = Test sync tag
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+
+- Check block Collections
+
+",,"Tại field [Collections]: Không hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+
+- search collection : Collection auto  
+
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+
+- search product  
+
+- Open product detai  
+
+- Edit value theo cột Data revert edit trong file data  
+
+- Click button [Save changes]
+
+","Tag = test tag
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+
+- Check block Collections
+
+",,"Tại field [Collections]: hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+
+- search collection : Collection auto  
+
+- Open collection detai
+
+",,"Product được hiển thị trong collection
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+
+- search product  
+
+- Click bttn [Actions]   
+
+- Click ""Delete se,ected products"" > Click button Delete
+
+",,"Delete product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+
+- search collection : Collection auto  
+
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+76964,1474,SB_CL_SPC_21,Delete thành công collection,0,,"Delete thành công collection
+
+","shopname: au-sync-product-collection  
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<
+
+",1,0,0,0,50,42,,0,"- đi đến màn Collections list: /admin/collection  
+- Tick on checkbox của collection name  
+-  Chọn Action  
+-  CHọn Delete selected collections   
+- Click Delete
+
+","Collection delete
+
+","Xóa thành công collection name [Collection delete] khỏi list collection trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,"Open collection list on SF : /collections
+
+",,"Xóa thành công collection name [Collection delete] khỏi list collection on SF
+
+",50
+76963,1474,SB_CL_SPC_20,[Sync Product - Performance] Check sync đủ product trong TH collection nhiều product,0,,"[Sync Product - Performance] Check sync đủ product trong TH collection nhiều product
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection : ""Colection nhieu product"" với 124 product  
++ all conditions  
++ Product title > Contains > a  
+  
+Shop test dev: [thuyhoangcamp@gmail.com](mailto:thuyhoangcamp@gmail.com) /thuyhoangAT15C@  
+- SB: https://import-sbase-02-10.myshopbase.net/  
+- PB: <https://import-csv-campaign.myshopbase.net/>  
+- PLB: <https://scan-dmca-plus.myshopbase.net/>  
+Shop prod: dpro-qe-2@beeketing.net / [Dpro@123](mailto:Dpro@123)  
+- sb: verify-task-sp-global.onshopbase.com  
+PB: scan-dmca-pbase.onshopbase.com ([thuyhoangcamp@gmail.com](mailto:thuyhoangcamp@gmail.com) / bachkhoaK64  
+PLB: scan-dmca-plus.onshopbase.com [thuyhoangcamp@gmail.com](mailto:thuyhoangcamp@gmail.com) / bachkhoaK64
+
+",0,0,0,0,50,42,,0,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection nhieu product  
+- Open collection detai  
+- Update condition cho collection  
++ Any condition   
++ Product tag > contains > shoes  
++ Product price > is less than > 50
+
+",,"Hiển thị SL product trong collection hiển thị product có   
++ tag chứa shose hoặc giá product nhỏ hơn 50:  
++ ban đầu chỉ hiển thị 50 products và btn Show more products
+
+",1
+,,,,,,,,,,,,,,,,Click btn Show more products,,Load thêm 50 products nữa,2
+,,,,,,,,,,,,,,,,Click btn Show more products,,Load thêm 50 product tiếp theo,3
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Hiển thị đủ số lượng product ngoài SF, hiển thị đúng thông tin producr, image không bị lỗi
+
+",4
+,,,,,,,,,,,,,,,,"- Scroll xuống dưới trang  
+- Kiểm tra khi load more product trong collection tại màn SF",,"Hiển thị đúng số lượng, product của collection đó",5
+,,,,,,,,,,,,,,,,"Quay lại dashboard, tạo collections type manual, add hơn 123 product vào collection   
+Kiểm tra hiển thị số lượng product trong collection detail",,Collections detail hiển thị 50 products và btn Show more products,50
+,,,,,,,,,,,,,,,,Click btn Show more products,,HIển thị tiếp 50 products nữa,50
+,,,,,,,,,,,,,,,,Click btn Show more products,,Hiển thị nốt 23 product còn lại,50
+,,,,,,,,,,,,,,,,- View collection ngoài SF,,"Hiển thị đủ số lượng product ngoài SF, hiển thị đúng thông tin producr, image không bị lỗi",50
+76962,1474,SB_CL_SPC_19,[Sync Product - Collection auto] Check product được bulk update để thỏa mãn condition của collection auto,0,,"[Sync Product - Collection auto] Check product được bulk update để thỏa mãn condition của collection auto
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection: Collection auto A  
++ All conditons  
++ Product tag > is equal to > Shopbase   
++ Product tiltle > contains > Product   
++ product vendor > contains > test vendor     
++ product varriant > contains > M  
++ product price > is equals to > 50     
++ compare at price > is equals to > 50    
+- Product 1: ""3D Print Full Sherpa Hoodie - Uganda"" không thuộc collection  
+- Product 2: ""3D Print Full Sherpa Hoodie - Lebanon"" không thuộc collection  
+- Product 3: ""Air Jordan 13 - Limited Edition - Texas - U.S.A"" không thuộc collection  
+- Product 4: ""3D Print Full Blanket - Sea Turtle - Mom to Son"" không thuộc collection  
+- Product 5: ""3D Knight Templar Apparel""  không thuộc collection  
+- Product 6: ""3D Apparel - These Colors Don't Run They Reload"" không thuộc collection
+
+",1,1,0,0,50,42,,0,"- Tại dashboard, Chọn Products > Chọn [Bulk update] > Click btn [Creat an update]  
+- Chọn Action: ""Add tags > Shopbase   
+- Filter: Product title > contains > 3D Print Full Sherpa Hoodie - Uganda  
+- Click button ""Preview Bulk Update""   
+- Click button ""Start Bulk Update"" > Click button ""Update""
+
+",,"- Bulk update thành công, hiển thị đúng thông tin bulk update ngoài màn list
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto A  
+- Open collection detai
+
+",,"- Tại block Products hiển thị product đã được add vào list  
+<https://www.screencast.com/t/gPOo83tW> 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 3D Print Full Sherpa Hoodie - Uganda  
+- Open product detai
+
+","3D Print Full Sherpa Hoodie - Uganda
+
+","Tại field [Collections]: Hiển thị collection ""Collection auto A"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Collection cũng chứa product được add thêm như trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Tại dashboard, Chọn Products > Chọn [Bulk update] > Click btn [Creat an update]  
+- Chọn Action: ""Add text to product title > Product > At be begginning  
+- Filter: Product title > contains > 3D Print Full Sherpa Hoodie - Lebanon  
+- Click button ""Preview Bulk Update""   
+- Click button ""Start Bulk Update"" > Click button ""Update""
+
+",,"- Bulk update thành công, hiển thị đúng thông tin bulk update ngoài màn list
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto A  
+- Open collection detai
+
+",,"- Tại block Products hiển thị product đã được add vào list  
+<https://www.screencast.com/t/gPOo83tW> 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 3D Print Full Sherpa Hoodie - Lebanon  
+- Open product detai
+
+","3D Print Full Sherpa Hoodie - Lebanon
+
+","Tại field [Collections]: Hiển thị collection ""Collection auto A"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Collection cũng chứa product được add thêm như trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Tại dashboard, Chọn Products > Chọn [Bulk update] > Click btn [Creat an update]  
+- Chọn Action: ""Change product vendor to > test vendor  
+- Filter: Product title > contains > Air Jordan 13 - Limited Edition - Texas - U.S.A  
+- Click button ""Preview Bulk Update""   
+- Click button ""Start Bulk Update"" > Click button ""Update""
+
+",,"- Bulk update thành công, hiển thị đúng thông tin bulk update ngoài màn list
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto A  
+- Open collection detai
+
+",,"- Tại block Products hiển thị product đã được add vào list  
+https://www.screencast.com/t/gPOo83tW
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: Air Jordan 13 - Limited Edition - Texas - U.S.A  
+- Open product detai
+
+","Air Jordan 13 - Limited Edition - Texas - U.S.A
+
+","Tại field [Collections]: Hiển thị collection ""Collection auto A"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Collection cũng chứa product được add thêm như trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Tại dashboard, Chọn Products > Chọn [Bulk update] > Click btn [Creat an update]  
+- Chọn Action: ""Change variant's option value  
+- Chọn Size > S > M  
+- Filter: Product title > contains > 3D Print Full Blanket - Sea Turtle - Mom to Son  
+- Click button ""Preview Bulk Update""   
+- Click button ""Start Bulk Update"" > Click button ""Update""
+
+",,"- Bulk update thành công, hiển thị đúng thông tin bulk update ngoài màn list
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto A  
+- Open collection detai
+
+",,"- Tại block Products hiển thị product đã được add vào list  
+<https://www.screencast.com/t/gPOo83tW> 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 3D Print Full Blanket - Sea Turtle - Mom to Son  
+- Open product detai
+
+","3D Print Full Blanket - Sea Turtle - Mom to Son
+
+","Tại field [Collections]: Hiển thị collection ""Collection auto A"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Collection cũng chứa product được add thêm như trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Tại dashboard, Chọn Products > Chọn [Bulk update] > Click btn [Creat an update]  
+- Chọn Action: ""Change price to > 80  
+- Filter: Product title > contains > 3D Knight Templar Apparel  
+- Click button ""Preview Bulk Update""   
+- Click button ""Start Bulk Update"" > Click button ""Update""
+
+",,"- Bulk update thành công, hiển thị đúng thông tin bulk update ngoài màn list
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto A  
+- Open collection detai
+
+",,"- Tại block Products hiển thị product đã được add vào list  
+<https://www.screencast.com/t/gPOo83tW> 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 3D Knight Templar Apparel  
+- Open product detai
+
+","3D Knight Templar Apparel
+
+","Tại field [Collections]: Hiển thị collection ""Collection auto A"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Collection cũng chứa product được add thêm như trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Tại dashboard, Chọn Products > Chọn [Bulk update] > Click btn [Creat an update]  
+- Chọn Action: ""Change compare-at-price to > 80  
+- Filter: Product title > contains > 3D Apparel - These Colors Don't Run They Reload  
+- Click button ""Preview Bulk Update""   
+- Click button ""Start Bulk Update"" > Click button ""Update""
+
+",,"- Bulk update thành công, hiển thị đúng thông tin bulk update ngoài màn list
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto A  
+- Open collection detai
+
+",,"- Tại block Products hiển thị product đã được add vào list  
+<https://www.screencast.com/t/gPOo83tW> 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 3D Apparel - These Colors Don't Run They Reload  
+- Open product detai
+
+","3D Apparel - These Colors Don't Run They Reload
+
+","Tại field [Collections]: Hiển thị collection ""Collection auto A"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Collection cũng chứa product được add thêm như trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+76961,1474,SB_CL_SPC_18,[Sync Product - Collection auto] Check product được import từ file CSV thỏa mãn condition của collection auto,0,,"[Sync Product - Collection auto] Check product được import từ file CSV thỏa mãn condition của collection auto
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection: Collection auto A  
++ All conditons  
++ Product tag > is equal to > Shopbase   
++ Product tiltle > contains > Product   
++ Product price > is equal to > 70 
+
+",1,0,0,0,50,42,,0,"- Đi đến màn All product: /admin/products  
+- Click button Import  
+- Chọn file import  
+- Click button Upload File
+
+","file import: <https://docs.google.com/spreadsheets/d/1U3kgXd_31XW3YxngPscrp5Np7u-NcUuuVIkTevjRROw/edit#gid=841044768> 
+
+","Upload product thành công  
+Hiển thị product trong list
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: product import  
+- Open product detai
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto A"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+","- Collection : Collection auto A
+
+","Product được add vào collection thành công, hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click button [View] trên đầu trang
+
+",,"SF : Hiển thị list danh sách product trong collection trong có có producut "" product import"" Check thứ tự sort trong product trong collection sắp xếp đúng
+
+",50
+,,,,,,,,,,,,,,,,"- View product trên SF sau khi sync auto
+
+",,"Hiển thị trang detail của product [Product import] đủ thông tin như trong dashboard
+
+",50
+76960,1474,SB_CL_SPC_17,[Sync Product - Collection auto] Check mutil condition trong collection auto,0,,"[Sync Product - Collection auto] Check mutil condition trong collection auto
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- đi đến màn All product: /admin/products  
+- Click button ""Add product""  
+\* Tạo mới product    
+- Product auto A có data:     
++ Tag : Shopbase     
++ Vendor: shopbase     
++ product price : 70     
+- Product auto B có data     
++ Tag : ABC     
++ vendor : product  
+- Click button Save changes   
+
+",1,0,0,0,50,42,,0,"- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Click button Create collection  
+- Input [Title]   
+- Chọn Collection type = Automated  
+- chọn Add condtiton   
+- Chọn Conditions  
+- Click button [Save]
+
+","Title: Collection auto A
+
+
+
+```
+""condition_type"": ""all conditions"",  
+Condition:   
++ Product tag > is equal to > Shopbase  
++ Product tiltle > contains > Product  
++ Product price > is equal to > 70
+```
+","Hiển thị tất cả các sp có product tag = Shopbase và product tile chứa Product và product price = 70   
++ Product auto A thuộc collection
+
+",50
+,,,,,,,,,,,,,,,,"- View collection trên SF sau khi sync auto
+
+",,"Hiển thị tất cả các sp có product tag = Shopbase và product tile chứa Product và product price = 70   
++ Product auto A thuộc collection
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: Product auto A  
+- Open product detai
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto A"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View product trên SF sau khi sync auto
+
+","Product auto A
+
+","Hiển thị trang detail của product [Product auto A] đủ thông tin như trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Click button Create collection  
+- Input [Title]   
+- Chọn Collection type = Automated  
+- chọn Any condition  
+- Chọn Conditions  
+- Click button [Save]
+
+","Title: Collection auto B
+
+
+
+```
+""condition_type"": ""any conditions"",  
+Condition:   
++ Product tag > is equal to > Shopbase  
++ Product tiltle > contains > Product  
++ Product price > is equal to > 70
+```
+","Hiển thị tất cả các sp có product tag = Shopbase hoặc product tile chứa Product hoặc product price = 70   
++ Product auto A và Product auto B thuộc Collection
+
+",50
+,,,,,,,,,,,,,,,,"- View collection trên SF sau khi sync auto
+
+",,"Hiển thị tất cả các sp có product tag = Shopbase hoặc product tile chứa Product hoặc product price = 70   
++ Product auto A và Product auto B thuộc Collection
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: Product auto B  
+- Open product detai
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto B"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View product trên SF sau khi sync auto
+
+","Product auto A
+
+","Hiển thị trang detail của product [Product auto b] đủ thông tin như trong dashboard
+
+",50
+76959,1474,SB_CL_SPC_16,[Sync product - Collection auto] Check sync product vào collection auto rule [product title],0,,"[Sync product - Collection auto] Check sync product vào collection auto
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection : Collection auto  
++ mutil rule : any conditions    
++ Rule :     
+-product Title > contains> shopbase 01    
+-product tag > contains > test Tag     
+-product vendor > contains > test vendor     
+-product type > contains > test type     
+-product price > is equals to > 50     
+compare at price > is equals to > 50     
+-weight > is equals to > 50     
+-inventory stock > is equals to > 50     
+-variant title > is equals to > Hoodie  
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+- Click button ""Add product""  
+- Nhập thông tin product theo cột Product trong file data  
+- Click button ""Save changes""
+
+","- title: ""shopbase 01"",   
+- description: ""Made from 100% heavyweight cotton, this is the ultimate basic T-shirt."",   
+- image\_name: ""Logo1.jpg"",   
+- vendor: ""Uniqlo"",   
+- price: ""10"",   
+- compare\_at\_price: ""20""  
+  
+  
+https://docs.google.com/spreadsheets/d/1U3kgXd\_31XW3YxngPscrp5Np7u-NcUuuVIkTevjRROw/edit#gid=0 
+
+","Create product thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection auto"" trong product detail  
+Không cho phép xóa collection  
+https://www.screencast.com/t/mfLTlpu0ClfU 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+","- Collection : Collection auto
+
+","Product được add vào collection thành công, hiển thị trong list product  
+Hiển thị như trong cột Expect
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Open product detai  
+- Edit value theo cột Data edit trong file data  
+- Click button [Save changes]
+
+","Title = Test sync title
+
+","Edit title thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections
+
+",,"Tại field [Collections]: Không hiển thị collection ""Collection auto"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",50
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Open product detai  
+- Edit value theo cột Data revert edit trong file data  
+- Click button [Save changes]",Title = shopbase 01,Edit title thành công,51
+,,,,,,,,,,,,,,,,"- Reload lai trang product page  
+- Check block Collections",,"Tại field [Collections]: hiển thị collection ""Collection auto"" trong product detail",52
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai",,Product được hiển thị trong collection,53
+,,,,,,,,,,,,,,,,- Click View > verify product trong collection ngoài SF,,Product hiển thị trong collection như dashboard,54
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product  
+- Click bttn [Actions]   
+- Click ""Delete se,ected products"" > Click button Delete
+
+",,"Delete product thành công
+
+",55
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection auto  
+- Open collection detai
+
+",,"Product được remove khỏi collection thành công, không hiển thị trong list product
+
+",56
+,,,,,,,,,,,,,,,,"- Click View > verify product trong collection ngoài SF
+
+",,"Product không hiển thị trong collection như dashboard
+
+",57
+76958,1474,SB_CL_SPC_15,[Sync product - Collection manual] Check khi remove product ra khỏi collection manual từ action delete product,0,,"[Sync product - Collection manual] Check khi remove product ra khỏi collection manual từ action delete product
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- product: 3D Premium Quilt - To My Daughter thuộc collection: Collection thumbnail  image  
+- Collection : ""Collection thumbnail  image"" được tạo từ case: [SB\_CL\_SPC\_6](../../76949/change/?_changelist_filters=module__pk__exact%3D1474%26include_submodules%3D1)
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+- Tìm kiếm product với title ""3D Premium Quilt - To My Daughter""   
+- select product ""3D Premium Quilt - To My Daughter""  
+- Open product detail > Click button Delete
+
+",,"Xóa thành công product, không hiển thị product tại list
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection thumbnail  image  
+- Open collection detai
+
+",,"Product không hiển thị trong collection nữa
+
+",50
+,,,,,,,,,,,,,,,,"- Click button [View] trên đầu trang
+
+",,"Mở tới Collection [Collection manual X] với hiển thị list products: ko có product: 3D Premium Quilt - To My Daughter
+
+",50
+76957,1474,SB_CL_SPC_14,[Sync product - Collection manual ]Check khi sync product vào collection manual từ add collection ngoài list product,0,,"[Sync product - Collection manual ]Check khi sync product vào collection manual từ add collection ngoài list product
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- product: 3D Premium Quilt - To My Daughter  
+- Collection : ""Collection thumbnail  image"" được tạo từ case: [SB\_CL\_SPC\_6](../../76949/change/?_changelist_filters=module__pk__exact%3D1474%26include_submodules%3D1)
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+- Tìm kiếm product với title ""3D Premium Quilt - To My Daughter""   
+- select product ""3D Premium Quilt - To My Daughter""
+
+",,"Show ""1 product selected""
+
+",50
+,,,,,,,,,,,,,,,,"- Click bttn [Actions]   
+- Chọn ""Add to collection""
+
+",,"Hiển thị popup [Add 1 product to collection]  
+<https://www.screencast.com/t/lloAmy0uU>  
+
+",50
+,,,,,,,,,,,,,,,,"- Search collection name: Collection thumbnail  image   
+-  Chọn collection cần add: Collection thumbnail  image   
+- Click button [Save]
+
+",,"Save thành công và show mesage [Add 1 product]
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection thumbnail  image  
+- Open collection detai
+
+",,"Open trang collection detail và list product trong collection có product ""3D Premium Quilt - To My Daughter"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 3D Premium Quilt - To My Daughter  
+- Open product detai
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection thumbnail  image"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Collection cũng chứa product được add thêm như trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- Tìm kiếm product với title ""3D Premium Quilt - To My Daughter""   
+- select product ""3D Premium Quilt - To My Daughter""  
+- Click bttn [Actions]   
+- Chọn ""Remove from collection""  
+- Search collection name: Collection thumbnail  image   
+-  Chọn collection cần Remove : Collection thumbnail  image   
+- Click button [Save]
+
+",,"Save thành công và show mesage [Remove 1 product]
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection thumbnail  image  
+- Open collection detai
+
+",,"Product không hiển thị trong collection nữa
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 3D Premium Quilt - To My Daughter  
+- Open product detai
+
+",,"Trong product detail không hiển thị ""Collection thumbnail  image"" tại field Collection nữa
+
+",50
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Collection không chứa product đã xóa như trong dashboard
+
+",50
+76956,1474,SB_CL_SPC_13,[Sync product - Collection manual ]Check khi sync product vào collection manual từ bulk update,0,,"[Sync product - Collection manual ]Check khi sync product vào collection manual từ bulk update
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- product: 3D Premium Quilt - To My Daughter  
+- Collection : ""Collection thumbnail  image"" được tạo từ case: [SB\_CL\_SPC\_6](../../76949/change/?_changelist_filters=module__pk__exact%3D1474%26include_submodules%3D1)
+
+",1,0,0,0,50,42,,0,"- Tại dashboard, Chọn Products > Chọn [Bulk update] > Click btn [Creat an update]  
+- Chọn Action: ""Add to collection > Collection thumbnail image  
+- Filter: Product title > contains > 3D Premium Quilt - To My Daughter  
+- Click button ""Preview Bulk Update""   
+- Click button ""Start Bulk Update"" > Click button ""Update""
+
+",,"- Bulk update thành công, hiển thị đúng thông tin bulk update ngoài màn list
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection thumbnail  image  
+- Open collection detai
+
+",,"- Tại block Products hiển thị product đã được add vào list  
+<https://www.screencast.com/t/gPOo83tW> 
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 3D Premium Quilt - To My Daughter  
+- Open product detai
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection thumbnail  image"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Collection cũng chứa product được add thêm như trong dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn Bulk update list, Click btn [Creat an update]  
+- Chọn Action: ""Remove from collection > Collection thumbnail image  
+- Filter: Product title > contains > 3D Premium Quilt - To My Daughter  
+- Click button ""Preview Bulk Update""   
+- Click button ""Start Bulk Update"" > Click button ""Update""
+
+",,"- Bulk update thành công, hiển thị đúng thông tin bulk update ngoài màn list
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection thumbnail  image  
+- Open collection detai
+
+",,"Product không hiển thị trong collection nữa
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 3D Premium Quilt - To My Daughter  
+- Open product detai
+
+",,"Trong product detail không hiển thị ""Collection thumbnail  image"" tại field Collection nữa
+
+",50
+,,,,,,,,,,,,,,,,"- View collection ngoài SF
+
+",,"Collection không chứa product đã xóa như trong dashboard
+
+",50
+76955,1474,SB_CL_SPC_12,[Sync product - Collection manual ]Check khi sync product vào collection manual từ product detail,0,,"[Sync product - Collection manual ]Check khi sync product vào collection manual từ product detail
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- product: 3D Premium Quilt - To My Daughter  
+- Collection : ""Collection thumbnail  image"" được tạo từ case: [SB\_CL\_SPC\_6](../../76949/change/?_changelist_filters=module__pk__exact%3D1474%26include_submodules%3D1)
+
+",1,0,0,0,50,42,,0,"- đi đến màn All product: /admin/products  
+- search product: 3D Premium Quilt - To My Daughter  
+- Open product detai  
+- Tại block Collections -> input collection name: Collection thumbnail  image  
+- Click Add collection  
+- Click button SAve changes
+
+",,"Trong product detail hiển thị thêm ""Collection thumbnail  image"" vừa được add thêm  
+<https://www.screencast.com/t/kRxdZW4Yiqb>  
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection thumbnail  image  
+- Open collection detai
+
+",,"- Tại block Products hiển thị product đã được add vào list  
+<https://www.screencast.com/t/gPOo83tW> 
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"Hiển thị đúng product đã được add  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn product detail, tại block Collections -> click icon X sau collection: Collection thumbnail  image  
+- Click button Save changes
+
+",,"Trong product detail không hiển thị ""Collection thumbnail  image"" tại field Collection nữa Save thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn Collection detail, tại block Products
+
+",,"Hiển thị trong danh sách product không có product "" 3D Premium Quilt - To My Daughter"" Sort product trong collection vẫn đúng thứ tự sort
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"Hiển thị trong collection ""Collection thumbnail  image"" không hiển thị product "" 3D Premium Quilt - To My Daughter""  
+và thứ tự product hiển thị như trong Dashboard
+
+",50
+76954,1474,SB_CL_SPC_11,[Sync product - Collection manual ]Check khi add collection manual trong product detail,0,,"[Sync product - Collection manual ]Check khi sync product vào collection manual từ collection detail
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- product: 3D Premium Quilt - To My Daughter  
+- Collection : ""Collection thumbnail  image"" được tạo từ case: [SB\_CL\_SPC\_6](../../76949/change/?_changelist_filters=module__pk__exact%3D1474%26include_submodules%3D1) 
+
+",1,0,0,0,50,42,,0,"- đi đến màn Collections list: /admin/collections  
+- search collection : Collection thumbnail  image  
+- Open collection detai  
+- Tại block Products -> Click button Add product  
+- search và chọn product: 
+
+
+
+```
+3D Apparel - American By Birth
+```
+
+  
+- Click button Save  
+- Click button Refresh
+
+",,"Hiển thị product đã được add vào list  
+<https://www.screencast.com/t/gPOo83tW> 
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"Hiển thị đúng product đã được add  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 
+
+
+
+```
+3D Apparel - American By Birth
+```
+
+  
+- Open product detai
+
+",,"Tại field [Collections]: Hiển thị collection ""Collection thumbnail  image"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn collection detail, tại block Products  
+- Click icon X tại product : 
+
+
+
+```
+3D Apparel - American By Birth
+```
+
+  
+- Click button Refresh
+
+",,"Xóa product khỏi list thành công, không hiển thị product tại list nữa  
+Show message như ảnh <https://monosnap.com/file/uCW21oWYDd9NFSmGjCmDcOQwvuSARf>     
+
+",50
+,,,,,,,,,,,,,,,,"- Tại dashboard, đi đến màn Setting: /admin/settings  
+- Chọn Acount > scoll xuống dưới   
+- Click View all của Activity history
+
+",,"Hiển thị trang Activity history với log đúng và đủ thông tin và ( useer, category, activity, detail, date)  
+Với Activity: delete\_product\_in\_collection
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"Hiển thị trong collection không có product ""
+
+
+
+```
+3D Apparel - American By Birth
+```
+
+""  
+Thứ tự product hiển thị như trong Dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn All product: /admin/products  
+- search product: 
+
+
+
+```
+3D Apparel - American By Birth
+```
+
+  
+- Open product detai
+
+",,"Tại field [Collections]: Không hiển thị collection ""Collection thumbnail  image"" trong product detail
+
+",50
+,,,,,,,,,,,,,,,,"- View product trên SF sau khi remove collection
+
+",,"Hiển thị trang detail của product  đủ thông tin như trong dashboard
+
+",50
+76953,1474,SB_CL_SPC_10,[Limit collection/store] Verify limit tạo mới collections,0,,"[Limit collection/store] Verify limit tạo mới collections
+
+","- shop: sbase-manual-collection     
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- shop có  4999 collection tạo bằng api
+
+",1,1,0,0,50,42,,0,"- Tại dashboard, đi đến màn Collections list: /admin/collections
+
+",,"Btn [Create collection] enable Store vẫn tạo mới collection
+
+",50
+,,,,,,,,,,,,,,,,"- check btn [Create collection]  
+- Input [Title]   
+- Chọn Collection type = Automated  
+- Chọn Conditions = Product tag > is equal to > Bedding  
+- Click button [Save]
+
+","Title : Collection limit
+
+","Tạo collection thành công
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- check btn [Create collection]
+
+",,"Btn [Create collection] bị disable  
+Hover hiển thị mess như WF https://mockingbot.in/app/6gy5apsk0rskr0lq1g6s420lh5omim#screen=sECF9D6EE571638792012698
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến màn SF của shop  
+- Đi đến màn collection list: /collections
+
+",,"Hiển thị đủ 5000 collection
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn collection liist, click open collection: Collection limit
+
+",,"Collection hiển thị đúng thông tin như đã tạo
+
+",50
+,,,,,,,,,,,,,,,,"- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- search collection : collection product price  
+- Open collection detail  
+- Click button ""Disable collection""
+
+",,"Disable collection thành công
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- check btn [Create collection]
+
+",,"Btn [Create collection] bị disable  
+Hover hiển thị mess như WF https://mockingbot.in/app/6gy5apsk0rskr0lq1g6s420lh5omim#screen=sECF9D6EE571638792012698
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- search collection : collection product price  
+- Click checkbox -> click button Action -> Click button ""Delete selected collections""
+
+",,"Xóa collection thành công
+
+",50
+,,,,,,,,,,,,,,,,"- đi đến màn Collections list: /admin/collections  
+- check btn [Create collection]
+
+",,"Btn [Create collection] enable Store vẫn tạo mới collection
+
+",50
+76952,1474,SB_CL_SPC_9,Verify hiển thị thông tin chung của collection khi edit collection,0,,"Verify hiển thị thông tin chung của collection khi edit collection
+
+","shopname: au-sync-product-collection  
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Collection tạo từ case [SB\_CL\_SPC\_1](../../76944/change/?_changelist_filters=module__pk__exact%3D1474%26include_submodules%3D1)  
+- Collection: 
+
+
+
+```
+Collection manual
+```
+",1,0,0,0,50,42,,0,"- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Search collection : ""
+
+
+
+```
+Collection manual
+```
+
+""  
+- Open collection detail  
+- Edit title collection   
+- Click button Save 
+
+","[Title] : Edit collection 
+
+","Edit title collection thành công, hiển thị đúng collection title được edit
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"- Collection name giống như trong dashboard :  Edit collection 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn Collection detail   
+-  Click button ""Disable collection""  
+- Click button Save
+
+",,"- Disable collection thanh công  
+- Hiển thị button ""Enable collection""  
+- Status : Inactive  
+- Không hiển thị button View  
+<https://www.screencast.com/t/oEjYzw9y> 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn SF, tại page collection list: /collections
+
+",,"Không hiển thị collection tại SF
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn Collection detail   
+-  Click button ""Disable collection""  
+- Click button Save  
+- Tại màn SF, tại page collection list: /collections",,Hiển thị collection tại SF,51
+,,,,,,,,,,,,,,,,"- Tại màn Collection detail   
+-  Tại block ""Collection visibility"" -> uncheck ""Show on Collection List Page""  
+- Click button Save
+
+",,"Save Collection visibility thành công
+
+",52
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"Hiển thị collection đầy đủ các thông tin như trong dashboard
+
+",53
+,,,,,,,,,,,,,,,,"- Tại màn SF, tại page collection list: /collections
+
+",,"Không hiển thị collection tại SF
+
+",54
+,,,,,,,,,,,,,,,,"- Tại màn Collection detail   
+-  Tại block ""Collection visibility"" -> check ""Show on Collection List Page""  
+- Click button Save
+
+",,"Save Collection visibility thành công
+
+",55
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"Hiển thị collection đầy đủ các thông tin như trong dashboard
+
+",56
+,,,,,,,,,,,,,,,,"- Tại màn SF, tại page collection list: /collections
+
+",,"Hiển thị lại collection ở list
+
+",57
+,,,,,,,,,,,,,,,,"- Tại product list of Collection   
+-  Click btn ""x"" xóa product khỏi collection   
+-  Click Refresh  
+- Click button Save
+
+","Product: Rebecca Stern, Breath I
+
+","Product được xóa khỏi collection
+
+",58
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"Không hiển thị product đã xóa như trong dashboard treen list product
+
+",59
+76951,1474,SB_CL_SPC_8,Verify hiển thị list product của collection theo khi sort list product,0,,"Verify hiển thị list product của collectiontheo khi sort list product
+
+","shopname: au-sync-product-collection  
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đã có collection : Lighting  
++ Collection auto  
++ Conditions: Product title > contains > a
+
+",1,0,0,0,50,42,,0,"- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Search collection : Lighting  
+- Open collection detail  
+- Tại Products -> click vào droplist
+
+",,"Droplist gồm có các option:   
+Alphabet, A -> Z, Alphabet, Z -> A, Price, Low to High, Price, High to Low, Manual, Newest, Oldest  
+https://www.screencast.com/t/FDpFhhJZKv 
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn sort = Product title A-Z  
+- Click button Refesh  
+- Click button Save
+
+",,"List product sắp xếp tiltle product theo thứ tự từ A đến Z
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"- Hiển thị option trong droplist là Alphabet, A -> Z  
+- Droplist gồm có các option:   
+Alphabet, A -> Z; Alphabet, Z -> A; Featured; Newest; Oldest; Price, Low to high; Price, High to low  
+- List product sắp xếp tiltle product theo thứ tự từ A đến Z như trong dashboard  
+https://www.screencast.com/t/YHYA4OyUP 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại SF, Chọn sort = Price, Low to high
+
+",,"List product sắp xếp lại theo giá từ thấp đến cao  
+All product trong collection không bị lỗi ảnh
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail, Chọn sort = Product title Z-A  
+- Click button Refesh  
+- Click button Save
+
+",,"List product sắp xếp tiltle product theo thứ tự từ Z đến A
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"- Hiển thị option trong droplist là Alphabet, Z -> A  
+- List product sắp xếp tiltle product theo thứ tự từ Z đến A như trong dashboard  
+https://www.screencast.com/t/iAEwhuKo05  
+
+",50
+,,,,,,,,,,,,,,,,"- Tại SF, Chọn sort = Price, High to low
+
+",,"List product sắp xếp lại theo giá từ cao đến thấp  
+All product trong collection không bị lỗi ảnh
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail, Chọn sort = Highest price  
+- Click button Refesh  
+- Click button Save
+
+",,"List product sắp xếp theo giá từ cao đến thấp
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"- Hiển thị option trong droplist là Price, High to low  
+- List product sắp xếp theo giá từ cao đến thấp   
+https://www.screencast.com/t/lS3Q6jBM7 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại SF, Chọn sort = Alphabet, A -> Z
+
+",,"List product sắp xếp lại tiltle product theo thứ tự từ A đến Z  
+All product trong collection không bị lỗi ảnh
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail, Chọn sort = Lowest price  
+- Click button Refesh  
+- Click button Save
+
+",,"List product sắp xếp theo giá từ thấp đến cao
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"- Hiển thị option trong droplist là Price, Low to high  
+- List product sắp xếp theo giá từ thấp đến cao   
+https://www.screencast.com/t/alTIW7aozNa 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại SF, Chọn sort = Alphabet, Z -> A
+
+",,"List product sắp xếp lại tiltle product theo thứ tự từ Z đến A  
+All product trong collection không bị lỗi ảnh
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail, Chọn sort = Newest  
+- Click button Refesh  
+- Click button Save
+
+",,"List product sắp xếp product theo logic: thời gian add gần nhất
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"- Hiển thị option trong droplist là Newest  
+- List product sắp xếp product theo logic: thời gian add gần nhất  
+https://www.screencast.com/t/V8laxp8hl 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại SF, Chọn sort = Price, Low to high
+
+",,"- List product sắp xếp lại theo giá từ thấp đến cao 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail, Chọn sort = Oldest  
+- Click button Refesh  
+- Click button Save
+
+",,"List product sắp xếp product theo logic: thời gian add xa nhất
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection ngoài SF
+
+",,"- Hiển thị option trong droplist là Oldest  
+- List product sắp xếp product theo logic: thời gian add xa nhất  
+https://www.screencast.com/t/oWKXDTqbGg 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại SF, Chọn sort = Newest
+
+",,"- List product sắp xếp lại theo  logic: thời gian add gần nhất  
+All product trong collection không bị lỗi ảnh
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail, Chọn sort = Manual  
+- Click button Refesh  
+- Click button Save
+
+",,"Cho phép thay đổi thứ tự product trong collection https://www.screencast.com/t/fsEAoTFO4 
+
+",50
+,,,,,,,,,,,,,,,,"- Kéo thả product: ""Rebecca Stern, Breath I"" lên đầu  
+- Click button Save
+
+",,"Vị trí của product đucợ thay đổi lên đầu như kéo thả
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào btn View collection  ngoài SF
+
+",,"- Hiển thị option trong droplist là Featured  
+- List product sắp xếp theo product đã kéo thả  
+https://www.screencast.com/t/7TLH1VfIyk 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại SF, Chọn sort = Oldest
+
+",,"List product sắp xếp product theo logic: thời gian add xa nhất  
+All product trong collection không bị lỗi ảnh
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail, Chọn sort = Manual  
+- Click button Refesh  
+- Click button Save  
+- Tích chonọn product: ""Rebecca Stern, Breath I""   
+- Click button Move to top > Move",,Product được move lên đầu,50
+,,,,,,,,,,,,,,,,- Click vào btn View collection  ngoài SF,,"- Hiển thị option trong droplist là Featured  
+- List product sắp xếp theo product đã kéo thả  
+https://www.screencast.com/t/7TLH1VfIyk 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail, Chọn sort = Manual  
+- Click button Refesh  
+- Click button Save  
+- Tích chonọn product: ""Rebecca Stern, Breath I""   
+- Click button Move to bottom > Move",,Product được move xuống dưới cùng,50
+,,,,,,,,,,,,,,,,- Click vào btn View collection  ngoài SF,,"- Hiển thị option trong droplist là Featured  
+- List product sắp xếp theo product đã kéo thả  
+https://www.screencast.com/t/7TLH1VfIyk 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail, Chọn sort = Manual  
+- Click button Refesh  
+- Click button Save  
+- Tích chonọn product: ""Rebecca Stern, Breath I""   
+- Click button Move to postion > 3 > Move",,Product được move xuống vi trí,50
+,,,,,,,,,,,,,,,,- Click vào btn View collection  ngoài SF,,"- Hiển thị option trong droplist là Featured  
+- List product sắp xếp theo product đã kéo thả  
+https://www.screencast.com/t/7TLH1VfIyk 
+
+",50
+76950,1474,SB_CL_SPC_7,Check Show ảnh đầu tiên của variant khi set Product thumbnail trong Dashboard,0,,"Check Show ảnh đầu tiên của variant khi set Product thumbnail trong Dashboard
+
+","shopname: au-sync-product-collection  
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Product ""3D Apparel - American By Birth"" có variant T-shirt/S có 3 image  
+- Tại dashboard, đi đến màn Online store -> Add thêm Roller -> Publish
+
+",1,0,0,0,50,42,,0,"- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Click button Create collection  
+- Input field [Title]   
+- Chọn Collection type = Manual  
+- Click [Save]  
+- Add product : 3D Apparel - Limited Edition - Pitbull
+
+",,"Add product vào collection thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail tại block [Product thumbnail]    
+- Nhập Option name = Style  
+- Nhập Option value = T-shirt  
+- Click button Save  
+- Click button [View] trên đầu trang
+
+",,"Product ""3D Apparel - American By Birth"" hiển thị ảnh thumbnail là ảnh của variant Style/T-shirt
+
+",50
+76949,1474,SB_CL_SPC_6,Check khi set Product thumbnail trong Dashboard khi create collection,0,,"Check khi set Product thumbnail trong Dashboard khi create collection
+
+","shopname: au-sync-product-collection  
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Click button Create collection
+
+",1,0,0,0,50,42,,0,"- Input field [Title]   
+- Chọn Collection type = Manual  
+- Click [Save]  
+- Add product : 3D Apparel - Limited Edition - Pitbull
+
+",,"Block Product thumbnail đang được để trống :   
+https://mockingbot.in/app/6gy5apsk0rskr0lq1g6s420lh5omim#screen=s2AE780051E1638795613487 
+
+",50
+,,,,,,,,,,,,,,,,"- Click button [View] trên đầu trang
+
+",,"Hiển thị ảnh đầu tiên của product
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail tại block [Product thumbnail]    
+- Nhập Option name = Style  
+- Bỏ trống Option value
+
+",,"Hiển thị message: Please finish this field
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail tại block [Product thumbnail]    
+- Nhập Option value = T-shirt  
+- Bỏ trống Option name
+
+",,"Hiển thị message: Please finish this field
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail tại block [Product thumbnail]    
+- Nhập Option name = Style  
+- Nhập Option value = T-shirt  
+- Click button Save  
+- Click button [View] trên đầu trang
+
+",,"Product ""3D Apparel - American By Birth"" hiển thị ảnh thumbnail là ảnh của variant Style/T-shirt
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail tại block [Product thumbnail]    
+- Nhập Option name = Style  
+- Nhập Option value = T-shirt  
+- Click button Add another condition  
+- Nhập Option name = Size  
+- Nhập Option value = L  
+- Click button Save  
+- Click button [View] trên đầu trang
+
+",,"Product ""3D Apparel - American By Birth"" hiển thị ảnh thumbnail là ảnh của variant Style/T-shirt và Size/S (chọn variant thỏa mãn set có vị trí trên cùng)
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail tại block [Product thumbnail]  
+- Click add 11 lần button Add another condition
+
+",,"ẩn text link Add another condition
+
+",50
+76948,1474,SB_CL_SPC_5,Verify hiển thị phần image của collection ở dashboard và SF khi create collection,0,,"Verify hiển thị phần image của collection ở dashboard và SF khi edit collection
+
+","shopname: au-sync-product-collection  
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Click button Create collection
+
+",1,0,0,0,50,42,,0,"- Input field [Title]   
+- Chọn Collection type = Manual  
+- Click [Save]  
+- Add product : Rebecca Stern, Breath I  
+- Để trống [Collection image] > Click button [View] trên đầu trang
+
+",,"Collection hiển thị ảnh đầu tiên của product
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail tại block [Collection image]    
+- Upload [Collection image] với định dạng khác png , jpg, jpge 
+
+",,"Upload và show ảnh lỗi như này, btn Save bị disable <https://jam.dev/c/4497ca59-53d6-431e-b4bf-79da843f6c7f>
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail tại block [Collection image]    
+- Upload [Collection image] với định dạng png , jpg, jpge   
+- Click [Save]
+
+","Image.png
+
+","Hiển thị đúng ảnh vừa upload <http://joxi.ru/Vm6E3PoU3zdoar>   
+
+",50
+,,,,,,,,,,,,,,,,"- Click button [View] trên đầu trang
+
+","[Collection not image]
+
+","Verify ảnh thumb của ""Collection not image"" hiển thị đúng ảnh  
+<http://joxi.ru/l2ZGYOkSlNW4RA>  
+
+",50
+76947,1474,SB_CL_SPC_4,"Check hiển thị [Page tile] , [Meta description], [URL and handle] tại [Search engine listing preview] khi create collection",0,,"Check hiển thị [Page tile] , [Meta description], [URL and handle] khi create collection
+
+","Đăng nhập vào shopname: au-sync-product-collection  
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+  
+
+
+",1,0,0,0,50,42,,0,"- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Click button Create collection  
+- Input field [Title]   
+- Chọn Collection type = Manual
+
+",,"Input thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click btn [Edit website SEO]
+
+",,"Hiển thị ra màn phần edit website SEO <https://monosnap.com/file/1E5PJKascnFNKckA5KtjddlcXnwNBp>    
+
+",50
+,,,,,,,,,,,,,,,,"Input các field :  
+- [Page title]  
+- [Meta Description]  
+Input [handle] > Click btn [Save]
+
+","[Page title] : Test page  
+[Meta description] : Test description  
+[handle] : Collection default
+
+","Input thành công vào các filed :  
+- [Page title] hiển thị: Test page  
+- [Meta description] hiển thị: Test description  
+- Field [handle] tự động gen tên hanld thêm chỉ số đằng sau để tránh trùng với handle trước đó ""collection\_default\_[dãy số]""
+
+",50
+,,,,,,,,,,,,,,,,"Click button [View] trên đầu trang
+
+",,"Hiển thị collection trên SF link của collection hiển đúng tên handle như dashboard
+
+",50
+76946,1474,SB_CL_SPC_3,Check các định dang trong Description khi create collection,0,,"Check các định dang  trong Description khi create collection
+
+","Đăng nhập vào shopname: au-sync-product-collection  
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+  
+
+
+",1,0,0,0,50,42,,0,"- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Click button Create collection  
+- Input field [Title]   
+- Chọn Collection type = Manual
+
+","[Title] : Collection\_Description
+
+","Input data thành công tại màn tạo mới collections
+
+",50
+,,,,,,,,,,,,,,,,"- Tại [Description]:Chọn format > Chọn kiểu chữ> Chọn text color  
+- Input text > Click button [Save]
+
+","format: Heading 1  
+kiểu chữ : Bold  
+Text color : Red  
+Text: [Collection manual]
+
+","-Hiển thị noti "" Create collection success""  
+-[Description]: Text ""Collection manual"" được in đậm, màu đỏ , đúng forrmat Heading 1
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail -> Click [View] trên đầu trang  
+- View collection ngoài SF
+
+","[Title] : Collection\_Description
+
+","Mở đúng trang collection name: [Collection\_Description]  
+-Trên SF verify text description "" Collection manual"" in đậm, màu đỏ , đúng format Heading 1
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail -> [Description]:Chọn kiểu danh sách   
+-  Click btn [Save]
+
+","Danh sách 1
+
+","Input thành công và có dấu chấm đầu dòng "" Danh sách 1""  
+Save thành công và hiển thị noti "" Create collection success""
+
+",50
+,,,,,,,,,,,,,,,,"- Click [View] trên đầu trang, view collection ngoài SF
+
+",,"Trên SF text description hiển thị đúng kiểu danh sách "" Bullets"" trong Dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Tại collection detail -> Tại [Description]:Chọn kiểu danh sách   
+-  Chọn Insert row above   
+- Chọn Insert column left
+
+","-kiểu danh sách :Number
+
+","Input thành công và có dấu chấm đầu dòng "" Danh sách 1""
+
+",50
+,,,,,,,,,,,,,,,,"- Click [View] trên đầu trang, view collection ngoài SF",,"- Trên SF text description hiển thị đúng kiểu danh sách "" Number"" trong Dashboard  
+- Table ở desktop và mobile hiển thị như ảnh: https://prnt.sc/iXi5MZHCsks9",50
+76945,1474,SB_CL_SPC_02,Check khi tạo Automated collection thành công,0,,"Check khi tạo Automated collection thành công
+
+","shopname: au-sync-product-collection  
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<
+
+",1,0,0,0,50,42,,0,"- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Click button Create collection  
+- Verify màn collection  
+- Bỏ trống field Title  
+- Chọn Collection type = Automated  
+- Chọn Conditions = Product tag > is equal to > Bedding  
+- CLick button Save
+
+",,"-Hiển thị noti ""Enter the value for ""Product tag is equal to"".""   
+<https://www.screencast.com/t/WyUjST7kRH>  
+
+
+ - Tạo collection không thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Input [Title]   
+- Chọn Collection type = Automated  
+- Bỏ trống Conditions   
+- Click button [Save]
+
+","Title: Collection auto
+
+",,50
+,,,,,,,,,,,,,,,,"- Input [Title]   
+- Chọn Collection type = Automated  
+- Chọn Conditions = Product tag > is equal to > Bedding  
+- Chọn menu trong mục Add collection to navigation  
+- Click button [Save]
+
+","Title: Collection auto
+
+","Hiển thị noti "" Create collection success"" và hiển thị màn detail của collection [Collection auto]  
+Hiển thị thêm block Products : <https://www.screencast.com/t/RPn14Zsz>  
+
+",50
+,,,,,,,,,,,,,,,,"- Reload lại page  
+- Check hiển thị blcok Products
+
+",,"Hiển thị tất cả product có tag là Bedding
+
+",50
+,,,,,,,,,,,,,,,,"- Cick button View  
+- Check product hiển thị ngoài SF  
+- Check hiển thị Collection tại menu đã chọn ngoài SF
+
+",,"Hiển thị đúng tilte:  Collection auto  
+Hiển thị đúng product có tag là Bedding  
+Thứ tự các products trong collection không bị thay đổi trong các khoảng thời gian khác nhau  
+Hiển thị collection ở đúng vị trí menu đã chọn
+
+",50
+76944,1474,SB_CL_SPC_01,Check khi tạo collection manual thành công,0,,"Check khi tạo collection manual thành công
+
+","shopname: au-sync-product-collection  
+acc prod: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+acc dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<
+
+",1,0,0,0,50,42,,0,"- Tại dashboard, đi đến màn Collections list: /admin/collections  
+- Click button Create collection  
+- Verify màn collection
+
+",,"Hiển thị mà Create collection với các block:  
+- Title, Description(optional)  
+- Collection type, Conditions  
+- Product thumbnail  
+- Collection visibility  
+- Collection image  
+- Add collection to navigation  
+- Online store  
+- Search engine listing preview  
+- Facebook Pixel & Conversion API  
+WF: <https://wr8et8.axshare.com/#g=1&p=create_collections>  
+
+",50
+,,,,,,,,,,,,,,,,"- Bỏ trống field Title  
+- Chọn Collection type = Manual  
+- CLick button Save
+
+",,"-Hiển thị noti ""Title is required"" http://joxi.ru/Y2LODJ5txLG5Gm 
+
+
+ - Tạo collection không thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Input [Title]   
+- Chọn Collection type [Manual]  
+- Chọn menu trong mục Add collection to navigation  
+- Click button [Save]
+
+","Title: Collection manual  
+Menu: Main menu
+
+","Hiển thị noti "" Create collection success"" và hiển thị màn detail của collection [Collection manual]  
+Hiển thị thêm block Products : <https://www.screencast.com/t/32tanSYblb>  
+
+",50
+,,,,,,,,,,,,,,,,"- Click link text ""Add product"" 
+
+",,"Hiển thị popup Select products <https://www.screencast.com/t/33b1JWjsAs> 
+
+",50
+,,,,,,,,,,,,,,,,"- Search product : Rebecca Stern, Breath I  
+- Check checkbox tại product  
+- Click button Save
+
+",,"Hiển thị noti "" Select product success"" và hiển thị button Refresh tại block Products 
+
+",50
+,,,,,,,,,,,,,,,,"- Click button Refresh
+
+",,"Hiển thị product đã được add vào list
+
+",50
+,,,,,,,,,,,,,,,,"- Cick button View  
+- Check product hiển thị ngoài SF  
+- Check hiển thị Collection tại menu đã chọn ngoài SF
+
+",,"Hiển thị đúng tilte:  Collection manual  
+Hiển thị đúng product đã được add  
+Thứ tự product hiển thị như trong Dashboard  
+Hiển thị collection ở đúng vị trí menu đã chọn
+
+",50

@@ -1,0 +1,23 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra thêm block Cart Goal vào các section,,,Kiểm tra thêm block Cart Goal vào các section,Đã mở Web Builder,,,,,,,,,"Tìm block ""Cart Goal"" trong Insert Panel",N/A,Thêm block thành công.,
+,,,,,,,,,,,,,,,,Kéo thả vào Header/Cart Drawer/Cart Page,,Block hiển thị đúng vị trí được kéo thả.,
+,,,Kiểm tra Duplicate/Delete block,,,Kiểm tra Duplicate/Delete block,Đã thêm block Cart Goal,,,,,,,,,"Chọn block, nhấn icon Duplicate trên Quick Bar",N/A,Duplicate tạo ra 1 block mới y hệt phía dưới.,
+,,,,,,,,,,,,,,,,Nhấn icon Delete,,Delete xóa block khỏi canvas và layer.,
+,,,Kiểm tra cấu hình Goal Amount mặc định và hợp lệ,,,Kiểm tra cấu hình Goal Amount mặc định và hợp lệ,Mở Website Settings > Cart Goal,,,,,,,,,Kiểm tra giá trị mặc định của Goal Amount,Goal Amount: 150 (Default),Mặc định là 150.,
+,,,,,,,,,,,,,,,,Nhập giá trị âm hoặc chữ,,Hệ thống không cho phép hoặc báo lỗi.,
+,,,,,,,,,,,,,,,,Nhập giá trị hợp lệ (VD: 200),,Giá trị 200 được lưu và áp dụng cho block.,
+,,,Kiểm tra On/Off Discount Offer,,,Kiểm tra On/Off Discount Offer,Mở Website Settings > Cart Goal,,,,,,,,,Gạt toggle Off Discount Offer,Discount Offer: ON/OFF,"Khi Off, block vẫn hiển thị nhưng không áp dụng mã giảm giá khi reach goal.",
+,,,,,,,,,,,,,,,,Gạt toggle On,,"Khi On, áp dụng logic giảm giá khi đủ điều kiện.",
+,,,Kiểm tra cấu hình màu sắc và icon,,,Kiểm tra cấu hình màu sắc và icon,Mở Website Settings > Cart Goal,,,,,,,,,Chọn màu khác trong Color Picker,Color: #FF0000,Màu progress bar thay đổi tương ứng (biến --progress-color trong code).,
+,,,,,,,,,,,,,,,,Thay đổi icon cho Cart Goal,,Icon hiển thị đúng mẫu đã chọn.,
+,,,Kiểm tra tính toán số tiền còn lại (Motivation Message),,,Kiểm tra tính toán số tiền còn lại (Motivation Message),"Goal Amount = 200, Cart subtotal = 50",,,,,,,,,1. Xem block trên SF hoặc Preview,"Goal: 200, Cart: 50","1. Message hiển thị: ""Buy $150.00 more to enjoy FREE Shipping"" (Theo code subtotal - goalAmount).
+2. Số tiền ""150.00"" được bôi đậm (thẻ span class has-text-weight-semibold).",
+,,,Kiểm tra hiển thị khi đạt Goal (Congrats Message),,,Kiểm tra hiển thị khi đạt Goal (Congrats Message),"Goal Amount = 150, Cart subtotal = 160",,,,,,,,,1. Xem block trên SF,"Goal: 150, Cart: 160","1. Message hiển thị: ""Congrats! You are eligible for FREE Shipping"".
+2. Đoạn ""Congrats!"" được bôi đậm (thẻ b).",
+,,,Kiểm tra Progress Bar width theo subtotal,,,Kiểm tra Progress Bar width theo subtotal,"Goal Amount = 100, Cart subtotal = 40",,,,,,,,,1. Xem thanh progress bar trong DOM,"Goal: 100, Cart: 40","1. Thẻ div progress bar có style --width: 40%.
+2. Thanh progress hiển thị tương ứng 2/5 chiều dài.",
+,,,Kiểm tra các thuộc tính Style của block,,,Kiểm tra các thuộc tính Style của block,Đã chọn block Cart Goal,,,,,,,,,"Thay đổi Width, Padding, Margin, Background, Opacity, Radius, Shadow","Width: 80%, Border: S , M, L
+",Các thuộc tính style được áp dụng đúng vào wrapper block-cart-goal.,
+,,,,,,,,,,,,,,,,"Thay đổi Border (Color, Size, Style)",,Border hiển thị đúng theo cấu hình.,
+,,,Kiểm tra hiển thị trên thiết bị di động,,,Kiểm tra hiển thị trên thiết bị di động,Đã thêm block Cart Goal,,,,,,,,,Chuyển sang Mobile view trong Web Builder,N/A,Layout co giãn hợp lý.,
+,,,,,,,,,,,,,,,,Kiểm tra layout và font size,,Padding/Margin không làm vỡ giao diện trên màn hình nhỏ.,

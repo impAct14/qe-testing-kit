@@ -1,0 +1,38 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,"Verify Defaults và Content settings cơ bản (Prefix, Hide Home/Current)",,,"Verify Defaults và Content settings cơ bản (Prefix, Hide Home/Current)",Đã mở Web Builder và có 1 blank section,,,,,,,,,"Click Insert ( + ), tìm kiếm 'Breadcrumb' và kéo vào trang.",Prefix: 'You are here:',Block được thêm với preview mặc định (Home / Page Title).,
+,,,,,,,,,,,,,,,,Kiểm tra tab Content và Design mặc định.,,"Tab Content: Prefix rỗng, các toggle Off.
+Tab Design:
+- Type: Text.
+- Text color: Color 5.
+- Separator icon: Slash ( / ).
+- Align: Left.
+- Width: Auto.
+- Background: None.
+- Opacity: 100.
+- Radius: 0.
+- Shadow: None.
+- Padding: 0,0,0,0.
+- Margin: 0,0,0,0.
+- Note: Không có cấu hình Border.",
+,,,,,,,,,,,,,,,,Nhập text vào field 'Prefix text' (VD: 'You are here:').,,Text prefix hiển thị trước chuỗi breadcrumb.,
+,,,,,,,,,,,,,,,,Bật/Tắt lần lượt các toggle 'Hide Homepage' và 'Hide current page'.,,Item 'Home' và 'Current page' ẩn/hiện chính xác theo trạng thái toggle.,
+,,,Verify option 'Show default collection' trên trang Product Detail,,,Verify option 'Show default collection' trên trang Product Detail,Đang ở trang Product Detail và đã thêm block Breadcrumb,,,,,,,,,"Tại tab Content, kiểm tra sự xuất hiện của section 'COLLECTION'.",N/A,Section 'COLLECTION' và toggle 'Show default collection' hiển thị rõ ràng.,
+,,,,,,,,,,,,,,,,Tắt toggle 'Show default collection': Kiểm tra breadcrumb.,,Breadcrumb hiển thị link 'All Products' (Home / All Products / [Product Name]).,
+,,,,,,,,,,,,,,,,Bật toggle 'Show default collection': Kiểm tra breadcrumb.,,Breadcrumb hiển thị link 'Collection Name' chứa sản phẩm (Home / [Collection Name] / [Product Name]).,
+,,,"Verify Design settings (Type, Color, Separator, Common)",,,"Verify Design settings (Type, Color, Separator, Common)",Đã thêm block Breadcrumb,,,,,,,,,"Tại tab Design, thay đổi Type (Text/Button).",N/A,Block đổi sang dạng Button (có bg/padding cho từng item) hoặc Text (thuần chữ).,
+,,,,,,,,,,,,,,,,"Thay đổi Text color và chọn các Separator icon khác nhau (Arrow, Dot, v.v.).",,Màu chữ và icon ngăn cách cập nhật đúng cấu hình.,
+,,,,,,,,,,,,,,,,"Chỉnh sửa các common settings: Align (Center/Right), Width (px/%/Auto), Background, Border, Padding, Margin.",,"Các thuộc tính Align, Width, Spacing áp dụng chính xác lên block.",
+,,,Verify Rule hiển thị và Sidebar Context trên các trang khác (ngoài Product Detail),,,Verify Rule hiển thị và Sidebar Context trên các trang khác (ngoài Product Detail),Đã thêm block Breadcrumb,,,,,,,,,"Lần lượt chuyển sang các trang: Home, Collection, Blog, Cart.",N/A,"Định dạng đúng:
+- Home: Chỉ hiện 'Home /'.
+- Collection: Home / [Collection Name].
+- Blog: Home / [Blog Title] / [Post Title].
+- Others: Home / [Page Title].",
+,,,,,,,,,,,,,,,,"Tại mỗi trang, kiểm tra định dạng breadcrumb hiển thị.",,Sidebar KHÔNG hiển thị section 'COLLECTION' trên tất cả các trang này.,
+,,,,,,,,,,,,,,,,"Mở tab Content trong sidebar, kiểm tra sự tồn tại của cấu hình 'COLLECTION'.",,,
+,,,Verify hiển thị breadcrumb trên trang Checkout (Multi-step),,,Verify hiển thị breadcrumb trên trang Checkout (Multi-step),Đang ở trang Checkout (layout Multi-step) và đã thêm block Breadcrumb,,,,,,,,,Di chuyển qua các bước: Information -> Shipping -> Payment.,N/A,Bước hiện tại và các bước trước đó hiển thị đúng tên.,
+,,,,,,,,,,,,,,,,Kiểm tra trạng thái và link của các item trên breadcrumb.,,Các bước sau bước hiện tại bị ẩn/mờ theo logic.,
+,,,,,,,,,,,,,,,,,,Click vào các bước trước đó điều hướng về đúng trang tương ứng.,
+,,,"Verify Click, Hover và Truncation (Ellipsis)",,,"Verify Click, Hover và Truncation (Ellipsis)",Đã thêm block Breadcrumb,,,,,,,,,"Hover và Click vào các item (Home, Collection) để kiểm tra highlight và điều hướng.",Width: 100px,Item highlight khi hover (đổi opacity/pointer) và điều hướng đúng trang khi click.,
+,,,,,,,,,,,,,,,,Chỉnh Width block sang giá trị nhỏ (VD: 100px) để text bị overflow.,,Text quá dài bị cắt bớt và hiển thị dấu ba chấm (...) ở cuối (ellipsis).,
+,,,Verify hiển thị trên Mobile (Responsive),,,Verify hiển thị trên Mobile (Responsive),Đã thêm block Breadcrumb và chuyển sang Mobile view,,,,,,,,,Kiểm tra hiển thị chuỗi breadcrumb dài trên màn hình mobile.,N/A,Breadcrumb luôn nằm trên 1 dòng.,
+,,,,,,,,,,,,,,,,Thực hiện scroll ngang để xem các phần bị khuất.,,Cho phép scroll ngang mượt mà để xem đầy đủ các item (dựa trên logic `onScroll`).,

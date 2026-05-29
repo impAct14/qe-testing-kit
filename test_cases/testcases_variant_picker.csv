@@ -1,0 +1,34 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra thao tác Insert block và Auto-map Data Source,,,Kiểm tra thao tác Insert block và Auto-map Data Source,Admin web builder đang mở page thiết kế 1 Product cụ thể.,,,,,,,,,"1. Mở Insert panel ở sidebar. 
+ 2. Tìm và kéo block `Variant Picker` vào Content page. 
+ 3. Kiểm tra dữ liệu block load.",Product Source: `Ao thun Unisex T1` có Option `Color` và `Size`.,Block được chèn ở vị trí kéo thả. Tự động parse và map ra UI hiển thị tùy chọn `Color` và `Size` theo đúng single source data.,
+,,,Kiểm tra thứ tự Option trùng khớp Admin,,,Kiểm tra thứ tự Option trùng khớp Admin,Sản phẩm có sắp xếp thứ tự các options.,,,,,,,,,"1. Chèn block Variant Picker. 
+ 2. So sánh thứ tự các title và list value hiển thị đối chiếu Admin.","Admin đang sếp: 1-Material, 2-Style, 3-Size.","Variant Picker hiển thị options từ trên xuống dưới tuân thủ đúng thứ tự 1-Material, 2-Style, 3-Size.",
+,,,Ràng buộc Min-width khi resize,,,Ràng buộc Min-width khi resize,Variant Picker đang nằm ở Editor.,,,,,,,,,"1. Trỏ chuột vào viền block Variant Picker. 
+ 2. Kéo thu nhỏ width hết mưc có thể.",Min-width default của block (VD: 150px).,Block không thể thu bé quá min-width hệ thống chặn.,
+,,,"Kiểm tra chiều cao Height ""Auto hug content""",,,"Kiểm tra chiều cao Height ""Auto hug content""",Có 1 block Variant Picker đang hiển thị Layout dạng Button,,,,,,,,,"1. Cấu hình Option Style có 10 Button values nằm trên 3 hàng. 
+ 2. Chuyển sang Dropdown (còn 1 hàng). 
+ 3. Kiểm tra chiều cao viền Block.","10 values: `S, M, L, XL, 2XL, 3XL, 4XL, 5XL...`",Block tự động tăng chiều cao (height) khi có nhiều hàng và ôm khít (co ngắn lại) khi layout chỉ còn 1 hàng Dropdown.,
+,,,Edit Layout Button vs Dropdown,,,Edit Layout Button vs Dropdown,Đang ở tab setting Design của Block đó.,,,,,,,,,Đổi 'Layout' setting từ `Button` thành `Dropdown`.,"Kéo spacing option = `10px`, variant = `5px`.",Layout bên ngoài đổi giao diện lập tức theo dạng select dropdown list.,
+,,,,,,,,,,,,,,,,Đổi Spacing between options và variants bằng thanh trượt.,,Khoảng cách margin/padding nới lỏng đúng thông số nhập.,
+,,,Mức độ ưu tiên Color preview vs Image preview,,,Mức độ ưu tiên Color preview vs Image preview,Product setup sẵn cả option Color code và File Image cho Variant.,,,,,,,,,"1. Tại Design tab, bật đồng thời `Color preview` và `Image preview`. 
+ 2. Quan sát storefront hiện gì.",Product `Ao thun` có màu `#FF0000` (đỏ) và ảnh `red_shirt.png`.,Color preview (mã màu #FF0000) được load hiển thị. Image không lên (Do rule: Ưu tiên color trước image).,
+,,,Phân luồng Add To Cart theo availability của Option Cross-pair,,,Phân luồng Add To Cart theo availability của Option Cross-pair,"Sản phẩm có các Option, nhưng có cặp Option-value **Không tồn tại** trong hệ thống.",,,,,,,,,"1. Truy cập Storefront với vai trò Buyer. 
+ 2. Chọn cặp: Màu ""Đỏ"" + Kích cỡ ""5XL"". 
+ 3. Click nút Mua.",Hệ thống Admin báo: Đỏ và 5XL không mix chung thành 1 ID Variant bán.,Hai nút `Add to cart` và `Buy Now` lập tức chuyển trạng thái xám (unavailable / Disabled). Không cho thanh toán.,
+,,,Variant trạng thái Sold Out,,,Variant trạng thái Sold Out,Admin set 1 Variant = Inventory `0`.,,,,,,,,,"1. Vào Webfront. 
+ 2. Chọn đúng Variation đang hêt hàng.",Chọn variant `Blue` + `S` (Inventory = 0),"Cặp đó sẽ báo ""Out of stock/Sold out"" trên UI và nút Add To Cart bị vô hiệu hóa.",
+,,,Setup logic Size Chart trên Shopbase,,,Setup logic Size Chart trên Shopbase,Cửa hàng thuộc tệp ShopBase (SB),,,,,,,,,"1. Tạo sp KHÔNG có option `Size` -> Check Size chart xuất hiện không? 
+ 2. Tạo sp có Option `Size` và Bật bảng size chart đúng hướng dẫn. 
+ 3. Kiểm tra webfront.",Sp1: Opt `Color`. Sp2: Opt `Size` (Có enable data size_chart_1).,"Sp1: Size chart KHÔNG CÓ trên ui. 
+ Sp2: Text/Button mở Size Chart xuất hiện cạnh option `Size`.",
+,,,Setup Logic Size Chart trên PrintBase,,,Setup Logic Size Chart trên PrintBase,Cửa hàng nền tảng PrintBase (PB),,,,,,,,,Enable Data Hive-pbase cho Size chart (Không có Option Size cụ thể).,"Bật Config, vào sp xem. Action toggle đo lường từ `Inch` sang `cm`.",Bảng Size chart luôn show do config PB enable.,
+,,,,,,,,,,,,,,,,Cấu hình PB config show.,,Toggle Inch/CM thực hiện convert logic số học thành công.,
+,,,,,,,,,,,,,,,,Mở Size chart click thử tính năng Inch <-> CM.,,,
+,,,Setup logic Size Chart trên PlusBase,,,Setup logic Size Chart trên PlusBase,Cửa hàng PlusBase (PLB),,,,,,,,,"1. Thiết lập Shop Template config với 1 Option ID bất kỳ khác chữ Size (vd: Kíchthước). 
+ 2. Bật Config hiển thị.",Option `KíchThước` có bật toggle.,Dữ liệu kéo từ PLB template. Cứ có config là biểu tượng Size chart hiển thị (không hardcode bắt buộc Option name = Size). Convert inch>cm mượt.,
+,,,"Logic hiển thị nút ""Preview your design""",,,"Logic hiển thị nút ""Preview your design""",Store Print-on-Demand (POD),,,,,,,,,"1. Bật option ""Preview button"" ở Setting POD. 
+ 2. Sản phẩm có setup ""Custom option"" (Nhập text cá nhân hóa). 
+ 3. Check ui Variant picker.","Custom txt: `""Tên bạn in lên áo""`. On flag Dashboard > Settings.","Dưới các options sẽ đính kèm button `""Preview your design""` dành riêng cho Personalized design.",
+,,,Logic Image Crop PB/Printhub vs Shopbase (Exception path),,,Logic Image Crop PB/Printhub vs Shopbase (Exception path),"2 Cửa hàng: 1 cái PB/Printhub, 1 cái SB thuần.",,,,,,,,,Upload file cho Custom option qua nền tảng Printbase/Printhub.,File ảnh up lên: `avatar-custom.png`. Cùng 1 form upload.,Tại PB/hub: Mở Popup yêu cầu người dùng CROP ẢNH (do phải tuân thủ in ấn Ratio).,
+,,,,,,,,,,,,,,,,Cùng thao tác upload file tại ShopBase thuần.,,"Tại SB: Tải ảnh thẳng gốc lên, không có Popup crop.",

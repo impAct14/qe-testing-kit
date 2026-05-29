@@ -1,0 +1,641 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+73504,1378,SB_WEB_BUILDER_WEB_PAGE_STYLE_10,Check setting Page styles,1,,"Check hiển thị giá trị mặc định khi ON Override website styles 
+
+","- Shop add theme website builder và active theme này   
+
+- Chưa ON Override website styles bao giờ + chưa thay đổi giá trị trong page style  
+
+- Customize theme này > Click icon Style setting trên header > Chọn page styles
+
+",1,1,0,0,50,62,,0,"ON Override website styles
+
+",,"Các option Colors, Fonts, Buttons chuyển sang enable
+
+",50
+,,,,,,,,,,,,,,,,"Click vào color setting
+
+",,"Hiển thị giá trị giống hệt với color setting của website style
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi giá trị các trường trong color setting
+
+",,"Thay đổi thành công, trên webfront update màu tương ứng, không ảnh hưởng gì đến data của website style
+
+",50
+,,,,,,,,,,,,,,,,"Click vào font setting
+
+",,"Hiển thị giá trị giống hệt với font setting của website style
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi giá trị các trường trong font setting
+
+",,"Thay đổi thành công, trên webfront update font tương ứng, không ảnh hưởng gì đến data của website style
+
+",50
+,,,,,,,,,,,,,,,,"Click vào button setting
+
+",,"Hiển thị giá trị giống hệt với button setting của website style
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi giá trị các trường trong button setting
+
+",,"Thay đổi thành công, trên webfront update button tương ứng, không ảnh hưởng gì đến data của website style
+
+",50
+,,,,,,,,,,,,,,,,"Save
+
+",,"Lưu thành công
+
+",50
+,,,,,,,,,,,,,,,,"OFF Override website styles
+
+",,"- Các option Colors, Fonts, Buttons chuyển sang disable  
+
+- Color, font, button của page sẽ ăn theo setting của website style
+
+",50
+,,,,,,,,,,,,,,,,"ON Override website styles
+
+",,"- Các option Colors, Fonts, Buttons chuyển sang enable  
+
+- Color, font, button của page sẽ ăn theo setting của page, với giá trị đã setting trước đó
+
+",50
+73503,1378,SB_WEB_BUILDER_WEB_PAGE_STYLE_9,"Check hiển thị thay đổi màu, font button khi change data trong color style, font style setting",1,,"Check hiển thị thay đổi màu, font button khi change data trong color style, font style setting
+
+","- Shop add theme website builder và active theme này   
+- Trong color style setting, thay đổi dải màu chính khác  
+- Customize theme này > Click icon Style setting trên header > Click option buttons
+
+",1,0,0,0,50,38,,0,"Click vào background
+
+",,"Thay đổi dải màu tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào text color
+
+",,"Thay đổi dải màu tương ứng
+
+",50
+73502,1378,SB_WEB_BUILDER_WEB_PAGE_STYLE_8,Check style Button,1,,"Check hiển thị setting style button
+
+","- Shop add theme website builder và active theme này   
+- Trong color style setting, dải màu 1 đang được chọn  
+- Customize theme này > Click icon Style setting trên header > Click option buttons
+
+",1,1,0,0,50,62,,0,"Check hiển thị mặc định buttons setting
+
+",,"- Hiển thị   
++ Tab primary: mặc định chọn  
++ Tab secondary
+
+
+- Tab primary + secondary:  
++ Shape: 3 option Square, Semi, Rounded mặc định chọn Square  
++ Size: Tăng giảm 3 độ cao button (small, medium, large) mặc định medium  
++ Background: Màu [3] trong bộ màu mặc định   
++ Border: mặc định none  
++ Font: mặc định Paragragh2  
++ Text color: mặc định Màu [1] trong bộ màu mặc định  
+- Tab secondary:  
++ Shape: 3 option Square, Semi, Rounded mặc định chọn Square  
++ Size: Tăng giảm 3 độ cao button (small, medium, large) mặc định medium  
++ Background: none  
++ Border: 1px - màu [3]  
++ Font: mặc định Paragragh2  
++ Text color: mặc định Màu [3] trong bộ màu mặc định  
+http://joxi.ru/MAjDMQDtdMnLqm
+
+",50
+,,,,,,,,,,,,,,,,"Chọn shape = round/semi/sharp 
+
+",,"- Trên webfront thay đổi shape button tương ứng: tròn, tròn 1 nửa, hình chữ nhật  
+http://joxi.ru/82Q1701h8nYNB2
+
+",50
+,,,,,,,,,,,,,,,,"Tăng giảm size
+
+",,"- Trên webfront thay đổi size button tương ứng:   
++ small: height 40px  
++ medium: height 48px  
++ large: height 56px  
+http://joxi.ru/nAyDXkDt9J8l72
+
+",50
+,,,,,,,,,,,,,,,,"Click vào background
+
+",,"- Hiển thị:  
++ Dải màu 1: mặc định chọn màu số 3  
++ None  
++ Thanh opacity  
++ Upload image: mặc định trống  
+http://joxi.ru/n2YMzbMckNXn12
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi màu button + opacity = 100%
+
+",,"Trên webfront, màu button được thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi opacity màu button
+
+",,"Trên webfront, màu button được thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Upload image hợp lệ (png, jpg, jpeg, gif < 10 MB)
+
+",,"- Ảnh được chọn mặc định auto-fill toàn bộ block + background color sẽ phủ lên ảnh button.  
+- Cạnh label Background hiển thị ảnh vừa upload
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh
+
+",,"- Hiển thị:  
++ Icon upload  
++ Icon chọn ảnh  
++ Icon xóa  
+http://joxi.ru/5mdVW4VUqwj5KA
+
+",50
+,,,,,,,,,,,,,,,,"Click icon upload > chọn ảnh hợp lệ
+
+",,"Upload ảnh thành công. Trên webfront, Ảnh được chọn mặc định auto-fill toàn bộ block + background color sẽ phủ lên ảnh button
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh > click icon upload> chọn ảnh không hợp lệ
+
+",,"Upload ảnh không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon chọn ảnh > Chọn ảnh trong library
+
+",,"Upload ảnh thành công. Ảnh được chọn mặc định auto-fill toàn bộ block + background color sẽ phủ lên ảnh button 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh > click icon xóa
+
+",,"Xóa ảnh thành công. 
+
+",50
+,,,,,,,,,,,,,,,,"Upload image không hợp lệ (khác png, jpg, jpeg, gif, > 10 MB)
+
+",,"Upload ảnh không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click link choose from library > chọn ảnh
+
+",,"Show popup chọn ảnh trong library, upload ảnh thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click border
+
+",,"- Hiển thị:  
++ Dải màu 1: mặc định chọn màu số 3  
++ Size: 0-15px (mặc định là 0)
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi màu border + tăng giảm size
+
+",,"Trên webfront, màu + size border được thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào font
+
+",,"- Hiển thị :  
++ Heading 1 > 4  
++ Paragraph 1 > 3  
++ Mặc định : Paragraph 2
+
+",50
+,,,,,,,,,,,,,,,,"Chọn heading bất kỳ
+
+",,"Trên webfront, size của button thay đổi tương ứng theo giá trị setting của font style 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn text style = Bold, Italic, Strikethrought, Underline
+
+",,"Trên webfront, style của text thay đổi tương ứng: đậm, nghiêng, gạch ngang, gạch chân 
+
+",50
+,,,,,,,,,,,,,,,,"Click text color
+
+",,"- Hiển thị:  
++ Dải màu 1: mặc định chọn màu số 3  
++ None  
++ Thanh opacity
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi màu text color
+
+",,"Trên webfront thay đổi màu text button tương ứng
+
+",50
+73501,1378,SB_WEB_BUILDER_WEB_PAGE_STYLE_7,Check change style Font trong library với website style,1,,"Check style Font trong library với website style
+
+","- Shop add theme website builder và active theme này   
+- Store có rất nhiều font  
++ Library 1: có list font 1, 2, 3  
++ Library 2: có list font x, y, z  
++ Library 3: có list font d,f,g  
++ Library 4 (library linked): có list font 4, 5  
+....  
+- Website + page style của theme active đang setting font 2 của library 1 là bộ font chính  
+- Xóa font 2 của library 1  
+- Thay đổi vị trí của font x, y, z thành z, x, y  
+- Rename bộ font x trong library 2  
+- Deactive library 3  
+- Deactive font 4 trong library 4  
+- Customize theme này > Click icon Style setting trên header > Click option fonts
+
+",1,1,0,0,50,62,,0,"Check hiển thị mặc định fonts setting
+
+",,"Hiển thị 2 tab: Heading và Paragraph  
+- Tab Heading: data default là data lấy từ template apply  
++ Font  
++ Style  
++ Heading 1: size từ 0-64  
++ Heading 2: size từ 0-64  
++ Heading 3: size từ 0-64  
++ Heading 4: size từ 0-64  
+  
+- Tab paragraph: data default là data lấy từ template apply  
++ Font  
++ Style:  
++ Paragraph 1: size từ 12-24  
++ Paragraph 2: size từ 12-24  
++ Paragraph 3: size từ 12-24  
+https://drive.google.com/file/d/1Qykgc6EVmR7xMVnXZGC10uVVVHYLthuz/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,Change font heading + paragraph bất kỳ,"- Heading:  
++ Font = Alexandria  
++ Style = Semi-Bold  
++ Heading 1 = 64  
++ Heading 2 = 56  
++ Heading 3 = 43  
++ Heading 4 = 25  
+  
+- Paragraph:  
++ Font = Bonbon  
++ Style = Regular  
++ P1 = 12  
++ P2 = 21  
++ P3 = 24","Trên Webfront, các section, block section thay đổi thành font tương ứng",50
+,,,,,,,,,,,,,,,,,,,50
+73500,1378,SB_WEB_BUILDER_WEB_PAGE_STYLE_6,Check style Font khi user chưa save bộ font nào,1,,"Check hiển thị setting style font TH user chưa save bộ font nào vào store
+
+","- Shop add theme website builder và active theme này   
+- Library không có lưu bộ font nào, chỉ có web base có bộ dải font   
++ Font 1, font 2, font 3, ...  
+- Có linked library  
+- Block 1, 2, section 3 có setting font theo font 1  
+- Customize theme này > Click icon Style setting trên header > Click option fonts
+
+",1,1,0,0,50,30,,0,"Check hiển thị mặc định fonts setting
+
+",,"- Hiển thị :  
++ Tab heading: mặc định chọn  
++ Tab paragraph
+
+
+- Tab heading:  
++ Font: textbox - mặc định là Inter  
++ Style: textbox - mặc định là bold  
++ Heading 1: min slide: 20, max slide: 64, mặc định 56  
++ Heading 2: min slide: 20, max slide: 64, mặc định 40  
++ Heading 3: min slide: 20, max slide: 64, mặc định 32  
++ Heading 4: min slide: 20, max slide: 64, mặc định 24  
+- Tab paragraph:  
++ Font: textbox, mặc định là font Inter  
++ Text style: textbox, mặc định là regular  
++ Paragraph 1: min slide: 12, max slide: 24, mặc định 20  
++ Paragraph 2: min slide: 12, max slide: 24, mặc định 16  
++ Paragraph 3: min slide: 12, max slide: 24, mặc định 14  
+- Button Save to library disable  
+- Library: Hiển thị list font thuộc linked library ->list font thuộc web base  
+http://joxi.ru/L21qjQqswdPnb2
+
+",50
+,,,,,,,,,,,,,,,,"Click icon X ở font heading
+
+",,"Tự động hiển thị list font google
+
+",50
+,,,,,,,,,,,,,,,,"Search font có tồn tại
+
+",,"Trả về list kết quả phù hợp
+
+",50
+,,,,,,,,,,,,,,,,"Chọn font bất kì
+
+",,"- Hiển thị font heading vừa chọn  
+- Decoration tự động xóa giá trị trước đó + style tự động import giá trị đầu tiên đồng thời xổ droplist các style của font đó  
+- Trên webfront thay đổi font heading tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Chọn decoration
+
+",,"- Trên webfront thay đổi style của font heading tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi giá trị của heading 1,2, 3, 4
+
+",,"- Kéo thả được slider value hoặc điền vào textbox, cho phép click lên/xuống để tăng giảm giá trị   
+- Trên webfront thay đổi size heading tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Chọn paragragh > Search font không tồn tại
+
+",,"Hiển thị message No search results
+
+",50
+,,,,,,,,,,,,,,,,"Clear ô search
+
+",,"Hiển thị lại list font google
+
+",50
+,,,,,,,,,,,,,,,,"Search font có tồn tại
+
+",,"Trả về list kết quả phù hợp
+
+",50
+,,,,,,,,,,,,,,,,"Chọn font bất kì
+
+",,"- Hiển thị font paragraph vừa chọn  
+- Decoration tự động xóa giá trị trước đó + style tự động import giá trị đầu tiên đồng thời xổ droplist các style của font đó  
+- Trên webfront thay đổi font paragraph tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Chọn decoration
+
+",,"- Trên webfront thay đổi style của font paragraph tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi giá trị của paragraph 1,2, 3
+
+",,"- Kéo thả được slider value, hoặc điền vào textbox, cho phép click lên/uống để tăng giảm giá trị   
+- Trên webfront thay đổi size heading tương ứng
+
+",50
+,,,,,,,,,,,,,,,,Save,,Lưu lại các setting thành công,50
+,,,,,,,,,,,,,,,,"Mở ngoài SF, check hiển thị font ngoài màn",,"Font load đúng, không bị nhảy loạn font. Đầu tiên load font mặc định rồi load ra đúng font đã setup",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+73499,1378,SB_WEB_BUILDER_WEB_PAGE_STYLE_5,Check change style Color trong library với website style,1,,"Check style Color trong library với website style
+
+","- Shop add theme website builder và active theme này   
+- Store có rất nhiều dải màu  
++ Library 1: có list dải màu 1, 2, 3  
++ Library 2: có list dải màu x, y, z  
++ Library 3: có list dải màu d,f,g  
++ Library 4 (library linked): có list dải màu 4, 5  
+....  
+- Website + page style của theme active đang setting dải màu 2 của library 1 là bộ màu chính  
+- Xóa dải màu 2 của library 1  
+- Thay đổi vị trí của dải màu x, y, z thành z, x, y  
+- Rename bộ màu x trong library 2  
+- Deactive library 3  
+- Deactive dải màu 4 trong library 4  
+- Customize theme này > Click icon Style setting trên header 
+
+",1,1,0,0,50,62,,0,Chọn tab Website style,,"Show 4 option:  
+- Colors  
+- Fonts  
+- Buttons  
+- Scroll effects",50
+,,,,,,,,,,,,,,,,"Chọn Color > Check hiển thị mặc định colors setting
+
+",,"- Hiển thị bộ 5 màu mặc định (bộ màu đầu tiên của web base)  
++ Mặc định tích chọn vào màu số 3   
++ Color picker hiển thị màu với màu số 3 đang active   
++ Mã hex hiển thị mã màu với màu số 3 đang active  
+- Button Save to library disable  
+- List bộ màu: list bộ màu có trong library của web base + bộ màu của các library đang active + linked + có thanh scroll  
++ Thứ tự bộ màu như trong library   
++ Những dải màu bị xóa sẽ không hiển thị trong list bộ màu ở setting color style. Dải màu chính bị xóa thì color picker + mã hex vẫn show dải màu xóa đó, không bị ảnh hưởng  
++ Ví trí bộ màu bị thay đổi thì ở setting color style cũng được thay đổi theo  
++ Library bị deactive thì bộ màu của library đó không được show trong setting color style  
++ Bộ màu bị deative thì bộ màu đó không được show trong setting color style  
++ Dải màu bị rename thì không có thay đổi gì ở setting color style  
+http://joxi.ru/DmB5Ey5TqGwJBr
+
+",50
+,,,,,,,,,,,,,,,,"Scroll xuống cuối list bộ màu
+
+",,"Hiển thị all bộ màu có trong store
+
+",50
+,,,,,,,,,,,,,,,,"Click vào các bộ màu
+
+",,"- Color picker + mã hex sẽ thay đổi theo mã màu được chọn. Bộ màu được chọn sẽ hiển thị trạng thái selected.   
+- Trên Webfront, các section, block section thay đổi thành màu tương ứng
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+73498,1378,SB_WEB_BUILDER_WEB_PAGE_STYLE_4,Check style Color khi user chưa save bộ màu nào,1,,"Check hiển thị setting style color TH user chưa save bộ màu nào vào store
+
+","- Shop add theme website builder và active theme này   
+- Library không có lưu bộ màu nào, chỉ có web base có bộ dải màu   
++ Dải 1: màu 1, màu 2, màu 3, màu 4, màu 5  
++ Dải 2, 3, ...  
+- Có linked library và linked library có bộ dải màu  
+- Block 1, 2, section 3 có setting màu theo màu 2 của dải 1  
+- Customize theme này > Click icon Style setting trên header > Click option Colors
+
+",1,1,0,0,50,38,,0,,,,
+,,,,,,,,,,,,,,,,"Check hiển thị mặc định colors setting
+
+",,"- Hiển thị bộ 5 màu mặc định (bộ màu đầu tiên của web base)  
+\_Bộ màu mặc định:  
+-Màu 1: #F2F2F2  
+-Màu 2: #CCCCCC  
+-Màu 3: #48A6EA  
+-Màu 4: #5C5C5C  
+-Màu 5: #262626  
++ Mặc định tích chọn vào màu số 3   
++ Color picker hiển thị màu với màu số 3 đang active   
++ Mã hex hiển thị mã màu với màu số 3 đang active  
+- Button Save to library enable  
+- Thứ tự sắp xếp và hiển thị bộ màu của library:  
++ List bộ màu tại của shop hiển thị trống  
++ Hiển thị list bộ màu của linked library  
++ Hiển thị list bộ màu có trong library của web base  
+http://joxi.ru/DmB5Ey5TqGwJBr
+
+",50
+,,,,,,,,,,,,,,,,"Chọn vào từng slot màu ở bộ 5 màu được show
+
+",,"- Color picker + mã hex sẽ thay đổi theo mã màu được chọn
+
+",50
+,,,,,,,,,,,,,,,,"Chọn màu 2 của dải 1 trên bộ màu + thay đổi thành màu z
+
+",,"- Màu 2 được chuyển thành màu z  
+- Mã hex sẽ thay đổi theo màu đã chọn  
+- Trên Webfront, Block 1, 2, section 3 sẽ thay đổi màu z tương ứng.
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save to library
+
+",,"- Hiển thị popup save color to library  
++ Color name: trống  
++ Library trống  
++ Button cancel: enable  
++ Button save: disable  
+http://joxi.ru/gmvDenDteOegGA
+
+",50
+,,,,,,,,,,,,,,,,"Nhập tên library = library 1 
+
+",,"Hiển thị option add library 1 + kết quả No search result  
+http://joxi.ru/52a9Qb9iljlzQ2
+
+",50
+,,,,,,,,,,,,,,,,"Click add library
+
+",,"- Add library thành công  
+- Button save: disable
+
+",50
+,,,,,,,,,,,,,,,,"Nhập color name >30 ký tự
+
+",,"- Nhập đến ký tự 30 là dừng, không cho phép nhập được nữa  
+- Button save: enable
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save
+
+",,"- Đóng popup. Hiển thị message: ""Save this colors to library successfully"".  
+- Hiển thị đúng bộ màu vừa save ở list color set tại web builder, bộ màu nằm trên đầu của list color, được sắp xếp theo thứ tự từ tạo mới đến cũ
+
+",50
+,,,,,,,,,,,,,,,,"Reload lại page
+
+",,"Vẫn hiển thị bộ màu nằm trên đầu của list color, được sắp xếp theo thứ tự từ tạo mới đến cũ
+
+",50
+,,,,,,,,,,,,,,,,"Chọn màu 2 của dải 1 trên bộ màu + Nhập mã hex 6 số (không chứa opacity)
+
+",,"- Color picker sẽ thay đổi theo màu đã chọn  
+- Màu 2 được chuyển thành màu theo mã hex  
+- Trên Webfront, Block 1, 2, section 3 sẽ thay đổi màu tương ứng.
+
+",50
+,,,,,,,,,,,,,,,,"Reload lại page
+
+",,"Hiển thị bộ màu được lưu trước đó
+
+",50
+,,,,,,,,,,,,,,,,"Chọn màu 2 của dải 1 trên bộ màu + Nhập mã hex 8 số (không chứa opacity)
+
+",,"- Color picker sẽ thay đổi theo màu đã chọn  
+- Có nhập được mã hex 8 số, tự động chuyển về 6 số, opacity 100  
+- Màu 2 được chuyển thành màu theo mã hex  
+- Trên Webfront, Block 1, 2, section 3 sẽ thay đổi màu tương ứng.
+
+",50
+,,,,,,,,,,,,,,,,"Chọn màu 1 của dải 1 trên bộ màu + Nhập mã hex = giá trị sai (ABC) hoặc trống
+
+",,"- Mã hex tự động chuyển về màu trắng #FFFFFF  
+- Color picker sẽ thay đổi theo màu đã chọn  
+- Trên Webfront, Block 1, 2, section 3 sẽ giữ nguyên màu trước đó. Các block, section có setting màu 1 thì sẽ thay đổi thành màu trắng
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save to library
+
+",,"- Hiển thị popup save color to library  
++ Color name: trống  
++ Library trống  
++ Button cancel: enable  
++ Button save: disable  
+http://joxi.ru/gmvDenDteOegGA
+
+",50
+,,,,,,,,,,,,,,,,"Nhập color name + library + click button cancel
+
+",,"Đóng popup
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save to library
+
+",,"Hiển thị lại popup với data đã nhập trước đó
+
+",50
+,,,,,,,,,,,,,,,,"Xóa library + add library khác
+
+",,"Add thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save
+
+",,"- Đóng popup. Hiển thị message: ""Save this colors to library successfully"".  
+- Hiển thị đúng bộ màu vừa save ở list color set tại web builder, bộ màu nằm trên đầu của list color, được sắp xếp theo thứ tự từ tạo mới đến cũ
+
+",50
+73497,1378,SB_WEB_BUILDER_WEB_PAGE_STYLE_3,Check hiển thị sidebar setting website & page style,1,,"Check hiển thị sidebar setting website & page style
+
+","- Shop add theme website builder và active theme này   
+- Customize theme này
+
+",1,0,0,0,50,38,,0,"Click icon Style setting trên thanh bar header
+
+",,"- Hiển thị 2 tab:  
++ Website styles (disabled)  
++ Page styles  
+- Mặc định sẽ bật Override site styles khi đã apply template  
+https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Dashboard-Shopbase-Creator?node-id=3516%3A158578
+
+",50
+,,,,,,,,,,,,,,,,"Hiển thị Page styles
+
+",,"- Hiển thị lựa chọn Override website styles: On (nếu page đang chọn style theo page style)  
+- Hiển thị 3 option:  
++ Colors: Enable  
++ Fonts: Enable  
++ Button: Enable  
+  
+
+
+",50
+,,,,,,,,,,,,,,,,"Click vào option Colors
+
+",,"Open sidebar color setting  
+http://joxi.ru/krDPDKMiGNZWlr
+
+",50
+,,,,,,,,,,,,,,,,"Click icon  back
+
+",,"Back lại trang lựa chọn option
+
+",50
+,,,,,,,,,,,,,,,,"Click vào option Fonts
+
+",,"Open sidebar font setting  
+http://joxi.ru/52aGYKlflKDv5r
+
+",50
+,,,,,,,,,,,,,,,,"Click icon  back
+
+",,"Back lại trang lựa chọn option
+
+",50
+,,,,,,,,,,,,,,,,"Click vào option Buttons
+
+",,"Open sidebar button setting  
+http://joxi.ru/DrlwVy0TKaZ5wA
+
+",50
+,,,,,,,,,,,,,,,,Click icon  back,,Back lại trang lựa chọn option,50
+,,,,,,,,,,,,,,,,Off Override site styles,,"- Enable tab Website styles  
+- Disable 3 options của page styles  
+- Hiển thị preview thay đổi color, font & buttons  
+http://joxi.ru/YmEdkJdcGQ0ZOr",50
+,,,,,,,,,,,,,,,,Click tab Website styles,,"- Hiển thị 3 option:  
++ Colors: enable  
++ Fonts: enable  
++ Button: enable  
+http://joxi.ru/L21qjQqswd8GD2",50

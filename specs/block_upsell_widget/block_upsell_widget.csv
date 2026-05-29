@@ -1,0 +1,1240 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+97365,1633,SB_WEB_BUILDER_LBA_PW_31,Check hiển thị block Upsell widget type = product from same collection case product chỉ thuộc 1 collection,1,,"Check hiển thị block Upsell widget type = product from same collection case product chỉ thuộc 1 collection 
+
+","""1. Store's information:   
+ - Shop: https://au-wsb-sections.onshopbase.com/   
+ - Account: shopbase@beeketing.net   
+ - Pass: Q(f!3Kx+6n;?Us%F   
+ 2. Setting Product widget trong App Upsell: App Upsell -> Cross-sell -> Upsell widgets   
+ - Handpicked products: on   
+ - Best sellers: on   
+ - Recently viewed and featured products: on   
+ - Who bought this also bought: on   
+ - Cart recommendations: on   
+ - Products from the same collections: on   
+ 4. Store có collection A gồm product: A,A2,A3,A4, A5,A6 và collection B gồm product B1,B2,B3; product C ko thuộc collection nào   
+ 5. Shop active theme Criadora   
+ - Customize theme Criadora   
+ 6. Ở Product page,   
+ - Section 1: chọn data source = current page, add block Upsell widget:   
+ + Block 5: Products from the same collections 
+
+",0,0,0,0,1,187,,0,"Chọn data source = Product A
+
+",,"Block Upsell widget hiển thị đúng list product thuộc collection A, ko chia tab 
+
+",50
+,,,,,,,,,,,,,,,,"Trong preview, switch sang màn mobile
+
+",,"Block Upsell widget hiển thị trên mobile đúng list product thuộc collection A, ko chia tab (step ko automation)
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview ngoài SF 
+
+",,"Block Upsell hiển thị ngoài SF giống như setting trong preview  https://jam.dev/c/87cf5715-b336-45f2-882a-341ff419c9a5
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview ngoài SF trên mobile 
+
+",,"Block Upsell hiển thị ngoài SF giống như setting trong preview (step ko automation)
+
+",50
+83600,1633,SB_WEB_BUILDER_LBA_PW_01,Upsell widget\_Check hiển thị type của widget ở tab Settings khi bật/tắt widget trong App upsell,1,,"Check hiển thị type của widget ở tab Content khi bật/tắt widget trong App upsell
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: off  
+- Who bought this also bought: off  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Shop có:  
+- Product 1, 2,3,4,5,6  
+- Collection A:   
+3. Shop active theme Criadora  
+- Customize theme Criadora  
+- Section đã add sẵn block Upsell widget
+
+",1,0,0,0,1,30,,0,"Chọn block Widget Upsell
+
+",,"Hiển thị block Widget Upsell ở section
+
+",50
+,,,,,,,,,,,,,,,,"Click tab Settings
+
+",,"- Default: hiển thị type = Best seller  
+- Hiển thị list type của Upsell widget:  
++ Handpicked products: enable  
++ Best seller: enable  
++ Recently viewed & featured products: disable  
++ Who bought this also bought: disable  
++ Cart recommendations: enable  
++ Products from the same collections: enable
+
+",50
+,,,,,,,,,,,,,,,,Chọn type của widget là type đã tắt trong màn quản lý Product widget,Type = Who bought this also bought,Hiển thị placeholder của block,50
+97366,1633,SB_WEB_BUILDER_LBA_PW_32,Check hiển thị block Upsell widget type = product from same collection case product thuộc nhiều collection,1,,"Check hiển thị block Upsell widget type = product from same collection case product thuộc nhiều collection 
+
+","""1. Store's information:   
+ - Shop: https://au-wsb-sections.onshopbase.com/   
+ - Account: shopbase@beeketing.net   
+ - Pass: Q(f!3Kx+6n;?Us%F   
+ 2. Setting Product widget trong App Upsell: App Upsell -> Cross-sell -> Upsell widgets   
+ - Handpicked products: on   
+ - Best sellers: on   
+ - Recently viewed and featured products: on   
+ - Who bought this also bought: on   
+ - Cart recommendations: on   
+ - Products from the same collections: on   
+ 4. Store có collection A gồm product: A,A2,A3,A4, A5,A6 và collection B gồm product A,B1,B2,B3; product C ko thuộc collection nào   
+ 5. Shop active theme Criadora   
+ - Customize theme Criadora   
+- Enable Scroll effects  
+ 6. Ở Product page,   
+ - Section 1: chọn data source = current page, add block Upsell widget:   
+ + Block 5: Products from the same collections 
+
+",0,0,0,0,2,187,,0,"Chọn data source = Product A
+
+",,"Block Upsell widget hiển thị chia 2 tab,   
+- tab Collection A: hiển thị list product của collection A   
+- tab Collection B: hiển thị list product của collection B    
+https://jam.dev/c/2042b9b2-3e5b-4a80-8e04-2c3a515b1311  
+Active Collection A   
+- Active color: Color 3  
+- Active text: Paragraph 3 Bold, Color 5  
+- Align: Center
+
+",50
+,,,,,,,,,,,,,,,,"Trong preview, switch sang màn mobile
+
+",,"Block Upsell widget hiển thị chia 2 tab,   
+- tab Collection A: hiển thị list product của collection A   
+- tab Collection B: hiển thị list product của collection B    
+https://jam.dev/c/661247dc-01f1-44b3-a3dc-55607eb6b414
+
+
+Active Collection A   
+- Active color: Color 3  
+- Active text: Paragraph 3 Bold, Color 5  
+- Align: Center  
+(step ko verify auto)
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview ngoài SF 
+
+",,"Block Upsell hiển thị ngoài SF giống như setting trong preview  
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview ngoài SF trên mobile 
+
+",,"Block Upsell hiển thị ngoài SF giống như setting trong preview (step ko verify auto)
+
+",50
+83601,1633,SB_WEB_BUILDER_LBA_PW_02,Upsell widget\_Check default style của block Upsell widget,1,,"Check default style của block Upsell widget
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Shop active theme Criadora  
+- Section add sẵn Upsell widget
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,2,30,,0,"Check default data của tab Design
+
+",,"Hiển thị default data:  
+- Layout: Grid  
+- Size card: Small  
+- Spacing: 8  
+- Items per page: 16  
+- Text color: color 5
+
+",50
+,,,,,,,,,,,,,,,,Click Save và check ngoài SF,,"Hiển thị block widget upsell có:  
+- Layout: Grid  
+- Size card: Small  
+- Spacing: 8  
+- Items per page: 16  
+- Text color: color 5",50
+97367,1633,SB_WEB_BUILDER_LBA_PW_33,"Check hiển thị block Upsell widget type = product from same collection case product thuộc nhiều collection, collection có title dài",1,,"Check hiển thị block Upsell widget type = product from same collection case product thuộc nhiều collection, collection có title dài 
+
+","""1. Store's information:   
+
+ - Shop: https://au-wsb-sections.onshopbase.com/   
+
+ - Account: shopbase@beeketing.net   
+
+ - Pass: Q(f!3Kx+6n;?Us%F   
+
+ 2. Setting Product widget trong App Upsell: App Upsell -> Cross-sell -> Upsell widgets   
+
+ - Handpicked products: on   
+
+ - Best sellers: on   
+
+ - Recently viewed and featured products: on   
+
+ - Who bought this also bought: on   
+
+ - Cart recommendations: on   
+
+ - Products from the same collections: on   
+
+ 4. Store có collection A gồm product: A,A2,A3,A4, A5,A6 và collection B gồm product A,B1,B2,B3;  
+
+collection C gồm product A, C1, C2, C3,   
+
+collection Collection has long title to be truncated gồm product A, D1, D2, D3,   
+
+product C ko thuộc collection nào   
+
+ 5. Shop active theme Criadora   
+
+ - Customize theme Criadora   
+
+ 6. Ở Product page,   
+
+ - Section 1: chọn data source = current page, add block Upsell widget:   
+
+ + Block 5: Products from the same collections 
+
+",0,0,0,0,3,187,,0,"Chọn data source = Product A
+
+",,"Block Upsell widget hiển thị chia 4 tab,   
+
+- tab Collection A: hiển thị list product của collection A   
+
+- tab Collection B: hiển thị list product của collection B   
+
+- tab Collection C: hiển thị list product của collection C  
+
+- tab Collection Collection has long title to be truncated hiển thị truncate : hiển thị list product của collection   
+
+giống như design   
+
+https://jam.dev/c/56e8cf0e-c8ab-44c0-9f39-615ebb2df367
+
+",50
+,,,,,,,,,,,,,,,,"Trong preview, switch sang màn mobile
+
+",,"Block Upsell widget hiển thị chia 4 tab,   
+
+- tab Collection A: hiển thị list product của collection A   
+
+- tab Collection B: hiển thị list product của collection B   
+
+- tab Collection C: hiển thị list product của collection C  
+
+- tab Collection Collection has long title to be truncated hiển thị truncate : hiển thị list product của collection   
+
+xuất hiện arrow < > để click    
+
+https://jam.dev/c/56e8cf0e-c8ab-44c0-9f39-615ebb2df367
+
+",50
+,,,,,,,,,,,,,,,,"Click > 
+
+",,"Hiển thị nốt tab thứ 4 hiển thị Collection Collection has long title to be...
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview ngoài SF 
+
+",,"Block Upsell hiển thị ngoài SF giống như setting trong preview  
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview ngoài SF trên mobile 
+
+",,"Block Upsell hiển thị ngoài SF giống như setting trong preview 
+
+",50
+83602,1633,SB_WEB_BUILDER_LBA_PW_03,Upsell widget\_Check hiển thị layout của Upsell widget khi setting layout = Grid,1,,"Check hiển thị layout của Upsell widget khi setting layout = Grid
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Shop active theme Criadora  
+- Customize theme Criadora  
+Section add sẵn Upsell widget
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,3,30,,0,"Chọn block Widget Upsell
+
+",,"Hiển thị block Widget Upsell ở section
+
+",50
+,,,,,,,,,,,,,,,,"Click vào field Layout
+
+",,"Hiển thị 2 option: Grid và Carousel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Layout = Grid
+
+",,"Hiển thị sidebar:  
+- Size card: có 2 option: Small và Large  
+- Spacing: range slider từ 0 đến 32px
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Size card = Small, Spacing = 8px
+
+",,"Webfront: Hiển thị layout của upsell widget  
+- 4 products per row
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save and click button preview
+
+",,"Ngoài SF, hiển thị layout của block Upsell widget tối đa là 4 products per row 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Size card = Large, Spacing = 8px
+
+",,"Webfront: Hiển thị layout của upsell widget  
+- 3 products per row
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save and click button preview
+
+",,"Ngoài SF, hiển thị layout của block Upsell widget tối đa là 3 products per row 
+
+",50
+97368,1633,SB_WEB_BUILDER_LBA_PW_34,Check scroll xuống block Upsell widget khi click Add to cart ở trang product detail trên desktop,1,,"Check scroll xuống block Upsell widget khi click Add to cart ở trang product detail trên desktop
+
+","""1. Store's information:   
+
+ - Shop: https://au-wsb-sections.onshopbase.com/   
+
+ - Account: shopbase@beeketing.net   
+
+ - Pass: Q(f!3Kx+6n;?Us%F   
+
+ 2. Setting Product widget trong App Upsell: App Upsell -> Cross-sell -> Upsell widgets   
+
+ - Handpicked products: on   
+
+ - Best sellers: on   
+
+ - Recently viewed and featured products: on   
+
+ - Who bought this also bought: on   
+
+ - Cart recommendations: on   
+
+ - Products from the same collections: on   
+
+ 4. Store có collection A gồm product: A,A2,A3,A4, A5,A6 và collection B gồm product A,B1,B2,B3;  
+
+collection C gồm product A, C1, C2, C3,   
+
+collection Collection has long title to be truncated gồm product A, D1, D2, D3,   
+
+product C ko thuộc collection nào   
+
+ 5. Shop active theme Criadora   
+
+ - Customize theme Criadora   
+
+ 6. Ở Product page,   
+
+ - Section 1: chọn data source = current page, add block Upsell widget:   
+
+ + Block 5: Products from the same collections   
+
+7.Setting Website setting: When buyer Click Add to cart= Go to cart page 
+
+",0,0,0,0,4,187,,0,"Ngoài SF, mở product A   
+
+Click Add to cart 
+
+",,"Add được product A vào cart,   
+
+Redirect đến trang Cart page 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại webbuilder, Setting When buyer Click Add to cart= So success message   
+
+Click Save  
+
+Ngoài SF, mở product A   
+
+Click Add to cart 
+
+",,"Show success message  
+
+Add được product A vào cart,   
+
+Tự động scroll xuống section chứa block Upsell widget 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại webbuilder, Setting When buyer Click Add to cart= Open cart drawer   
+
+Click Save  
+
+Ngoài SF, mở product A   
+
+Click Add to cart 
+
+",,"""Add được product A vào cart, open cart drawer  
+
+Tự động scroll xuống section chứa block Upsell widget 
+
+",50
+83603,1633,SB_WEB_BUILDER_LBA_PW_04,Upsell widget\_Check hiển thị layout của Upsell widget khi setting layout = Carousel,1,,"Check hiển thị layout của Upsell widget khi setting layout = Carousel
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Shop active theme Criadora  
+- Customize theme Criadora  
+Section add sẵn Upsell widget
+
+",1,1,0,0,4,30,,0,"Chọn block Widget Upsell
+
+",,"Hiển thị block Widget Upsell ở section
+
+",50
+,,,,,,,,,,,,,,,,"Click vào field Layout
+
+",,"Hiển thị 2 option: Grid và Carousel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Layout = Carousel
+
+",,"Hiển thị sidebar:  
+- Size card: có 2 option: Small và Large  
+- Spacing: range slider từ 0 đến 32px  
+- Slide Nav: toggle  
+- Arrows: toggle
+
+",50
+,,,,,,,,,,,,,,,,"Chọn: Size card = Small  
+- Spacing: 8px  
+- Slide Nav: turn on  
+- Arrows: turn on
+
+",,"Webfront: Hiển thị layout của upsell widget  
+- 4 products per row  
+- Hiển thị chế độ slide navigation http://joxi.ru/nAy10plckkpGDA  
+- Hiển thị arrows ở 2 bên
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Click button Save and click button preview
+
+",,"SF:Hiển thị layout của upsell widget  
+- 4 products per row  
+- Hiển thị slide navigation  
+- Hiển thị arrows ở 2 bên
+
+",50
+,,,,,,,,,,,,,,,,"Chọn: Size card = Large  
+- Spacing: 8px  
+- Slide Nav: turn off  
+- Arrows: turn off
+
+",,"Webfront: Hiển thị layout của upsell widget  
+- 3 products per row  
+- Không hiển thị slide navigation  
+- Không hiển thị arrows ở 2 bên
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save and click button preview
+
+",,"SF: Hiển thị layout của upsell widget  
+- 3  products per row  
+- Không hiển thị slide navigation  
+- Không hiển thị arrows ở 2 bên
+
+",50
+97369,1633,SB_WEB_BUILDER_LBA_PW_35,Check scroll xuống block Upsell widget khi click Add to cart ở trang product detail trên mobile,1,,"Check scroll xuống block Upsell widget khi click Add to cart ở trang product detail trên mobile
+
+","""1. Store's information:   
+
+ - Shop: https://au-wsb-sections.onshopbase.com/   
+
+ - Account: shopbase@beeketing.net   
+
+ - Pass: Q(f!3Kx+6n;?Us%F   
+
+ 2. Setting Product widget trong App Upsell: App Upsell -> Cross-sell -> Upsell widgets   
+
+ - Handpicked products: on   
+
+ - Best sellers: on   
+
+ - Recently viewed and featured products: on   
+
+ - Who bought this also bought: on   
+
+ - Cart recommendations: on   
+
+ - Products from the same collections: on   
+
+ 4. Store có collection A gồm product: A,A2,A3,A4, A5,A6 và collection B gồm product A,B1,B2,B3;  
+
+collection C gồm product A, C1, C2, C3,   
+
+collection Collection has long title to be truncated gồm product A, D1, D2, D3,   
+
+product C ko thuộc collection nào   
+
+ 5. Shop active theme Criadora   
+
+ - Customize theme Criadora   
+
+ 6. Ở Product page,   
+
+ - Section 1: chọn data source = current page, add block Upsell widget:   
+
+ + Block 5: Products from the same collections   
+
+7.Setting Website setting: When buyer Click Add to cart= Go to cart page 
+
+",0,0,0,0,5,187,,0,"Ngoài SF, mở product A trên mobile  
+
+Click Add to cart 
+
+",,"Add được product A vào cart,   
+
+Redirect đến trang Cart page 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại webbuilder, Setting When buyer Click Add to cart= So success message   
+
+Click Save  
+
+Ngoài SF, mở product A trên mobile   
+
+Click Add to cart 
+
+",,"Show success message  
+
+Add được product A vào cart,   
+
+Tự động scroll xuống section chứa block Upsell widget 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại webbuilder, Setting When buyer Click Add to cart= Open cart drawer   
+
+Click Save  
+
+Ngoài SF, mở product A trên mobile   
+
+Click Add to cart 
+
+",,"""Add được product A vào cart, hiển thị Cart drawer 
+
+",50
+83604,1633,SB_WEB_BUILDER_LBA_PW_05,Upsell widget\_Check switch device đối với upsell widget,1,,"Check switch device đối với upsell widget
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting:  
+- Turn on Best sellers, có setting layout = Grid  
+- Turn on Recently viewed & featured products, setting Layout = Carousel, turn on slide navigation và arrows  
+3. Shop active theme Criadora  
+- Customize theme Criadora  
+- Theme có 2 section gồm có 1 row, 1 column  
++ Section 1 add block Upsell widget có type = Best seller  
++ Section 2 add block Upsell widget và có type = Recently viewed & featured products
+
+",1,1,0,0,5,30,,0,"Ở webfront, click switch device từ desktop sang mobile
+
+",,"- Hiển thị widget Best seller với layout = Grid gồm có các product card, ko có slide navigation, ko có arrow http://joxi.ru/zAN3nM7swxX6er  
+- Hiển thị widget Recently viewed & featured products với layout = Carousel có slide navigation, có arrow http://joxi.ru/Grqabl8tbyVker
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, check hiển thị Upsell widget trên mobile
+
+",,"- Hiển thị widget Best seller với layout = Grid gồm có các product card, ko có slide navigation, ko có arrow http://joxi.ru/zAN3nM7swxX6er  
+- Hiển thị widget Recently viewed & featured products với layout = Carousel có slide navigation, có arrow http://joxi.ru/Grqabl8tbyVker
+
+",50
+97370,1633,SB_WEB_BUILDER_LBA_PW_36,Check scroll xuống block Featured Collection khi click Add to cart ở trang product detail trên desktop,1,,"Check scroll xuống block Featured Collection khi click Add to cart ở trang product detail trên desktop
+
+","""1. Store's information:   
+
+ - Shop: https://au-wsb-sections.onshopbase.com/   
+
+ - Account: shopbase@beeketing.net   
+
+ - Pass: Q(f!3Kx+6n;?Us%F   
+
+ 2. Setting Product widget trong App Upsell: App Upsell -> Cross-sell -> Featured Collections   
+
+ - Handpicked products: on   
+
+ - Best sellers: on   
+
+ - Recently viewed and featured products: on   
+
+ - Who bought this also bought: on   
+
+ - Cart recommendations: on   
+
+ - Products from the same collections: on   
+
+ 4. Store có collection A gồm product: A,A2,A3,A4, A5,A6 và collection B gồm product A,B1,B2,B3;  
+
+collection C gồm product A, C1, C2, C3,   
+
+collection Collection has long title to be truncated gồm product A, D1, D2, D3,   
+
+product C ko thuộc collection nào   
+
+ 5. Shop active theme Criadora   
+
+ - Customize theme Criadora   
+
+ 6. Ở Product page,   
+
+ - Section 1: chọn data source = current page, add block Featured Collection:   
+
+ + Block: Collection A   
+
+7.Setting Website setting: When buyer Click Add to cart= Go to cart page 
+
+",0,0,0,0,6,187,,0,"Ngoài SF, mở product A   
+
+Click Add to cart 
+
+",,"Add được product A vào cart,   
+
+Redirect đến trang Cart page 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại webbuilder, Setting When buyer Click Add to cart= So success message   
+
+Click Save  
+
+Ngoài SF, mở product A   
+
+Click Add to cart 
+
+",,"Show success message  
+
+Add được product A vào cart,   
+
+Tự động scroll xuống section chứa block Featured Collection 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại webbuilder, Setting When buyer Click Add to cart= Open cart drawer   
+
+Click Save  
+
+Ngoài SF, mở product A   
+
+Click Add to cart 
+
+",,"""Add được product A vào cart, open cart drawer  
+
+Tự động scroll xuống section chứa block Featured Collection 
+
+",50
+83605,1633,SB_WEB_BUILDER_LBA_PW_06,Upsell widget\_Check hiển thị products khi setting items per page và text color,1,,"Check hiển thị products khi setting items per page và text color
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Shop active theme Criadora  
+- Customize theme Criadora  
++ Section add sẵn Upsell widget và set data source = product 1
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,6,30,,0,"Chọn block Widget Upsell
+
+",,"Hiển thị block Widget Upsell ở section
+
+",50
+,,,,,,,,,,,,,,,,"Ở widget có số lượng products <= số products được setting ở field Items per page
+
+","Widget có : 20 products  
+Setting items per page = 30
+
+","Hiển thị tất cả số lượng products có trong widget
+
+",50
+,,,,,,,,,,,,,,,,"Ở widget có số lượng products > số products được setting ở field Items per page
+
+","Widget có : 40 products  
+Setting items per page = 30
+
+","Chỉ hiển thị 30 products trong page
+
+",50
+97371,1633,SB_WEB_BUILDER_LBA_PW_37,Check scroll xuống block Featured Collection khi click Add to cart ở trang product detail trên mobile,1,,"Check scroll xuống block Featured Collection khi click Add to cart ở trang product detail trên mobile
+
+","""1. Store's information:   
+
+ - Shop: https://au-wsb-sections.onshopbase.com/   
+
+ - Account: shopbase@beeketing.net   
+
+ - Pass: Q(f!3Kx+6n;?Us%F   
+
+ 2. Setting Product widget trong App Upsell: App Upsell -> Cross-sell -> Featured Collections   
+
+ - Handpicked products: on   
+
+ - Best sellers: on   
+
+ - Recently viewed and featured products: on   
+
+ - Who bought this also bought: on   
+
+ - Cart recommendations: on   
+
+ - Products from the same collections: on   
+
+ 4. Store có collection A gồm product: A,A2,A3,A4, A5,A6 và collection B gồm product A,B1,B2,B3;  
+
+collection C gồm product A, C1, C2, C3,   
+
+collection Collection has long title to be truncated gồm product A, D1, D2, D3,   
+
+product C ko thuộc collection nào   
+
+ 5. Shop active theme Criadora   
+
+ - Customize theme Criadora   
+
+ 6. Ở Product page,   
+
+ - Section 1: chọn data source = current page, add block Featured Collection:   
+
+ + Block có data source=collection A   
+
+7.Setting Website setting: When buyer Click Add to cart= Go to cart page 
+
+",0,0,0,0,7,187,,0,"Ngoài SF, mở product A trên mobile  
+
+Click Add to cart 
+
+",,"Add được product A vào cart,   
+
+Redirect đến trang Cart page 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại webbuilder, Setting When buyer Click Add to cart= So success message   
+
+Click Save  
+
+Ngoài SF, mở product A trên mobile   
+
+Click Add to cart 
+
+",,"Show success message  
+
+Add được product A vào cart,   
+
+Tự động scroll xuống section chứa block Featured Collection 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại webbuilder, Setting When buyer Click Add to cart= Open cart drawer   
+
+Click Save  
+
+Ngoài SF, mở product A trên mobile   
+
+Click Add to cart 
+
+",,"""Add được product A vào cart, hiển thị Cart drawer 
+
+",50
+83606,1633,SB_WEB_BUILDER_LBA_PW_07,Upsell widget\_Check hiển thị widget khi setting data ở tab style,1,,"Check hiển thị widget khi setting data ở tab style
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Shop active theme Criadora  
+- Customize theme Criadora  
+- Theme có section gồm có 1 row, 1 column  
++ Section 2 setting turn off page's data và có data source = product 1
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,7,30,,0,"Tại section 2, click add block
+
+",,"Hiển thị list block ở Insert Panel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Widget Upsell
+
+",,"Hiển thị block Widget Upsell ở section
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,"Setting data cho block Upsell widget tại tab Content và tab Design
+
+","Tab Design:  
+- Layout: Grid  
+- Items per page: 16  
+- Text color: #363f44  
+- Position: Auto  
+- Align: Center  
+- Width: auto  
+- Height: auto  
+- Background: color 4  
+- Border: none  
+- Opacity: 80  
+- Radius: 10  
+- Shadow: Soft  
+- Padding: 10,20,10,10  
+- Margin: 20,20,20,20  
+ Tab setting:  
+- Type: Recently viewed & featured products 
+
+","Sidebar & WF: Hiển thị block Recently viewed & featured products với data:  
+- Layout: Grid  
+- Product per page: 16  
+- Text color: #363f44  
+- Position: Auto  
+- Align: Center  
+- Width: auto  
+- Height: auto  
+- Background: color 4  
+- Border: none  
+- Opacity: 80  
+- Radius: 10  
+- Shadow: light  
+- Padding: 10,20,10,10  
+- Margin: 20,20,20,20
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save & Click button Preview
+
+",,"Hiển thị block Recently viewed & featured products với data:  
+- Layout: Grid  
+- Items per page: 16  
+- Text color: #363f44  
+- Position: Auto  
+- Align: Center  
+- Width: auto  
+- Height: auto  
+- Background: color 4  
+- Border: none  
+- Opacity: 80  
+- Radius: 10  
+- Shadow: light  
+- Padding: 10,20,10,10  
+- Margin: 20,20,20,20
+
+",50
+97372,1633,SB_WEB_BUILDER_LBA_PW_38,Check click Add to cart ở trang product detail khi không có block Featured Collection/Upsell Widget,1,,"Check click Add to cart ở trang product detail khi không có block Featured Collection/Upsell Widget 
+
+","""1. Store's information:   
+
+ - Shop: https://au-wsb-sections.onshopbase.com/   
+
+ - Account: shopbase@beeketing.net   
+
+ - Pass: Q(f!3Kx+6n;?Us%F   
+
+ 2. Setting Product widget trong App Upsell: App Upsell -> Cross-sell -> Featured Collections   
+
+ - Handpicked products: on   
+
+ - Best sellers: on   
+
+ - Recently viewed and featured products: on   
+
+ - Who bought this also bought: on   
+
+ - Cart recommendations: on   
+
+ - Products from the same collections: on   
+
+ 4. Store có collection A gồm product: A,A2,A3,A4, A5,A6 và collection B gồm product A,B1,B2,B3;  
+
+collection C gồm product A, C1, C2, C3,   
+
+collection Collection has long title to be truncated gồm product A, D1, D2, D3,   
+
+product C ko thuộc collection nào   
+
+ 5. Shop active theme Criadora   
+
+ - Customize theme Criadora   
+
+ 6. Ở Product page,   
+
+ - Section 1: chọn data source = current page, ko add block Featured Collection/ Upsell widget   
+
+7.Setting Website setting: When buyer Click Add to cart= Go to cart page 
+
+",0,0,0,0,8,187,,0,"Ngoài SF, mở product A   
+
+Click Add to cart 
+
+",,"Add được product A vào cart,   
+
+Redirect đến trang Cart page 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại webbuilder, Setting When buyer Click Add to cart= So success message   
+
+Click Save  
+
+Ngoài SF, mở product A   
+
+Click Add to cart 
+
+",,"Show success message  
+
+Add được product A vào cart, 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại webbuilder, Setting When buyer Click Add to cart= Open cart drawer   
+
+Click Save  
+
+Ngoài SF, mở product A   
+
+Click Add to cart 
+
+",,"""Add được product A vào cart, hiển thị Cart drawer 
+
+",50
+83607,1633,SB_WEB_BUILDER_LBA_PW_08,Upsell widget\_Check hiển thị layout của Upsell widget khi thực hiện resize,1,,"Check hiển thị layout của Upsell widget khi thực hiện resize
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Shop active theme Criadora  
+- Customize theme Criadora  
+- Theme có 2 section gồm có 1 row, 1 column  
++ Section 1 setting turn on page's data  
++ Section 2 setting turn off page's data và có data source = product 1
+
+",1,1,0,0,8,30,,0,"Tại section 2, click add block
+
+",,"Hiển thị list block ở Insert Panel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Widget Upsell
+
+",,"Hiển thị block Widget Upsell ở section
+
+",50
+,,,,,,,,,,,,,,,,"Setting size card = small, thực hiện resize width > 196 px, width là số chia hết cho (196px + spacing)
+
+","Spacing: 5px  
+Resize width = 804px
+
+","Hiển thị 3 product cards trên 1 row
+
+",50
+,,,,,,,,,,,,,,,,"Setting size card = large, thực hiện resize width > 360 px, width là số không chia hết cho (360px + spacing)
+
+","Spacing: 8px  
+Resize width = 1120px
+
+","- Hiển thị 4 product cards trên 1 row
+
+",50
+83608,1633,SB_WEB_BUILDER_LBA_PW_09,Upsell widget\_Check dnd block Upsell widget,1,,"Check dnd block Upsell widget
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Shop active theme Criadora  
+- Customize theme Criadora  
++ Section 2 setting có data source = product 1  
++ Section 3 setting có data source = product 15
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,9,307,,0,"Click icon (+) trên Navigation Bar
+
+",,"Hiển thị list block ở Insert Panel
+
+",50
+,,,,,,,,,,,,,,,,"Dnd block Upsell widget vào section 1
+
+",,"Chờ PM chốt là hiển thị data hay placeholder
+
+",50
+,,,,,,,,,,,,,,,,"Dnd block Upsell widget vào section 2
+
+",,"Hiển thị block Upsell widget gồm có tất cả các widget
+
+",50
+,,,,,,,,,,,,,,,,"Dnd block Accessories vào section 3
+
+",,"Hiển thị block Upsell widget gồm có tất cả các widget
+
+",50
+,,,,,,,,,,,,,,,,"Dnd block Accessories từ section 3 sang section 2
+
+",,"Block Accessories render lại data, hiển thị bộ data phù hợp với data source của section 2
+
+",50
+83609,1633,SB_WEB_BUILDER_LBA_PW_10,Upsell widget\_Check quick settings của block Upsell widget,1,,"Check quick settings của block Upsell widget
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Shop active theme Criadora  
+- Customize theme Criadora  
+- Dnd block Upsell widget vào 2 section  
++ Section 1 chứa block Upsell widget: Best sellers  
++ Section 2 chứa block Upsell widget: Handpicked product 
+
+",1,1,0,0,10,30,,0,"Tại section 1, click block Upsell widget
+
+",,"Hiển thị Quickbar settings
+
+",50
+,,,,,,,,,,,,,,,,"Chọn duplicate
+
+",,"Web front hiển thị block Upsell widget mới giống các setting và nằm ngay dưới block vừa chọn 
+
+",50
+83611,1633,SB_WEB_BUILDER_LBA_PW_12,Upsell widget\_Check remove block Upsell widget trên sidebar,1,,"Check remove block Upsell widget trên sidebar
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Shop active theme Criadora  
+- Customize theme Criadora  
+- Theme có 3 section gồm có 1 row, 1 column  
++ Section 1 setting turn on page's data  
++ Section 2 setting turn off page's data và có data source = product 1  
++ Section 3 setting turn off page's data và có data source = product 15
+
+",1,1,0,0,12,307,,0,"Click block Upsell widget
+
+",,"Hiển thị setting của block Upsell widget bên sidebar
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,"Click button Remove bên Sidebar
+
+",,"Web front: không hiển thị block Upsell widget tại section 2
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save và click button Preview
+
+",,"không hiển thị block Upsell widget tại section 2
+
+",50
+83612,1633,SB_WEB_BUILDER_LBA_PW_13,Upsell widget\_Check hiển thị products ở widget,1,,"Check hiển thị products ở widget
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget trong App Upsell: App Upsell -> Cross-sell -> Upsell widgets  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed and featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Create Handpicked products  
+- Offer's name: Best sale  
+- Target products: Product A  
+- Recommended producst: Product 1, product 2, product 3  
+4. Store có collection A gồm product: A,A2,A3,A4 và collection B gồm product B1,B2,B3; product C ko thuộc collection nào  
+5. Shop active theme Criadora  
+- Customize theme Criadora  
+6. Ở Product page,  
+- Section 1: chọn data source = current page, add lần lượt các block:  
++ Block 1: Handpicked product  
++ Block 2: Best sellers  
++ Block 3: Recently viewed and featured products  
++ Block 4:  Who bought this also bought   
++ Block 5: Products from the same collections  
+7. Ở Cart page, add block Cart recommendations
+
+",1,1,0,0,13,30,,0,"Ở webfront, ở Product page, preview Product A, check hiển thị product ở các widget
+
+",,"+ Block 1: Hiển thị 5 products ở widget Handpicked products: Product A, Product B, Product C, Product D, Product E  
++ Block 2: Hiển thị products được sắp xếp theo API best-selling  
++ Block 3: Hiển thị product được sắp xếp theo API co-view  
++ Block 4: Hiển thị product được sắp xếp theo API co-bought  
++ Block 5: Hiển thị 2  product cùng collection: Product D, Product E
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, mở Product page, product A",,"+ Block 1: Hiển thị 5 products ở widget Handpicked products: Product A, Product B, Product C, Product D, Product E  
++ Block 2: Hiển thị products được sắp xếp theo API best-selling  
++ Block 3: Hiển thị product được sắp xếp theo API co-view  
++ Block 4: Hiển thị product được sắp xếp theo API co-bought  
++ Block 5: Hiển thị 2  product cùng collection: Product D, Product E",50
+,,,,,,,,,,,,,,,,"Ngoài SF, khi chưa add product nào, mở Cart page",,"Tại widget Cart recommendations, hiển thị products được sắp xếp theo API Best-selling",50
+,,,,,,,,,,,,,,,,"Ngoài SF, add 1 product bất kì vào cart, mở Cart page",,"Tại widget Cart recommendations, hiển thị products được sắp xếp theo API Co-bought",50
+83618,1633,SB_WEB_BUILDER_LBA_PW_19,Upsell widget\_Check hiển thị products đặc biệt ở các widget,1,,"Check hiển thị products đặc biệt ở các widget
+
+","1. Store's information:  
+- Shop: https://au-wsb-sections.onshopbase.com/  
+- Account: shopbase@beeketing.net  
+- Pass: Q(f!3Kx+6n;?Us%F  
+2. Setting Product widget:  
+- Handpicked products: on  
+- Best sellers: on  
+- Recently viewed & featured products: on  
+- Who bought this also bought: on  
+- Cart recommendations: on  
+- Products from the same collections: on  
+3. Store có collection A gồm product: D,E,F  
++ Product D: bị out of stock  
+4. Shop active theme Criadora  
+- Customize theme Criadora  
+- Theme có 3 section gồm có 1 row, 1 column  
++ Section 1 setting turn on page's data  
++ Section 2 setting turn off page's data và có data source = product A1
+
+",1,1,0,0,19,30,,0,"Tại section 2, click add block
+
+",,"Hiển thị list block ở Insert Panel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Widget Upsell
+
+",,"Hiển thị block Widget Upsell ở section
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab setting, chọn type = Products from the same collections
+
+",,"Hiển thị đúng type đã chọn
+
+",50
+,,,,,,,,,,,,,,,,"Check hiển thị products ở widget Products from the same collections
+
+",,"- Hiển thị product: D, E  
+- Hiển thị product D với label Sold out  
+  
+
+
+",50
+,,,,,,,,,,,,,,,,Select product E in Upsell widget block,"product E:
+
+
+- Setting in WB:
+
+
++ Product : Do not select any variant , NOT hidden selector when options have 1 value
+
+
++ Setting Product widget same collection
+
+
+- DB : product E same collection with target product
+
+
++ Product E : has only 1 variant options ( and name/value of Product E different DEFAULT)
+
+",Go to Product details of Product E successfully,50
+,,,,,,,,,,,,,,,,Add to cart Product E,,The item add to cart success ,50
+97782,1633,cloned_f9PCFF_SB_WEB_BUILDER_LBA_PW_23,Check show review rating của product ở Upsell widget,0,,"Check show review rating của product ở Upsell widget
+
+","1. Đã kéo thả block 5 Widget product setting type tương ứng với widget best seller, same collection, co-bought, co-view, handpicked vào page product detail  
+2. Setting section có block sync datasource = current page product  
+3. Tất cả product trong shop đều có review
+
+",0,1,0,0,50,307,,0,"Ngoài SF, mở Product A -> scroll tới Upsell widget",,"Show 5 widget:  
+- Best seller  
+- Same collection  
+- Recently viewed  
+- Handpicked  
+- Who bought this also bought",50
+,,,,,,,,,,,,,,,,Check review rating của product thuộc các Upsell widget,,- Không show review rating ở product thuộc Upsell widget,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+83853,1633,SB_WEB_BUILDER_LBA_PW_23,Check hiển thị các block widget product,1,,"Check hiển thị các block widget product
+
+","1. Đã kéo thả block 5 Widget product setting type tương ứng với widget best seller, same collection, co-bought, co-view, handpicked vào page product detail  
+2. Setting section có block sync datasource = current page product  
+3. Shop có product 1, product 2
+
+",1,1,0,0,50,30,,0,"- Turn off app Upsell
+
+",,,50
+,,,,,,,,,,,,,,,,"Mở preview product 1 trong web builder
+
+",,Không hiển thị block upsell widget,50
+,,,,,,,,,,,,,,,,"- Turn on app Upsell
+
+",,,50
+,,,,,,,,,,,,,,,,"Mở preview product 1 trong web builder
+
+",,"Hiển thị các widget với state empty data  
+- default: <https://imgur.com/6bBBqkx>  
+- Selected/hover: <https://imgur.com/AzMJfpD>  
+SF: https://imgur.com/1wfBtXW
+
+",50

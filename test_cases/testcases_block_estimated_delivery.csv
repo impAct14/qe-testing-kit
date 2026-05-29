@@ -1,0 +1,16 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra việc chèn block Estimated Delivery và giá trị mặc định,,,Kiểm tra việc chèn block Estimated Delivery và giá trị mặc định,Đã mở Web Builder tại Product Page hoặc section có Product data,,,,,,,,,"1. Block được chèn thành công, hiển thị data dummy (VD: Arrive on Jun 01 - 23).
+2. Tab Design mặc định: Icon (Car), Align (Left), Radius (8), Opacity (100).
+3. Quick Bar hiển thị đầy đủ các nút: Up/Down, Duplicate, Hide, Settings, Delete.",High,,
+,,,Verify tùy chỉnh Icon (Loại và Style),,,Verify tùy chỉnh Icon (Loại và Style),Đã add block Estimated Delivery,,,,,,,,,1. Icon trên Storefront thay đổi đúng loại đã chọn.,Medium,,
+,,,Verify tùy chỉnh Text Color và Typography,,,Verify tùy chỉnh Text Color và Typography,Đã add block Estimated Delivery,,,,,,,,,1. Màu sắc được áp dụng đồng nhất cho cả Icon và toàn bộ dòng văn bản ngoài SF.,Medium,,
+,,,Verify Align và logic Resize ngang (Text wrapping),,,Verify Align và logic Resize ngang (Text wrapping),Đang chọn block Estimated Delivery,,,,,,,,,"1. Nội dung ngoài SF căn lề chính xác theo thiết lập.
+2. Khi Width nhỏ ngoài SF: Text tự động xuống dòng (wrap).",Medium,,
+,,,"Verify các Common Design settings (Radius, Border, Padding)",,,"Verify các Common Design settings (Radius, Border, Padding)",Đã add block Estimated Delivery,,,,,,,,,1. Toàn bộ style khung bao của block được áp dụng chính xác lên Storefront.,Low,,
+,,,Verify cảnh báo trong Web Builder khi thiếu dữ liệu (Alert logic),,,Verify cảnh báo trong Web Builder khi thiếu dữ liệu (Alert logic),Kéo block vào section KHÔNG có data source Product (VD: Order Tracking),,,,,,,,,"1. Alert màu vàng trong WB: 'There's no estimated delivery date. It won't show on your online store.'
+2. Block vẫn hiển thị trong WB (để edit design) nhưng bị ẩn hoàn toàn ngoài Storefront.",High,,
+,,,Verify logic hiển thị thực tế ngoài Storefront (Business Logic),,,Verify logic hiển thị thực tế ngoài Storefront (Business Logic),"Product đã có set up ETA, Buyer truy cập từ các quốc gia khác nhau",,,,,,,,,"1. Hiển thị đúng quốc gia của Buyer (Delivery to [Country]).
+2. Nếu quốc gia Buyer không hỗ trợ -> hiển thị mặc định United States (nếu US có set ETA).
+3. Nếu Start/End date trùng nhau: Hiển thị 'Arrive on [Date]'.
+4. Nếu khác tháng: Hiển thị 'Arrive on [Month] [Date] - [Month] [Date]'.",High,,
+,,,Verify logic hiển thị ETA khi giỏ hàng có nhiều sản phẩm (PlusBase/PrintBase),,,Verify logic hiển thị ETA khi giỏ hàng có nhiều sản phẩm (PlusBase/PrintBase),Giỏ hàng có ít nhất 2 sản phẩm với ETA khác nhau,,,,,,,,,1. Storefront phải hiển thị ETA của sản phẩm có thời gian giao hàng xa nhất (Sản phẩm B: May 10 - May 21).,High,,

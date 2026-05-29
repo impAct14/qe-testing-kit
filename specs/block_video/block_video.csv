@@ -1,0 +1,268 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+86805,1515,SB_WEB_BUILDER_LB_BV_12,Check setting time duration ở block video,1,,"Check setting time duration ở block video
+
+","Shop: block-video.onshopbase.com    
+Acc: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Add 1 blank section >  
+- add block Video - xóa video default
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,0,0,0,1,30,,0,"Mở tab content của block Video
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"- 2 field của setting Duration time   
++ Start at : 00:00  
++ End at 00:00  
+- Helptext: ko support End at cho vimeo video
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Input 1 video Youtube vào block Video
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)","Video https://www.youtube.com/watch?v=JtLcTYFx09E&t=273s 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)","- 2 field của setting Duration time vẫn giữa nguyên giá trị    
++ Start at : 00:00  
++ End at 00:00  
+- Helptext: ko support End at cho vimeo video
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview 
+
+",,"Video phát từ đầu đến cuối 
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị Start at và End at bất kì 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)","Start at: 500  
+End at 1000
+
+","Tự động Convert sang định dạng hh:mm:ss   
+Start at 08:20  
+End at: 16:40
+
+",50
+,,,,,,,,,,,,,,,,"- Nhập giá trị Start at /End at đúng định dạng mm:ss và trong khoảng thời gian video   
+- Click Save > Preview
+
+","Start at : 00:20  
+End at 00:40
+
+","Video bắt đầu phát từ giây thứ 20 cho đến giây 40
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị Start at vượt quá thời lượng video   
+Click Save > Preview
+
+","Start at 30:00
+
+","Video hiển thị đến cuối cùng, ko phát video
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị End at vượt quá thời lượng video   
+Click Save > Preview
+
+","End at 30:00
+
+","Video bắt đầu phát từ phút thứ 20 cho đến hết 
+
+",50
+79175,1515,SB_WEB_BUILDER_LB_BV_7,Sidebar\_Check remove block video,1,,"Check remove block video
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Page 1 đang setting Override website style = off  
+- Đã add section A gồm 1 row, 1 column, block video 1 (text nhiều dòng)  
+  
+
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,0,0,0,50,187,,0,"Click vào block video
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click button remove block
+
+",,"Preview Không hiển thị block video vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị block video vừa xóa
+
+",50
+79174,1515,SB_WEB_BUILDER_LB_BV_6,Sidebar\_Check setting data block video,1,,"Check border, opacity, shadow, background, padding, margin block video
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Page 1 đang setting Override website style = off  
+- Đã add section A gồm 1 row, 1 column, block video 1 (text nhiều dòng)  
+  
+
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,0,0,0,50,187,,0,"Click vào block video
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Setting style của block video:  
+- Width = 75%  
+- Height = 450px  
+- background có màu (có opacity)  
+- border: size M, color = màu 2   
+- opacity = 100  
+- shadow = strong  
+- padding = 3px 3px 3px 3px  
+- margin = 3px 3px 3px 3px
+
+",,"- Trên preview, hiển thị đúng như setting :  
+- Width = 75%  
+- Height = 450px  
+- background có màu (có opacity)  
+- border: size M, color = màu 2   
+- opacity = 100  
+- shadow = strong  
+- padding = 3px 3px 3px 3px  
+- margin = 3px 3px 3px 3px
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"- Hiển thị đúng như setting   
+- Width = 75%  
+- Height = 450px  
+- background có màu (có opacity)  
+- border: size M, color = màu 2   
+- opacity = 100  
+- shadow = strong  
+- padding = 3px 3px 3px 3px  
+- margin = 3px 3px 3px 3px
+
+",50
+79171,1515,SB_WEB_BUILDER_LB_BV_3,Check add link video,1,,"Check add link video
+
+","- Shop: https://wb-block-video.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A  
+- Add block video vào section A
+
+",1,1,0,0,50,30,,0,"Ở tab setting video, hover vào video > click add from URL
+
+",,"Show popup add URL  
+http://joxi.ru/p27jLKjTZ0Ynlm
+
+",50
+,,,,,,,,,,,,,,,,"- Để trống ô nhập link URL   
+- Add link
+
+",,"Show message lỗi: URL forrmat invalid. Please try another URL
+
+",50
+,,,,,,,,,,,,,,,,"- Nhập link URL không hợp lệ (khác link youtube + vimeo)   
+- Add link
+
+",,"Show message lỗi: URL forrmat invalid. Please try another URL
+
+",50
+,,,,,,,,,,,,,,,,"Click Cancel add link/close popup
+
+",,- Popup đóng,50
+,,,,,,,,,,,,,,,,"- Add link thành công khi nhập link youtube - Setting sidebar: + Custom thumbnail = upload ảnh + Alt text = có text <= 255 ký tự + Autoplay = OFF + Show player control = OFF 
+
+",,"- Upload video thành công  
+- Trên sidebar, show đúng video  
+- Trên preview show ảnh thumnail vừa upload",50
+,,,,,,,,,,,,,,,,"Click button save   
+click icon preview trên thanh bar
+
+",,"Ngoài SF, block video có:  
+- Không tự động phát video khi load page  
+- Show video với ảnh custom thumnail đã upload  
+  
+
+
+",50
+79170,1515,SB_WEB_BUILDER_LB_BV_2,Check remove link video,1,,"Check remove link video
+
+","- Shop: https://wb-block-video.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A  
+- Add block video vào section A với video default
+
+",1,1,0,0,50,30,,0,"Click vào block video > Chọn tab setting
+
+",,,50
+,,,,,,,,,,,,,,,,"- Trên sidebar, setting:  
++ Hover vào video > Click icon remove  
+  
+
+
+",,"- Remove video thành công  
+- Trên preview show ảnh video default
+
+
+- Trên sidebar, trường video có:  
++ Upload video bị disbale  
++ Link Add from URL: enable  
+http://joxi.ru/BA0J4jJiqBXEQm
+
+",50
+,,,,,,,,,,,,,,,,Click button save > click icon preview trên thanh bar,,"Ngoài SF show ảnh video default  
+http://joxi.ru/8AnY0dYHKqkoO2",50
+,,,,,,,,,,,,,,,,Click vào ảnh video default,,Không có action gì xảy ra,50
+79169,1515,SB_WEB_BUILDER_LB_BV_1,Check data mặc định khi add block video,1,,"Check data mặc định khi add block video
+
+","- Shop: https://wb-block-video.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A
+
+",1,1,0,0,50,30,,0,Click icon + trên header bar,,"Hiển thị drawer Insert block
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block video
+
+",,"- Hiển thị block video ở vị trí vừa add block + hiển thị setting block bên sidebar - Bên sidebar, tab styles: + Position = Auto + Align = center + width = 50% + height = auto + Background = none + Border = none + Opacity = 100 + Shadow = 0 + Padding = 0 0 0 0 + Margin = 0 0 0 0<http://joxi.ru/v29zJazijGwRYA>
+
+",50
+,,,,,,,,,,,,,,,,"Click vào tab setting của block video
+
+",,"- Bên sidebar, tab setting: + Video = có video default + Custom thumnail = OFF + Alt text = trống + icon chú thích + Autoplay = uncheck + icon chú thích + Show player control = checked <http://joxi.ru/gmvDenDt0xRdQA>
+
+",50
+,,,,,,,,,,,,,,,,"Hover icon chú thích cạnh Alt text
+
+",,"Hiển thị tooltip: Describe the video to make it accessible for customers using screen readers
+
+",50
+,,,,,,,,,,,,,,,,"Hover icon chú thích cạnh Autoplay
+
+",,"Hiển thị tooltip: To maintain user experience and comply with Google policy, autoplay will mute video by default.",50
+,,,,,,,,,,,,,,,,"Click button save > click icon preview trên thanh bar
+
+",,"- Ngoài SF show đúng video theo default data ở vị trí auto đã chọn: + Video Căn giữa collumn + width =1/2 collumn + Không background, border, shadow, padding, margin + Opacity = 100 [http://joxi.ru/VrwDQXDtg](http://joxi.ru/VrwDQXDtgK3jbm)K3jbm",50
+,,,,,,,,,,,,,,,,Remove video default,,Hiển thị block Video với empty data: <https://imgur.com/AHo7p5u>,50
+,,,,,,,,,,,,,,,,View ngoài SF,,https://imgur.com/gHV5jSn,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,," 
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50

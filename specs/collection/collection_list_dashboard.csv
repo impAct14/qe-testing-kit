@@ -1,0 +1,322 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+95008,1672,SB_WEB_BUILDER_LB_NCL_21,[Dashboard] Kiểm tra function search kết hợp sort collection trong dashboard,0,,"[Dashboard] Kiểm tra function search kết hợp sort collection trong dashboard
+
+","1. Shop:    
+dev: au-sort-collection.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&
+
+
+Shop có sẵn 3 collections: theo thứ tự lần lượt là  
+Collection 1: 5 products  
+Collection 2: 3 products  
+Collection 10: 0 product
+
+
+Design: https://www.figma.com/file/LtnwFZDaVWKoeAkyiyhScf/branch/GB9sXmTwlLS1Y3G0WjYZmB/ShopBase-Dashboard-3.0?type=design&node-id=17283-51761&mode=design&t=eVI9oAUNZRZby9zr-0
+
+",1,0,0,0,50,268,,0,"search collection với keyword có tồn tại
+
+","key = ""collection 1""
+
+","hiển thị list 2 collection theo thứ tự Collection 1, collection 10
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by Product count - low to high
+
+",,"hiển thị list 2 collection theo thứ tự Collection 10, collection 1
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort by Collection titile A-Z
+
+",,"hiển thị list 2 collection theo thứ tự Collection 1, collection 10
+
+",50
+,,,,,,,,,,,,,,,,"search collection với keyword có tồn tại
+
+","key: abc
+
+","Không có collection nào, hiển thị trạng thái empty  
+Tab all: You have no collections yet   
+Collections are categories you create to help your customers find products.  
+  
+Tab manual: You have no custom collections yet  
+Collections are categories you create to help your customers find products.  
+  
+Tab automation: You have no smart collections yet  
+Collections are categories you create to help your customers find products.
+
+",50
+,,,,,,,,,,,,,,,,"Chọn các option sort by
+
+",,"Không thay đổi gì, hiển thị trạng thái empty  
+Tab all: You have no collections yet   
+Collections are categories you create to help your customers find products.  
+  
+Tab manual: You have no custom collections yet  
+Collections are categories you create to help your customers find products.  
+  
+Tab automation: You have no smart collections yet  
+Collections are categories you create to help your customers find products.
+
+",50
+95007,1672,SB_WEB_BUILDER_LB_NCL_20,[Dashboard] Kiểm tra sort collection theo Most viewed,0,,"[Dashboard] Kiểm tra sort collection theo Most viewed
+
+","1. Shop:    
+dev: au-sort-collection.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&
+
+
+Shop có sẵn 3 collections được tạo lần lượt là Collection 1, Collection 2, Collection 3  
+Collection 1 = 1 lượt view  
+Collection 2 = 0 lượt view  
+Collection 3 = 0 lượt view
+
+
+Design: https://www.figma.com/file/LtnwFZDaVWKoeAkyiyhScf/branch/GB9sXmTwlLS1Y3G0WjYZmB/ShopBase-Dashboard-3.0?type=design&node-id=17283-51761&mode=design&t=eVI9oAUNZRZby9zr-0
+
+",1,0,0,0,50,42,,0,"Chọn sort theo Most viewed first
+
+",,"Reload table theo sorting mới  
+- Với những collection chưa có lượt view hoặc lượt view bằng nhau thì sẽ sort theo newly created at  
+- Các collection được sắp xếp theo thứ tự Collection có số lượng view nhiều nhất đến ít nhất: Collection 1, Collection 3, Collection 2
+
+",50
+,,,,,,,,,,,,,,,,"View collection xếp thứ 2 để vượt số view của collection thứ nhất
+
+","Add Collection 3 thêm 2 lượt
+
+","Thứ tự các collection được thay đổi theo: Collection 3, Collection 1 , Collection 2
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort theo Most viewed last
+
+",,"Reload table theo sorting mới  
+Các collection được sắp xếp theo thứ tự Collection có số lượng view ít nhất đến nhiều nhất: Collection 2, Collection 1, Collection 3
+
+",50
+,,,,,,,,,,,,,,,,"View collection xếp thứ 2 để vượt số view của collection thứ nhất
+
+","Add Collection 1 thêm 2 lượt
+
+","Thứ tự các collection được thay đổi theo: Collection 2, Collection 3, Collection 1
+
+",50
+95006,1672,SB_WEB_BUILDER_LB_NCL_19,[Dashboard] Kiểm tra sort collection theo Product count,0,,"[Dashboard] Kiểm tra sort collection theo Product count
+
+","1. Shop:    
+dev: au-sort-collection.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&
+
+
+Shop có sẵn 3 collections:   
+Collection 1: có 10 products  
+Collection 2: có 8 products  
+Collection 3: có 5 products
+
+
+Mở page collection list trong DB
+
+
+Design: https://www.figma.com/file/LtnwFZDaVWKoeAkyiyhScf/branch/GB9sXmTwlLS1Y3G0WjYZmB/ShopBase-Dashboard-3.0?type=design&node-id=17283-51761&mode=design&t=eVI9oAUNZRZby9zr-0
+
+",1,0,0,0,50,42,,0,"Chọn sort theo Product count - High to low
+
+",,"Reload table theo sorting mới  
+- Với những collection không có product hoặc = số product thì sẽ sort theo newly created at  
+- Các collection được sắp xếp theo thứ tự collections có số lượng product nhiều nhất đến ít nhất: Collection 1, Collection 2, Collection 3
+
+",50
+,,,,,,,,,,,,,,,,"Tạo thêm 1 collection
+
+","Collection 4: có 6 product
+
+","Thứ tự các collection được thay đổi theo: Collection 1, Collection 2, Collection 4, Collection 3
+
+",50
+,,,,,,,,,,,,,,,,"Add/xóa product trong collection
+
+","1. Add 3 product vào Collection 2  
+2. Xóa 3 product khỏi Collection 2
+
+","1. Thứ tự các collection được thay đổi theo: Collection 2, Collection 1, Collection 4, Collection 3  
+2. Thứ tự các collection được thay đổi theo: Collection 1, Collection 2,  Collection 4, Collection 3
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort theo Product count - Low to high
+
+",,"Reload table theo sorting mới  
+Các collection được sắp xếp theo thứ tự Collection 3ó số lượng product ít nhất đến nhiều nhất: Collection 3, Collection 4, Collection 2, Collection 1
+
+",50
+,,,,,,,,,,,,,,,,"Tạo thêm 1 collection
+
+","Collection 5 có 7 products
+
+","Thứ tự các collection được thay đổi theo: Collection 3, Collection 4, Collection 5, Collection 2, Collection 1
+
+",50
+,,,,,,,,,,,,,,,,"Add/xóa product trong collection
+
+","1. Add 2 product vào Collection 5  
+2. Xóa 2 product khỏi Collection 5
+
+","1. Thứ tự các collection được thay đổi theo:  Collection 3, Collection 4, Collection 2, Collection 5, Collection 1  
+2. Thứ tự các collection được thay đổi theo: Collection 3, Collection 4, Collection 5, Collection 2, Collection 1
+
+",50
+95005,1672,SB_WEB_BUILDER_LB_NCL_18,[Dashboard] Kiểm tra sort collection theo Date created,0,,"[Dashboard] Kiểm tra sort collection theo Date created
+
+","1. Shop:    
+dev: au-sort-collection.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&
+
+
+Shop có sẵn 3 collections được tạo từ cũ nhất đến mới nhất: Collection 1, Collection 2, Collection 3  
+Mở page collection list trong DB
+
+
+Design: https://www.figma.com/file/LtnwFZDaVWKoeAkyiyhScf/branch/GB9sXmTwlLS1Y3G0WjYZmB/ShopBase-Dashboard-3.0?type=design&node-id=17283-51761&mode=design&t=eVI9oAUNZRZby9zr-0
+
+",1,0,0,0,50,42,,0,"Chọn sort theo Date created - New to old
+
+",,"Reload table theo sorting mới  
+Các collection được sắp xếp theo thứ tự ngày tạo từ mới nhất đến cũ nhất: Collection 3, Collection 2, Collection 1
+
+",50
+,,,,,,,,,,,,,,,,"Tạo thêm 1 collection 
+
+","Collection 4
+
+","Thứ tự các collection được thay đổi theo: Collection 4, Collection 3, Collection 2, Collection 1
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort theo Date created - Old to new
+
+",,"Reload table theo sorting mới  
+Các collection được sắp xếp theo thứ tự ngày tạo từ cũ nhất đến mới nhất: Collection 1, Collection 2, Collection 3, Collection 4
+
+",50
+,,,,,,,,,,,,,,,,"Tạo thêm 1 collection 
+
+","Collection 5
+
+","Thứ tự các collection được thay đổi theo: Collection 1, Collection 2, Collection 3, Collection 4, Collection 5
+
+",50
+95004,1672,SB_WEB_BUILDER_LB_NCL_17,[Dashboard] Kiểm tra sort collection theo Collection title,0,,"[Dashboard] Kiểm tra sort collection theo Collection title
+
+","1. Shop:    
+dev: au-sort-collection.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&
+
+
+Shop có sẵn 3 collections: Collection A, Collection B, Collection C  
+Mở page collection list trong DB
+
+
+Design: https://www.figma.com/file/LtnwFZDaVWKoeAkyiyhScf/branch/GB9sXmTwlLS1Y3G0WjYZmB/ShopBase-Dashboard-3.0?type=design&node-id=17283-51761&mode=design&t=eVI9oAUNZRZby9zr-0
+
+",1,0,0,0,50,42,,0,"Chọn sort theo Collection title A - Z
+
+",,"Reload table theo sorting mới  
+- Với những collection có title trùng nhau thì sẽ sort theo newly created at  
+- Các collection được sắp xếp theo title theo thứ tự A - Z: Collection A, Collection B, Collection C
+
+",50
+,,,,,,,,,,,,,,,,"Sửa title của 1 collection
+
+","Sửa Collection A thành Collection G
+
+","Thứ tự các collection được thay đổi theo: Collection B, Collection C, Collection G
+
+",50
+,,,,,,,,,,,,,,,,"Thêm 1 collection
+
+","Collection D
+
+","Thứ tự các collection được thay đổi theo: Collection B, Collection C, Collection D, Collection G
+
+",50
+,,,,,,,,,,,,,,,,"Chọn sort theo Collection title Z - A
+
+",,"Reload table theo sorting mới  
+Các collection được sắp xếp theo title theo thứ tự Z - A: Collection G, Collection D, Collection C, Collection B
+
+",50
+,,,,,,,,,,,,,,,,"Sửa title của 1 collection
+
+","Sửa Collection G thành Collection A
+
+","Thứ tự các collection được thay đổi theo: Collection D, Collection C, Collection B, Collection A
+
+",50
+,,,,,,,,,,,,,,,,"Thêm 1 collection
+
+","Collection E
+
+","Thứ tự các collection được thay đổi theo: Collection B, Collection C, Collection D, Collection E, Collection G
+
+",50
+95003,1672,SB_WEB_BUILDER_LB_NCL_16,[Dashboard] Kiểm tra sort collection theo Best selling,0,,"[Dashboard] Kiểm tra sort collection theo Best selling
+
+","1. Shop:    
+dev: au-sort-collection.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&
+
+
+Shop có sẵn 3 collections tạo lần lượt:   
+Collection 1:  doanh số (sale count) = 2  
+Collection 2:  doanh số (sale count) = 1  
+Collection 3:  doanh số (sale count) = 0  
+Collection 4:  doanh số (sale count) = 0
+
+
+Mở page collection list trong DB
+
+
+Design: https://www.figma.com/file/LtnwFZDaVWKoeAkyiyhScf/branch/GB9sXmTwlLS1Y3G0WjYZmB/ShopBase-Dashboard-3.0?type=design&node-id=17283-51761&mode=design&t=eVI9oAUNZRZby9zr-0
+
+",1,0,0,0,50,42,,0,"Chọn sort theo Best selling
+
+",,"- Reload table theo sorting mới  
+- Với những collection ko có order (sale count) hoặc số order (sale count) = nhau thì sẽ sort theo newly created at  
+- Các collection được sắp xếp theo title theo thứ tự Tổng số lượng order (sale count) của các product trong vòng 30 ngày xếp từ cao đến thấp: Collection 1, Collection 2, Collection 4, Collection 3
+
+",50
+,,,,,,,,,,,,,,,,"Add 1 product có doanh số (sale count) = 1 vào Collection 3 
+
+",,"- Thứ tự các collection được thay đổi theo: Collection 1, Collection 3, Collection 2, Collection 4
+
+",50
+,,,,,,,,,,,,,,,,"Xóa 1 product có doanh số (sale count) = 2 khỏi Collection 1
+
+",,"Thứ tự các collection được thay đổi theo: Collection 3, Collection 2, Collection 4, Collection 1
+
+",50
+,,,,,,,,,,,,,,,,Checkout product trong collection trong collection 4 thêm 2 order,,"Thứ tự các collection được thay đổi theo: Collection 4, Collection 3, Collection 2, , Collection 1",50
+95002,1672,SB_WEB_BUILDER_LB_NCL_15,[Dashboard] Kiểm tra update UI/UX page Collection list,0,,"[Dashboard] Kiểm tra update UI/UX page Collection list 
+
+","1. Shop:    
+
+dev: au-sort-collection.myshopbase.net  
+
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&
+
+
+Shop có sẵn 5 collections
+
+
+Design: https://www.figma.com/file/LtnwFZDaVWKoeAkyiyhScf/branch/GB9sXmTwlLS1Y3G0WjYZmB/ShopBase-Dashboard-3.0?type=design&node-id=17283-51761&mode=design&t=eVI9oAUNZRZby9zr-0
+
+",1,0,0,0,50,268,,0,"Mở page collection list trong DB
+
+",,"Cả 3 tab All, Manual collections, automation collections đều có thêm dropdown Sort by, default chọn Best selling https://drive.google.com/file/d/1Ut4U8Baz6AvNJu0EEUY4Uqg9Lc2dk3g3/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Click btn dropdown Sort by
+
+",,"Hiển thị list các option sort, option Best selling ở trạng thái selected  
+
+https://drive.google.com/file/d/1Odhtq\_uI-GKwJmElPemvaKAK5\_sfChP8/view?usp=drivesdk
+
+",50

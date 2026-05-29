@@ -1,0 +1,4535 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+81615,1703,SB_WEB_BUILDER_PRD_45,Verify hiển thị UI default khi add mới block product media layout Grid,0,,"Verify hiển thị UI default khi add mới block product media layout Grid
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Shop có product có 10 media bao gồm:    
+
+
++ Dạng ảnh:  <https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6_MLLdopg_MbIwsQ4Cd?usp=sharing>     
+
+
++ Dạng gif: <https://drive.google.com/file/d/1_rAN1vXPOVcq_x5Y3QNFgmOySkMDVmu3/view?usp=sharing>     
+
+
++ Dạng video: <https://drive.google.com/file/d/18xNunWyvUMpDOZcSRx8o2I_4kMboHwS2/view?usp=sharing>   
+  
+Design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&mode=design&t=aBbs2PGM0eyznqMi-0>  
+  
+- Vào web builder, mở trang product page  
+- Xoá block product gallery (nếu có)  
+- Insert lại block gallery  
+  
+
+
+",1,0,0,0,1,42,186,0,"Tại tab Design. Check trạng thái default tab Design 
+
+",,"Tại tab styles hiển thị 2 block:    
+
+
++ Block ITEMS có các setting style:    
+
+
+Layout: dạng droplist có các option layout để chọn:  Carousel, Mix, Grid    
+
+
+Item radius: Default là 0    
+
+
++ Block COMMON có các setting mặc định:    
+
+
+Position: Auto    
+
+
+Align: mặc định căn giữa    
+
+
+Width: 50%    
+
+
+Background: none    
+
+
+Boder: none    
+
+
+Opacity: 100    
+
+
+Radius: 0 
+
+
+Shadow: None    
+
+
+Padding: 0, 0, 0, 0    
+
+
+Margin: 0, 0, 0, 0
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Content. Check trạng thái default tab Content 
+
+",,"Hiển thị mặc định 3 setting: https://imgur.com/puJN6Gv
+
+
++ Variant source: Mặc định connect với data source của product     
+
+
++ Media ratio: Dạng drop list với các option: Square, Portrait, Landscape. Hover vào tường media ratio hiển thị tool tip tương ứng  https://imgur.com/LYuRXMe   
+
+
++ Photo list hiển thị dạng droplist với 2 option: All photo, Only show variant photo: https://imgur.com/o4NpHxC
+
+
+Với trường hợp chưa connect được với data source của product. Hiển thị msg báo: 'This is a sample data. To display data from your product.  **Please connect your section to a product**"".   
+https://imgur.com/G46DLfC
+
+",50
+,,,,,,,,,,,,,,,,"Check hiển thị ảnh tại preview
+
+",,"Hiển thị đầy đủ tất cả các ảnh, default 2 ảnh trên 1 hàng. <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22199%3A381765&t=oGoF6TTXBOvJLaW8-4> 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 ảnh
+
+",,"Hiển thị preview dạng view gallery: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=24602-420834&t=iM1YVmy7daWZw5x2-4>  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 video
+
+",,"Hiển thị preview dạng view video: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386509&t=qvOyYu34vpkyqfjh-4>
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 gif
+
+",,"Hiển thị preview dạng view gif: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386046&t=qvOyYu34vpkyqfjh-4>
+
+",50
+,,,,,,,,,,,,,,,,"Edit product để product có 20 ảnh
+
+",,"chỉ hiển thị 10 product và  button redirect đến View all với label `View&nbsp;all&nbsp;{{number}}&nbsp;items`
+
+",50
+,,,,,,,,,,,,,,,,"Click button View all
+
+",,"Redirect đến luồng view gallery: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=24602-420834&t=iM1YVmy7daWZw5x2-4>       
+
+
+  
+
+
+**Desktop preview:**
+
+
+Max width: 80% preview area    
+
+
+Max height: 90% preview area
+
+
+**Thumbnail area:**    
+
+
+Width: Hug content theo số lượng thumbnail items.    
+
+
+Khi số lượng thumbnail vượt quá width của window -> width 100%, thubmail item clip content    
+
+
+Height fixed: 56px    
+
+
+Thumbnail item:     
+
+
+Fixed Height 40 px      
+width auto theo ratio.
+
+",50
+,,,,,,,,,,,,,,,,"Check preview với product không có ảnh thumbnail <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Dashboard-Shopbase-Creator?node-id=26876-439119&t=1jZxpYyVPVhfV4nv-4>   
+https://imgur.com/a/adHK7Et
+
+",,,50
+81616,1703,SB_WEB_BUILDER_PRD_46,Verify Edit Content của layout Grid,0,,"Verify Edit Content của layout Grid
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Product page> Add mới product > Design sale page > Apply Blank page -> add blank section, add 1 product page    
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)  
+
+
+- Product có 20 media trong đó có: 1 media dạng video: https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6\_MLLdopg\_MbIwsQ4Cd  1 media dạng gif: https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6\_MLLdopg\_MbIwsQ4Cd 
+
+",1,0,0,0,2,42,186,0,"Tại tab Content. Check trạng thái default tab Content 
+
+",,"Hiển thị mặc định 3 setting: https://imgur.com/puJN6Gv  
+  
++ Variant source: Mặc định connect với data source của product       
+  
++ Media ratio: Dạng drop list với các option: Square, Portrait, Landscape. Hover vào tường media ratio hiển thị tool tip tương ứng  https://imgur.com/LYuRXMe     
+  
++ Photo list hiển thị dạng droplist với 2 option: All photo, Only show variant photo: https://imgur.com/o4NpHxC  
+  
+Với trường hợp chưa connect được với data source của product. Hiển thị msg báo: 'This is a sample data. To display data from your product.  Please connect your section to a product"".   
+https://imgur.com/G46DLfC
+
+",50
+,,,,,,,,,,,,,,,,"connect data source của section chứa block khác product
+
+",,"WB:    
++ Default: <https://imgur.com/TJbRvxN>  
++ Selected/hover: <https://imgur.com/81DbS5Z>  
+SF: <https://imgur.com/O6hXfbF>
+
+",50
+,,,,,,,,,,,,,,,,"connect data source của section chứa block với 1 product
+
+",,"Render thành công với data source của product, block tự động bind với biến. Hiển thị preview list media ảnh của product
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Media ratio. Hover vào từng loại ratio
+
+",,"Hover vào tường media ratio hiển thị tool tip tương ứng. Mặc định chọn dạng square 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn ratio portrait 3:4 
+
+",,"Tại preview hiển thị list ảnh của product kích thước dạng 3:4 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn ratio Landscape 16:9
+
+",,"Tại preview hiển thị list ảnh của product kích thước dạng 16:9 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab photo list. Check trạng thái default
+
+",,"Hiển thị drop list 2 option All photos và Only show variant photos. Mặc định chọn All photos 
+
+",50
+,,,,,,,,,,,,,,,,"Tại menu photo list, Chọn hiển thị all photo  
+Save setting",,"Tại preview hiển thị toàn bộ media của product.  
+- Riêng với campaign: trường hợp camp >500 variant, nếu chọn All photo thì webfront, sf vẫn chỉ hiển thị image theo variant.",50
+,,,,,,,,,,,,,,,,"Click vào Show all 20 items để đi đến màn preview tất cả media. Tại preview, Swipe chuyển giữa các media tại preview 
+
+",,"Swipe lần lượt giữa các media, đến media cuối cùng chuyển tiếp sẽ ra media đầu tiên    
+
+
+Preview ảnh: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22319%3A384327&t=X12qPbSHvXong14k-4>     
+
+
+Preview video: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386509&t=X12qPbSHvXong14k-4>     
+
+
+Preview gif: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386045&t=X12qPbSHvXong14k-4> 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào media video
+
+",,"click mở video ở model và không phát video, click thì phát video
+
+",50
+,,,,,,,,,,,,,,,,"Save setting tại web builder. Đi đến webfront của product   -> Swipe chuyển giữa các media    
+
+",,"Swipe lần lượt giữa các media, đến media cuối cùng chuyển tiếp sẽ ra media đầu tiên
+
+",50
+,,,,,,,,,,,,,,,,Chon varriant và chọn Only show variant,,Tại preview chỉ hiển thị ảnh là variant của product,50
+,,,,,,,,,,,,,,,,"Tại menu photo list, Chọn hiển thị only show variant photo > click chọn variant variant có ảnh",,variant có ảnh: Tại preivew chỉ show những media của product  variant,50
+,,,,,,,,,,,,,,,,"Tại menu photo list, Chọn hiển thị only show variant photo > click chọn variant variant ko ảnh",,variant ko ảnh: Tại preivew show toàn bộ media của product,50
+81618,1703,SB_WEB_BUILDER_PRD_48,Verify Edit Styles layout grid block Gallery,0,,"Verify Edit Styles layout grid block Gallery
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+ 
+
+
+  
+  
+
+
+
+- Product A có 9 media. Data media: <https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6_MLLdopg_MbIwsQ4Cd?usp=sharing>   
+- Vào theme của New Ecom: Themes -> chọn page Product detail  với Preview = product  A
+
+",1,0,0,0,4,42,186,0,"  Kéo block Product Gallery vào 1 section mới với data source = Current page
+
+",,"Show default image là product A, với Layout = Carousel",50
+,,,,,,,,,,,,,,,,"Check trạng thái default tab Styles
+
+",,"Tại tab styles hiển thị 2 block:      
+  
++ Block ITEMS có các setting style:      
+ Layout: Carousel,   Grid, Mix, default = Carousel  
+Item radius: Default là 0    
+    
++ Block COMMON có các setting mặc định:      
+Position: Auto      
+Align: mặc định căn giữa      
+Width: 50 %      
+Background: none      
+Boder: none      
+Opacity: 100      
+Radius: 0      
+Shadow: None      
+Padding: 0, 0, 0, 0      
+Margin: 0, 0, 0, 0
+
+",50
+,,,,,,,,,,,,,,,,"Click menu Layout, tại layout Grid     
+
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=22201-385410&t=6pvnY8iz2qIyrxE9-4>
+
+",,"Default setting 2 product trên 1 hàng <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=22201-385410&t=6pvnY8iz2qIyrxE9-4>       
+Default khoảng cách giữa các image là 16 px  
+
+",50
+,,,,,,,,,,,,,,,,"Tai menu Layout, chọn layout Grid: 1 items per row
+
+",,"Hiển thị list ảnh của product, mỗi một hàng hiển thị 1 ảnh    
+
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=22201-385410&t=6pvnY8iz2qIyrxE9-4> 
+
+",50
+,,,,,,,,,,,,,,,,"Tai menu Layout, chọn layout Grid: 2 items per row
+
+",,"- Hiển thị list ảnh của product, mỗi một hàng hiển thị 2 ảnh    
+
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=22201-385410&t=6pvnY8iz2qIyrxE9-4>     
+
+
+- Hàng cuối cùng hiển thị 1 product bên trái    
+
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=22201-385410&t=6pvnY8iz2qIyrxE9-4> 
+
+",50
+,,,,,,,,,,,,,,,,"Edit spacing giữa các ảnh về 0 px
+
+",,"Tại preview hiển thị ảnh cạnh nhau (cách nhau 0 px)
+
+",50
+,,,,,,,,,,,,,,,,"Edit spacing giữa các ảnh thành 80 px
+
+",,"Tự động chọn về max rang là 56 px. Preview hiển thị ảnh cách nhau 56 px 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn vào files item. Nhập giá trị radius
+
+","radius = 10 px
+
+","Tại preview radius của ảnh thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Edit common setting tại block Gallery:    
+
+
+ 
+
+","Position = Auto    
+
+
+Algin: căn phải    
+
+
+Width: 560px    
+
+
+Background = click background từ device    
+
+
+Border = 2 px    
+
+
+Opacity = 50%    
+
+
+Radius = 10 px    
+
+
+Shadow = hard    
+
+
+Padding = 30, 30, 30, 30    
+
+
+Margin = 30, 30, 30, 30
+
+","Tại preview thay đổi tương ứng với setting bên sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Edit các common setting của 1 block:    
+
+
+ 
+
+","Position = Auto    
+
+
+Algin: căn giữa    
+
+
+Width: 650px    
+
+
+Background = click background từ device    
+
+
+Border = 20 px    
+
+
+Opacity = 150%    
+
+
+Radius = 5 px    
+
+
+Shadow =  hard    
+
+
+Padding = 25, 25, 25, 25    
+
+
+Margin = 30, 30, 30, 30
+
+","Tại preview thay đổi tương ứng với setting bên sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Edit các common setting của 1 block:    
+
+
+ 
+
+","Position = manual    
+
+
+Algin: căn trái    
+
+
+Width: 100px    
+
+
+Background = click background từ device    
+
+
+Border = 10 px    
+
+
+Opacity = 100%    
+
+
+Radius = 15 px    
+
+
+Shadow =  hard    
+
+
+Padding = 30, 30, 30, 30    
+
+
+Margin = 25, 25, 25, 25
+
+","Tại preview thay đổi tương ứng với setting bên sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Edit product để product chỉ còn lại 1 media => Save. Tai menu Layout, chọn layout Grid: 1 items per row
+
+",,"Hiển thị 1 product trên 1 hàng    
+
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=22199-381765&t=6pvnY8iz2qIyrxE9-4>
+
+",50
+,,,,,,,,,,,,,,,,"Tai menu Layout, chọn layout Grid: 2 items per row => Save
+
+",,"Hiển thị 1 product góc trái trên 1 hàng    
+
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=22199-381765&t=6pvnY8iz2qIyrxE9-4>
+
+",50
+81619,1703,SB_WEB_BUILDER_PRD_49,Verify resize block Product Gallery layout grid,0,,"Verify resize block Product Gallery layout grid
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Product page> Add mới product > Design sale page > Apply Blank page -> add blank section, add 1 product page  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)
+
+",1,0,0,0,5,42,186,0,"Tại Action bar, click Insert Panel. Insert block Product Gallery-> Chọn layout dạng Grid  
+
+","product: Test block Media
+
+",,50
+,,,,,,,,,,,,,,,,"Resize height của block Product Gallery
+
+",,"Không resize đc height
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block Product Gallery< min width = 320 px
+
+","width = 200 px
+
+","- Khi resize chạm min-width    
+
+
+-> Clip content đến (width đổi thành 200, có thể scroll nội dung của ảnh trang ảnh đã clip)  
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block Product Gallery < 40 px
+
+","kéo thả width = 10 px
+
+","Clip content đến 20px (width đổi thành 20px)
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block Product Gallery> min width = 320 px
+
+","width = 500 px
+
+","- Tại preview mặc định resize width thay đổi tương ứng với setting    
+
+
+- Khi resize: Thay đổi width của image.Ratio không thay đổi.
+
+",50
+,,,,,,,,,,,,,,,,"Set product per row và resize
+
+","1-2
+
+","Block sẽ resize đến min width 320px, nếu tiếp tục resize hẹp thì sẽ clip content
+
+",50
+81820,1703,SB_WEB_BUILDER_PRD_51,Verify behavior của block Media layout Grid trên webfront,0,,"Verify behavior của block Media layout Grid trên webfront
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Shop có sẵn các loại product:  
++ Không có ảnh  
++ Có 1 ảnh  
++ Có 2 ảnh  
++ Có 3 ảnh
+
+
+- Vào web builder, mở trang product page  
+- Xoá block product gallery (nếu có)  
+- Insert lại block gallery, chọn layout Grid
+
+
+- Product có 3 media bao gồm:      
++ Dạng ảnh:  <https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6_MLLdopg_MbIwsQ4Cd?usp=sharing>        
++ Dạng gif: <https://drive.google.com/file/d/1_rAN1vXPOVcq_x5Y3QNFgmOySkMDVmu3/view?usp=sharing>         
++ Dạng video: <https://drive.google.com/file/d/18xNunWyvUMpDOZcSRx8o2I_4kMboHwS2/view?usp=sharing>       
+
+",1,0,0,0,6,42,186,0,"Click vào block product gallery, chọn product
+
+",product: product w many images,"Hiển thị layout preview media của product dạng Grid với default với 2 ảnh trên 1 hàng: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=22199-381765&t=6pvnY8iz2qIyrxE9-4>
+
+",50
+,,,,,,,,,,,,,,,,"Click vào variant video
+
+",,"Tại preview, mở video ở modal, chưa phát video, click thì phát video
+
+",50
+,,,,,,,,,,,,,,,,"Click vào variant gif
+
+",,"Tại preview, mở video ở modal và play gif ngay lập tức 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn variant S, Red ở variant picker
+
+",,"Ảnh của variant S, Red được đẩy lên đầu tiên
+
+",50
+,,,,,,,,,,,,,,,,"Chọn variant S, Green ở variant picker
+
+",,"Ảnh của variant S, Green được đẩy lên đầu tiên
+
+",50
+,,,,,,,,,,,,,,,,"Click tich chọn vào Auto select first variant trong product setting  => Save 
+
+",,"Tại phần preview hiển thị ảnh của varant đầu tiên (S, Red)
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 ảnh variant đang được hiển thị ở preview
+
+",,"Hiển thị view gallery, hiển thị ảnh full, và các media còn lại khác phía dưới 
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn 1 media khác phía dưới
+
+",,"Hiển thị view gallery, hiển thị ảnh full, và các media còn lại khác phía dưới 
+
+",50
+81821,1703,SB_WEB_BUILDER_PRD_53,Verify hiển thị UI default khi add mới block product media layout mix,0,,"Verify hiển thị UI default khi add mới block product media layout mix
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
+  
+- Shop có sẵn các loại product:  
++ Không có ảnh  
++ Có 1 ảnh  
++ Có 2 ảnh  
++ Có 3 ảnh  
++ Có 4 ảnh  
++ Có 5 ảnh  
++ Có trên 20 ảnh
+
+
+- Vào web builder, mở trang product page  
+- Xoá block product gallery (nếu có)  
+- Insert lại block gallery, chọn layout Mix
+
+",1,0,0,0,10,42,71,0,"Tại tab Design. Check trạng thái default tab Design
+
+",,"Tại tab Design hiển thị 2 block:    
+
+
++ Block ITEMS có các setting style:    
+
+
+Layout: dạng droplist có các option layout để chọn: Carousel (Default with Thumbnail type), Mix, Grid    
+
+
+Item radius: Default là 0    
+
+
++ BLOCK GALLERY có các setting mặc định:    
+
+
+Position: Auto    
+
+
+Align: mặc định căn giữa    
+
+
+Width: 50%
+
+
+Background: none    
+
+
+Boder: none    
+
+
+Opacity: 100    
+
+
+Radius: 0  
+
+
+Shadow: None    
+
+
+Padding: 0, 0, 0, 0    
+
+
+Margin: 0, 0, 0, 0
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Content. Check trạng thái default tab Content
+
+",,"Hiển thị mặc định 3 setting: https://imgur.com/puJN6Gv  
+  
++ Variant source: Mặc định connect với data source của product       
+  
++ Media ratio: Dạng drop list với các option: Square, Portrait, Landscape. Hover vào tường media ratio hiển thị tool tip tương ứng  https://imgur.com/LYuRXMe     
+  
++ Photo list hiển thị dạng droplist với 2 option: All photo, Only show variant photo: https://imgur.com/o4NpHxC  
+  
+Với trường hợp chưa connect được với data source của product. Hiển thị msg báo: 'This is a sample data. To display data from your product.  Please connect your section to a product"".   
+https://imgur.com/G46DLfC
+
+",50
+,,,,,,,,,,,,,,,,"1. Chọn lần lượt các ảnh từ không có ảnh tới có nhiều ảnh  
+  
+
+
+","Product:  
+- 0 ảnh  
+- 1 ảnh  
+- 2 ảnh  
+- 3 ảnh  
+- 4 ảnh  
+- 5 ảnh  
+- 45 ảnh","- Với sản phẩm không có ảnh: wb hiển thị placeholder <https://capture.dropbox.com/IeLdmZ6gOjokCxZY>   
+- Với sản phẩm có ảnh: Preview WB hiển thị tương ứng với số lượng sản phẩm tại design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/FXahlXvBd34a276bsQI5nK/Website-Builder?node-id=22102%3A443691&mode=dev> 
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt các sản phẩm ngoài SF
+
+","Product:  
+- 0 ảnh  
+- 1 ảnh  
+- 2 ảnh  
+- 3 ảnh  
+- 4 ảnh  
+- 5 ảnh  
+- 45 ảnh
+
+","- Với sản phẩm không có ảnh: wb hiển thị placeholder <https://capture.dropbox.com/IeLdmZ6gOjokCxZY>   
+- Với sản phẩm có ảnh: Preview WB hiển thị tương ứng với số lượng sản phẩm tại design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/FXahlXvBd34a276bsQI5nK/Website-Builder?node-id=22102%3A443691&mode=dev> 
+
+",50
+,,,,,,,,,,,,,,,,"Click button View all 
+
+",,"Redirect đến luồng view gallery: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22319%3A384327&t=X12qPbSHvXong14k-4>     
+
+
+Desktop preview:  
+
+
+Max width: 80% preview area    
+
+
+Max height: 90% preview area  
+
+
+Thumbnail area:       
+
+
+Width:      
+
+
+Hug content theo số lượng thumbnail items.      
+
+
+Khi số lượng thumbnail vượt quá width của window -> width 100%, thubmail item clip content      
+
+
+Height fixed: 100px      
+
+
+Thumbnail item:       
+
+
+Fixed width 56px      
+
+
+Height auto theo ratio
+
+",50
+81822,1703,SB_WEB_BUILDER_PRD_54,Verify Edit Content của layout Mix,0,,"Verify Edit Content của layout Mix
+
+","- Shop: https://wb-block-button.onshopbase.com/      
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
+
+
+- Shop có sẵn các loại product:  
++ Không có ảnh  
++ Có 1 ảnh  
++ Có 2 ảnh  
++ Có 3 ảnh  
++ Có 4 ảnh  
++ Có 5 ảnh  
++ Có trên 20 ảnh
+
+
+- Vào web builder, mở trang product page  
+- Xoá block product gallery (nếu có)  
+- Insert lại block gallery, chọn layout Mix
+
+",1,0,0,0,11,42,71,0,"Click chọn Media ratio. Hover vào từng loại ratio 
+
+",,"Hover vào tường media ratio hiển thị tool tip tương ứng. Mặc định chọn dạng square  
+
+",50
+,,,,,,,,,,,,,,,,"Chọn ratio portrait 3:4 
+
+",,"Tại preview hiển thị list ảnh của product kích thước dạng 3:4. Các ảnh thay đổi kích thước theo tỉ lệ 3:4 (cả ảnh lớn và ảnh nhỏ)  
+
+",50
+,,,,,,,,,,,,,,,,"Chọn ratio Landscape 16:9
+
+",,"Tại preview hiển thị list ảnh của product kích thước dạng 16:9. Các ảnh thay đổi kích thước theo tỉ lệ 19:6 ( cả ảnh lớn và ảnh nhỏ)  
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab photo list. Check trạng thái default
+
+",,"Hiển thị drop list 2 option All photos và Only show variant photos. Mặc định chọn All  
+
+",50
+,,,,,,,,,,,,,,,,"Tại menu photo list, Chọn hiển thị all photo  
+Save setting
+
+",,"Tại preview hiển thị toàn bộ media của product
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Show all 20 items để đi đến màn preview tất cả media. Tại preview, Swipe chuyển giữa các media tại preview 
+
+",,"Swipe lần lượt giữa các media, đến media cuối cùng chuyển tiếp sẽ ra media đầu tiên      
+
+
+Preview ảnh: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=24449%3A426136&t=rY9mhfcDPZAvUnRi-4>       
+
+
+Preview video: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386509&t=rY9mhfcDPZAvUnRi-4>       
+
+
+Preview gif: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386045&t=rY9mhfcDPZAvUnRi-4> 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào media video
+
+",,"Mở video ở model và không phát video, click thì phát video
+
+",50
+,,,,,,,,,,,,,,,,"Save setting tại web builder. Đi đến webfront của product -> Swipe chuyển giữa các media 
+
+",,"Swipe lần lượt giữa các media, đến media cuối cùng chuyển tiếp sẽ ra media đầu tiên
+
+",50
+,,,,,,,,,,,,,,,,"Tại menu photo list, Chọn hiển thị all photo
+
+",,"Tại preview hiển thị toàn bộ media của product   
+  
+- Riêng với campaign: trường hợp camp >500 variant, nếu chọn All photo thì webfront, sf vẫn chỉ hiển thị image theo variant.
+
+",50
+,,,,,,,,,,,,,,,,"Tại menu photo list, Chọn hiển thị only show variant photo > click chọn variant variant có ảnh
+
+",,"variant có ảnh: Tại preivew chỉ show những media của product  variant
+
+",50
+,,,,,,,,,,,,,,,,"Tại menu photo list, Chọn hiển thị only show variant photo > click chọn variant variant không có ảnh
+
+",,"variant ko ảnh: Tại preivew show toàn bộ media của product
+
+",50
+81824,1703,SB_WEB_BUILDER_PRD_56,Verify Edit tab Design layout Mix block Gallery,0,,"Verify Edit tab Design layout Mix block Gallery
+
+","- Shop: https://wb-block-button.onshopbase.com/      
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
+
+
+- Product page> Add mới product > Design sale page > Apply Blank page -> add blank section, add 1 product page có 4 media  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product) -> 
+
+
+Tại Action bar, click Insert Panel. Insert block Media       
+
+
+-> Chọn layout dạng Mix 
+
+",1,1,0,0,13,42,71,0,Check trạng thái default tab Design và layout image hiển thị tại block gallary,"product: Test block Media
+
+","1. Hiển thị preview list media của product dạng mix
+
+
+Default hàng đầu tiên có 1 media đầu tiên (width = 100%) , hàng thứ 2 chứa 2 media tiếp theo (width = 50%), hàng thứ 3 có 1 media đâu tiên (width = 100%)       
+
+
+Default khoảng cách giữa các image là 16 px , min rang: 0x, max: 56 px 
+
+
+  
+2. Tại tab styles hiển thị 2 block:      
+  
++ Block ITEMS có các setting style:      
+ Layout: Carousel,   Grid, Mix, default = Carousel  
+Item radius: Default là 0    
+    
++ Block COMMON có các setting mặc định:      
+Position: Auto      
+Align: mặc định căn giữa      
+Width: 50 %      
+Background: none      
+Boder: none      
+Opacity: 100      
+Radius: 0      
+Shadow: None      
+Padding: 0, 0, 0, 0      
+Margin: 0, 0, 0, 0
+
+",50
+,,,,,,,,,,,,,,,,"Edit spacing giữa các ảnh về 0 px
+
+",,"Tại preview hiển thị ảnh cạnh nhau (cách nhau 0 px)
+
+",50
+,,,,,,,,,,,,,,,,"Edit spacing giữa các ảnh thành 80 px
+
+",,"Tự động chọn về max rang là 56 px. Preview hiển thị ảnh cách nhau 56 px 
+
+",50
+,,,,,,,,,,,,,,,,"Click menu Item radius. Kéo process bar: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22199%3A381768&t=oGoF6TTXBOvJLaW8-4> 
+
+",,"Giá trị item radius tăng /giảm tưng ứng
+
+",50
+,,,,,,,,,,,,,,,,"Chọn vào files item. Nhập giá trị radius
+
+","radius = 10 px
+
+","Tại preview radius của ảnh thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Edit common setting tại block Gallery:  Position = Auto       
+
+
+Algin: căn phải      
+
+
+Width: 500px      
+
+
+Background = click background từ device      
+
+
+Border = 2 px      
+
+
+Opacity = 50%      
+
+
+Radius = 10 px      
+
+
+Shadow = strong      
+
+
+Padding = 30, 30, 30, 30      
+
+
+Margin = 30, 30, 30, 30
+
+",,"Tại preview thay đổi tương ứng với setting bên sidebar. Kích thước các ảnh trong block giảm nhưng vẫn giữ tỉ lệ 4: 3  
+
+",50
+81825,1703,SB_WEB_BUILDER_PRD_57,Verify resize product Media layout mix block Gallery,0,,"Verify resize product Media layout mix block Gallery
+
+","- Shop: https://wb-block-button.onshopbase.com/      
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
+
+
+- Product page> Add mới product > Design sale page > Apply Blank page -> add blank section, add 1 product page có 5 media  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product) -> Tại Action bar, click Insert Product Gallery -> Chọn layout dạng Mix
+
+",1,1,0,0,14,42,71,0,"Resize width của block media > min width = 320 px  
+1. Verify block preview  
+2. Verify block Sf
+
+","width = 400 px
+
+","Tại preview width của block là 400 px
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block media < min width = 320 px  
+1. Verify block preview  
+2. Verify block Sf
+
+","width = 200 px
+
+","- Khi resize chạm min-width      
+
+
+> Clip content width là 250px . Scroll vào content hiển thị đầy đủ ảnh 
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block media < 20 px  
+1. Verify block preview  
+2. Verify block Sf
+
+","width = 10 px
+
+","Tự động resize về 20 px.     
+
+
+-> Clip content. Scroll vào content hiển thị đầy đủ content 
+
+",50
+81827,1703,SB_WEB_BUILDER_PRD_59,Verify behavior của block Gallery layout Mix trên webfront,0,,"Verify behavior của block Gallery layout Mix trên webfront
+
+","- Shop: https://wb-block-button.onshopbase.com/      
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
+
+
+- Product page> Add mới product > Design sale page > Apply Blank page -> add blank section, add 1 product page  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)      
+
+
+- Product có 3 media bao gồm:      
+
+
++ Dạng ảnh:  <https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6_MLLdopg_MbIwsQ4Cd?usp=sharing>         
+
+
++ Dạng gif: <https://drive.google.com/file/d/1_rAN1vXPOVcq_x5Y3QNFgmOySkMDVmu3/view?usp=sharing>         
+
+
++ Dạng video: <https://drive.google.com/file/d/18xNunWyvUMpDOZcSRx8o2I_4kMboHwS2/view?usp=sharing>         
+
+
++ Có các variant picker: blue, yellow, red, black
+
+",0,0,0,0,16,10,186,0,"Tại Action bar, click Insert Panel. Insert block Media   -> Chọn layout dạng Mix  => Save 
+
+","product: Test block Media
+
+","Hiển thị layout preview media của product dạng Mix   <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22233%3A388881&t=bCdybYKgaYZ3PC7h-4>
+
+",50
+,,,,,,,,,,,,,,,,"Click vào variant video
+
+
+1. check preview trong WB (click 2 lần vào video)
+
+
+2. click preview on SF
+
+
+3. check product detail ngoaif SF
+
+",,"Tại preview, mở video ở model và play video ngay lập tức  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào variant gif
+
+
+1. check preview trong WB (click 2 lần vào video)
+
+
+2. click preview on SF
+
+
+3. check product detail ngoaif SF
+
+",,"Tại preview, mở video ở model và play gif ngay lập tức  
+
+",50
+,,,,,,,,,,,,,,,,"Chọn variant A ở variant picker
+
+
+1. check preview trong WB 
+
+
+2. click preview on SF
+
+
+3. check product detail ngoaif SF
+
+","variant: blue
+
+","Variant được chọn được đẩy lên vị trí đầu tiên
+
+",50
+,,,,,,,,,,,,,,,,"Chọn variant B khác variant vừa chọn 
+
+
+1. check preview trong WB
+
+
+2. click preview on SF
+
+
+3. check product detail ngoaif SF
+
+","variant : yellow
+
+","Ảnh của variant thứ 2 hển thị lên vị tri đầu tiên, ảnh variant A được chuyển sang bên phải của variant B   
+
+",50
+,,,,,,,,,,,,,,,,"Click tich chọn vào Auto select first variant trong product setting  => Save 
+
+
+1. check preview trong WB
+
+
+2. click preview on SF
+
+
+3. check product detail ngoaif SF
+
+",,"Tại phần preview hiển thị ảnh của varant đầu tiên
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 ảnh variant đang được hiển thị ở preivew 
+
+
+1. check preview trong WB
+
+
+2. click preview on SF
+
+
+3. check product detail ngoaif SF
+
+",,"Hiển thị view gallery, hiển thị ảnh full, và các media khác phía dưới 
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn 1 media khác phía dưới
+
+
+1. check preview trong WB
+
+
+2. click preview on SF
+
+
+3. check product detail ngoaif SF
+
+",,"Hiển thị view gallery, hiển thị ảnh full, và các media khác phía dưới 
+
+",50
+81994,1703,SB_WEB_BUILDER_PRD_60,Verify hiển thị UI default khi add mới block product media layout Carousel,0,,"Verify hiển thị UI default khi add mới block product media layout Carousel
+
+","- Shop: [https://wb-block-button.onshopbase.com/](https://manual-block-gallery.onshopbase.com/)    
+
+
+- Acc: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x     
+
+
+  
+
+
+- Shop có đa dạng product từ 0 đến nhiều media (0, 1, 2, 3, 4, 5, 45), có product gồm media dạng gif và video  
+- File csv product: <https://drive.google.com/file/d/19wLIa64qISs_-E5gskrXvvAcXORnB-gN/view?usp=drive_link>   
+  
+Design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&mode=design&t=aBbs2PGM0eyznqMi-0>  
+  
+- Vào web builder, mở trang product page  
+- Xoá block product gallery (nếu có)  
+- Insert lại block gallery, chọn layout carousel
+
+",1,0,0,0,20,42,186,0,"Tại tab Design. Check trạng thái default tab Design 
+
+",,"Tại tab Design hiển thị 2 block:      
+
+
++ Block ITEMS có các setting style:      
+
+
+Layout: dạng droplist có các option layout để chọn: Grid, Carousel (Default with Thumbnail type), Mix       
+
+
+Item radius: Default là 0      
+
+
++ BLOCK GALLERY có các setting mặc định:      
+
+
+Position: Auto      
+
+
+Align: mặc định căn giữa      
+
+
+Width: 50%     
+
+
+Height: Auto      
+
+
+Background: none      
+
+
+Boder: none      
+
+
+Opacity: 100      
+
+
+Radius: 0     
+
+
+Shadow: None      
+
+
+Padding: 0, 0, 0, 0      
+
+
+Margin: 0, 0, 0, 0
+
+",50
+,,,,,,,,,,,,,,,,"Chọn layout Carousel => Save. Tại tab Content. Check trạng thái default tab Content 
+
+",,"  
+Hiển thị mặc định 3 setting: https://imgur.com/puJN6Gv  
+  
++ Variant source: Mặc định connect với data source của product       
+  
++ Media ratio: Dạng drop list với các option: Square, Portrait, Landscape. Hover vào tường media ratio hiển thị tool tip tương ứng  https://imgur.com/LYuRXMe     
+  
++ Photo list hiển thị dạng droplist với 2 option: All photo, Only show variant photo: https://imgur.com/o4NpHxC  
+  
+Với trường hợp chưa connect được với data source của product. Hiển thị msg báo: 'This is a sample data. To display data from your product.  Please connect your section to a product"".   
+https://imgur.com/G46DLfC
+
+",50
+,,,,,,,,,,,,,,,,"Check hiển thị ảnh tại preview
+
+",,"- Hiển thị ảnh trên preview với  nav type thumbnail     
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=17590%3A297306&t=towHZOCH4UWZOyxP-4>       
+
+
+- mỗi media có ratio 1:1      
+
+
+- Các media bottom align center, cách nhau 8 px 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn product có nhiều media
+
+",Product: Product w many images,"- Các media bottom align center  
+- Item carousel khoảng 56px (+- 7-8 px)
+
+
+Hover vào vùng thumbnail -> Hiển thị thanh điều hướng next/previous  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào thanh điều hướng next
+
+",,"ĐI đến các media tiếp theo mà mặc định chưa hiển thị 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào thanh điều hướng previous
+
+",,"ĐI đến các media trước các media đang hiển thị  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào media dạng gif
+
+",,"Hiển thị preview dạng  gallery gif: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386046&t=qvOyYu34vpkyqfjh-4> 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn product có 3 media gồm gif và video
+
+",,"Hiển thị media trên preview với ratio 1:1 với nav type thumbnail  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào media dạng video
+
+",,"Hiển thị preview dạng view gallery video: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386509&t=qvOyYu34vpkyqfjh-4> 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào media dạng image
+
+",,"Hiển thị preview dạng view gallery image: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386509&t=qvOyYu34vpkyqfjh-4> 
+
+",50
+81995,1703,SB_WEB_BUILDER_PRD_61,Verify Edit Content của layout Carousel,0,,"Verify Edit Content của layout Carousel
+
+","- Shop: [https://wb-block-button.onshopbase.com/](https://manual-block-gallery.onshopbase.com/)    
+
+
+- Acc: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x     
+
+
+  
+
+
+- Shop có đa dạng product từ 0 đến nhiều media (0, 1, 2, 3, 4, 5, 45), có product gồm media dạng gif và video  
+- File csv product: <https://drive.google.com/file/d/19wLIa64qISs_-E5gskrXvvAcXORnB-gN/view?usp=drive_link>   
+  
+Design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&mode=design&t=aBbs2PGM0eyznqMi-0>  
+  
+- Vào web builder, mở trang product page  
+- Xoá block product gallery (nếu có)  
+- Insert lại block gallery, chọn layout carousel
+
+",1,0,0,0,21,42,186,0,"Tại tab Content. Check trạng thái default tab Content
+
+",,"  
+Hiển thị mặc định 3 setting: https://imgur.com/puJN6Gv  
+  
++ Variant source: Mặc định connect với data source của product       
+  
++ Media ratio: Dạng drop list với các option: Square, Portrait, Landscape. Hover vào tường media ratio hiển thị tool tip tương ứng  https://imgur.com/LYuRXMe     
+  
++ Photo list hiển thị dạng droplist với 2 option: All photo, Only show variant photo: https://imgur.com/o4NpHxC  
+  
+
+
+",50
+,,,,,,,,,,,,,,,,"connect data source của section chứa block khác product
+
+",,"WB:    
++ Default: <https://imgur.com/TJbRvxN>  
++ Selected/hover: <https://imgur.com/81DbS5Z>  
+SF: <https://imgur.com/O6hXfbF>
+
+",50
+,,,,,,,,,,,,,,,,"connect data source của section chứa block với 1 product
+
+",,"Render thành công với data source của product, block tự động bind với biến. Hiển thị preview list media ảnh của product
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Media ratio. Hover vào từng loại ratio
+
+",,"Hover vào tường media ratio hiển thị tool tip tương ứng. Mặc định chọn dạng square
+
+",50
+,,,,,,,,,,,,,,,,"Chọn ratio square 1:1
+
+",,"Tại preview hiển thị list ảnh của product kích thước dạng 1:1. Các item media thay đổi kích thước theo tỉ lệ 1:1 (cả ảnh lớn và ảnh nhỏ) 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn ratio portrait 3:4 
+
+",,"Tại preview hiển thị list ảnh của product kích thước dạng 3:4. Các item thay đổi kích thước theo tỉ lệ 3:4 (cả ảnh lớn và ảnh nhỏ) 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn ratio Landscape 16:9
+
+",,"Tại preview hiển thị list ảnh của product kích thước dạng 16:9:4. Các item thay đổi kích thước theo tỉ lệ 19:6 ( cả ảnh lớn và ảnh nhỏ) 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab photo list. Check trạng thái default
+
+",,"Hiển thị drop list 2 option All photo và Only show variant photos. Mặc định chọn All photo 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn variant bất kì rồi chọn Only show variant photos
+
+",,"Tại preview chỉ hiển thị ảnh là variant của product 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào ảnh (or View all ) để đi đến màn preview tất cả media. Tại preview, Swipe chuyển giữa các media tại preview 
+
+",,"Swipe lần lượt giữa các media, đến media cuối cùng chuyển tiếp sẽ ra media đầu tiên    
+
+
+Preview ảnh: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=24449%3A426136&t=rY9mhfcDPZAvUnRi-4>     
+
+
+Preview video: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386509&t=rY9mhfcDPZAvUnRi-4>     
+
+
+Preview gif: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386045&t=rY9mhfcDPZAvUnRi-4> 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào media video
+
+",,"Mở video ở model , không play video, click thì play video
+
+",50
+,,,,,,,,,,,,,,,,"Tại menu photo list, Chọn hiển thị all photo
+
+",,"Tại preview hiển thị toàn bộ media của product.  
+- Riêng với campaign: trường hợp camp >500 variant, nếu chọn All photo thì webfront, sf vẫn chỉ hiển thị image theo variant.
+
+",50
+81997,1703,SB_WEB_BUILDER_PRD_63,Verify Edit Design layout Carousel block Gallery navigation type: Thumbnail,0,,"Verify Edit Design layout Carousel block Gallery navigation type: Thumbnail
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:  
++ Product no media: không có media  
++ Product 1 media: có 1 ảnh  
++ Product 2 media: có 2 ảnh  
++ Product 4 media: có 2 ảnh, 1 video, 1 gif  
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+  
+- Đi tới trang product detail trong Web builder, chọn layout carousel, navigation type thumbnail  
+  
+- Data video: <https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6_MLLdopg_MbIwsQ4Cd>  
+- Data gif: <https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6_MLLdopg_MbIwsQ4Cd>  
+  
+- Design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/FXahlXvBd34a276bsQI5nK/Website-Builder?node-id=22102%3A440666&mode=dev> 
+
+",1,1,0,0,23,42,186,0,"1. Chọn nav postion botton, save setting  
+2. Chọn lần lượt danh sách product  
+3. Preview lần lượt danh sách product ngoài storefront trên mobile, swipe phải, swipe trái  
+4. Click vào ảnh
+
+","Products:  
+1. Product 1 media  
+2. Product 2 media  
+3. Product 4 media  
+4. Product 15 media
+
+","Hiển thị preview list media của product dạng Carousel với nav type thumbnail
+
+",1
+,,,,,,,,,,,,,,,,"Click menu Layout, tại layout Carousel     
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22102%3A438219&t=BZU1mZqv8xghksLg-4>  => Check setting mặc định
+
+",,"- Default Check hiển thị ảnh trên preview nav type thumbnail với : media items align center      
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=17590%3A297306&t=towHZOCH4UWZOyxP-4>         
+
+
+- Mỗi media có ratio 4:3. Kích thước ảnh to: 853 : 640 px,  kích thước ảnh nhỏ: 45-56 px thay đổi khi resize block gallery
+
+
+- Các media bottom align center, cách nhau 8 px
+
+",3
+,,,,,,,,,,,,,,,,"Swicth sang desktop, Chọn sản phẩm 15 media
+
+",,"Hiển thị block gallery dạng carousel trên desktop
+
+",4
+,,,,,,,,,,,,,,,,"Kiểm tra hiển thị navigation bar ở WB  
+1. Mặc định chưa hover vào ảnh  
+2. Hover vào giữa ảnh  
+3. Hover vào 20% mép trái hoặc mép phải của image",,"1. Không hiển thị button arrow next và previous  
+2. Hiển thị button arrow và previous với style mặc định  
+  
+Arrow : #000  
+Background: #fff opacity 32%  
+  
+3. Style của button arrow thay đổi  
+Arrow: #000  
+Background: #fff opacity 100%",6
+,,,,,,,,,,,,,,,,"Click vào thanh điều hướng next
+
+",,"Đi đến các media tiếp theo mà mặc định chưa hiển thị
+
+",7
+,,,,,,,,,,,,,,,,"Mở trang product ngoài SF:  
+1. Mặc định chưa hover vào ảnh  
+2. Hover vào giữa ảnh  
+3. Hover vào 20% mép trái hoặc mép phải của image",,"1. Không hiển thị button arrow next và previous  
+2. Hiển thị button arrow và previous với style mặc định  
+  
+Arrow : #000  
+Background: #fff opacity 32%  
+  
+3. Style của button arrow thay đổi  
+Arrow: #000  
+Background: #fff opacity 100%",7
+,,,,,,,,,,,,,,,,"Click vào thanh điều hướng previous
+
+",,"Đi đến các media trước các media đang hiển thị 
+
+",8
+,,,,,,,,,,,,,,,,"Chọn sản phẩm có 4 media
+
+",,"- Media bottom align center
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22102%3A443296&t=2J9Pst6Z70ThmxV4-4>      
+
+
+- Mỗi media có ratio 4:3. Kích thước ảnh to: 853 : 640 px,  kích thước ảnh nhỏ: 45-56 px thay đổi khi resize block gallery
+
+
+- Các media bottom align center, cách nhau 8 px
+
+",9
+,,,,,,,,,,,,,,,,"1. Tại WB, setting nav postion về bottom, save setting.  
+2. Tại WB, chọn lần lượt các sản phẩm, click lần lượt các thumbnail  
+3. Tại SF, mở lần lượt các sản phẩm, click lần lượt các thumbnail
+
+","Products:  
+1. Product 1 media  
+2. Product 2 media  
+3. Product 4 media  
+4. Product 15 media
+
+","1. Setting được save thành công  
+2. Preview WB hiển thị đúng với từng sản phẩm khác nhau:  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align left.  
++ Clip content.  
+  
+- Thumbnail active có style:   
+Frame border inside: C5, 2px  
+Image border inside: #fff, 3px   
+  
+<https://capture.dropbox.com/kF5tQ7PRBBNUneC8>   
+  
+3. SF hiển thị đúng với từng sản phẩm  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align left.  
++ Clip content.",10
+,,,,,,,,,,,,,,,,"1. Tại WB, setting nav postion về left, save setting.  
+2. Tại WB, chọn lần lượt các sản phẩm, click lần lượt các thumbnail  
+3. Tại SF, mở lần lượt các sản phẩm, click lần lượt các thumbnail
+
+","Products:  
+1. Product 1 media  
+2. Product 2 media  
+3. Product 4 media  
+4. Product 15 media
+
+","1. Setting được save thành công  
+2. Preview WB hiển thị đúng với từng sản phẩm khác nhau:  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align left.  
++ Clip content.  
+  
+- Thumbnail active có style:   
+Frame border inside: C5, 2px  
+Image border inside: #fff, 3px   
+  
+<https://capture.dropbox.com/kF5tQ7PRBBNUneC8>   
+  
+3. SF hiển thị đúng với từng sản phẩm  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align top.  
++ Clip content.",50
+,,,,,,,,,,,,,,,,"1. Tại WB, setting nav postion về right, save setting.  
+2. Tại WB, chọn lần lượt các sản phẩm, click lần lượt các thumbnail  
+3. Tại SF, mở lần lượt các sản phẩm, click lần lượt các thumbnail
+
+","Products:  
+1. Product 1 media  
+2. Product 2 media  
+3. Product 4 media  
+4. Product 15 media
+
+","1. Setting được save thành công  
+2. Preview WB hiển thị đúng với từng sản phẩm khác nhau:  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align top.  
++ Clip content.  
+  
+- Thumbnail active có style:   
+Frame border inside: C5, 2px  
+Image border inside: #fff, 3px   
+  
+<https://capture.dropbox.com/kF5tQ7PRBBNUneC8>   
+  
+3. SF hiển thị đúng với từng sản phẩm  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align left.  
++ Clip content.",50
+81998,1703,SB_WEB_BUILDER_PRD_64,Verify Edit Design layout Carousel block Gallery navigation type: Dots,0,,"Verify Edit Design layout Carousel block Gallery navigation type: Dots
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Product page> Add mới product có 6 media> Design sale page > Apply Blank page -> add blank section  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)
+
+",1,1,0,0,24,42,186,0,"Tại Action bar, click Insert Panel. Insert block Media  -> Chọn layout dạng Carousel 
+
+","product: Test block Media
+
+","Hiển thị preview list media của product dạng Carousel với nav type thumbnail
+
+",50
+,,,,,,,,,,,,,,,,"Click menu Layout, tại layout Carousel     
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22102%3A438219&t=BZU1mZqv8xghksLg-4>   chọn nav type là Dots
+
+",,"- HIển thị 5 dot, và view reference: <https://stackoverflow.com/questions/71998748/how-to-create-dot-indicator-with-color-and-size-transiton-in-jetpack-compose> 
+
+",50
+,,,,,,,,,,,,,,,,"Delete 1 media của product vừa thêm => Save. Click menu Layout, tại layout Carousel     
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22102%3A438219&t=BZU1mZqv8xghksLg-4>   chọn nav type là dots => Check giao diện nav position dot khi số lượng dot = 5
+
+",,"Hiển thị 5 dot tương ứng với 5 media items, kích thước của mỗi item: 853 \*640 px    
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22199%3A383617&t=2J9Pst6Z70ThmxV4-4>  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào thanh điều hướng Next
+
+",,"Hiển thị media tiếp theo, highlight dot thứ 2
+
+",50
+,,,,,,,,,,,,,,,,"Click vào thanh điều hướng previous
+
+",,"Hiển thị media trước đó, highlight dot thứ 1
+
+",50
+,,,,,,,,,,,,,,,,"Delete 1 media của product vừa thêm => Save. Click menu Layout, tại layout Carousel     
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22102%3A438219&t=BZU1mZqv8xghksLg-4>   chọn nav type là dot => Check giao diện nav position dot khi số lượng dot nhỏ hơn 5
+
+",,"Hiển thị 4 dot tương ứng với 4 media items, kích thước của mỗi item: 853 \*640 px    
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22199%3A383617&t=2J9Pst6Z70ThmxV4-4>  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào thanh điều hướng Next
+
+",,"Hiển thị media tiếp theo, highlight dot thứ 2
+
+",50
+,,,,,,,,,,,,,,,,"Click vào thanh điều hướng previous
+
+",,"Hiển thị media trước đó, highlight dot thứ 1
+
+",50
+,,,,,,,,,,,,,,,,"Click Next đến items cuối cùng (item thứ 4)  -> Click Next tiếp
+
+",,"Đi đến media đầu tiên, highlight dot thứ 1
+
+",50
+98100,1703,SB_WEB_BUILDER_LB_BPG_12,Verify block product gallery có layout = carousel ngoài feature switch,0,,"Verify block product gallery có layout = carousel ngoài feature switch
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev:  [trangle+2@beeketing.net](mailto:trangle+2@beeketing.net) / 123456    
+
+- shop: https://trangtest-multi-sf.nav-size.myshopbase.net
+
+",0,0,0,0,25,25,,0,"Tại Action bar, click Insert Panel. Insert block Media  -> Chọn layout dạng Carousel 
+
+",,"Hiển thị các trường     
+
+- Nav Type    
+
+- Nav Position    
+
+Không hiển thị trường Nav size
+
+",50
+,,,,,,,,,,,,,,,,"Setting block như data input
+
+","Nav type : Thumbnail    
+
+Nav position: Left
+
+","Ở phàn preview wb, block gallery hiển thị thumbnail image theo hàng dọc phía bên trái main image, default thumbnail alight center.    
+
+- SF: block gallery hiển thị thumbnail image theo hàng dọc phía bên trái main image, default thumbnail alight center.
+
+",50
+,,,,,,,,,,,,,,,,"Setting block như data input
+
+","Nav type : Thumbnail    
+
+Nav position: Right
+
+","Ở phàn preview wb, block gallery hiển thị thumbnail image theo hàng dọc phía bên phải main image, default thumbnail alight center.    
+
+- SF: block gallery hiển thị thumbnail image theo hàng dọc phía bên phải main image, default thumbnail alight center.
+
+",50
+98099,1703,SB_WEB_BUILDER_LB_BPG_13,Verify block product gallery có layout = carousel trong feature switch,0,,"Verify block product gallery có layout = carousel trong feature switch
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tại Action bar, click Insert Panel. Insert block Media  -> Chọn layout dạng Carousel 
+
+",,"Hiển thị các trường     
+
+- Nav Type: Thumbnail    
+
+- Nav Position: Bottom    
+
+- Nav Size: default  S    
+
+  
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Nav Type: Dots
+
+",,"Không hiện Nav Size
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Nav Type: None
+
+",,"Không hiện Nav Size
+
+",50
+98098,1703,SB_WEB_BUILDER_LB_BPG_14,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = All photos, Nav position = Bottom",0,,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = All photos, Nav position = Bottom
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Square, Photo list = all photos
+
+",,"Mục Media hiển thị: Square    
+
+- Photo list: All photos
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=634890886&range=B1:D8>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98097,1703,SB_WEB_BUILDER_LB_BPG_15,Verify setting Nav size cho block gallery trên mobile,0,,"Verify setting Nav size cho block gallery trên mobile
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
++ Product no media: không có media      
++ Product 1 media: có 1 ảnh      
++ Product 2 media: có 2 ảnh      
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Insert block Media     
+- Switch mobile  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+    
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",0,0,0,0,25,25,,0,"1.   Chọn layout dạng Carousel 
+
+",,"**trên mobile giữ nguyên luồng cũ, chỉ hiển thị Nav type, không có Nav position và Nav size**
+
+",50
+,,,,,,,,,,,,,,,,"test lại case: [SB\_WEB\_BUILDER\_PRD\_68](../../82002/change/?_changelist_filters=module__pk__exact%3D1703)  với shop trong fsw
+
+",,,50
+98096,1703,SB_WEB_BUILDER_LB_BPG_16,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = All photos, Nav position = Left",0,,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = All photos,  Nav position = Left
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Square, Photo list = all photos
+
+",,"Mục Media hiển thị: Square    
+
+- Photo list: All photos
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=634890886&range=E1:G8>     
+
+    
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98095,1703,SB_WEB_BUILDER_LB_BPG_17,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = All photos, Nav position = Right",0,,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = All photos, Nav position = Right
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Square, Photo list = all photos
+
+",,"Mục Media hiển thị: Square    
+
+- Photo list: All photos
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=634890886&range=H1:J8>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98093,1703,SB_WEB_BUILDER_LB_BPG_19,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = Only show variant photos, Nav position = Left",0,,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = Only show variant photos, Nav position = Left
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Square, Photo list = Only show variant photo
+
+",,"Mục Media hiển thị: Square    
+
+- Photo list: Only show variant photos
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=1499287804&range=E1:G8>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98092,1703,SB_WEB_BUILDER_LB_BPG_20,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = Only show variant photos, Nav position = Right",0,,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = Only show variant photos, Nav position = Right
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Square, Photo list = Only show variant photo
+
+",,"Mục Media hiển thị: Square    
+
+- Photo list: Only show variant photos
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=1499287804&range=H1:J5>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98091,1703,SB_WEB_BUILDER_LB_BPG_21,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = All photos, Nav position = Bottom",0,,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = All photos, Nav position = Bottom
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Portrait, Photo list =  All photo
+
+",,"Mục Media hiển thị: Portrait    
+
+- Photo list: All photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=968261471&range=B1:D5>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98090,1703,SB_WEB_BUILDER_LB_BPG_22,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = All photos, Nav position = Left",0,,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = All photos, Nav position = Left
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Portrait, Photo list =  All photo
+
+",,"Mục Media hiển thị: Portrait    
+
+- Photo list: All photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=968261471&range=E1:G5>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98089,1703,SB_WEB_BUILDER_LB_BPG_23,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = All photos, Nav position = Right",0,,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = All photos, Nav position = Right
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Portrait, Photo list =  All photo
+
+",,"Mục Media hiển thị: Portrait    
+
+- Photo list: All photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=968261471&range=H1:J5>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98088,1703,SB_WEB_BUILDER_LB_BPG_24,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = Only show variant photos, Nav position = Bottom",0,,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = Only show variant photos, Nav position = Bottom
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Portrait, Photo list =  Only show variant photo
+
+",,"Mục Media hiển thị: Portrait    
+
+- Photo list: Only show variant photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=734266010&range=B1:D5>     
+
+    
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98087,1703,SB_WEB_BUILDER_LB_BPG_25,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = Only show variant photos, Nav position = Left",0,,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = Only show variant photos, Nav position = Left
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Portrait, Photo list =  Only show variant photo
+
+",,"Mục Media hiển thị: Portrait    
+
+- Photo list: Only show variant photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=734266010&range=E1:G5>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98086,1703,SB_WEB_BUILDER_LB_BPG_26,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = Only show variant photos, Nav position = Right",0,,"Verify setting Nav size cho block gallery khi chọn Media = Portrait, Photo list = Only show variant photos, Nav position = Right
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Portrait, Photo list =  Only show variant photo
+
+",,"Mục Media hiển thị: Portrait    
+
+- Photo list: Only show variant photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data:  <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=734266010&range=H1:J5>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98085,1703,SB_WEB_BUILDER_LB_BPG_27,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = All photos, Nav position = Bottom",0,,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = All photos, Nav position = Bottom
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Landscape, Photo list =  All photo
+
+",,"Mục Media hiển thị: Landscape    
+
+- Photo list: All photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=1121404803&range=B1:D5>     
+
+    
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98084,1703,SB_WEB_BUILDER_LB_BPG_28,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = All photos, Nav position = Left",0,,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = All photos, Nav position = Left
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Landscape, Photo list =  All photo
+
+",,"Mục Media hiển thị: Landscape    
+
+- Photo list: All photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=1121404803&range=E1:G5>     
+
+    
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98083,1703,SB_WEB_BUILDER_LB_BPG_30,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = All photos, Nav position = Right",0,,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = All photos, Nav position = Right
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Landscape, Photo list =  All photo
+
+",,"Mục Media hiển thị: Landscape    
+
+- Photo list: All photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=1121404803&range=H1:J5>     
+
+    
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 6 media      
+
+3. Product 7 media      
+
+4. Product 8 media    
+
+5. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98082,1703,SB_WEB_BUILDER_LB_BPG_31,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = Only show variant photos, Nav position = Bottom",0,,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = Only show variant photos, Nav position = Bottom
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Landscape, Photo list =  Only show variant photo
+
+",,"Mục Media hiển thị: Landscape    
+
+- Photo list: Only show variant photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=1504692402&range=B1:D5>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 2 media      
+
+3. Product 4 media      
+
+4. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 2 media      
+
+3. Product 4 media      
+
+4. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98081,1703,SB_WEB_BUILDER_LB_BPG_32,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = Only show variant photos, Nav position = Left",0,,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = Only show variant photos, Nav position = Left
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Landscape, Photo list =  Only show variant photo
+
+",,"Mục Media hiển thị: Landscape    
+
+- Photo list: Only show variant photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data:  <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=1504692402&range=E1:G5>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 2 media      
+
+3. Product 4 media      
+
+4. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 2 media      
+
+3. Product 4 media      
+
+4. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+98080,1703,SB_WEB_BUILDER_LB_BPG_33,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = Only show variant photos, Nav position = Right",0,,"Verify setting Nav size cho block gallery khi chọn Media = Landscape, Photo list = Only show variant photos, Nav position = Right
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,25,25,,0,"Tab Content: chọn Media = Landscape, Photo list =  Only show variant photo
+
+",,"Mục Media hiển thị: Landscape    
+
+- Photo list: Only show variant photo
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data:  <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=1504692402&range=H1:J5>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 2 media      
+
+3. Product 4 media      
+
+4. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 2 media      
+
+3. Product 4 media      
+
+4. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50
+81999,1703,SB_WEB_BUILDER_PRD_65,Verify Edit Design layout Carousel block Gallery navigation type: None,0,,"Verify Edit Design layout Carousel block Gallery navigation type: None
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)
+
+",1,1,0,0,25,42,186,0,"Tại Action bar, click Insert Panel. Insert block Media  -> Chọn layout dạng Carousel 
+
+","product: Test block Media
+
+","Hiển thị preview list media của product dạng Carousel với nav type thumbnail
+
+",50
+,,,,,,,,,,,,,,,,"Click menu Layout, tại layout Carousel     
+
+
+ chọn nav type là None
+
+",,"- Hiển thị Page slide pagination  với hiển thị tại mỗi ảnh 1 of {number\_items} https://prnt.sc/SSHjooqmeStu
+
+",50
+,,,,,,,,,,,,,,,,trường hợp product 1 ảnh ,,ko hiện 1/1  https://prnt.sc/sVtEB84I0uF9,50
+82000,1703,SB_WEB_BUILDER_PRD_66,Verify Edit Design layout Carousel block Gallery: edit radius + common setting,0,,"Verify Edit Design layout Carousel block Gallery: edit radius + common setting
+
+","- Shop: https://wb-block-button.onshopbase.com/      
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)
+
+",1,0,0,0,26,42,186,0,"Tại Action bar, click Insert Panel. Insert block Media       
+
+
+-> Chọn layout dạng Carousel
+
+","product: Test block Media
+
+","Hiển thị preview list media của product dạng Carousel với nav type thumbnail
+
+",50
+,,,,,,,,,,,,,,,,"Click menu Item radius. Kéo process bar: <https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22199%3A381768&t=oGoF6TTXBOvJLaW8-4> 
+
+",,"Giá trị item radius tăng giảm tương ứng  
+- main media theo Item radius của block  
+- thumbnail item Item radius của block và max là 8px
+
+",50
+,,,,,,,,,,,,,,,,"Chọn vào files item. Nhập giá trị radius
+
+","radius = 10 px
+
+","Tại preview radius của ảnh thay đổi tương ứng
+
+
+- main media theo Item radius của block  
+- thumbnail item Item radius của block và max là 8px
+
+",50
+,,,,,,,,,,,,,,,,"Edit common setting tại block Gallery:      
+
+
+Position = Auto       
+
+
+Algin: căn phải      
+
+
+Width: 500px      
+
+
+Background = click background từ device      
+
+
+Border = 2 px      
+
+
+Opacity = 50%      
+
+
+Radius = 10 px      
+
+
+Shadow = strong      
+
+
+Padding = 30, 30, 30, 30      
+
+
+Margin = 30, 30, 30, 30
+
+",,"Tại preview thay đổi tương ứng với setting bên sidebar. Kích thước các ảnh trong block giảm nhưng vẫn giữ tỉ lệ 4: 3  
+
+",50
+,,,,,,,,,,,,,,,,"Edit các common setting của 1 block:      
+
+
+Position = Auto      
+
+
+Algin: căn giữa      
+
+
+Width: 650px      
+
+
+Background = click background từ device      
+
+
+Border = 20 px      
+
+
+Opacity = 80%      
+
+
+Radius = 5 px      
+
+
+Shadow =  Light      
+
+
+Padding = 25, 25, 25, 25      
+
+
+Margin = 30, 30, 30, 30
+
+",,"Tại preview thay đổi tương ứng với setting bên sidebar. Kích thước các ảnh trong block tăng nhưng vẫn giữ tỉ lệ 4: 3 
+
+",50
+82001,1703,SB_WEB_BUILDER_PRD_67,Verify resize block Product Gallery layout Carousel,0,,"Verify resize block Product Gallery layout Carousel block Gallery
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Product page> Add mới product > Design sale page > Apply Blank page -> add blank section, add 1 product page có 5 media  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)
+
+",1,0,0,0,27,42,186,0,"Tại Action bar, click Insert Panel. Insert block Product gallery-> Chọn layout dạng Carousel
+
+","product: Test block Media resize
+
+","Hiển thị preview list media của product dạng Carousel với nav type thumbnail  
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22233%3A386288&t=e7xQXq4IaY8W8F3K-4> 
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block media > min width = 320 px
+
+","width = 400 px
+
+","- Tại preview width của block là 400 px, ratio không thay đổi, ăn theo theme
+
+
+- Thay đổi width của main preview và thumbnail area   
+
+
+- Ratio item không đổi vẫn giữ kích thước
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block Product gallery < min width = 320 px
+
+","width = 250 px
+
+","- Tại preview width của block là 250 px, ratio không thay đổi, ăn theo theme
+
+
+- Thay đổi width của main prreview và thumbnail area  
+
+
+- Ratio item không đổi  
+
+
+- Resize chạm min-width    
+
+
+-> Clip content đến (width đổi thành 250)
+
+",50
+,,,,,,,,,,,,,,,,"Edit layout của block với Nav Type là Dots
+
+",,"- Preview với width = 100%    
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22233%3A384727&t=e7xQXq4IaY8W8F3K-4> 
+
+",50
+,,,,,,,,,,,,,,,,"Resize height của block media
+
+",,"Không resize đc height
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block media < min width = 320 px
+
+","width = 250 px
+
+","- Resize chạm min-width    
+
+
+-> Clip content đến (width đổi thành 250,)
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block media < 20 px
+
+","width = 10 px
+
+","Clip content đến 20px (width đổi thành 10)
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22233%3A384750&t=e7xQXq4IaY8W8F3K-4>
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block media > min width = 320 px
+
+","width = 500 px
+
+","- Tại preview mặc định resize width thay đổi tương ứng với setting    
+
+
+- Khi resize: Thay đổi width của image. Ratio không thay đổi,  ăn theo theme
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block media = min width = 320 px
+
+","width = 320 px
+
+","Hiển thị thầy đủ content của items, width tại preview và side bar là 320 px
+
+",50
+,,,,,,,,,,,,,,,,"Edit layout của block với type là  None
+
+",,"- Preview với width = 100%  
+
+
+- Hiển thị items đầu tiên và hiển thị 1 of {number\_items}    
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22233%3A387609&t=e7xQXq4IaY8W8F3K-4>   
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block media = min width = 320 px
+
+","width = 320 px
+
+","Hiển thị thầy đủ content của items, width tại preview và side bar là 320 px
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block media < min width = 320 px
+
+","width = 200 px
+
+","- Resize chạm min-width    
+
+
+-> Clip content đến (width đổi thành 200, có thể scroll nội dung của ảnh trang ảnh đã clip)
+
+",50
+,,,,,,,,,,,,,,,,"Resize width của block media < 20 px
+
+","width = 10 px
+
+","Clip content đến 20px (width đổi thành 10)    
+
+
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22233%3A384750&t=e7xQXq4IaY8W8F3K-4>
+
+",50
+82002,1703,SB_WEB_BUILDER_PRD_68,Verify product Media layout Carousel block Gallery trên mobile,0,,"Verify product Media layout Carousel block Gallery trên mobile
+
+","- Thực hiện trên mobile      
+
+
+- Shop: https://wb-block-button.onshopbase.com/      
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F   
+  
+- Chuẩn bị sẵn 4 product:  
++ Product no media: không có media  
++ Product 1 media: có 1 ảnh  
++ Product 2 media: có 2 ảnh  
++ Product 4 media: có 2 ảnh, 1 video, 1 gif  
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+  
+- Đi tới trang product detail trong Web builder, switch sang mobile, chọn layout carousel  
+  
+- Data video: <https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6_MLLdopg_MbIwsQ4Cd>  
+- Data gif: <https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6_MLLdopg_MbIwsQ4Cd>  
+  
+- Design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/FXahlXvBd34a276bsQI5nK/Website-Builder?node-id=22102%3A440666&mode=dev> 
+
+",1,0,0,0,28,42,186,0,"1. Chọn nav type none, save setting  
+2. Chọn lần lượt danh sách product  
+3. Preview lần lượt danh sách product ngoài storefront trên mobile, swipe phải, swipe trái  
+4. Click vào ảnh
+
+","Products:  
+1. Product no media  
+2. Product 1 media  
+3. Product 2 media  
+4. Product 4 media  
+5. Product 15 media","1. Web builder preview hiển thị nav dạng pagination, setting save thành công <https://capture.dropbox.com/8Bs5w8hZlK5dLYEv>   
+  
+2. Preview sản phẩm trên Web builder hiển thị đúng với từng sản phẩm:  
+- Sản phẩm không có ảnh hiển thị placeholder, không hiển thị nav pagination  
+- Sản phẩm có 1 ảnh không hiển thị pagination  
+- Sản phẩm > 1 ảnh hiển thị navigation <https://capture.dropbox.com/8Bs5w8hZlK5dLYEv>   
+  
+3. SF hiển thị đúng với từng sản phẩm:  
+- Sản phẩm không có ảnh hiển thị placeholder, không hiển thị nav pagination  
+- Sản phẩm có 1 ảnh không hiển thị pagination  
+- Sản phẩm > 1 ảnh hiển thị navigation <https://capture.dropbox.com/8Bs5w8hZlK5dLYEv>   
+- Khi swipe, ảnh của sản phẩm đổi tương ứng.  
+  
+4. Hiển thị UI view gallery
+
+",50
+,,,,,,,,,,,,,,,,"1. Chọn nav type dot, save setting  
+2. Chọn lần lượt danh sách product, click lần lượt các dots  
+3. Preview lần lượt danh sách product ngoài storefront trên mobile, click lần lượt các dots  
+4. Click vào ảnh
+
+","Products:  
+1. Product no media  
+2. Product 1 media  
+3. Product 2 media  
+4. Product 4 media  
+5. Product 15 media","1. Web builder preview hiển thị nav dạng dot, setting save thành công  
+2. Preview sản phẩm trên Web builder hiển thị đúng với từng sản phẩm:  
+- Sản phẩm không có ảnh hiển thị placeholder, không hiển thị dot  
+- Sản phẩm < 5 ảnh ~> hiển thị số dots tương ứng với số ảnh  
+- Sản phẩm >= 5 ảnh ~> hiển thị 5 dots  
+- Click vào các dots được chuyển tới các ảnh tương ứng. Đối với sản phẩm nhiều hơn 5 ảnh ~> click vào dot số 4, dot sẽ tự lùi lại về số 3 cho tới khi hết ảnh ([https://capture.dropbox.com/StYn3F3Sg5Vl6o9g)](https://capture.dropbox.com/StYn3F3Sg5Vl6o9g)  
+  
+3. SF hiển thị đúng với từng sản phẩm, sản phẩm không có ảnh hiển thị placeholder, hiển thị tối đa 5 dots  
+- Sản phẩm không có ảnh hiển thị placeholder, không hiển thị dot  
+- Sản phẩm < 5 ảnh ~> hiển thị số dots tương ứng với số ảnh  
+- Sản phẩm >= 5 ảnh ~> hiển thị 5 dots  
+- Click vào các dots được chuyển tới các ảnh tương ứng. Đối với sản phẩm nhiều hơn 5 ảnh ~> click vào dot số 4, dot sẽ tự lùi lại về số 3 cho tới khi hết ảnh ([https://capture.dropbox.com/StYn3F3Sg5Vl6o9g)](https://capture.dropbox.com/StYn3F3Sg5Vl6o9g)  
+  
+4. Hiển thị UI view gallery
+
+",50
+,,,,,,,,,,,,,,,,"1. Chọn nav type thumbnail, save setting  
+2. Chọn lần lượt danh sách product, click lần lượt các thumbnail  
+3. Preview lần lượt danh sách product ngoài storefront trên mobile, click lần lượt các thumbnail  
+4. Click vào ảnh
+
+","Products:  
+1. Product no media  
+2. Product 1 media  
+3. Product 2 media  
+4. Product 4 media  
+5. Product 15 media","1. Setting layout không có chọn nav position như trên desktop, web builder preview hiển thị nav dạng thumbnail, setting save thành công  
+  
+2. Preview sản phẩm trên Web builder hiển thị đúng với từng sản phẩm:  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Width của block Product Media trên mobile: 100% parent  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align left.  
++ Clip content.  
+- Khi click thumbnail, ảnh hiển thị đổi tương ứng.  
+  
+- Thumbnail active có style:   
+Frame border inside: C5, 2px  
+Image border inside: #fff, 3px   
+  
+<https://capture.dropbox.com/kF5tQ7PRBBNUneC8>   
+  
+3. SF hiển thị đúng với từng sản phẩm  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Width của block Product Media trên mobile: 100% parent  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align left.  
++ Clip content.  
++ Hiển thị page slide pagination.  
+  
+4. Hiển thị view gallery
+
+",50
+,,,,,,,,,,,,,,,,"1. Chọn nav type partial slide, save setting  
+2. Chọn lần lượt danh sách product  
+3. Preview lần lượt danh sách product ngoài storefront trên mobile, lần lượt swipe phải, swipe trái  
+4. Click vào ảnh
+
+","Products:  
+1. Product no media  
+2. Product 1 media  
+3. Product 2 media  
+4. Product 4 media  
+5. Product 15 media","1. Web builder preview hiển thị nav dạng partial slide:  main image hiển thị bên trái, bên phải có 30px của ảnh tiếp theo (design: [Link)](https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/FXahlXvBd34a276bsQI5nK/Website-Builder?node-id=22233%3A388877&mode=dev), setting save thành công  
+  
+2. Preview sản phẩm trên Web builder hiển thị đúng với từng sản phẩm:  
+- Sản phẩm không có ảnh hiển thị default placeholder  
+- Sản phẩm có 1 media hiển thị full ảnh  
+- Sản phẩm có từ 2 media trở lên hiển thị ảnh chính bên trái, bên phải có 30px của ảnh tiếp theo  
+  
+3. SF hiển thị đúng với từng sản phẩm  
+- Sản phẩm không có ảnh hiển thị default placeholder  
+- Sản phẩm có 1 media hiển thị full ảnh  
+- Sản phẩm có từ 2 media trở lên hiển thị ảnh chính bên trái, bên phải có 30px của ảnh tiếp theo  
+  
+4. Hiển thị view gallery
+
+",50
+,,,,,,,,,,,,,,,,"Tại SF product page, click vào ảnh, thực hiện lần lượt các interaction:  
+1. zoom in  
+2. zoom out  
+3. double tap khi đang zoom in  
+4. double tap khi đang zoom out",,"1. Ảnh được zoom in, tối đa 400%  
+2. Ảnh được zoom out, về tối thiểu 100%  
+3. Ảnh được zoom out về 100%  
+4. Ảnh được zoom in lên 300%",50
+82003,1703,SB_WEB_BUILDER_PRD_69,Verify behavior của block layout Carousel block Gallery trên webfront,0,,"Verify behavior của block layout Carousel block Gallery trên webfront
+
+","- Shop: <https://au-ne-block-gallery-grid.onshopbase.com/> 
+
+
+- Acc: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x   
+- Shop có sẵn product có 3 image: Product w 3 image với 3 variant:  
++ S: gắn với image 1  
++ M: gắn với image 2  
++ L: không gắn với image nào  
+- Vào web builder, mở trang product page  
+- Xoá block product gallery (nếu có)  
+- Insert lại block gallery  
+- Chọn layout carousel
+
+",1,0,0,0,29,10,186,0,"Mở product ở ngoài SF  
+Chọn variant M ở variant picker
+
+",,"Tại preview, ảnh của variant M được chọn hiển thị lên trước",50
+,,,,,,,,,,,,,,,,"Chọn variant khác variant vừa chọn: S
+
+",,"Tại preview, ảnh của variant S được hiển thị
+
+",50
+,,,,,,,,,,,,,,,,"Chọn variant chưa có ảnh: L
+
+",,"Tại preview, vẫn hiển thị ảnh của variant S
+
+",50
+,,,,,,,,,,,,,,,,"Swipe chuyển giữa các media tại preview
+
+",,"Swipe lần lượt giữa các media, đến media cuối cùng chuyển tiếp sẽ ra media đầu tiên
+
+",50
+83630,1703,SB_WEB_BUILDER_PRD_27,Verify hiển thị UI default block product media khi add product không có ảnh,0,,"Verify hiển thị UI default block product media khi add product không có ảnh
+
+","- Shop: https://wb-block-button.onshopbase.com/      
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
+- Product page> Add mới product > Design sale page > Apply Blank page -> add blank section, add 1 product page      
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+- Product không có ảnh  
+  
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>  
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+
+
+ 
+",0,0,0,0,30,42,186,0,"Tại Action bar, click Insert Panel 
+
+","product: Test block Media không ảnh
+
+","Hiển thị drawer Insert block Media
+
+",50
+,,,,,,,,,,,,,,,,"Insert block Media > Check hiển thị ảnh tại preview
+
+",,"WB:   
+note: ft pending  
+Default: <https://jam.dev/c/0641e5a2-75b3-4a36-993e-189a185553d7>   
+SF: <https://jam.dev/c/9d81b68e-4a87-474a-92a8-6acc955005ff>   
+  
+  
+
+
+",50
+85513,1703,SB_WEB_BUILDER_PRD_72,Verify hiển thị block product media khi thay đổi variant trên sticky ATC trên desktop,0,,"Verify hiển thị block product media khi thay đổi variant trên sticky ATC trên desktop
+
+","- Shop: https://wb-block-button.onshopbase.com/      
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
+- Product page> Add mới product > Design sale page > Apply Blank page -> add blank section, add 1 product page      
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+- Product có variant S M L có các ảnh khác nhau  
+- Shop enable sticky ATC
+
+",1,0,0,0,31,168,186,0,,,,0
+98184,1703,SB_WEB_BUILDER_PRD_47,Verify hiển thị đúng ảnh ở block Product Gallery layout carousel theo variant khi select variant khi setting product card = Auto choose the first variant,0,10,Verify hiển thị đúng ảnh ở block Product Gallery layout carousel theo variant khi select variant khi setting product card = Auto choose the first variant,"1. End dev: dpro-qe-2@beeketing.net / [Dpro@123](mailto:Dpro@123)   
+- shop: <https://verify-task-sp-currency.myshopbase.net/>  
+  
+2. Env prod: (task build hotfix nên chưa test ở prodtest) dpro-qe-2@beeketing.net / [Dpro@123](mailto:Dpro@123)   
+- shop: https://onb-india-gen-prod.onshopbase.com  
+  
+  
+Login dashboard > open wb > vào product detail",0,0,0,,50,25,186,0,"Setting block Product gallery theo data input   
+- Kéo block feature collection và upsell widget vào page > connect data source bất kì để hiển thị các product   
+- Click btn Save","1. Product card setting: Auto choose the first variant  
+Photo list = All product  
+Layout = Carousel  
+type = Thumbnail  
+  
+2. Product card setting: Auto choose the first variant  
+Photo list = All product  
+Layout = Carousel  
+type = Dot  
+  
+3. Product card setting: Auto choose the first variant  
+Photo list = All product  
+Layout = Carousel  
+type = None","Config thành công, hiển thị toast success",50
+,,,,,,,,,,,,,,,,Truy cập SF product thuộc shop,product: product many image,"Trang product detail hiển thị block Product gallery layout carousel, đối với type thumbnail thì thumbnail hiển thị all image, và selected ảnh của variant đầu tiên đang chọn.  
+Block variant picker selected variant option đầu tiên của mỗi variant",50
+,,,,,,,,,,,,,,,,Select variant bất kì,,Block Product gellery: main image và thumbnail image scroll và selected đến đúng ảnh của variant đã chọn,50
+,,,,,,,,,,,,,,,,Scroll đến block Feature collection hoặc Upsell widget > chọn 1 product khác,"product: Buddha Figure On Wooden Background Buddha Religion Luxury Multi Canvas Prints, Multi Piece Panel Canvas Gallery Art Print Print","Redirect đến product detail của product đã chọn, block Product gallery dạng carousel đối với type thumbnail thì thumbnail hiển thị all image, và selected ảnh của variant đầu tiên đang chọn.  
+Block variant picker selected variant option đầu tiên của mỗi variant  
+- Hiển thị đúng url của product",50
+,,,,,,,,,,,,,,,,Select variant bất kì,,Block Product gellery: main image và thumbnail image scroll và selected đến đúng ảnh của variant đã chọn,50
+,,,,,,,,,,,,,,,,Click button Back của trình duyệt,,"màn hình hiển thị data và url của product ""product many image""",50
+,,,,,,,,,,,,,,,,Thực hiện các step trên ở mobile,,expected ở mobile giống desktop,50
+98183,1703,SB_WEB_BUILDER_PRD_44,Verify hiển thị đúng ảnh ở block Product Gallery layout carousel theo variant khi select variant khi setting product card: Do not select variant,0,10,Verify hiển thị đúng ảnh ở block Product Gallery layout carousel theo variant khi select variant,"1. End dev: dpro-qe-2@beeketing.net / [Dpro@123](mailto:Dpro@123)   
+- shop: <https://verify-task-sp-currency.myshopbase.net/>  
+  
+2. Env prod: (task build hotfix nên chưa test ở prodtest) dpro-qe-2@beeketing.net / [Dpro@123](mailto:Dpro@123)   
+- shop: https://onb-india-gen-prod.onshopbase.com  
+  
+  
+Login dashboard > open wb > vào product detail",0,0,0,,50,25,186,0,"Setting block Product gallery theo data input   
+- Kéo block feature collection và upsell widget vào page > connect data source bất kì để hiển thị các product   
+- Click btn Save","1. Product card setting: Do not select variant  
+Photo list = All product  
+Layout = Carousel  
+type = Thumbnail  
+  
+2. Product card setting: Do not select variant  
+Photo list = All product  
+Layout = Carousel  
+type = Dot  
+  
+3. Product card setting: Do not select variant  
+Photo list = All product  
+Layout = Carousel  
+type = None","Config thành công, hiển thị toast success",50
+,,,,,,,,,,,,,,,,Truy cập SF product thuộc shop,product: product many image,"Trang product detail hiển thị block Product gallery layout carousel, đối với type thumbnail thì thumbnail hiển thị all image, block variant picker chưa select variant option nào",50
+,,,,,,,,,,,,,,,,Select variant bất kì,,Block Product gellery: main image và thumbnail image scroll và selected đến đúng ảnh của variant đã chọn,50
+,,,,,,,,,,,,,,,,Scroll đến block Feature collection hoặc Upsell widget > chọn 1 product khác,"product: Buddha Figure On Wooden Background Buddha Religion Luxury Multi Canvas Prints, Multi Piece Panel Canvas Gallery Art Print Print","Redirect đến product detail của product đã chọn, block Product gallery dạng carousel đối với type thumbnail thì thumbnail hiển thị all image, block variant picker chưa select variant option nào.  
+URL hiển thị đúng url của product",50
+,,,,,,,,,,,,,,,,Select variant bất kì,,Block Product gellery: main image và thumbnail image scroll và selected đến đúng ảnh của variant đã chọn,50
+,,,,,,,,,,,,,,,,Click button Back của trình duyệt,,"màn hình hiển thị data và url của product ""product many image""",50
+,,,,,,,,,,,,,,,,Thực hiện các step trên ở mobile,,expected ở mobile giống desktop,50
+95573,1703,SB_WEB_BUILDER_LB_BPG_11,Verify hiệu ứng zoom-in/ zoom-out trên mobile,1,10,"Verify hiệu ứng zoom-in/ zoom-out trên mobile
+
+","- Login dashboard shop: au-customize-product-label.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+- Shop có product A, B, C  
+Link design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/z6k75CXu1NnR3UD1K06e7g/%5B-WB-%5D-Blocks?type=design&node-id=67685-221182&mode=design&t=GZeJYGoq8FaQcnBN-0
+
+",1,0,0,0,50,307,,0,"Open Online Store -> Click Customize theme được publish -> Open Product detail -> Click block Product Gallery ở webfront
+
+",,"Bên sidebar, open block [Product Gallery] có tab [EFFECTS] ở bên cạnh: https://prnt.sc/K0v8u6deg5Fc
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Double tab vào ảnh gallery
+
+",,"Ảnh được zoom-out
+
+",50
+,,,,,,,,,,,,,,,,"Back lại WB, edit layout của block [Product Gallery] = Carousel
+
+",,"Ở webfront, show image gallery của product theo layout Carousel
+
+",50
+,,,,,,,,,,,,,,,,"Click [Save] -> Open product detail của product B trên mobile
+
+",,"Mở product detail product B
+
+",50
+,,,,,,,,,,,,,,,,"Double tab vào ảnh gallery
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Ảnh được zoom-in ở vùng vừa tab với ratio: 300%
+
+",50
+,,,,,,,,,,,,,,,,"Double tab vào ảnh gallery
+
+",,"Ảnh được zoom-out
+
+",50
+95572,1703,SB_WEB_BUILDER_LB_BPG_10,Verify hiệu ứng của ảnh gallery khi setting Hover = Display zoom-in window ở block Product Gallery ở block Product Gallery,1,10,"Verify hiệu ứng của ảnh gallery khi setting Hover = Display zoom-in window ở block Product Gallery
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)","- Login dashboard shop: au-customize-product-label.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+- Shop có product A, B, C  
+Link design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/z6k75CXu1NnR3UD1K06e7g/%5B-WB-%5D-Blocks?type=design&node-id=67685-221182&mode=design&t=GZeJYGoq8FaQcnBN-0>  
+Link reference: https://themes.shopify.com/themes/warehouse/styles/metal/preview
+
+",1,0,0,0,50,307,,0,"Open Online Store -> Click Customize theme được publish -> Open Product detail -> Click block Product Gallery ở webfront
+
+",,"Bên sidebar, open block [Product Gallery] có tab [EFFECTS] ở bên cạnh: https://prnt.sc/H-ZobGVjW6Wc
+
+",50
+,,,,,,,,,,,,,,,,"Click tab [DESIGN] -> Setup Layout = Grid
+
+",,"Ở webfront, show image gallery của product theo layout grid
+
+",50
+,,,,,,,,,,,,,,,,"Click tab [EFFECTS] -> setup field Hover = Display zoom-in window
+
+",,"Ở webfront, hover vào image gallery của product không thấy có hiệu ứng gì
+
+",50
+,,,,,,,,,,,,,,,,"Click [Save] -> Open product detail của product A
+
+",,"Mở product detail product A
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh gallery bất kỳ của product A 
+
+",,"Không hiện cursor zoom in mà hiển thị vùng hover window với vùng zoom-in window (hiển thị bên phải vùng hover window)trong đó:   
+- Hover window có style:   
++ Height =  width = 169 px  
++ Border: 1px với màu là: color 3  
++ background: color 3 với opacity = 10  
+- Zoom-in window:  
++ width = height = 500px  
++ zoom-in ảnh với ratio: 300%  
++ border: 1px màu color 3
+
+",50
+,,,,,,,,,,,,,,,,"Di chuột đến mép bên phải màn hình của ảnh
+
+",,"Vùng zoom-in window sẽ hiển thị bên trái so với vùng hover window
+
+",50
+,,,,,,,,,,,,,,,,"Back lại WB, edit layout của block [Product Gallery] = Carousel
+
+",,"Ở webfront, show image gallery của product theo layout Carousel
+
+",50
+,,,,,,,,,,,,,,,,"Click [Save] -> Open product detail của product B
+
+",,"Mở product detail product B
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh chính của image gallery (ảnh to) của product B
+
+",,"Không hiện cursor zoom in mà hiển thị vùng hover window với vùng zoom-in window (hiển thị bên phải vùng hover window)trong đó:   
+- Hover window có style:   
++ Height =  width = 169 px  
++ Border: 1px với màu là: color 3  
++ background: color 3 với opacity = 10  
+- Zoom-in window:  
++ width = height = 500px  
++ zoom-in ảnh với ratio: 300%  
++ border: 1px màu color 3
+
+",50
+,,,,,,,,,,,,,,,,"Di chuột đến mép bên phải màn hình của ảnh
+
+",,"Vùng zoom-in window sẽ hiển thị bên trái so với vùng hover window
+
+",50
+,,,,,,,,,,,,,,,,"Back lại WB, edit layout của block [Product Gallery] = Mix
+
+",,"Ở webfront, show image gallery của product theo layout Mix
+
+",50
+,,,,,,,,,,,,,,,,"Click [Save] -> Open product detail của product C
+
+",,"Mở product detail product C
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh gallery bất kỳ của product C
+
+",,"Không hiện cursor zoom in mà hiển thị vùng hover window với vùng zoom-in window (hiển thị bên phải vùng hover window)trong đó:   
+- Hover window có style:   
++ Height =  width = 169 px  
++ Border: 1px với màu là: color 3  
++ background: color 3 với opacity = 10  
+- Zoom-in window:  
++ width = height = 500px  
++ zoom-in ảnh với ratio: 300%  
++ border: 1px màu color 3
+
+",50
+,,,,,,,,,,,,,,,,"Di chuột đến mép bên phải màn hình của ảnh
+
+",,"Vùng zoom-in window sẽ hiển thị bên trái so với vùng hover window
+
+",50
+95571,1703,SB_WEB_BUILDER_LB_BPG_09,Verify hiệu ứng của ảnh gallery khi setting Hover = Instant zoom-in ở block Product Gallery,1,10,"Verify hiệu ứng của ảnh gallery khi setting Hover = Instant zoom-in ở block Product Gallery
+
+","- Login dashboard shop: au-customize-product-label.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+- Shop có product A, B, C  
+Link reference: <https://themes.shopify.com/themes/enterprise/styles/digital/preview?surface_inter_position=1&surface_intra_position=13&surface_type=all>  
+Link design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/z6k75CXu1NnR3UD1K06e7g/%5B-WB-%5D-Blocks?type=design&node-id=64358-141096&mode=design&t=GZeJYGoq8FaQcnBN-0
+
+",1,0,0,0,50,307,,0,"Open Online Store -> Click Customize theme được publish -> Open Product detail -> Click block Product Gallery ở webfront
+
+",,"Bên sidebar, open block [Product Gallery] có tab [EFFECTS] ở bên cạnh: https://prnt.sc/H-ZobGVjW6Wc
+
+",50
+,,,,,,,,,,,,,,,,"Click tab [DESIGN] -> Setup Layout = Grid
+
+",,"Ở webfront, show image gallery của product theo layout grid
+
+",50
+,,,,,,,,,,,,,,,,"Click tab [EFFECTS] -> setup field Hover = Instant zoom-in
+
+",,"Ở webfront, hover vào image gallery của product không thấy có hiệu ứng gì
+
+",50
+,,,,,,,,,,,,,,,,"Click [Save] -> Open product detail của product A
+
+",,"Mở product detail product A
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh gallery bất kỳ của product A 
+
+",,"Hiện cursor zoom in + vùng ảnh xung quanh chỗ chuột hover được zoom in với ratio   
+zoom-in là 250%
+
+",50
+,,,,,,,,,,,,,,,,"Click chuột trái
+
+",,"Không có action gì xảy ra, vùng ảnh được chuột hover vẫn đang được zoom in với ratio zoom-in là 250%
+
+",50
+,,,,,,,,,,,,,,,,"Back lại WB, edit layout của block [Product Gallery] = Carousel
+
+",,"Ở webfront, show image gallery của product theo layout Carousel
+
+",50
+,,,,,,,,,,,,,,,,"Click [Save] -> Open product detail của product B
+
+",,"Mở product detail product B
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh chính của image gallery (ảnh to) của product B
+
+",,"Hiện cursor zoom in + vùng ảnh xung quanh chỗ chuột hover được zoom in với ratio   
+zoom-in là 250%
+
+",50
+,,,,,,,,,,,,,,,,"Click chuột trái
+
+",,"Không có action gì xảy ra, vùng ảnh được chuột hover vẫn đang được zoom in với ratio zoom-in là 250%
+
+",50
+,,,,,,,,,,,,,,,,"Back lại WB, edit layout của block [Product Gallery] = Mix
+
+",,"Ở webfront, show image gallery của product theo layout Mix
+
+",50
+,,,,,,,,,,,,,,,,"Click [Save] -> Open product detail của product C
+
+",,"Mở product detail product C
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh gallery bất kỳ của product C
+
+",,"Hiện cursor zoom in + vùng ảnh xung quanh chỗ chuột hover được zoom in với ratio   
+zoom-in là 250%
+
+",50
+,,,,,,,,,,,,,,,,"Click chuột trái
+
+",,"Không có action gì xảy ra, vùng ảnh được chuột hover vẫn đang được zoom in với ratio zoom-in là 250%
+
+",50
+95570,1703,SB_WEB_BUILDER_LB_BPG_08,Verify hiệu ứng của ảnh gallery khi setting Hover = None ở block Product Gallery,1,10,"Verify hiệu ứng của ảnh gallery khi setting Hover = None ở block Product Gallery
+
+","- Login dashboard shop: au-customize-product-label.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+- Shop có product A, B, C  
+Link design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/z6k75CXu1NnR3UD1K06e7g/%5B-WB-%5D-Blocks?type=design&node-id=64358-141096&mode=design&t=GZeJYGoq8FaQcnBN-0>  
+Link reference: https://themes.shopify.com/themes/beyond/styles/organic/preview?surface\_detail=themes-grid-third-row&surface\_inter\_position=7&surface\_intra\_position=2&surface\_type=all
+
+",1,0,0,0,50,307,,0,"Open Online Store -> Click Customize theme được publish -> Open Product detail -> Click block Product Gallery ở webfront
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Bên sidebar, open block [Product Gallery] có tab [EFFECTS] ở bên cạnh: https://prnt.sc/H-ZobGVjW6Wc
+
+",50
+,,,,,,,,,,,,,,,,"Click tab [DESIGN] -> Setup Layout = Grid
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Ở webfront, show image gallery của product theo layout grid
+
+",50
+,,,,,,,,,,,,,,,,"Click tab [EFFECTS] -> setup field Hover = None
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Ở webfront, hover vào image gallery của product không thấy có hiệu ứng gì
+
+",50
+,,,,,,,,,,,,,,,,"Click [Save] -> Open product detail của product A
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Mở product detail product A
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh gallery bất kỳ của product A 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Hiện cursor zoom in (theo system)  
+https://prnt.sc/wt5GWBqzTgZT
+
+",50
+,,,,,,,,,,,,,,,,"Click chuột trái
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Show ảnh preview của main image được zoom in
+
+",50
+,,,,,,,,,,,,,,,,"Back lại WB, edit layout của block [Product Gallery] = Carousel
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Ở webfront, show image gallery của product theo layout Carousel
+
+",50
+,,,,,,,,,,,,,,,,"Click [Save] -> Open product detail của product B
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Mở product detail product B
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh chính của image gallery (ảnh to) của product B
+
+",,"Hiện cursor zoom in (theo system)
+
+",50
+,,,,,,,,,,,,,,,,"Click chuột trái
+
+",,"Show ảnh preview của main image được zoom in
+
+",50
+,,,,,,,,,,,,,,,,"Back lại WB, edit layout của block [Product Gallery] = Mix
+
+",,"Ở webfront, show image gallery của product theo layout Mix
+
+",50
+,,,,,,,,,,,,,,,,"Click [Save] -> Open product detail của product C
+
+",,"Mở product detail product C
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh gallery bất kỳ của product C
+
+",,"Hiện cursor zoom in (theo system)
+
+",50
+,,,,,,,,,,,,,,,,"Click chuột trái
+
+",,"Show ảnh preview của main image được zoom in
+
+",50
+95569,1703,SB_WEB_BUILDER_LB_BPG_07,Verify hiển thị tab Effect ở block Product Gallery,1,10,"Verify hiển thị tab Effect ở block Product Gallery
+
+","Login dashboard shop: au-customize-product-label.myshopbase.net  
+acc: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&""
+
+",1,0,0,0,50,307,,0,"Open Online Store -> Click Customize theme được publish -> Open Product detail -> Click block Product Gallery ở webfront 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Bên sidebar, open block [Product Gallery] có tab [EFFECTS] ở bên cạnh: https://prnt.sc/H-ZobGVjW6Wc
+
+",50
+,,,,,,,,,,,,,,,,"Click tab [EFFECTS]
+
+",,"Show field [Hover] với data default trong dropdown là None
+
+",50
+,,,,,,,,,,,,,,,,"Click dropdown filed  [Hover]
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Show popup [SELECT EFFECT] với icon đầu tiên trong popup đang được select
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon thứ 2 trong popup
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Show tooltip [Instant zoom-in]
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon thứ 3 trong popup
+
+",,"Show tooltip [Display zoom-in window]
+
+",50
+,,,,,,,,,,,,,,,,"Click icon [Instant zoom-in]
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Popup [SELECT EFFECT] đóng lại, field Hover fill data [Instant zoom-in]
+
+",50
+,,,,,,,,,,,,,,,,"Click dropdown field  [Hover]
+
+",,"Show popup [SELECT EFFECT] với icon thứ 2 trong popup đang được select
+
+",50
+,,,,,,,,,,,,,,,,"Click icon [Display zoom-in window]
+
+",,"Popup [SELECT EFFECT] đóng lại, field Hover fill data [Display zoom-in window]
+
+",50
+,,,,,,,,,,,,,,,,"Click tab preview [Mobile]
+
+",,"Không show field Hover, show helptext [Switch to desktop to see more hover effect options]
+
+",50
+92359,1703,SB_WEB_BUILDER_LB_BPG_06,Check hiển thị block gallery khi set nav position trường hợp layout = Carousel,1,,"Check hiển thị block gallery khi set nav position trường hợp layout = Carousel
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:  
++ Product no media: không có media  
++ Product 1 media: có 1 ảnh  
++ Product 2 media: có 2 ảnh  
++ Product 4 media: có 2 ảnh, 1 video, 1 gif  
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh
+
+
+- Đi tới trang product detail trong Web builder, chọn layout carousel, navigation type thumbnail
+
+
+- Data video: https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6\_MLLdopg\_MbIwsQ4Cd  
+- Data gif: https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6\_MLLdopg\_MbIwsQ4Cd
+
+
+- Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/FXahlXvBd34a276bsQI5nK/Website-Builder?node-id=22102%3A440666&mode=dev 
+
+",1,0,0,0,50,42,,0,"1. Tại WB, setting nav postion về bottom, save setting.  
+2. Tại WB, chọn lần lượt các sản phẩm, click lần lượt các thumbnail  
+3. Tại SF, mở lần lượt các sản phẩm, click lần lượt các thumbnail
+
+","Products:  
+1. Product 1 media  
+2. Product 2 media  
+3. Product 4 media  
+4. Product 15 media
+
+","1. Setting được save thành công  
+2. Preview WB hiển thị đúng với từng sản phẩm khác nhau:  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align left.  
++ Clip content.
+
+
+- Thumbnail active có style:   
+Frame border inside: C5, 2px  
+Image border inside: #fff, 3px 
+
+
+https://capture.dropbox.com/kF5tQ7PRBBNUneC8 
+
+
+3. SF hiển thị đúng với từng sản phẩm  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align left.  
++ Clip content.
+
+",50
+,,,,,,,,,,,,,,,,"1. Tại WB, setting nav postion về left, save setting.  
+2. Tại WB, chọn lần lượt các sản phẩm, click lần lượt các thumbnail  
+3. Tại SF, mở lần lượt các sản phẩm, click lần lượt các thumbnail
+
+","Products:  
+1. Product 1 media  
+2. Product 2 media  
+3. Product 4 media  
+4. Product 15 media
+
+","1. Setting được save thành công  
+2. Preview WB hiển thị đúng với từng sản phẩm khác nhau:  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align left.  
++ Clip content.
+
+
+- Thumbnail active có style:   
+Frame border inside: C5, 2px  
+Image border inside: #fff, 3px 
+
+
+https://capture.dropbox.com/kF5tQ7PRBBNUneC8 
+
+
+3. SF hiển thị đúng với từng sản phẩm  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align top.  
++ Clip content.
+
+",50
+,,,,,,,,,,,,,,,,"1. Tại WB, setting nav postion về right, save setting.  
+2. Tại WB, chọn lần lượt các sản phẩm, click lần lượt các thumbnail  
+3. Tại SF, mở lần lượt các sản phẩm, click lần lượt các thumbnail
+
+","Products:  
+1. Product 1 media  
+2. Product 2 media  
+3. Product 4 media  
+4. Product 15 media
+
+","1. Setting được save thành công  
+2. Preview WB hiển thị đúng với từng sản phẩm khác nhau:  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align top.  
++ Clip content.
+
+
+- Thumbnail active có style:   
+Frame border inside: C5, 2px  
+Image border inside: #fff, 3px 
+
+
+https://capture.dropbox.com/kF5tQ7PRBBNUneC8 
+
+
+3. SF hiển thị đúng với từng sản phẩm  
+- Sản phẩm không có ảnh không hiển thị thumbnail  
+- Khi số lượng Thumbnail item vượt quá width của block:  
++ Thumbnail item align left.  
++ Clip content.
+
+",50
+92156,1703,SB_WEB_BUILDER_LB_BPG_04,Check block gallery khi product có image là gif và video layout carousel,0,,"Check block gallery khi product có image là gif và video layout carousel
+
+","- Shop: https://wb-block-button.onshopbase.com/      
+
+
+- Acc: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x     
+
+
+- Shop có đa dạng product từ 0 đến nhiều media (0, 1, 2, 3, 4, 5, 45), có product gồm media dạng gif và video  
+- File csv product: https://drive.google.com/file/d/19wLIa64qISs\_-E5gskrXvvAcXORnB-gN/view?usp=drive\_link 
+
+
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&mode=design&t=aBbs2PGM0eyznqMi-0
+
+
+- Vào web builder, mở trang product page  
+- Xoá block product gallery (nếu có)  
+- Insert lại block gallery, chọn layout carousel
+
+",0,0,0,0,50,42,,0,"Chọn source = product có nhiều media
+
+","Product: Product w many images
+
+","- Các media bottom align center  
+- Item carousel khoảng 56px (+- 7-8 px)
+
+
+Hover vào vùng thumbnail -> Hiển thị thanh điều hướng next/previous  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào media dạng gif
+
+",,"Hiển thị preview dạng  gallery gif: https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386046&t=qvOyYu34vpkyqfjh-4 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn product có 3 media gồm gif và video
+
+",,"Hiển thị media trên preview với ratio 1:1 với nav type thumbnail  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào media dạng video
+
+",,"Hiển thị preview dạng view gallery video: https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22392%3A386509&t=qvOyYu34vpkyqfjh-4 
+
+",50
+88983,1703,SB_WEB_BUILDER_LB_BPG_01,Check hiển thị của Product Gallery với số lượng thumbnail khác nhau,0,,"Check hiển thị block ở webfront, preview và SF với các layout có số lượng thumbnail khác nhau
+
+","- Có product A < 8 ảnh thumbnail (Media)  
+- Có product B > 8 ảnh thumbnail  
+- WB có add block Product Gallery default chưa set data source (cả với section)  
+(Testcase update khi làm pagespeed)
+
+",1,0,0,0,50,238,,0,"Vào dashboard > Onlinestore >Customize theme v3 bất kỳ
+
+",,"Mở web builder  
+- Hiển thị block Product Gallery missing source
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Product Gallery và set data source
+
+","a. Product A  
+b. Product B
+
+","a. Hiển thị thumbnail align center  
+b. Hiển thị các item align left và item vẫn fill container <http://joxi.ru/nAyjdGlCk07Lkr>   
+- Hiển thị max 8 thumbnail images, nếu product có > 8 media images thì hiển thị thêm navigation arrow như slide
+
+
+Các ảnh thumbnail sẽ có ratio giống với main image
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > check preview + SF
+
+",,"- Main image phải hiển thị ngay, thumbnail có thể ở trạng thái loading (quan trọng - pagespeed improve chính ở phần này)  
+- Hiển thị đúng như setup trong web builder  
+- Ảnh rõ nét giống trong web builder (ảnh gốc mờ thì chấp nhận)  
+NOTE: Check inspector ảnh main đầu tiên sẽ có attribute fetchpriority=high tức là ảnh sẽ được preload để hiển thị sớm
+
+",50
+,,,,,,,,,,,,,,,,"Edit layout thumbnail hiển thị trái/phải
+
+","a. Product A  
+b. Product B
+
+","a. Hiển thị như design, align center <http://joxi.ru/RmzlLGjHV48kaA>   
+b. Hiển thị với logic tương tự như thumbnail bottom <http://joxi.ru/5mdZaLKUJWD7JA> 
+
+
+Các ảnh thumbnail sẽ có ratio giống với main image
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > check preview + SF
+
+",,"- Main image phải hiển thị ngay, thumbnail có thể ở trạng thái loading (quan trọng - pagespeed improve chính ở phần này)  
+- Hiển thị đúng như setup trong web builder  
+- Ảnh rõ nét giống trong web builder (ảnh gốc mờ thì chấp nhận)  
+NOTE: Check inspector ảnh main đầu tiên sẽ có attribute fetchpriority=high tức là ảnh sẽ được preload để hiển thị sớm
+
+",50
+85882,1703,SB_WEB_BUILDER_PRD_42,Verify product media setting riêng biệt giữa desktop và mobile,0,,Verify product media setting riêng biệt giữa desktop và mobile,"- Shop: https://wb-block-button.onshopbase.com/      
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
+
+
+- Product page> Add mới product > Design sale page > Apply Blank page -> add blank section, add 1 product có 4 media, trong đó có 1 media là dạng video media dạng video: <https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6_MLLdopg_MbIwsQ4Cd>   , 1 media dạng gif: <https://drive.google.com/drive/folders/1PbpQT0ScCQsRt6_MLLdopg_MbIwsQ4Cd>     
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)
+
+
+https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/EyCS1FpRnWMvxHpnCNZsVX/Website-Builder?type=design&node-id=41032-353558&t=cpzdrNeATLQBlT0j-0",1,0,0,,50,,,0,"1. Chọn block product gallery  
+2. Thực hiện setting layout trên desktop  
+3. Click save","Layout = grid  
+Item per row = 1  
+Spacing = 20","1. Block product gallery được chọn  
+2. Layout setting hiển thị 3 layout: Carousel, Mix, Grid với các setting tương ứng (<https://capture.dropbox.com/SPnW1171eiwmfh3i>); setting layout được input thành công  
+3. Setting được save thành công",50
+,,,,,,,,,,,,,,,,"Chọn block product gallery, thực hiện setting layout trên mobile  
+Click save  
+Preview sản phẩm ngoài SF trên desktop","Layout = carousel  
+Nav type = thumbnail","1. Block product gallery được chọn  
+2. Layout setting hiển thị 1 layout duy nhất: Carousel (<https://capture.dropbox.com/oBkJE72iVEKdwte1>); setting layout được input thành công  
+3. Setting được save thành công",50
+,,,,,,,,,,,,,,,,Switch về desktop,,"Setting được hiển thị đúng như ở step 1  
+Layout = grid  
+Item per row = 1  
+Spacing = 20",50
+,,,,,,,,,,,,,,,,Switch về mobile,,"Setting layout được hiển thị đúng như ở step 2, không bị sync với desktop  
+  
+Layout = carousel  
+Nav type = thumbnail  
+Nav positon = left",50
+,,,,,,,,,,,,,,,,Preview sản phẩm ngoài SF trên desktop,,"Hiển thị đúng setting  
+Layout = grid  
+Item per row = 1  
+Spacing = 20",50
+,,,,,,,,,,,,,,,,Preview sản phẩm ngoài SF trên mobile,,"Hiển thị đúng setting  
+Layout = carousel  
+Nav type = thumbnail  
+Nav positon = left",50
+98094,1703,SB_WEB_BUILDER_LB_BPG_18,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = Only show variant photos, Nav position = Bottom",0,,"Verify setting Nav size cho block gallery khi chọn Media = Square, Photo list = Only show variant photos, Nav position = Bottom
+
+","- Shop: https://wb-block-button.onshopbase.com/    
+
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+
+- Chuẩn bị sẵn 4 product:      
+
++ Product no media: không có media      
+
++ Product 1 media: có 1 ảnh      
+
++ Product 2 media: có 2 ảnh      
+
++ Product 4 media: có 2 ảnh, 1 video, 1 gif      
+
++ Product 15 media: có 1 video, 1 gif, còn lại là ảnh  
+
+
+- Product page> Add mới product có 10 media> Design sale page > Apply Blank page -> add blank section -> Tại Action bar, click Insert Panel. Insert block Media  ->  
+
+
+( Với New Ecom cần Đi từ Themes -> chọn page Product detail -> Chọn product)    
+
+    
+
+Env dev: <https://test-variant-picker-phase2.myshopbase.net>    
+
+- Acc: [trangle+1@beeketing.net](mailto:trangle+1@beeketing.net) / 123456
+
+",1,0,0,0,250,25,,0,"Tab Content: chọn Media = Square, Photo list = Only show variant photo
+
+",,"Mục Media hiển thị: Square    
+
+- Photo list: Only show variant photos
+
+",50
+,,,,,,,,,,,,,,,,"- Click tab Design, chọn layout dạng Carousel     
+
+- Seting Nav position và Nav size theo data input > Save setting    
+
+- Lần lượt select các product để preview
+
+","data: <https://docs.google.com/spreadsheets/d/1kAePhiK-UoTbT0bEm0Jxhf-It7o2MoeXZR5H6Av9Mwk/edit#gid=1499287804&range=B1:D8>     
+
+Products:      
+
+1. Product 1 media      
+
+2. Product 2 media      
+
+3. Product 4 media      
+
+4. Product 15 media
+
+","Save thành công    
+
+- WB: block Product gallery hiển thị mockup theo setting (check mục Output trong file data.    
+
+    
+
+- Update chung: đối với Nav position = Bottom thì thumbnail sát với cạnh dưới của block (lúc trước đang thừa ra 4px, nhưng PD review thì báo bỏ  spaing này)    
+
+- Đối với Nav position = Left / Right: khi hover vào thumbnail thì hiện arrow, khoảng cách giữa arrow đến cạnh trên hoặc dưới đều bằng 4px.
+
+",50
+,,,,,,,,,,,,,,,,"Preview lần lượt danh sách product ngoài storefront
+
+","Products:      
+
+1. Product 1 media      
+
+2. Product 2 media      
+
+3. Product 4 media      
+
+4. Product 15 media
+
+","SF hiển thị đúng với từng sản phẩm:      
+
+- Các mockup hiển thị đúng size đã setting tại dashboard
+
+",50

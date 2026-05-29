@@ -1,0 +1,30 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify uploading image exceeding 2MB limit,,,Verify uploading image exceeding 2MB limit,User is on the Product Media Gallery component in Dashboard,,,,,,,,,"1. Click Upload
+2. Select an image file > 2MB
+3. Observe the result","file_size: ""2.5MB""",A notification error is shown: 'File {fileName} exceeds 2MB limit.' and the file is not uploaded.,
+,,,Verify drag and drop uploading,,,Verify drag and drop uploading,User is on the Product Media Gallery component,,,,,,,,,"1. Drag an image file into the dropzone
+2. Drop the file","file_type: ""image/png"", size: ""1MB""","The dropzone highlights. After dropping, a loading spinner is shown, then the image is added to the gallery.",
+,,,Verify image reordering,,,Verify image reordering,Product has at least 2 images,,,,,,,,,1. Drag the first image and drop it after the second image,,The images swap positions successfully. onImageReorder is triggered.,
+,,,Verify editing ALT text,,,Verify editing ALT text,"Product has at least 1 image, canEditAlt is true",,,,,,,,,"1. Hover over an image
+2. Click the ALT icon
+3. Enter new ALT text and save","alt_text: ""Front view of product""","The ALT text update dialog opens, saves successfully, and the new ALT text is applied.",
+,,,Verify oneFileOnly mode,,,Verify oneFileOnly mode,Component rendered with oneFileOnly=true,,,,,,,,,1. Observe the upload button state when 1 file is already present,"media_count: ""1""","The upload dropzone is hidden or replaced by the single file view, preventing additional uploads.",
+,,,Verify drag and drop non-image file,,,Verify drag and drop non-image file,User is on the Product Media Gallery component,,,,,,,,,"1. Drag a PDF file into the dropzone
+2. Drop the file","file_type: ""application/pdf""",The file is ignored and not uploaded (filtered by file.type.startsWith('image/')).,
+,,,Verify default UI of Product Gallery Block,,,Verify default UI of Product Gallery Block,Shop has a product with 10+ media. Open Web Builder,,,,,,,,,"1. Insert Product Gallery block
+2. Check default settings in Design tab
+3. Check default settings in Content tab","layout: ""Carousel""",Design tab: Layout default is Carousel. Item radius is 0. Common settings apply. Content tab: Variant source connected to product. Media ratio: Square. Photo list: All photos.,
+,,,Verify empty state without product data source,,,Verify empty state without product data source,Insert Product Gallery into a section not connected to any product,,,,,,,,,1. Observe the preview area and Content tab,,Displays placeholder. Content tab shows warning: 'This is a sample data. To display data from your product. Please connect your section to a product'.,
+,,,Verify variant filtering (Only show variant photo),,,Verify variant filtering (Only show variant photo),Product has images assigned to variants,,,,,,,,,"1. Select 'Only show variant photo' in Photo list
+2. Select a variant without assigned photos
+3. Select a variant with assigned photos","variant_with_photo: ""Red"", variant_without_photo: ""Blue""","If variant has photos, only those photos are shown. If variant has no photos, all product photos are shown.",
+,,,Verify variant selection pushes image to first position,,,Verify variant selection pushes image to first position,Block layout is Mix or Grid,,,,,,,,,"1. On storefront, select variant A
+2. Select variant B","variant_a: ""Size S"", variant_b: ""Size M""","When selecting A, image of A moves to the first position. When selecting B, image of A moves to the right, image of B moves to the first position.",
+,,,Verify media playback (Video and GIF),,,Verify media playback (Video and GIF),Product contains at least 1 Video and 1 GIF,,,,,,,,,"1. On storefront, click on the GIF
+2. Click on the Video","media_type: ""video/mp4"", ""image/gif""",GIF plays immediately upon view or click. Video opens in a modal and plays immediately upon clicking.,
+,,,Verify resizing block width below minimum limit,,,Verify resizing block width below minimum limit,Block is inserted,,,,,,,,,"1. Drag the block width to < 320px (e.g., 200px)","width: ""200px""",The block resizes but clips the content (scrollable). Image aspect ratio is maintained.,
+,,,Verify hover interactions on Desktop,,,Verify hover interactions on Desktop,Block is inserted. User is on Desktop storefront,,,,,,,,,"1. Hover over a product image in the gallery
+2. Check the configured hover setting (zoom, icon, or mini-popup)","hover_setting: ""zoom/icon/popup""","The configured hover effect triggers correctly (image zooms, zoom icon appears, or detail popup shows).",
+,,,Verify Layout Grid items per row setting,,,Verify Layout Grid items per row setting,"Block is inserted, layout set to Grid",,,,,,,,,"1. Set items per row to 1
+2. Set items per row to 2","items_per_row: ""1"", ""2""","1 item: Shows 1 full width image per row. 2 items: Shows 2 images per row, if odd number, the last image is left-aligned.",
+,,,Verify Layout Carousel navigation sizing,,,Verify Layout Carousel navigation sizing,"Block is inserted, layout set to Carousel",,,,,,,,,1. Change navigation size to S M L in settings,"nav_size: ""S"", ""M"", ""L""",The navigation arrows/dots resize accordingly.,

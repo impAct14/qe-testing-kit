@@ -1,0 +1,39 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra hiển thị Progress bar và Message khi Subtotal < Goal Amount,,,Kiểm tra hiển thị Progress bar và Message khi Subtotal < Goal Amount,"User ở trang Web Builder, block Cart Goal đã được thêm vào Cart Drawer.",,,,,,,,,"1. Set Goal amount trong Website settings.
+2. Thêm sản phẩm vào giỏ hàng sao cho Subtotal < Goal amount.
+3. Mở Cart Drawer và quan sát Cart Goal.","Goal = 150
+Product Price = 50","Thanh progress bar hiển thị đúng tỷ lệ phần trăm: 33.33%.
+Hiển thị message: Buy $100.00 more to enjoy FREE Shipping (tạm thời theo logic code hiện tại).",
+,,,Kiểm tra hiển thị Progress bar và Message khi Subtotal >= Goal Amount,,,Kiểm tra hiển thị Progress bar và Message khi Subtotal >= Goal Amount,"User ở trang Web Builder, block Cart Goal đã được thêm vào Cart Drawer.",,,,,,,,,"1. Set Goal amount trong Website settings.
+2. Thêm sản phẩm vào giỏ hàng sao cho Subtotal >= Goal amount.
+3. Mở Cart Drawer và quan sát Cart Goal.","Goal = 150
+Product Price = 150","Thanh progress bar hiển thị 100% (full).
+Hiển thị message chúc mừng: Congrats! You are eligible for FREE Shipping.",
+,,,Kiểm tra hiển thị ký tự tiền tệ của Cart Goal Message theo Store Currency,,,Kiểm tra hiển thị ký tự tiền tệ của Cart Goal Message theo Store Currency,Store được set currency khác USD (VD: VND hoặc EUR). Block Cart Goal đã được thêm.,,,,,,,,,"1. Set Goal amount trong Website settings.
+2. Thêm sản phẩm vào giỏ hàng sao cho Subtotal < Goal amount.
+3. Kiểm tra message hiển thị.","Store Currency: EUR (€)
+Goal = 150
+Product = 50",Message phải hiển thị đúng ký tự tiền tệ của store (VD: €100.00). (Dự kiến FAIL do code đang hardcode $).,
+,,,Kiểm tra hiển thị Message với Discount type là Percentage/Amount,,,Kiểm tra hiển thị Message với Discount type là Percentage/Amount,Block Cart Goal đã được thêm.,,,,,,,,,"1. Chọn Discount type = Percentage trong Website Settings.
+2. Set Goal amount và discount value.
+3. Thêm sản phẩm vào giỏ hàng và kiểm tra message hiển thị.","Type = Percentage
+Goal = 100
+Discount = 10%
+Subtotal = 50",Message hiển thị ứng với loại Percentage: Buy $50.00 more to get 10% OFF entire order. (Dự kiến FAIL do code đang hardcode Free Shipping).,
+,,,Kiểm tra update Progress bar real-time khi thay đổi số lượng sản phẩm trong cart,,,Kiểm tra update Progress bar real-time khi thay đổi số lượng sản phẩm trong cart,Block Cart Goal đã được thêm vào Cart Drawer.,,,,,,,,,"1. Thêm 1 sản phẩm vào giỏ hàng (Subtotal < Goal).
+2. Tăng số lượng sản phẩm lên trong Cart Drawer sao cho Subtotal >= Goal.
+3. Quan sát sự thay đổi của Cart Goal.","Goal = 100
+Product Price = 50
+Qty = 2",Thanh progress bar và message update tự động từ trạng thái chưa đạt sang trạng thái đạt goal (Congrats) mà không cần reload trang.,
+,,,Kiểm tra hiển thị khi Goal Amount = 0,,,Kiểm tra hiển thị khi Goal Amount = 0,Block Cart Goal đã được thêm.,,,,,,,,,"1. Trong Website settings, set Goal amount = 0.
+2. Lưu lại và mở trang Storefront.
+3. Kiểm tra hiển thị của Cart Goal.",Goal = 0,Xác minh hiển thị hợp lý (Đạt 100% goal hoặc ẩn Cart Goal). (Dự kiến code hiện tại trả về 0%).,
+,,,Kiểm tra cấu hình màu sắc của thanh Progress Bar,,,Kiểm tra cấu hình màu sắc của thanh Progress Bar,Block Cart Goal đang mở trong Web Builder.,,,,,,,,,"1. Tại panel Website Settings > Cart Goal, thay đổi icon color / progress color bằng color picker.
+2. Quan sát màu sắc thanh Progress Bar trên Preview.
+3. Lưu và kiểm tra trên Storefront.",Color: #FF5733,Màu thanh Progress Bar cập nhật chính xác thành #FF5733 trên cả Preview và Storefront.,
+,,,"Kiểm tra thao tác Insert, Duplicate, Remove block Cart Goal",,,"Kiểm tra thao tác Insert, Duplicate, Remove block Cart Goal","User đang ở Web Builder, chọn Cart Drawer / Cart Page.",,,,,,,,,"1. Insert thêm block Cart Goal.
+2. Duplicate block Cart Goal vừa thêm.
+3. Remove block Cart Goal.",N/A,"Insert, duplicate và remove block thành công. Preview cập nhật chính xác trạng thái của các block.",
+,,,"Kiểm tra cấu hình Style cơ bản cho block Cart Goal (Margin, Padding)",,,"Kiểm tra cấu hình Style cơ bản cho block Cart Goal (Margin, Padding)","User đang ở Web Builder, click chọn block Cart Goal.",,,,,,,,,"1. Tại tab Design/Style, thay đổi các giá trị Margin, Padding.
+2. Quan sát block trên màn Preview.","Padding: 10px
+Margin: 15px",Khoảng cách Padding và Margin của block Cart Goal thay đổi chính xác theo các giá trị đã nhập.,

@@ -1,0 +1,39 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify UI hiển thị đúng số lượng và giới hạn khi File a claim,,,Verify UI hiển thị đúng số lượng và giới hạn khi File a claim,"Login shop template > Search order > Vào order detail > Tạo claim
+",,,,,,,,,Vào order detail trên Store Template,order_id: #plb12345,"Form ""File a claim"" mở ra.",
+,,,,,,,,,,,,,,,,Click More actions,,Chỉ hiển thị 3 lineitem được fulfill via SB fulfillment.,
+,,,,,,,,,,,,,,,,Select File a claim,,Product name là của order (product Sbase).,
+,,,,,,,,,,,,,,,,Nhập quantity vượt quá số lượng lineitem,,Status là Fulfillment status của lineitem.,
+,,,,,,,,,,,,,,,,,,Không cho phép nhập Quantity > quantity của lineitem.,
+,,,Verify validation bắt buộc (Negative cases) khi File a claim,,,Verify validation bắt buộc (Negative cases) khi File a claim,"Login shop template > Search order > Vào order detail > Tạo claim
+",,,,,,,,,File a claim > Không chọn Reason > Click Submit,reason: Missing item,"Báo lỗi ""Claim must have reason"".",
+,,,,,,,,,,,,,,,,"File a claim > Chọn ""Missing item"" không nhập note > Submit",,"Báo lỗi ""You need to tell us about your problems..."".",
+,,,,,,,,,,,,,,,,"File a claim > Chọn ""Product unacceptable"" không upload evidence > Submit",,"Báo lỗi ""Evidence is required if the reason..."".",
+,,,Verify tạo claim Resend và Refund thành công,,,Verify tạo claim Resend và Refund thành công,"Login shop template > Search order > Vào order detail > Tạo claim
+",,,,,,,,,"File a claim > Chọn lineitem, quantity > Chọn reason hợp lệ",solution: Resend / Refund,Claim tạo thành công.,
+,,,,,,,,,,,,,,,,Upload evidence,,Claim hiển thị ở tab New trên Hive Shopbase với thông tin trùng khớp.,
+,,,,,,,,,,,,,,,,Chọn Solution: Resend > Submit,,,
+,,,,,,,,,,,,,,,,Lặp lại với Solution: Refund,,,
+,,,Verify chuyển đổi trạng thái Claim trên Hive,,,Verify chuyển đổi trạng thái Claim trên Hive,2 claims ở trạng thái New,,,,,,,,,"Vào Hive, mở claim 1 > Chuyển status sang In review","status: In review, Rejected",Claim 1 hiển thị tab In review.,
+,,,,,,,,,,,,,,,,Mở claim 2 > Chuyển status sang Rejected,,Claim 2 hiển thị tab Rejected trên Admin.,
+,,,Verify thao tác Cancel Claim trên Admin,,,Verify thao tác Cancel Claim trên Admin,1 claim ở trạng thái New,,,,,,,,,"1. CS Search claim trên ShopBase admin
+2. Click Cancel claim",status: Canceled,1. Claim chuyển sang tab Canceled trên ShopBase admin.,
+,,,Verify process Cancel order toàn bộ do Buyer huỷ < 6h,,,Verify process Cancel order toàn bộ do Buyer huỷ < 6h,Đơn hàng mới tạo (trong vòng 6h),,,,,,,,,Vào Store Template > Order > Cancel order,"order_value: $50, shipping: $5","Hoàn đủ Base Cost, Shipping, Processing cho Seller.",
+,,,,,,,,,,,,,,,,Chọn số lượng max cho các items,,Không hoàn Payment Fee (Seller chịu).,
+,,,,,,,,,,,,,,,,Request to refund cho Seller & Buyer > Submit,,ShopBase không thu Profit.,
+,,,Verify process Refund 1 phần (Line Item) cho đơn hàng có Discount,,,Verify process Refund 1 phần (Line Item) cho đơn hàng có Discount,"Đơn có 2 items ($100), áp mã discount 10%",,,,,,,,,Vào Store Template > Order > Refund Order,"discount: 10%, refund_qty: 1",Refund selling price = Giá hiển thị - Discount áp dụng cho item đó.,
+,,,,,,,,,,,,,,,,Chọn số lượng 1 cho item cần cancel,,Refund shipping fee cho seller = (PLB charged item) - (Buyer paid item).,
+,,,,,,,,,,,,,,,,Request to refund cho Seller & Buyer > Submit,,,
+,,,Verify process Cancel đơn hàng do Seller Fraud,,,Verify process Cancel đơn hàng do Seller Fraud,Đơn hàng bị mark Seller Fraud (chưa sx),,,,,,,,,Vào Store Template > Cancel order,reason: Seller fraud,"Base Cost, Shipping Fee, Processing Fee KHÔNG được hoàn (Seller chịu).",
+,,,,,,,,,,,,,,,,"Chọn lý do huỷ ""Seller fraud"" > Submit",,"Hoàn Selling Price, Shipping, Tax cho Buyer.",
+,,,,,,,,,,,,,,,,,,ShopBase thu hồi Profit của Seller.,
+,,,Verify validation chặn Charge Seller vượt quá Revenue,,,Verify validation chặn Charge Seller vượt quá Revenue,Đơn hàng có Revenue $100,,,,,,,,,"1. Vào Store Template > Refund Order
+2. Bỏ tick ""Do not withdraw from seller balance""
+3. Nhập số tiền charge $200","revenue: $100, charge: $200",1. Hệ thống cảnh báo hoặc chặn không cho phép nhập số tiền vượt quá Revenue.,
+,,,Verify Approve claim Resend trên Hive tạo PO/DO tự động,,,Verify Approve claim Resend trên Hive tạo PO/DO tự động,"Claim có solution Resend, chưa approve",,,,,,,,,Vào Hive Shopbase > Chuyển Status sang Approve Resend,problem_qty: 1,Claim chuyển sang tab Approved.,
+,,,,,,,,,,,,,,,,Input Confirm problem quantity > Submit,,Fulfillment resend được tạo.,
+,,,,,,,,,,,,,,,,Check Odoo DO,,"PO auto tạo (#RSxxx), DO IN = Done.",
+,,,,,,,,,,,,,,,,,,DO OUT = Ready (Owner: ShopBase Fulfillment).,
+,,,Verify charge tiền đền bù trực tiếp vào Balance Domain của Seller,,,Verify charge tiền đền bù trực tiếp vào Balance Domain của Seller,Đơn hàng bị Dispute,,,,,,,,,Vào Hive ShopBase > Shops > Domain,"charge: $50, reason: Dispute",Trừ tiền thành công khỏi Balance của Domain.,
+,,,,,,,,,,,,,,,,Chọn Charge domain balance,,Transaction log ghi nhận rõ lý do đền bù Dispute.,
+,,,,,,,,,,,,,,,,Nhập số tiền đền bù $50 và lý do,,,

@@ -1,0 +1,826 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+84055,1538,SB_NEWECOM_CVO_129,Kiểm tra hiển thị Stock countdown khi kéo block Stock countdown vào section đã có data source là Product track inventory >0,1,,,"1.. Login shop   
+- au-copt-app-sb  
+Acc:   
+-Trên dev: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) S#|j>m2N[q  
+-Trên Prod+ prodtest: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) Q(f!3Kx+6n;?Us%F
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+- Store chứa product ( có variant Track inventory)  có stock countdown - Tại Dashboard shop >Menu sidebar, Online Store -> theme Criadora đang được publish  
+- Tại Dashboard -> Menu sidebar, Online Store -> click btn Customize > Customize page đang được mở
+
+",1,0,0,0,50,30,,0,"Tại Customize page, click icon (+) trên Navigation Bar -> trên Insert Panel:   
+-> kéo thả Section vào vị trí bất kỳ, không chọn data source cho section  
+-> kéo thả block Stock countdown đến section vừa chọn  
+- Tại popup required select data source, click chọn data sourece là product   
+-> kiểm tra hiển thị Stock countdown 
+
+",,"- hover block hiển thị text warning missing data  
+- block hiển thị placeholder theo rules:   
++ nếu tại tab Setting chọn Stock number = Actual thì hiển thị đúng số lượng stock thực tế còn lại của variant đã chọn trong section  
++ nếu tại tab  Setting chọn Stock number = Random thì hiển thị stock count downt đúng với giá trị đã set min- max
+
+
+Link wf:  WF: https://www.figma.com/file/7BZeiPqMsXSNGZhlrSdRXE/ShopBase-App-%26-App-Store?node-id=4804-90631&t=jF36BVSiqg5G63Ro-0
+
+",50
+,,,,,,,,,,,,,,,,"- click button Save  
+- kiểm tra hiển thị của block ngoài Storefront trên Desktop bằng cách truy cập url với domain shop  > Chọn Size S
+
+",https://au-copt-app-sb.myshopbase.net/products/test-data-source-3,"Hiển thị stock countdown của product đã chọn làm data source
+
+",50
+84054,1538,SB_NEWECOM_CVO_128,Kiểm tra hiển thị Stock countdown khi kéo block Stock countdown vào section chưa có data source và chọn data source là Product với variant có track inventory <=0,1,,"Kiểm tra hiển thị Stock countdown khi kéo block Stock countdown vào section chưa có data source và chọn data source là Product với variant có track inventory <=1
+
+","1.. Login shop   
+- au-copt-app-sb  
+Acc:   
+-Trên dev: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) S#|j>m2N[q  
+-Trên Prod+ prodtest: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) Q(f!3Kx+6n;?Us%F
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+- Store chứa product ( có variant Track inventory <=0)  có stock countdown - Tại Dashboard shop >Menu sidebar, Online Store -> theme Criadora đang được publish  
+- Tại Dashboard -> Menu sidebar, Online Store -> click btn Customize > Customize page đang được mở
+
+",1,0,0,0,50,30,,0,"Tại Customize page, click icon (+) trên Navigation Bar -> trên Insert Panel:   
+-> kéo thả Section vào vị trí bất kỳ, không chọn data source cho section  
+-> kéo thả block Stock countdown đến section vừa chọn  
+- Tại popup required select data source, click chọn data sourece là product   
+-> kiểm tra hiển thị Stock countdown 
+
+","product làm data source : Test data source  
+-variant L: có Stock countdown <0","- hover block hiển thị text warning missing data  
+- block hiển thị placeholder theo rules:   
++ nếu tại tab Setting chọn Stock number = Actual thì hiển thị place holder , hiển thị biến X  
++ nếu tại tab  Setting chọn Stock number = Random thì hiển thị stock count downt đúng với giá trị đã set min- max
+
+
+Link wf:  WF: https://www.figma.com/file/7BZeiPqMsXSNGZhlrSdRXE/ShopBase-App-%26-App-Store?node-id=4804-90631&t=jF36BVSiqg5G63Ro-0
+
+",50
+,,,,,,,,,,,,,,,,"- click button Save  
+- kiểm tra hiển thị của block ngoài Storefront trên Desktop bằng cách truy cập url với domain shop > Chọn Variant L
+
+",https://au-copt-app-sb.myshopbase.net/products/test-data-source-3,"không hiển thị block ngoài Storefront
+
+",50
+84053,1538,SB_NEWECOM_CVO_127,Kiểm tra hiển thị Stock countdown khi kéo block Stock countdown vào section chưa có data source và chọn data source,1,,"Kiểm tra hiển thị Stock countdown khi kéo block Stock countdown vào section chưa có data source và chọn data source
+
+","1.. Login shop   
+- au-copt-app-sb  
+Acc:   
+-Trên dev: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) S#|j>m2N[q  
+-Trên Prod+ prodtest: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) Q(f!3Kx+6n;?Us%F
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+- Store chứa product ( có variant Track inventory)  có stock countdown - Tại Dashboard shop >Menu sidebar, Online Store -> theme Criadora đang được publish  
+- Tại Dashboard -> Menu sidebar, Online Store -> click btn Customize > Customize page đang được mở
+
+",1,0,0,0,50,30,,0,"Tại Customize page, click icon (+) trên Navigation Bar -> trên Insert Panel:   
+-> kéo thả Section vào vị trí bất kỳ, không chọn data source cho section  
+-> kéo thả block Stock countdown đến section vừa chọn  
+- Tại popup required select data source, click chọn data sourece là product   
+-> kiểm tra hiển thị Stock countdown 
+
+",,"- hover block hiển thị text warning missing data  
+- block hiển thị placeholder theo rules:   
++ nếu tại tab Setting chọn Stock number = Actual thì hiển thị đúng số lượng stock thực tế còn lại của variant đã chọn trong section  
++ nếu tại tab  Setting chọn Stock number = Random thì hiển thị stock count downt đúng với giá trị đã set min- max
+
+
+Link wf:  WF: https://www.figma.com/file/7BZeiPqMsXSNGZhlrSdRXE/ShopBase-App-%26-App-Store?node-id=4804-90631&t=jF36BVSiqg5G63Ro-0
+
+",50
+,,,,,,,,,,,,,,,,"- click button Save  
+- kiểm tra hiển thị của block ngoài Storefront trên Desktop bằng cách truy cập url với domain shop 
+
+",,"Hiển thị stock countdown của product đã chọn làm data source
+
+",50
+84052,1538,SB_NEWECOM_CVO_126,Kiểm tra hiển thị Stock countdown khi kéo block Stock countdown vào section chưa có data source và chọn data source,1,,"Kiểm tra hiển thị Stock countdown khi kéo block Stock countdown vào section chưa có data source và chọn data source
+
+","1.. Login shop   
+
+- shop:  https://new-ecom-app.myshopbase.net   
+
+ Link acc: https://docs.ocg.to/books/quality-assurance-tester/page/share-account-test-shopbase/6120
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+
+- Store chứa product ( có variant Don't track inventory)  có stock countdown - Tại Dashboard shop >Menu sidebar, Online Store -> theme Criadora đang được publish  
+
+- Tại Dashboard -> Menu sidebar, Online Store -> click btn Customize > Customize page đang được mở
+
+",1,0,0,0,50,240,,0,"Tại Customize page, click icon (+) trên Navigation Bar -> trên Insert Panel:   
+
+-> kéo thả Section vào vị trí bất kỳ, không chọn data source cho section  
+
+-> kéo thả block Stock countdown đến section vừa chọn  
+
+- Tại popup required select data source, click chọn data sourece là product   
+
+-> kiểm tra hiển thị Preview
+
+",,"- hover block hiển thị text warning missing data  
+
+- block hiển thị placeholder theo rules:   
+
++ nếu tại tab Setting chọn Stock number = Actual thì hiển thị place holder , hiển thị biến X  
+
++ nếu tại tab  Setting chọn Stock number = Random thì hiển thị stock count downt đúng với giá trị đã set min- max
+
+
+Link wf:  WF: https://www.figma.com/file/7BZeiPqMsXSNGZhlrSdRXE/ShopBase-App-%26-App-Store?node-id=4804-90631&t=jF36BVSiqg5G63Ro-0
+
+",50
+,,,,,,,,,,,,,,,,"- click button Save  
+
+- kiểm tra hiển thị của block ngoài Storefront trên Desktop bằng cách truy cập url với domain shop 
+
+","url với domain shop: https://new-ecom-app.myshopbase.net 
+
+","không hiển thị block ngoài Storefront
+
+",50
+,,,,,,,,,,,,,,,,"kiểm tra hiển thị của block ngoài Storefront trên Mobile bằng cách truy cập url với domain shop 
+
+","url với domain shop: https://new-ecom-app.myshopbase.net 
+
+","không hiển thị block ngoài Storefront
+
+",50
+84051,1538,SB_NEWECOM_CVO_125,Kiểm tra hiển thị placeholder khi kéo block Stock countdown vào section đã có data source khác product,1,,"kiểm tra hiển thị Stock countdown khi kéo block Stock countdown vào section chưa có data source và chọn data source
+
+","1.. Login shop   
+
+- shop:  https://new-ecom-app.myshopbase.net   
+
+ Link acc: https://docs.ocg.to/books/quality-assurance-tester/page/share-account-test-shopbase/6120
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+
+- Store chứa product  có stock countdown - Tại Dashboard shop >Menu sidebar, Online Store -> theme Criadora đang được publish  
+
+- Tại Dashboard -> Menu sidebar, Online Store -> click btn Customize > Customize page đang được mở
+
+",1,0,0,0,50,240,,0,"Tại Customize page, click icon (+) trên Navigation Bar -> trên Insert Panel:   
+
+-> kéo thả Section vào vị trí bất kỳ, chọn data source bất kỳ cho section (trừ source là product)  
+
+-> kéo thả block Stock countdown đến section vừa chọn  
+
+- Tại popup required select data source, click button Discard   
+
+-> kiểm tra hiển thị Preview 
+
+","chọn source là Collection, chọn collection bất kỳ
+
+","- hover block hiển thị text warning missing data  
+
+- block hiển thị placeholder theo rules:   
+
++ nếu tại tab Setting chọn Stock number = Actual thì hiển thị place holder , hiển thị biến X  
+
++ nếu tại tab  Setting chọn Stock number = Random thì hiển thị stock count downt đúng với giá trị đã set min- max
+
+
+Link wf:  WF: https://www.figma.com/file/7BZeiPqMsXSNGZhlrSdRXE/ShopBase-App-%26-App-Store?node-id=4804-90631&t=jF36BVSiqg5G63Ro-0
+
+",50
+,,,,,,,,,,,,,,,,"- click button Save  
+
+- kiểm tra hiển thị của block ngoài Storefront trên Desktop bằng cách truy cập url với domain shop 
+
+","url với domain shop: https://new-ecom-app.myshopbase.net 
+
+","không hiển thị block ngoài Storefront
+
+",50
+,,,,,,,,,,,,,,,,"kiểm tra hiển thị của block ngoài Storefront trên Mobile bằng cách truy cập url với domain shop 
+
+","url với domain shop: https://new-ecom-app.myshopbase.net 
+
+","không hiển thị block ngoài Storefront
+
+",50
+84050,1538,SB_NEWECOM_CVO_124,Kiểm tra hiển thị placeholder khi kéo block Stock countdown vào section chưa có data source và không chọn data source trong block,1,,"kiểm tra hiển thị placeholder khi kéo block Product Reviews vào section đã có data source khác product
+
+","1.. Login shop   
+- au-copt-app-sb  
+Acc:   
+-Trên dev: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) S#|j>m2N[q  
+-Trên Prod+ prodtest: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) Q(f!3Kx+6n;?Us%F
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+- Store chứa product  có stock countdown - Tại Dashboard shop >Menu sidebar, Online Store -> theme Criadora đang được publish  
+- Tại Dashboard -> Menu sidebar, Online Store -> click btn Customize > Customize page đang được mở
+
+",1,0,0,0,50,30,,0,"Tại Customize page, click icon (+) trên Navigation Bar -> trên Insert Panel:   
+-> kéo thả Section vào vị trí bất kỳ, không chọn data source cho section  
+-> kéo thả block Stock countdown đến section vừa chọn  
+- Không chọn data source cho block  
+-> kiểm tra hiển thị Stock countdown 
+
+",,"- hover block hiển thị text warning missing data  
+- block hiển thị placeholder theo rules:   
++ nếu tại tab Setting chọn Stock number = Actual thì hiển thị place holder , hiển thị biến X  
++ nếu tại tab  Setting chọn Stock number = Random thì hiển thị stock count downt đúng với giá trị đã set min- max
+
+
+Link wf:  WF: https://www.figma.com/file/7BZeiPqMsXSNGZhlrSdRXE/ShopBase-App-%26-App-Store?node-id=4804-90631&t=jF36BVSiqg5G63Ro-0
+
+",50
+,,,,,,,,,,,,,,,,"- click button Save  
+- kiểm tra hiển thị của block ngoài Storefront trên Desktop bằng cách truy cập url với domain shop 
+
+",,"không hiển thị block ngoài Storefront
+
+",50
+84037,1538,SB_NEWECOM_CVO_111,"[Stock Countdown] Verify set up Stock Countdown thành công với giá trị Style default , Setting new",1,,"[Stock Countdown] Verify set up Stock Countdown thành công với giá trị Style default , Setting new 
+
+","1.. Login shop   
+
+- shop: au-water-mark-sb  
+
+ Link acc: https://docs.ocg.to/books/quality-assurance-tester/page/share-account-test-shopbase/6120
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+
+Note : 1. shop đã setting theme V3   
+
+2. test mobile trên các thiết bị : ios 13, ios 14, ios 15, ios 16 và android : 8,9,10,11,12
+
+",1,0,0,0,50,240,,0,"Tại Menu, Chọn Counting Tool > Click buttn [ Use Stock Countdown Block] 
+
+",,"Mở web builder cho Product page , mở sẵn Insert Panel ,  
+
++ scroll đến phần block Stock Countdown   
+
++ hightlight block Stock Countdown 
+
+",50
+,,,,,,,,,,,,,,,," Kéo block Stock Countdown tới vị trí block dưới Sale price  > Chọn Setting> Thực hiện edit các field Setting 
+
+","Min: 5  
+
+Max: 10
+
+","Edit xong field nào thì Stock countdown phải được update và hiển thị luôn đúng như đã edit 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save
+
+",,"Save thành công và show message: All changes are saved""
+
+",50
+,,,,,,,,,,,,,,,,"Click icon con mắt ( Preview on new tab) > Verify hiển thị Stock countdown
+
+",,"Open Product page On SF ở new tab:  
+
+- Show stock countdown với các thông tin đúng giá trị default :  
+
++ text : Only 5 - 10 item left in sock  
+
++ thanh bar color : Red và ở dưới text   
+
++ vị trí alight : Left 
+
+",50
+84028,1538,SB_NEWECOM_CVO_102,[Stock Countdown] Verify set up Stock Countdown thành công với new Style và new Setting,1,,"[Stock Countdown] Verify set up Stock Countdown thành công với new  Style và  new Setting 
+
+","1.. Login shop   
+- au-copt-app-sb  
+Acc:   
+-Trên dev: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) S#|j>m2N[q  
+-Trên Prod+ prodtest: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) Q(f!3Kx+6n;?Us%F
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+Note : 1. shop đã setting theme V3   
+2. test mobile trên các thiết bị : ios 13, ios 14, ios 15, ios 16 và android : 8,9,10,11,12
+
+",1,0,0,0,50,30,,0,"Tại Menu, Chọn Counting Tool > Click buttn [ Use Stock Countdown Block] 
+
+",,"Mở web builder cho Product page , mở sẵn Insert Panel ,  
++ scroll đến phần block Stock Countdown   
++ hightlight block Stock Countdown 
+
+",50
+,,,,,,,,,,,,,,,," Kéo block Stock Countdown tới vị trí block dưới Sale price  > Thực hiện edit các field Style 
+
+","-Bar Position: Above  
++ Bar Color: Black  
++ Position:Manual  
++Alight: Center  
++With : 90%  
++Height: Auto  
++Background: None   
++Boder: S , color: Red  
++Opacity: 90  
++Radius: 0  
++Shadow: None  
++Padding: 10,10,10,10  
++Margin: 0,0,0,0
+
+","Edit xong field nào thì Stock countdown phải được update và hiển thị luôn đúng như đã edit 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Setting > Thực hiên edit các field Setting
+
+","Min: 5  
+Max: 5
+
+","Edit xong field nào thì Stock countdown phải được update và hiển thị luôn đúng như đã edit 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save
+
+",,"Save thành công và show message: All changes are saved""
+
+",50
+,,,,,,,,,,,,,,,,"Click icon con mắt ( Preview on new tab) > Verify hiển thị Stock countdown
+
+",,"Open Product page On SF ở new tab:  
+- Show stock countdown với các thông tin đúng giá trị đã setup :  
++ text : Only 5 item left in sock  
++ thanh bar color : Black và ở trên  text   
++ vị trí alight : Center 
+
+",50
+84027,1538,SB_NEWECOM_CVO_101,"[Stock Countdown] Verify set up Stock Countdown thành công với giá trị Style default , Setting with stock number not random",1,,"[Stock Countdown] Verify set up Stock Countdown thành công với giá trị Style default , Setting with stock number not random 
+
+","1.. Login shop   
+
+- shop: au-water-mark-sb  
+
+ Link acc: https://docs.ocg.to/books/quality-assurance-tester/page/share-account-test-shopbase/6120
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+
+Note : 1. shop đã setting theme V3 s, Product có stock number thật = 10  
+
+2. test mobile trên các thiết bị : ios 13, ios 14, ios 15, ios 16 và android : 8,9,10,11,12
+
+",1,0,0,0,50,240,,0,"Tại Menu, Chọn Counting Tool > Click buttn [ Use Stock Countdown Block] 
+
+",,"Mở web builder cho Product page , mở sẵn Insert Panel ,  
+
++ scroll đến phần block Stock Countdown   
+
++ hightlight block Stock Countdown 
+
+",50
+,,,,,,,,,,,,,,,," Kéo block Stock Countdown tới vị trí block dưới Sale price  > Chọn Setting> Unticked checkbox Random stock number 
+
+",,"Stock countdown phải được update và hiển thị đúng  stock number thật của product  
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save
+
+",,"Save thành công và show message: All changes are saved""
+
+",50
+,,,,,,,,,,,,,,,,"Click icon con mắt ( Preview on new tab) > Verify hiển thị Stock countdown
+
+",,"Open Product page On SF ở new tab:  
+
+- Show stock countdown với các thông tin đúng giá trị default :  
+
++ text : Only 10 item left in sock  
+
++ thanh bar color : Red và ở dưới text   
+
++ vị trí alight : Left 
+
+",50
+84026,1538,SB_NEWECOM_CVO_100,"[Stock Countdown] Verify set up Stock Countdown thành công với giá trị Style default , Setting new",1,,"[Stock Countdown] Verify set up Stock Countdown thành công với giá trị Style default , Setting new 
+
+","1.. Login shop   
+
+- shop: au-water-mark-sb  
+
+ Link acc: https://docs.ocg.to/books/quality-assurance-tester/page/share-account-test-shopbase/6120
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+
+Note : 1. shop đã setting theme V3   
+
+2. test mobile trên các thiết bị : ios 13, ios 14, ios 15, ios 16 và android : 8,9,10,11,12
+
+",1,0,0,0,50,240,,0,"Tại Menu, Chọn Counting Tool > Click buttn [ Use Stock Countdown Block] 
+
+",,"Mở web builder cho Product page , mở sẵn Insert Panel ,  
+
++ scroll đến phần block Stock Countdown   
+
++ hightlight block Stock Countdown 
+
+",50
+,,,,,,,,,,,,,,,," Kéo block Stock Countdown tới vị trí block dưới Sale price  > Chọn Setting> Thực hiện edit các field Setting 
+
+","Min: 5  
+
+Max: 10
+
+","Edit xong field nào thì Stock countdown phải được update và hiển thị luôn đúng như đã edit 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save
+
+",,"Save thành công và show message: All changes are saved""
+
+",50
+,,,,,,,,,,,,,,,,"Click icon con mắt ( Preview on new tab) > Verify hiển thị Stock countdown
+
+",,"Open Product page On SF ở new tab:  
+
+- Show stock countdown với các thông tin đúng giá trị default :  
+
++ text : Only 5 - 10 item left in sock  
+
++ thanh bar color : Red và ở dưới text   
+
++ vị trí alight : Left 
+
+",50
+84025,1538,SB_NEWECOM_CVO_99,[Stock Countdown] Verify set up Stock Countdown thành công với giá trị Style mới,1,,"[Stock Countdown] Verify set up Stock Countdown thành công với giá trị Style mới 
+
+","1.. Login shop   
+- au-copt-app-sb  
+Acc:   
+-Trên dev: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) S#|j>m2N[q  
+-Trên Prod+ prodtest: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) Q(f!3Kx+6n;?Us%F
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+Note : 1. shop đã setting theme V3   
+2. test mobile trên các thiết bị : ios 13, ios 14, ios 15, ios 16 và android : 8,9,10,11,12
+
+",1,0,0,0,50,240,,0,"Tại Menu, Chọn Counting Tool > Click buttn [ Use Stock Countdown Block] 
+
+",,"Mở web builder cho Product page , mở sẵn Insert Panel ,  
++ scroll đến phần block Stock Countdown   
++ hightlight block Stock Countdown 
+
+",50
+,,,,,,,,,,,,,,,," Kéo block Stock Countdown tới vị trí block dưới Sale price  > Thực hiện edit các field Style 
+
+","-Bar Position: Above  
++ Bar Color: Black  
++ Position:Manual  
++Alight: Center  
++With : 90%  
++Height: Auto  
++Background: None   
++Boder: S , color: Red  
++Opacity: 90  
++Radius: 0  
++Shadow: None  
++Padding: 10,10,10,10  
++Margin: 0,0,0,0
+
+","Edit xong field nào thì Stock countdown phải được update và hiển thị luôn đúng như đã edit 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save
+
+",,"Save thành công và show message: All changes are saved""
+
+",50
+,,,,,,,,,,,,,,,,"Click icon con mắt ( Preview on new tab) > Verify hiển thị Stock countdown
+
+",,"Open Product page On SF ở new tab:  
+- Show stock countdown với các thông tin đúng giá trị đã setup :  
++ text : Only 10 - 50 item left in sock  
++ thanh bar color : Black và ở trên  text   
++ vị trí alight : Center 
+
+",50
+84024,1538,SB_NEWECOM_CVO_98,[Stock Countdown] Verify set up Stock Countdown thành công với giá rị default,1,,"[Stock Countdown] Verify set up Stock Countdown thành công với giá rị default 
+
+","1.. Login shop   
+
+- shop: au-water-mark-sb  
+
+ Link acc: https://docs.ocg.to/books/quality-assurance-tester/page/share-account-test-shopbase/6120
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+
+Note : 1. shop đã setting theme V3   
+
+2. test mobile trên các thiết bị : ios 13, ios 14, ios 15, ios 16 và android : 8,9,10,11,12
+
+",1,0,0,0,50,240,,0,"Tại Menu, Chọn Counting Tool > Click buttn [ Use Stock Countdown Block] 
+
+",,"Mở web builder cho Product page , mở sẵn Insert Panel ,  
+
++ scroll đến phần block Stock Countdown   
+
++ hightlight block Stock Countdown 
+
+",50
+,,,,,,,,,,,,,,,," Kéo block Stock Countdown tới vị trí block dưới Sale price  > Click button Save 
+
+",,"Save thành công và show message: All changes are saved
+
+",50
+,,,,,,,,,,,,,,,,"Click icon con mắt ( Preview on new tab) > Verify hiển thị Stock countdown
+
+",,"Open Product page On SF ở new tab:  
+
+- Show stock countdown với các thông tin đúng giá trị default :  
+
++ text : Only 10 - 50 item left in sock  
+
++ thanh bar color : Red và ở dưới text   
+
++ vị trí alight : Left 
+
+",50
+84023,1538,SB_NEWECOM_CVO_97,Verify hiển thị sự thay đổi Stock countdownt giữa deshtop và mobile khi setup thay đổi Style và setting,1,,"Verify hiển thị sự thay đổi Stock countdownt giữa deshtop và mobile khi setup thay đổi Style   
+
+","1.. Login shop   
+
+- shop: au-water-mark-sb  
+
+ Link acc: https://docs.ocg.to/books/quality-assurance-tester/page/share-account-test-shopbase/6120
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+
+Note : 1. shop đã setting theme V3   
+
+2. test mobile trên các thiết bị : ios 13, ios 14, ios 15, ios 16 và android : 8,9,10,11,12
+
+",1,0,0,0,50,240,,0,"Tại Menu, Chọn Counting Tool > Click buttn [ Use Stock Countdown Block] > Kéo block Stock Countdown tới vị trí block dưới Sale price> Edit text
+
+","Text: Stock countdownt 1
+
+","Hiển thị Setting với các value Defautl 
+
+",50
+,,,,,,,,,,,,,,,," Kéo block Stock Countdown tới vị trí block dưới Sale price  > Thực hiện edit các field Style 
+
+","-Bar Position: Above  
+
++ Bar Color: Black  
+
++ Position:Manual  
+
++Alight: Center  
+
++With : 90%  
+
++Height: Auto  
+
++Background: None   
+
++Boder: S , color: Red  
+
++Opacity: 90  
+
++Radius: 0  
+
++Shadow: None  
+
++Padding: 10,10,10,10  
+
++Margin: 0,0,0,0
+
+","Edit xong field nào thì Stock countdown phải được update và hiển thị luôn đúng như đã edit 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Mobile
+
+",,"Hiển thị màn webbuild trên mobile:  
+
+-Stock countdown hiển thị đúng value all field của setting và Style theo như bên desktop
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện edit các field của Style 
+
+","-Bar Position: Above  
+
++ Bar Color: Red  
+
++ Position:Manual  
+
++Alight: Right  
+
++With :70%  
+
++Height: Auto  
+
++Background: None   
+
++Boder: S , color: Black  
+
++Opacity: 90  
+
++Radius: 0  
+
++Shadow: None  
+
++Padding: 30,30,10,10  
+
++Margin: 0,0,0,0
+
+","Edit xong field nào thì Stock countdown phải được update và hiển thị luôn đúng như đã edit 
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện edit Setting 
+
+","""Min: 20  
+
+Max:30""
+
+","stock countdownt hiển thị đúng setting đã setup
+
+",50
+,,,,,,,,,,,,,,,,"Click Desktop
+
+",,"Hiển thị Stock countdown on  màn webbuild trên desktop:  
+
+- Style: Stock countdown hiển thị đúng value all field của phải giữ nguyên value cũ gần nhất, không bị update theo  bên mobile  
+
+-Setting: Dektop sẽ update theo setting mới nhất bên mobile
+
+",50
+84022,1538,SB_NEWECOM_CVO_96,[Stock Countdown] Verify action with block Stock Countdown on web builder,1,,"[Stock Countdown] Verify action with block Stock Countdown on web builder 
+
+","1.. Login shop   
+- au-copt-app-sb  
+Acc:   
+-Trên dev: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) S#|j>m2N[q  
+-Trên Prod+ prodtest: [shopbase@beeketing.net/](mailto:shopbase@beeketing.net/) Q(f!3Kx+6n;?Us%F
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+Note : 1. shop đã setting theme V3   
+2. test mobile trên các thiết bị : ios 13, ios 14, ios 15, ios 16 và android : 8,9,10,11,12
+
+",1,0,0,0,50,240,,0,"Tại Menu, Chọn Counting Tool > Click buttn [ Use Stock Countdown Block] > Kéo block Stock Countdown tới vị trí block dưới Sale price> Edit text
+
+","Text: Stock countdownt 1
+
+","Hiển thị Setting với các value Defautl 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Duplicate 
+
+","Stock countdownt 1
+
+","Duplicte stock countdownt thành công , hiển thị 1 stock countdown mới ngay bên dưới stock countdown gốc 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Edit text của Stock countdown mới > Edit text 
+
+","Stock countdownt 2
+
+",,50
+,,,,,,,,,,,,,,,,"Click button Revmove của Stock countdown gốc 
+
+","Stock countdownt 1
+
+","Xóa thành công Stock countdown gốc 
+
+",50
+,,,,,,,,,,,,,,,,"Click buttn Hide  
+
+","Stock countdownt 2
+
+","Stock countdownt 2 được ẩn khỏi web builder 
+
+",50
+84021,1538,SB_NEWECOM_CVO_95,[Stock Countdown] Verify show message lỗi khi setting Stock number không hợp lệ,1,,"[Stock Countdown] Verify show message lỗi khi setting Stock number không hợp lệ 
+
+","1.. Login shop   
+
+- shop: au-water-mark-sb  
+
+ Link acc: https://docs.ocg.to/books/quality-assurance-tester/page/share-account-test-shopbase/6120
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+
+Note : 1. shop đã setting theme V3   
+
+2. test mobile trên các thiết bị : ios 13, ios 14, ios 15, ios 16 và android : 8,9,10,11,12
+
+",1,0,0,0,50,240,,0,"Tại Menu, Chọn Counting Tool > Click buttn [ Use Stock Countdown Block] > Kéo block Stock Countdown tới vị trí block dưới Sale price > Chọn Setting
+
+",,"Hiển thị Setting với các value Defautl 
+
+",50
+,,,,,,,,,,,,,,,,"Input Min> Max
+
+","Min: 20  
+
+Max:10
+
+","Show mesage : Min number can't be larger than Max number
+
+",50
+,,,,,,,,,,,,,,,,"Input Min <0
+
+","Min: -5  
+
+Max:10
+
+","Show mesage : Min number can't be less than 0
+
+",50
+,,,,,,,,,,,,,,,,"Input Max <1
+
+","Min: 5  
+
+Max:-10
+
+","Show mesage : Max number can't be less than 0
+
+",50
+,,,,,,,,,,,,,,,,"Input Min= Max
+
+","Min: 5  
+
+Max:  5
+
+","Cho phép input Min =max , không show message lỗi 
+
+",50
+84020,1538,SB_NEWECOM_CVO_94,[Stock Countdown] Verify hiển thị thông tin default của block Stock Countdown,1,,"Verify hiển thị thông tin default của  block Stock Countdown
+
+","1.. Login shop   
+- shop: au-water-mark-sb  
+ Link acc: https://docs.ocg.to/books/quality-assurance-tester/page/share-account-test-shopbase/6120
+
+
+2. Tại Menu > Chọn Apps > Setting toggle của app Convert= On> Click App name  
+Note : 1. shop đã setting theme V3   
+2. test mobile trên các thiết bị : ios 13, ios 14, ios 15, ios 16 và android : 8,9,10,11,12
+
+",1,0,0,0,50,240,,0,"Tại Menu, Chọn Counting Tool > Click buttn [ Use Stock Countdown Block]
+
+",,"Mở web builder cho Product page , mở sẵn Insert Panel ,  
++ scroll đến phần block Stock Countdown   
++ hightlight block Stock Countdown 
+
+",50
+,,,,,,,,,,,,,,,,"Kéo block Stock Countdown tới vị trí block dưới Sale price 
+
+",,"Hiển thị web builder :  
+- Bên trái : show màn Style  với các setting default   
+- Hiển thị block Stock Countdown có Default Text = [{{stock\_number}} item left in sock] đúng vị trí đã kéo thả, trong đó {{stock\_number}} item được in đậm, các chữ còn lại in nhạt  
+-Default focus vào block Countdown 
+
+",50
+,,,,,,,,,,,,,,,,"Verify thông tin default các field của Style
+
+",,"Hiển thị Default các filed phần Style :  
++ Bar Position: Below  
++ Bar Color: Red  
++ Position: Auto  
++Alight: Left  
++With : 100%  
++Height: Auto  
++Background: None   
++Boder: None  
++Opacity: 100  
++Radius: 0  
++Shadow: None  
++Padding: 0,0,0,0  
++Margin: 0,0,0,0
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Setting > Verify thông tin default
+
+",,"Hiển thị Setting với các thông tin default:  
++Stock Number: Number  
++Random Stock Number : Checked   
++Min:10  -- Max: 50
+
+",50
+34703,846,SB_OLS_LP_USD_31,Update Structure data\_Product Countdown Timer section\_kiểm tra data Offer trả về của Feature Product section với product có stock <= 0,0,,kiểm tra data Offer trả về của Product Countdown Timer section với product có stock <= 0,"Landing page chỉ chứa Product Countdown Timer section, hiển thị product = product bất kỳ có image != empty, stock <= 0",0,0,0,0,50,10,96,0,"input link landing page vào tool test -> kiểm tra data trả về 
+
+","Testing tool: https://search.google.com/structured-data/testing-tool/u/0/
+
+","* hiển thị thông tin: priceCurrency = Store currency, price = Current variant price, availability = `https://schema.org/OutOfStock`, URL = product URL
+* những giá trị khác về Product, Review trả về đúng setting như trong Dashboard
+",50
+34702,846,SB_OLS_LP_USD_30,Update Structure data\_Product Countdown Timer section\_kiểm tra data Offer trả về của Feature Product section với product có stock > 0,0,,kiểm tra data Offer trả về của Product Countdown Timer section với product có stock > 0,"Landing page chỉ chứa Product Countdown Timer section, hiển thị product = product bất kỳ có image != empty, stock > 0",0,0,0,0,50,10,96,0,"input link landing page vào tool test -> kiểm tra data trả về 
+
+","Testing tool: https://search.google.com/structured-data/testing-tool/u/0/
+
+","* hiển thị thông tin: priceCurrency = Store currency, price = Current variant price, availability = `https://schema.org/InStock`, URL = product URL
+* những giá trị khác về Product, Review trả về đúng setting như trong Dashboard
+",50

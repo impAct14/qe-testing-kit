@@ -1,0 +1,25 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify hiển thị Post List trên trang Blog (isBlogPage = true),,,Verify hiển thị Post List trên trang Blog (isBlogPage = true),Shop có tạo sẵn trang Blog và có bài viết.,,,,,,,,,"1. Mở trang Blog trên Storefront.
+2. Kiểm tra dữ liệu bài viết được render.","isBlogPage=true, pageData.blogPosts có dữ liệu","Block render đúng danh sách các bài viết của trang Blog hiện tại, số lượng bị giới hạn bởi setting post_to_show_out_page.",
+,,,Verify hiển thị Featured Blog Posts theo Data Source cụ thể,,,Verify hiển thị Featured Blog Posts theo Data Source cụ thể,"Shop có nhiều Blog khác nhau (News, Updates...).",,,,,,,,,"1. Kéo block Featured Blog Posts vào trang Home.
+2. Chọn Data Source là blog 'News'.
+3. Mở Storefront kiểm tra.",dataVariables.blog.handle = 'news',Block hiển thị đúng các bài viết thuộc blog 'News'.,
+,,,Verify fallback data khi block không được gán Data Source,,,Verify fallback data khi block không được gán Data Source,"Shop có nhiều Blog, block Featured Blog Posts chưa chọn Data Source.",,,,,,,,,"1. Kéo block Featured Blog Posts vào trang Home.
+2. Không chọn Data Source (disconnect).
+3. Kiểm tra bài viết hiển thị.",dataVariables.blog.handle = null,Block tự động lấy data của Blog được tải đầu tiên (first key trong blogPostsLoaded) để hiển thị.,
+,,,Verify hiển thị Sample Posts trong Web Builder khi blog không có bài viết,,,Verify hiển thị Sample Posts trong Web Builder khi blog không có bài viết,Block kết nối tới blog trống (không có post). Đang ở trong Web Builder (isPreview = true).,,,,,,,,,"1. Chọn data source là blog không có post.
+2. Kiểm tra giao diện block trong WB.","isPreview=true, posts=[], designs.post_to_show_out_page=4",Hiển thị các bài viết mẫu (Sample Posts) với dữ liệu giả tương ứng với số lượng postToShow.,
+,,,Verify hiển thị thông báo Empty Text trên Storefront khi blog không có bài viết,,,Verify hiển thị thông báo Empty Text trên Storefront khi blog không có bài viết,Block kết nối tới blog trống. Đang xem trên Storefront (isPreview = false).,,,,,,,,,"1. Mở trang chứa block trên Storefront.
+2. Kiểm tra giao diện block.","isPreview=false, posts=[]","Block không hiển thị bài viết, hiển thị thông báo rỗng (blog.label.empty_text).",
+,,,Verify hiển thị layout GridLarge,,,Verify hiển thị layout GridLarge,,,,,,,,,,"1. Trong setting block, chọn Layout = Grid.
+2. Kiểm tra giao diện.",designs.layout.name = 'GridLarge',"Block render component PostListGrid, bài viết hiển thị theo dạng lưới.",
+,,,Verify hiển thị layout SlideLarge (Carousel),,,Verify hiển thị layout SlideLarge (Carousel),,,,,,,,,,"1. Trong setting block, chọn Layout = Carousel.
+2. Kiểm tra giao diện.",designs.layout.name = 'SlideLarge',"Block render component PostCarousel, bài viết hiển thị theo dạng slider ngang.",
+,,,Verify giới hạn số lượng bài viết hiển thị (postToShowOutPage),,,Verify giới hạn số lượng bài viết hiển thị (postToShowOutPage),Blog có 10 bài viết.,,,,,,,,,"1. Setting block chọn Posts to show = 3.
+2. Kiểm tra số lượng bài viết hiển thị.",designs.post_to_show_out_page = 3,Chỉ hiển thị tối đa 3 bài viết mới nhất.,
+,,,Verify ẩn/hiện Tags trên Post Card,,,Verify ẩn/hiện Tags trên Post Card,Blog post có gán các tags.,,,,,,,,,"1. Trong Content settings, bật/tắt element 'Tags'.
+2. Kiểm tra trên WB và SF.",,"Khi bật, hiển thị danh sách tags của bài viết. Khi tắt, ẩn tags trên post card.",
+,,,Verify layout Content Position (Right/Bottom) và Responsive,,,Verify layout Content Position (Right/Bottom) và Responsive,,,,,,,,,,"1. Chọn Content Position = Right, lưu và kiểm tra.
+2. Chọn Content Position = Bottom, lưu và kiểm tra.",,Desktop: text nằm bên phải (Right) hoặc dưới (Bottom) ảnh. Mobile: luôn chuyển về dạng 1 cột.,
+,,,Verify chức năng button Duplicate cho Blog / Blog Post,,,Verify chức năng button Duplicate cho Blog / Blog Post,,,,,,,,,,"1. Trong Admin Dashboard, mở một Blog/Blog Post.
+2. Click nút Duplicate.",,"Tạo ra một bản sao mới với tiêu đề 'Copy of <title>', giữ nguyên nội dung.",

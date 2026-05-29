@@ -1,0 +1,99 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+15375,569,SB_RPLS_RCPSL_11,Verify data claim khi approved claim Resend,0,,Verify data claim khi approved claim Resend,Claim có status là New,0,0,0,0,50,75,,0,Vào claim detail trên hive shopbase,,,50
+,,,,,,,,,,,,,,,,Chuyển status sang Approved và submit,,"Confirm problem quantity được enable và input vào, default là bằng quantity claim Claim được chuyển sang tab Approved trên shopbase admin
+
+",50
+,,,,,,,,,,,,,,,,Check data trong order detail,,Tạo 1 fulfillment resend cho order đó với data lineitem giống với claim,50
+,,,,,,,,,,,,,,,,Check DO trên odoo,,"- Auto tạo PO name theo format #RSxxx có DO IN với status = done  
+- Tạo DO out với lineitem giống với claim có status = Ready  
+- Owner của PO resend là shopbase fulfillment",50
+,,,,,,,,,,,,,,,,done DO-out -> verify warehouse,,Tồn của merchant và plusbase hiển thị như cũ không bị thay đổi,50
+15374,569,SB_RPLS_RCPSL_10,Verify data claim khi cancel claim,0,,Verify data claim khi cancel claim,Claim có status là New,1,0,0,0,50,75,,0,"1. Search claim trên shopbase admin
+",,,50
+,,,,,,,,,,,,,,,,"1. Cancel claim
+",,"1. Claim được chuyển sang tab Canceled trên shopbase admin
+",50
+15373,569,SB_RPLS_RCPSL_9,Verify data claim khi change status claim trên hive từ New sang Rejected,0,,Verify data claim khi change status claim trên hive từ New sang Rejected,Claim có status là New,1,0,0,0,50,75,,0,"1. Vào claim detail trên hive shopbase
+",,,50
+,,,,,,,,,,,,,,,,"1. Chuyển status sang Rejected
+",,"1. Claim được chuyển sang tab Rejected trên shopbase admin
+",50
+15372,569,SB_RPLS_RCPSL_8,Verify data claim khi change status claim trên hive từ New sang In review,0,,Verify data claim khi change status claim trên hive từ New sang In review ,Claim có status là New,0,0,0,0,50,75,,0,"1. Vào claim detail trên hive shopbase
+",,,50
+,,,,,,,,,,,,,,,,"1. Chuyển status sang In review
+",,"1. Claim được chuyển sang tab In review trên shopbase admin
+",50
+15371,569,SB_RPLS_RCPSL_7,Verify data khi tạo claim Refund thành công,0,,Verify data khi tạo claim Refund thành công,,1,0,0,0,50,75,,0,"1. Select lineitem
+",,,50
+,,,,,,,,,,,,,,,,"1. Select quantity
+",,,50
+,,,,,,,,,,,,,,,,"1. Select reason
+",,,50
+,,,,,,,,,,,,,,,,"1. Upload file / input note
+",,,50
+,,,,,,,,,,,,,,,,"1. Select Preferred solution: Refund
+",,,50
+,,,,,,,,,,,,,,,,"1. Submit your claim
+",,"1. Claim tạo thành công và hiển thị ở tab New 
+Claim hiển thị trên hive shopbase với data đúng với trên shopbase
+",50
+15370,569,SB_RPLS_RCPSL_6,Verify data khi tạo claim Resend thành công,0,,Verify data khi tạo claim Resend thành công,,1,0,0,0,50,75,,0,"1. Select lineitem
+",,,50
+,,,,,,,,,,,,,,,,"1. Select quantity
+",,,50
+,,,,,,,,,,,,,,,,"1. Select reason
+",,,50
+,,,,,,,,,,,,,,,,"1. Upload file / input note
+",,,50
+,,,,,,,,,,,,,,,,"1. Submit your claim
+",,"1. Claim tạo thành công và hiển thị ở tab New Claim hiển thị trên hive shopbase với data đúng với trên shopbase
+",50
+15369,569,SB_RPLS_RCPSL_5,Verify valid khi tạo claim khi ko chọn reason,0,,Verify valid khi tạo claim khi ko chọn reason,,0,0,0,0,50,75,,0,"1. Ko select reason
+",,,50
+,,,,,,,,,,,,,,,,"1. Check Submit your claim
+",,"1. Hiển thị msg: Claim must have reason
+",50
+15368,569,SB_RPLS_RCPSL_4,Verify valid khi tạo claim khi chọn các reason khác Product unacceptable và ko input / upload evidence,0,,Verify valid khi tạo claim khi chọn các reason khác Product unacceptable và ko input / upload evidence,,0,0,0,0,50,75,,0,"1. Select reason: Missing item
+",,,50
+,,,,,,,,,,,,,,,,"1. Click Submit your claim
+",,"1. Hiển thị msg: You need to tell us about your problems by leaving the information
+",50
+15367,569,SB_RPLS_RCPSL_3,Verify vaild tạo claim khi chọn reason là Product unacceptable/ Wrong items và ko upload file evidence,0,,Verify vaild tạo claim khi chọn reason là Product unacceptable/ Wrong items và ko upload file evidence,Vào màn create new claim,0,0,0,0,50,75,,0,"1. Select reason: Product unacceptable
+",,,50
+,,,,,,,,,,,,,,,,"1. Click Submit your claim
+",,"1. Hiển thị msg: Evidence is required if the reason for claim is ""Product unacceptable""
+",50
+15366,569,SB_RPLS_RCPSL_2,Verify valid tạo claim khi ko select lineitem,0,,Verify valid tạo claim khi ko select lineitem,,0,0,0,0,50,75,,0,"1. Vào order detail
+",,,50
+,,,,,,,,,,,,,,,,"1. Click More actions
+",,,50
+,,,,,,,,,,,,,,,,"1. Select File a claim
+",,,50
+,,,,,,,,,,,,,,,,"1. Bỏ tick các lineitem
+",,,50
+,,,,,,,,,,,,,,,,"1. Check Submit your claim
+",,"1. Button Submit your claim bị disable
+",50
+15365,569,SB_RPLS_RCPSL_1,Verify data khi tạo claim,1,,Verify data khi tạo claim,"Order có 5 lineitem trong đó:
+3 lineitems fulfill via ShopBase fulfillment
+1 lineitem fulfill ko qua SB fulfillment
+1 lineitem chưa được fulfill",0,0,0,0,50,75,,0,"1. Vào order detail
+",,,50
+,,,,,,,,,,,,,,,,"1. Click More actions
+",,,50
+,,,,,,,,,,,,,,,,"1. Select File a claim
+",,,50
+,,,,,,,,,,,,,,,,"1. Check data của new claim
+",,"1. Data của claim hiển thị:
+2. Chỉ hiển thị 3 lineitem được fulfill via SB fulfillment
+3. Product name / variant name là của order (product Sbase)
+4. Quantity có thể thay đổi được, nhập tối đa là số quantity của lineitem
+5. Status là Fulfillment status của lineitem
+6. Tracking number của lineitem
+7. Reason: Product unacceptable, Order not delivered, Late deliveriy, Missing items, Wrong items, Other
+8. Claim evidence
+Default là:
+9. Select option Resent
+10. Select all item trong claim,
+11. Quantity = quantity lineitem
+",50

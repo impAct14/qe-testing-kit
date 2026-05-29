@@ -1,0 +1,546 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+101462,933,SB_PLB_CCIP_31,Verify UI combo plusbase,0,,"Verify UI combo plusbase
+
+","Shop production: shop-test-catalog.onshopbase.com    
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com    
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P    
+Shop dev: au-multipleshipping-plb.myshopbase.net    
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk    
+    
+- Login thành công shop
+
+
+Shop có sẵn product: ""Test combo"" gồm các variant Size: S, M, L, XL
+
+",1,0,0,0,50,75,,0,"Vào màn product detail > Click Btn Create combo > Nhập thông tin vào popup tạo combo > Check các combo đc auto generate trong popup create combo
+
+","Product:  Test combo  
+Group combo by: Size    
+Option to create combo: S, M
+
+","(gộp từ case [SB\_PLB\_CCIP\_5](../../42663/change/?_changelist_filters=module__pk__exact%3D933%26collections%3D2))  
+ Tự generate các combo tương ứng theo value combo với tên combo default dưới dạng `Set of x (n*variant 1 + n*variant 2 +...) với n là quantity đc set của variant     
+- Các value combo sẽ được phân ra theo option -> generate combo sẽ có thêm cột Size     
+- Auto tick chọn all combo được generate     
+- Có thể bỏ chọn 1 hoặc nhiều combo đã được generate.
+
+",50
+,,,,,,,,,,,,,,,,"Check product cost của combo trong popup create combo
+
+",,"Product cost của combo  = product cost của từng variant trong combo
+
+",50
+,,,,,,,,,,,,,,,,"Check Shipping fee trong popup create combo
+
+",,"- Shipping fee default lựa chọn giá shipping đi US và hiển thị `Ship to` = United States, với tooltip: ""This is an estimated shipping fee when you sell 1 combo. Shipping rate can be set up after you create combo""    
+- Shipping fee combo = First item fee + additional item(s) fee
+
+",50
+,,,,,,,,,,,,,,,,"Check set up selling price của combo của từng combo
+
+",,"- Enbale và cho phép nhập giá trị field selling price
+
+",50
+,,,,,,,,,,,,,,,,"Tạo combo thành công, click Edit combo vừa tạo
+
+","Set of 2 (1xS + 1xM)
+
+","(gộp từ case [SB\_PLB\_CCIP\_20](../../52209/change/?_changelist_filters=module__pk__exact%3D933%26collections%3D2))  
+Hiển thị tooltip ""This is a set of combo variant. Option name of combo variant cannot be changed."" khi hover vào option name  
+- Vẫn edit được price của Combo
+
+",50
+,,,,,,,,,,,,,,,,"Back lại màn product detail, click button View shipping fee
+
+",,"Hiển thị popup View shipping fee, hiển thị thêm thông tin shipping và Est. profit cho combo vừa tạo
+
+",50
+,,,,,,,,,,,,,,,,"View product ngoài SF
+
+",,"Hiển thị thêm option Set of 2 (1xS + 1xM) ngoài SF
+
+",50
+,,,,,,,,,,,,,,,,Xóa 1 variant của product template nằm trong combo và chưa báo giá lại,,(gộp từ case [SB\_PLB\_CCIP\_25](../../65322/change/?_changelist_filters=module__pk__exact%3D933%26collections%3D2)),50
+,,,,,,,,,,,,,,,,Vào dashboard > Product detail > Click button View shipping fee > Verify profit cuả combo bị xóa variant,,"Hiển thị popup View shipping fee, combo có variant bị xóa sẽ disabled",50
+,,,,,,,,,,,,,,,,"Click Update shipping fee > Update shipping zone  > Click button ""View"" shipping fee > Verify profit của combo sau khi update shipping zone",,Profit của combo được update,50
+,,,,,,,,,,,,,,,,click Duplicate trong product detail,,(gộp từ case [SB\_PLB\_IC\_11](../../68792/change/?_changelist_filters=module__pk__exact%3D933%26collections%3D2)) Hiển thị popup Duplicate product ,50
+,,,,,,,,,,,,,,,,Tick chọn check box Duplicate product media > Click button Duplicate > Verify product được duplicate,Link sheet Duplicate combo: <https://docs.google.com/spreadsheets/d/135hTd_jb9qm8RTfeWJK0W5Gy4wO7sawPB_IBdBC1qqU/edit#gid=817183768>,"- Duplicate product thành công, navigate đến màn product detail của product được duplicate với product name = Copy of {prduct\_name gốc}  
+- Product được duplicate có các data (image, variant, price, description...) giống với product gốc",50
+95789,933,SB_PLB_CCIP_35,Verify checkout variant combo với product có name giống tên variant,0,,Verify checkout variant combo với product có name giống tên variant,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+Shop template: <https://docs.google.com/spreadsheets/d/1n3rWEhNDxSa9Xb1SUd8UKD822UOAEy5j8QteaV77McM/edit#gid=0> 
+
+
+Shop đã request 2 product:  
+- Product checkout: <https://www.aliexpress.us/item/3256805587544136.html>   
+Tạo combo với product checkout: Set of 2 (2xWhite)  
+Edit name product giống tên variant: White
+
+",1,0,0,,50,75,6,0,Search product > Add to cart > Checkout,"Product: White  
+Variant: BUY 1 GET 1 FREE (2xWhite)","Checkout thành công, hiển thị màn thank you page với data order đúng với variant chọn checkout  
+- Name: White   
+             - BUY 1 GET 1 FREE (2xWhite)  
+- Subtotal: 69.99$  
+- Shipping: 4.5$  
+- Total: 74.49$",49
+,,,,,,,,,,,,,,,,Vào store template > Vào order detail > Verify profit của order,,Hiển thị đúng profit của order,50
+,,,,,,,,,,,,,,,,Click More action > Approved,,"Approved thành công order   
+Payment status: Paid  
+Paid to customer: 74.49$",50
+92700,933,SB_PLB_CCIP_34,"Verify mapping và fulfill order với variant combo, variant nằm trong combo đã bị delete",0,,"Verify mapping và fulfill order với variant combo, variant nằm trong combo đã bị delete","Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+Shop template: <https://docs.google.com/spreadsheets/d/1n3rWEhNDxSa9Xb1SUd8UKD822UOAEy5j8QteaV77McM/edit#gid=0> 
+
+
+Shop đã request 2 product:  
+- Product checkout: <https://www.aliexpress.us/item/3256805587544136.html>   
+- Product mapping: <https://www.aliexpress.us/item/3256805825436949.html>   
+Tạo combo với product checkout: Set of 2 (1xBeige + 1xWhite)
+
+",1,0,0,,50,75,,0,Checkout order với variant combo,,"Checkout thành công  
+Hiển thị Thank you page",50
+,,,,,,,,,,,,,,,,Login shop template > Orders > Search order vừa checkout > Approve order > Đi đến màn fulfillment page > Click Change mapping > Thực hiện mapping lại product checkout với product khác >Verify order sau khi được change mapping,Product mapping: Off-Season Clearance Knitted Cardigan Women's Fine Lmitation Wool Spring And Autumn Short Round Neck Sweater Loose Coat,"Change mapping thành công  
+Variant hiển thị tại cột Line item là variant của product checkout  
+Variant hiển thị tại cột warehouse item là variant vừa mapping của product mapping",50
+77897,933,SB_PLB_CCIP_32,"Verify profit với order checkout variant combo có bao gồm tax, tip, discount",0,,"Verify profit với order checkout variant combo có bao gồm tax, tip, discount","Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+- Đã tạo sẵn 1 combo với product: ""(Test product) Zach AiIsa new fall and winter collar long-sleeved hem open design stretch slim jewelry decorated dresses for women""",1,1,0,,50,75,,0,Setting tip cho store > Đi đến SF > check out với variant combo > add tip > apply discount,"Set of 2 (1xS + 1xXS) - Black  
+Tip 5$  
+Discount: Free Shipping
+
+","Check out thành công, tạo ra order",50
+,,,,,,,,,,,,,,,,Đi đến order detail > verify profit của order,,"Profit đảm bảo đúng theo công thức: 
+
+
+
+
+
+
+
+
+
+Profit = Revenue - Product cost - Shipping cost - handling fee
+
+
+
+
+
+
+",50
+75316,933,SB_PLB_CCIP_30,Verify profit của order check out với combo có tax included,0,,Verify profit của order check out với combo có tax included,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+  
+- Đã tạo thành công combo in product  
+- Tax rate California 10.75%  
+- Shop setting tax included",1,1,0,,50,75,,0,Check out đến country California với variant combo > Verify tax fee tại trang check out,,Tax fee = sub total \* tax rate,50
+,,,,,,,,,,,,,,,,Đi đến order detail > verify profit của order,,Profit = Revenue - Product cost - Shipping cost - handling fee,50
+75315,933,SB_PLB_CCIP_29,Verify profit của order check out với variant combo + variant thường có tax included,0,,Verify profit của order check out với variant combo + variant thường có tax included,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+  
+- Đã tạo thành công combo in product: ""(Test product) Spring Vintage Patchwork Women Dress Female O-Neck Long Sleeve Fake Two Pieces Dresses Elegant High Waist French Mid Long Frocks""  
+- Tax rate đến California 10.75%",1,1,0,,50,75,,0,Setting tax của shop thành Tax Exculde > Check out với variant combo + 1 variant thường > Verify tax fee tại trang check out,,Tax fee = sub total \* tax rate,50
+,,,,,,,,,,,,,,,,Đi đến order detail > verify profit của order,,Profit = Revenue - Product cost - Shipping cost - handling fee,50
+75167,933,SB_PLB_CCIP_28,Verify profit của order check out với  variant combo + variant thường có tax exclude,0,,Verify profit của order check out với  variant combo + variant thường có tax exclude,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+- Đã tạo sẵn 1 combo với product: ""(Test product) Spring Vintage Patchwork Women Dress Female O-Neck Long Sleeve Fake Two Pieces Dresses Elegant High Waist French Mid Long Frocks""",1,1,0,,50,75,,0,Đi đến SF > check out với variant combo + 1 variant thường,1 Set of 2 (1xL + 1xM) - Chocolate + 1M Chocolate,"Check out thành công với variant combo, tạo ra order",50
+,,,,,,,,,,,,,,,,Đi đến order detail > verify profit của order,,"Profit đảm bảo đúng theo công thức: 
+
+
+
+
+
+
+
+
+
+Profit = Revenue - Product cost - Shipping cost - handling fee
+
+
+
+
+
+
+
+
+ 
+",50
+70937,933,SB_PLB_CCIP_26,Verify xóa variant khi variant nằm trong combo,0,,"Verify xóa variant khi variant nằm trong combo
+
+","Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk
+
+
+Product bất kì đã có combo: Set of 2 (1xBlue + 1xWhite)
+
+",1,0,0,0,50,75,,0,"Vào product detail > Xóa variant trong combo
+
+",,"Cho phép delete variant nằm trong combo  
+Xóa variant thành công
+
+",50
+,,,,,,,,,,,,,,,,"Xóa variant combo
+
+",,"Xóa thành công combo Set of 2 (1xBlue + 1xWhite)
+
+",50
+,,,,,,,,,,,,,,,,"Xóa variant không thuộc combo
+
+",,"Xóa thành công variant Blue
+
+",50
+68793,933,SB_PLB_IC_12,kiểm tra clone product combo,0,,"kiểm tra clone product combo
+
+","- user được add vào feature switch = validate\_plb\_combo\_aug\_2022  
+- Login thành công shop có shop-name = multi-country-plb , acc: duyenvu1@beeketing.net / 123456  
+- Shop đích: plusbaseUpdateTOS (Acc: duyenvu1@beeketing.net / 123456)  
+- Product tại shop gốc có tồn tại 1 variant combo
+
+",1,1,0,0,50,75,,0,Login first shop > Dropship products > All products > Slelect product > Select action Import product to another store >Tại popup import product > Select data để clone product > Click Import,"Product name = Jumpsuits for Women Clothing Belt Elegant Office Lady V-Neck Short Sleeve Ladies Bodysuits 2022 Solid Wide Leg Pants Streetwear  
+- Select the store to import to =  plusbaseUpdateTOS  
+- If the importing handle exists, process the import as follows = Keep both product  
+","Hiển thị popup Import product to another store  
+Clone thành công product, close popup 
+
+",50
+,,,,,,,,,,,,,,,,"Login shop đích > Dropship product > All products > Click icon PlusBase > Verify progress clone product
+
+"," 
+
+","- Progress có status = Complete  
+- Thông tin trong progress bar bao gồm:  
++ From: {shop\_name gốc}  
++ Imported {number/number} products.  
+  
+
+
+",50
+,,,,,,,,,,,,,,,,Click product detail > Verify data product tại shop đích sau khi được clone thành công,,"Product được clone đầy đủ thông tin như shop gốc: image, variant, price...",50
+68792,933,SB_PLB_IC_11,kiểm tra duplicate product combo,0,,"kiểm tra duplicate product combo
+
+","- user được add vào feature switch = validate\_plb\_combo\_aug\_2022  
+- Login thành công shop có shop-name = multi-country-plb , acc: duyenvu1@beeketing.net / 123456
+
+",1,1,0,0,50,75,,0,Vào Dropship product > All products > Click product name đi đến product detail > click button Dulicate,Product name = Jumpsuits for Women Clothing Belt Elegant Office Lady V-Neck Short Sleeve Ladies Bodysuits 2022 Solid Wide Leg Pants Streetwear,"Hiển thị popup Duplicate product 
+
+",50
+,,,,,,,,,,,,,,,,"Tick chọn check box Duplicate product media > Click button Duplicate > Verify product được duplicate
+
+",Link sheet Duplicate combo: <https://docs.google.com/spreadsheets/d/135hTd_jb9qm8RTfeWJK0W5Gy4wO7sawPB_IBdBC1qqU/edit#gid=817183768>,"- Duplicate product thành công, navigate đến màn product detail của product được duplicate với product name = Copy of {prduct\_name gốc}  
+- Product được duplicate có các data (image, variant, price, description...) giống với product gốc
+
+",50
+65322,933,SB_PLB_CCIP_25,Kiểm tra Est. profit của combo trong product detail khi product bị xóa 1 vài option,1,35,Kiểm tra Est. profit của combo trong product detail,"- Product đã tạo combo 2 item, 3 item, 4 item  
+- SO của product đã bị xóa 1 option nhưng không được báo giá lại",1,0,0,,50,75,,0,,,,
+,,,,,,,,,,,,,,,,"
+Vào dashboard > Product detail > Click button View shipping fee > Verify profit cuả combo bị xóa 1 vài option
+",,"Hiển thị popup View shipping fee, các variant có option bị xóa sẽ disabled",50
+,,,,,,,,,,,,,,,,"
+Click Update shipping fee > Update shipping zone  > Click button ""View"" shipping fee > Verify profit của combo sau khi update shipping zone
+",,Profit của combo được update,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+59489,933,SB_PLB_CCIP_23,Verify check out product combo được duplicate,0,,Verify check out product combo được duplicate,Combo of prroduct được duplicate,1,0,0,,50,75,,0,Vào Dashboard > Products,"<https://au-update-product-list-and-detail.onshopbase.com/admin/plusbase/private-request/1056914>  
+acc: [shopbase14@beeketing.net/](mailto:shopbase14@beeketing.net/) Pn!af{SOP?5>AA123",Hiển thị thành công màn product,50
+,,,,,,,,,,,,,,,,Search product name > Click vào product detail,Name: YR!Free shipping.brand new asian size motor,Hiển thị thành công màn product detail,50
+,,,,,,,,,,,,,,,,Create combo cho product,"Combo gồm size S và XXXL, set giá price là 699",Tạo thành công combo product,50
+,,,,,,,,,,,,,,,,Click duplicate,,"Duplicate thành công sản phẩm, name hiển thị Copy of YR!Free shipping.brand new asian size motor",50
+,,,,,,,,,,,,,,,,Thực hiện check out với sản phẩm Copy of YR!Free shipping.brand new asian size motor trên StoreFront,,Check out thành công,50
+52211,933,SB_PLB_CCIP_22,Verify combo tạo ra từ product Ali và được tạo ra trước sau đó mới update SO,0,,Verify combo tạo ra từ product Ali và được tạo ra trước sau đó mới update SO ,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+- Combo Set of 3 (2xblack + 1xwhite) đã đc tạo",0,0,0,,50,75,,0,1. Xóa variant value: white trên SO,,1. Variant: white đc xóa trên Odoo,50
+,,,,,,,,,,,,,,,,2. Check combo Set of 3 (2xblack + 1xwhite) đã đc tạo,,"- Combo vẫn hiển thị tại product detail. vẫn check out được bình thường  
+- Fulfill order báo combo đã bị disable
+
+",50
+52210,933,SB_PLB_CCIP_21,Verify combo tạo ra từ product Ali và được tạo ra sau khi sản phẩm Ali được xử lý SO trên Odoo,0,,Verify combo tạo ra từ product Ali và được tạo ra sau khi sản phẩm Ali được xử lý SO trên Odoo,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk",0,0,0,,50,75,,0,1. Xóa variant value: white trên SO > import lại product vào store,,"  
+1. Variant: white đc xóa trên Odoo, variant: white bị disable ở product detail và trên storefront",50
+,,,,,,,,,,,,,,,,2. Tao combo với variant: white,,2. Không hiển thị variant bị xóa trong Option to create combo và không thể tạo combo với các variants đã bị xóa,50
+52209,933,SB_PLB_CCIP_20,Verify không cho phép sửa tên option với những variant combo được tạo,0,,Verify không cho phép sửa tên option với những variant combo được tạo,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk",1,1,0,,50,75,,0,1. Tạo Combo Set of 2 (1xblack + 1xwhite) ,,,50
+,,,,,,,,,,,,,,,,2. Check edit Combo Set of 2 (1xblack + 1xwhite) ,,"2. Hiển thị tooltip `This is a set of combo variant. Option name of combo variant cannot be changed.` khi hover vào option name  
+- Có thể edit được price của Combo",50
+45976,933,SB_PLB_CCIP_19,Verify data shipping fee + product cost của product Ali mà chưa được sourcing,0,,Verify data shipping fee + product cost của product Ali mà chưa được sourcing,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+  
+- Import product to store mà product chưa được sourcing",0,0,0,,50,75,,0,"Vào product detail, click Create combo",,,50
+,,,,,,,,,,,,,,,,Add combo theo group,,,50
+,,,,,,,,,,,,,,,,Check data shipping cost,,Show đúng shipping cost variant lấy theo trên Ali,50
+,,,,,,,,,,,,,,,,Check data shipping fee,,Show đúng shipping cost theo công thức: First item + additional item lấy theo shipping fee trên Ali,50
+,,,,,,,,,,,,,,,,Select country khác: Canada,,Show đúng shipping cost theo công thức: First item + additional item lấy theo shipping fee trên Ali,50
+,,,,,,,,,,,,,,,,Select country Colombia,,Hiển thị Not avaiabale,50
+42676,933,SB_PLB_CCIP_18,Verify hiển thị của variant combo sau khi được tạo ra,0,,Verify hiển thị của variant combo sau khi được tạo ra,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+  
+- Combo đã được tạo thành công",0,0,0,0,50,75,,0,"1. Check combo được tạo trong product detail page
+",,"1. Combo sẽ được hiển thị dưới `Variant option` mà combo được `Group by`
+2. Ảnh default của combo là ảnh product variants đầu tiên được chọn trong combo
+",50
+42675,933,SB_PLB_CCIP_17,Verify không thể add combo nếu số lượng combo variant được tạo ra đã vượt quá 500 variants giới hạn của hệ thống,0,,Verify không thể add combo nếu số lượng combo variant được tạo ra đã vượt quá 500 variants giới hạn của hệ thống,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+  
+- Product có 2 variant option là Color và Size, From Ship và Group by = Color   
+- Variant option Size có 11 attribute values - Variant option From Ship có 50 attribute values",0,0,0,0,50,75,,0,"1. Vào màn product detail
+",(Test product) 2022 Summer New Sequin Bow Dress Women's Black High-End Round Neck Short Sleeve Elegant Party Dresses Luxury Brand,Đi đến màn product detail thành công,50
+,,,,,,,,,,,,,,,,"2 Click Btn `Create combo`
+
+",,"1. Show popup: Create combo of variants gồm design
+2. Group by
+3. Option to create combo
+4. Btn Cancel
+5. Btn Save
+",50
+,,,,,,,,,,,,,,,,"1. Vào màn product detail
+",,"1. Hiển thị Btn `Create combo` trong màn product detail như wf
+",50
+,,,,,,,,,,,,,,,,"2 Click Btn `Create combo`
+
+",,"1. Show popup: Create combo of variants gồm design
+2. Group by
+3. Option to create combo
+4. Btn Cancel
+5. Btn Save
+",50
+,,,,,,,,,,,,,,,,"1. Select Color ở Group by
+",,"1. Ở Group by được select Color
+",50
+,,,,,,,,,,,,,,,,"1. Click Option to create combo
+",,"1. Show droplist các list variant option value thuộc `Variant option` đã chọn ở Group by
+2. Có thể chọn một hoặc nhiều variants
+",50
+,,,,,,,,,,,,,,,,"1. Click Btn Save
+",,"1. Show popup không cho phép merchant tiếp tục tạo combo như design
+",50
+,,,,,,,,,,,,,,,,"1. Click Btn Close
+",,"1. Đóng popup và back về màn product detail
+",50
+,,,,,,,,,,,,,,,,"1. Click Btn Back to edit
+",,"1. Back về popup Create combo of variants
+",50
+42674,933,SB_PLB_CCIP_16,Verify không show giá suggested để set nhanh cho shipping fee với TH product không được markup giá,0,,Verify không show giá suggested để set nhanh cho shipping fee với TH product không được markup giá,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+  
+- Product không được markup giá",0,0,0,0,50,75,,0,Vào màn product detail,(Test product) 2022 Summer New Sequin Bow Dress Women's Black High-End Round Neck Short Sleeve Elegant Party Dresses Luxury Brand,Đi đến màn product detail thành công,50
+,,,,,,,,,,,,,,,,"Click Btn `Create combo`
+
+",,"- Show popup: Create combo of variants gồm design  
+- Group by  
+- Option to create combo  
+- Btn Cancel  
+- Btn Save",50
+,,,,,,,,,,,,,,,,Vào màn product detail,,Hiển thị Btn `Create combo` trong màn product detail như wf,50
+,,,,,,,,,,,,,,,,"Click Btn `Create combo`
+
+",,"- Show popup: Create combo of variants gồm design  
+- Group by  
+- Option to create combo  
+- Btn Cancel  
+- Btn Save",50
+,,,,,,,,,,,,,,,,Select Color ở Group by,,Ở Group by được select Color,50
+,,,,,,,,,,,,,,,,Click Option to create combo,,"- Show droplist các list variant option value thuộc `Variant option` đã chọn ở Group by  
+- Có thể chọn một hoặc nhiều variants",50
+,,,,,,,,,,,,,,,,Click Btn Save,,"- Show popup không cho phép merchant tiếp tục tạo combo như design  
+- Show popup Create combo of variants",50
+,,,,,,,,,,,,,,,,Create combo of variants,,Không có Btn Set same shipping fee for combo,50
+42673,933,SB_PLB_CCIP_15,Verify tạo combo và checkout với product đã được markup shipping,0,,Verify tạo combo và checkout với product đã được markup shipping,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+  
+- Product đã được mark up giá",1,1,0,0,50,75,,0,Vào màn product detail > Click Btn Create combo,,"Tạo thành công combo, hiển thị variant combo trong product detail",50
+,,,,,,,,,,,,,,,,Đi đến SF > check out với variant combo vừa tạo,,"check out thành công, tạo ra order",50
+,,,,,,,,,,,,,,,,"Đi đến order detail < verify shipping fee, shipping cost của variant combo, profit của order",,"- Shipping cost = shipping cost trong popup create combo  
+- Shipping fee = giá shipping đã được markup  
+- Profit = Profit = Revenue - Product cost - Shipping cost - handling fee
+
+",50
+42672,933,SB_PLB_CCIP_14,Verify show giá suggested để set nhanh cho shipping fee với TH merchant đã tạo ra combo trước đó,0,,Verify show giá suggested để set nhanh cho shipping fee với TH merchant đã tạo ra combo trước đó,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+",0,0,0,0,50,75,,0,"1. Vào màn product detail
+",,Đi đến màn product detail thành công,50
+,,,,,,,,,,,,,,,,"2 Click Btn `Create combo`
+
+",,"1. Show popup: Create combo of variants gồm design
+2. Group by
+3. Option to create combo
+4. Btn Cancel
+5. Btn Save
+",50
+,,,,,,,,,,,,,,,,"1. Vào màn product detail
+",,"1. Hiển thị Btn `Create combo` trong màn product detail như wf
+",50
+,,,,,,,,,,,,,,,,"2 Click Btn `Create combo`
+
+",,"1. Show popup: Create combo of variants gồm design
+2. Group by
+3. Option to create combo
+4. Btn Cancel
+5. Btn Save
+",50
+,,,,,,,,,,,,,,,,"1. Select Color ở Group by
+",,"1. Ở Group by được select Color
+",50
+,,,,,,,,,,,,,,,,"1. Click Option to create combo
+",,"1. Show droplist các list variant option value thuộc `Variant option` đã chọn ở Group by
+2. Có thể chọn một hoặc nhiều variants
+",50
+,,,,,,,,,,,,,,,,"1. Click Btn Save
+",,"1. Show popup không cho phép merchant tiếp tục tạo combo như design
+2. Show popup Create combo of variants
+",50
+,,,,,,,,,,,,,,,,"1. Click Btn Set same shipping fee for combo
+",,"1. Lấy suggest shipping fee của combo đã được tạo ra đến United States
+",50
+42671,933,SB_PLB_CCIP_13,Verify có thể add thêm các combo khác khi chọn `Add another combo`,0,,Verify có thể add thêm các combo khác khi chọn `Add another combo`,"- Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+- Đã `Save` các set combo đã tạo",0,0,0,0,50,75,,0,"1. Click Btn `Add another combo`
+",,"1. Có thể add thêm các combo khác và các action sẽ lặp lại từ đầu từ step lựa chọn option để `Group by`
+",50
+42669,933,SB_PLB_CCIP_11,Verify trạng thái default của block Shipping khi đã set up markup/markdown shipping fee của ít nhất 1 country,0,,Verify trạng thái default của block Shipping khi đã set up markup/markdown shipping fee của ít nhất 1 country,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+  
+- Login shop thành công  
+- Đã set up markup/markdown shipping fee của ít nhất 1 country",0,0,0,0,50,75,,0,Vào Product detail > click Create combo,"- Product name: (Test product) 2022 Summer New Sequin Bow Dress Women's Black High-End Round Neck Short Sleeve Elegant Party Dresses Luxury Brand  
+- Combo Set of 2 (1xM + 1xS)",Hiển thị popup create combo,1
+,,,,,,,,,,,,,,,,Check Shipping fee default trong popup Create combo of variants,,"1. Show shipping fee do PlusBase tự tính toán theo weight set up trên Odoo
+",2
+42663,933,SB_PLB_CCIP_5,Verify data trong popup create combo,0,,Verify data trong popup create combo,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+  
+- Login thành công shop",1,1,0,0,50,75,,0,Vào màn product detail > Click Btn Create combo > Nhập thông tin vào popup tạo combo > Check các combo đc auto generate trong popup create combo,"Product:  
+Group combo by: Size  
+Option to create combo:","- Tự generate các combo tương ứng theo value combo với tên combo default dưới dạng `Set of x (n*variant 1 + n*variant 2 +...) với n là quantity đc set của variant   
+- Các value combo sẽ được phân ra theo option -> generate combo sẽ có thêm cột Size   
+- Auto tick chọn all combo được generate   
+- Có thể bỏ chọn 1 hoặc nhiều combo đã được generate.",50
+,,,,,,,,,,,,,,,,Check product cost của combo trong popup create combo,,Product cost của combo  = product cost của từng variant trong combo,50
+,,,,,,,,,,,,,,,,Check Shipping fee trong popup create combo,,"- Shipping fee default lựa chọn giá shipping đi US và hiển thị `Ship to` = United States, với tooltip: ""`This is an estimated shipping fee when you sell 1 combo. Shipping rate can be set up after you create combo`""  
+- Shipping fee combo = First item fee + additional item(s) fee",50
+,,,,,,,,,,,,,,,,Check set up selling price của combo của từng combo,,- Enbale và cho phép nhập giá trị field selling price,50
+42662,933,SB_PLB_CCIP_4,Verify set Group by và Option to create combo,0,,,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk  
+  
+- Login thành công shop",0,0,0,0,50,75,,0,"1. Vào màn product detail
+",,"1. Hiển thị Btn `Create combo` trong màn product detail như wf
+",50
+,,,,,,,,,,,,,,,,"2 Click Btn `Create combo`
+
+",,"1. Show popup: Create combo of variants gồm design
+2. Group by
+3. Option to create combo
+4. Btn Cancel
+5. Btn Save
+",50
+,,,,,,,,,,,,,,,,"1. Click placeholder của Group by
+",,"1. Show droplist các list variant option của product
+",50
+,,,,,,,,,,,,,,,,"1. Click Option to create combo
+",,"1. Show droplist các list variant option value thuộc `Variant option` đã chọn ở Group by
+2. Có thể chọn một hoặc nhiều variants
+",50
+,,,,,,,,,,,,,,,,"1. Chọn variant ở trường Option to create combo
+",,"1. Show các variant đã đc chọn ở placeholder của Option to create combo
+2. Tự generate các combo tương ứng theo group đã chọn với tên combo default dưới dạng `Set of x (n*variant 1 + n*variant 2 +...)
+3. Auto tick chọn all combo được generate
+",50
+,,,,,,,,,,,,,,,,Click Save,,Combo được tạo ra,50
+42661,933,SB_PLB_CCIP_3,Verify popup Create combo of variants,0,,Verify popup Create combo of variants,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk
+
+
+- Login shop
+
+",0,0,0,0,50,75,,0,"1. Vào màn product detail
+",,"1. Hiển thị Btn `Create combo` trong màn product detail như wf
+",50
+,,,,,,,,,,,,,,,,"2 Click Btn `Create combo`
+
+",,"1. Show popup: Create combo of variants gồm design
+2. Group by
+3. Option to create combo
+4. Btn Cancel
+5. Btn Save
+",50
+42660,933,SB_PLB_CCIP_2,Ngoài fs:`plusbase\_create\_combo`,0,,Ngoài fs: `update\_logo\_sbff`,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk",0,0,0,0,50,75,,0,Xóa user\_id của shop test ra khỏi FS: plusbase\_create\_combo,,User\_id được bỏ ra khỏi FS thành công,1
+,,,,,,,,,,,,,,,,Vào màn product detail,,"1. Không hiển thị Btn `Create combo` trong màn product detail
+",2
+42659,933,SB_PLB_CCIP_1,Trong fs: `plusbase\_create\_combo`,0,,Trong fs: `update\_logo\_sbff`,"Shop production: shop-test-catalog.onshopbase.com  
+Shop prod-test: au-multipleshipping-plb-prodtest.onshopbase.com  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / aAeg\*PJR4.t6V:P  
+Shop dev: au-multipleshipping-plb.myshopbase.net  
+Acc: [shopbase3@beeketing.net](mailto:shopbase3@beeketing.net) / =l-N&YG}g<'KLJk
+
+
+  
+  
+
+
+",0,0,0,0,50,75,,0,"1. Vào màn product detail
+",,"1. Hiển thị Btn `Create combo` trong màn product detail như wf
+",50

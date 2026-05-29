@@ -1,0 +1,225 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+81670,1589,SB_WEB_BUILDER_LB_BR_4,Check remove Rating block trên side bar,1,,"Check remove Rating block trên side bar
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column   
+- Section A có add sẵn 1 block Rating
+
+",1,0,0,0,0,187,,0,"Click vào Rating block
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị Rating block vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị Rating block vừa xóa
+
+",50
+81669,1589,SB_WEB_BUILDER_LB_BR_3,Check setting icon và rating của block Rating,1,,"Check setting icon và rating của block Rating
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column   
+- Section A có add sẵn 1 block Rating
+
+",1,1,0,0,0,30,,0,"Click vào block Rating
+
+",,"- Hiển thị side bar setting của block Rating
+
+",50
+,,,,,,,,,,,,,,,,"- Switch sang tab Settings  
+- Setting:   
++ Icon = Star rounded  
++ Rating = 1
+
+",,"Block Rating hiển thị bên preview có   
+- Icon: star rounded  
+- Rating đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview ngoài SF
+
+",,"Block Rating hiển thị đúng như setting 
+
+",50
+,,,,,,,,,,,,,,,,"Quay lại dashboard  
+- Setting   
++ Icon = Heart  
++ Rating = 1.5
+
+",,"Block Rating hiển thị bên preview có   
+- Icon: Heart  
+- Rating đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview ngoài SF
+
+",,"Block Rating hiển thị đúng như setting 
+
+",50
+81668,1589,SB_WEB_BUILDER_LB_BR_2,Check setting data block Rating,1,,"Check setting data block Rating
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column   
+- Section A có add sẵn 1 block Rating
+
+",1,0,0,0,0,187,,0,"Click vào block Rating  
++ Setting tab Style  
+- Rating color = #DB1515  
+- Spacing = 4  
+- Align = Left  
+- Width = 60%  
+- Height = 300 px  
+- Background = #30E4A5  
+- Border = M  
+- Opacity = 88%  
+- Radius = 15 px  
+- Shadow = M  
+- Padding = 8 8 8 8  
+- Margin = 8 8 8 8 
+
+",,"Block Rating hiển thị bên webfront đúng theo data đã setting   
+- Rating color = #DB1515  
+- Spacing = 4  
+- Align = Left  
+- Width = 60%  
+- Height = 300 px  
+- Background = #30E4A5  
+- Border = M  
+- Opacity = 88%  
+- Radius = 15 px  
+- Shadow = M  
+- Padding = 8 8 8 8  
+- Margin = 8 8 8 8 
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview ngoài SF
+
+",,"Block Rating hiển thị ngoài Storefront đúng theo data đã setting   
+- Rating color = #DB1515  
+- Spacing = 4  
+- Align = Left  
+- Width = 60%  
+- Height = 300 px  
+- Background = #30E4A5  
+- Border = M  
+- Opacity = 88%  
+- Radius = 15 px  
+- Shadow = M  
+- Padding = 8 8 8 8  
+- Margin = 8 8 8 8 
+
+",50
+81667,1589,SB_WEB_BUILDER_LB_BR_1,Check data default của block Rating,1,,"Check data default của block Rating
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column
+
+",1,1,0,0,0,30,,0,"Click icon + trên header bar
+
+",,"Mở Insert panel
+
+",50
+,,,,,,,,,,,,,,,,"Insert block Rating
+
+",,"- Block Rating hiển thị trên webfront như ảnh: https://prnt.sc/QPGuSv44uNsd  
+Sidebar có   
+Tab Style: https://prnt.sc/FlfbOqTMUROo  
+ - Rating color = #EEA920  
+- Spacing = 2   
+- Align = center  
+- Width = 100px  
+- Height = Auto  
+- Background = none  
+- Border = none  
+- Opacity = 100%  
+- Radius = 0 px  
+- Shadow = none  
+- Padding = 0 0 0 0  
+- Margin = 0 0 0 0  
+Tab Settings https://prnt.sc/YDp01Olpm0wV  
+- Icon: Star  
+- Rating: 4.5
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Click Save > Preview ngoài SF
+
+",,"Block Rating hiển thị ngoài SF https://prnt.sc/CgE2Ag-dja5o giống như đã setting    
+- Rating color = #EEA920  
+- Spacing = 2  
+- Align = center  
+- Width = 100px  
+- Height = Auto  
+- Background = none  
+- Border = none  
+- Opacity = 100%  
+- Radius = 0 px  
+- Shadow = none  
+- Padding = 0 0 0 0  
+- Margin = 0 0 0 0  
+- Icon: Star  
+- Rating: 4.5
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+88559,1589,SB_WEB_BUILDER_LB_RAT_01,Check setting icon size của block Rating,0,243,"Check setting icon size của block Rating
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column   
+- Section A có add sẵn 1 block Rating
+
+",1,0,0,0,50,187,87,0,"Verify default trường Icon size
+
+",,"Default sz M
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Design, Chọn lần lượt icon size 
+
+","S, M, L, Custom size
+
+","Icon size  
+Size S = 12x12px  
+Size M = 24x24p (Default)  
+Size L = 32x32px  
+Custom = 12 -> 40px  
+Khi insert: default size M.  
+https://imgur.com/jv96qEc
+
+
+Spacing  
+Fixed 4px.
+
+
+Block rating không cho phép resize User chỉ có thể chọn các size đã có sẵn hoặc custom size trong giới hạn đã quy định ở setting panel.
+
+",50

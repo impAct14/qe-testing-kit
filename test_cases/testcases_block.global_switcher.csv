@@ -1,0 +1,43 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check dữ liệu mặc định khi add block Global Switcher,,,Check dữ liệu mặc định khi add block Global Switcher,"1. Đang ở màn hình Web Builder.
+2. Shop đã được thiết lập sẵn Global market và Language",,,,,,,,,"Click vào icon ""+"" (Insert panel) để tìm kiếm block ""Global Switcher"".",N/A,Block hiển thị đúng vị trí.,
+,,,,,,,,,,,,,,,,Thực hiện kéo block vào vị trí mong muốn trên Preview (Canvas).,,"Dữ liệu lấy theo Default language/currency của store. Hiển thị đủ Flag, Language và Currency.",
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị mặc định của block.,,,
+,,,Check thiết lập Type (Loại hiển thị),,,Check thiết lập Type (Loại hiển thị),N/A,,,,,,,,,"1. Mở dropdown Type trong sidebar.
+2. Lần lượt chọn: Icon with Text, Icon only, Text only.
+3. Nhấn Save và kiểm tra hiển thị ngoài Storefront.",N/A,"1. Hiển thị chính xác theo option đã chọn đồng bộ cả Builder và Storefront:
+   - Icon with Text: Có cả icon quả địa cầu và text.
+   - Icon only: Chỉ có icon.
+   - Text only: Chỉ có text.",
+,,,Check tính năng Color switcher,,,Check tính năng Color switcher,N/A,,,,,,,,,"1. Click vào Color switcher picker.
+2. Chọn một màu sắc bất kì.
+3. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,1. Màu sắc của các icon và text thay đổi đồng bộ trên cả Builder và Storefront.,
+,,,"Check thiết lập Icon size (S, M, L)",,,"Check thiết lập Icon size (S, M, L)",N/A,,,,,,,,,"1. Lần lượt click chọn các icon size: S, M, L.
+2. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,1. Kích thước của icon lá cờ thay đổi tương ứng trên cả Builder và Storefront.,
+,,,Check thiết lập Align (Căn lề),,,Check thiết lập Align (Căn lề),N/A,,,,,,,,,"1. Click chọn các icon Align: Trái, Giữa, Phải.
+2. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,1. Nội dung block căn lề chính xác trên cả Builder và Storefront.,
+,,,"Check hiển thị Disclosure (Popup ""Update your settings"")",,,"Check hiển thị Disclosure (Popup ""Update your settings"")",N/A,,,,,,,,,"1. Ngoài Storefront, click vào block Global Switcher.",N/A,"1. Hiển thị popup ""Update your settings"" chứa các trường chọn: Country, Language, Currency.",
+,,,Check tương tác đóng Disclosure,,,Check tương tác đóng Disclosure,Disclosure đang mở,,,,,,,,,"Lựa chọn dữ liệu mới nhưng nhấn ""Cancel"".",N/A,"Nhấn Cancel: Popup đóng, dữ liệu không đổi.",
+,,,,,,,,,,,,,,,,"Mở lại, lựa chọn dữ liệu mới và nhấn ""Save"".",,"Nhấn Save: Popup đóng, áp dụng thay đổi mới.",
+,,,Check thay đổi Currency cập nhật giá Storefront,,,Check thay đổi Currency cập nhật giá Storefront,Store có sản phẩm,,,,,,,,,"1. Tại Disclosure, chọn Currency khác (VD: EUR) và nhấn Save.
+2. Kiểm tra giá sản phẩm trên toàn trang.",EUR,1. Toàn bộ giá tiền trên Storefront được convert sang EUR theo tỷ giá cấu hình.,
+,,,Check thay đổi Language cập nhật nội dung Storefront,,,Check thay đổi Language cập nhật nội dung Storefront,Store đã dịch nội dung,,,,,,,,,"1. Tại Disclosure, chọn Language khác (VD: French) và nhấn Save.
+2. Kiểm tra các label, menu, content.",French,1. Nội dung trang web chuyển sang ngôn ngữ French.,
+,,,Check bộ Common Style của block,,,Check bộ Common Style của block,N/A,,,,,,,,,"1. Thay đổi các thuộc tính: Background, Border, Opacity, Radius, Shadow, Padding, Margin.
+2. Nhấn Save và verify ngoài Storefront.",N/A,1. Block áp dụng các style chính xác đồng bộ trên cả Builder và Storefront.,
+,,,Check các thao tác trên Quick Bar (Toolbar),,,Check các thao tác trên Quick Bar (Toolbar),N/A,,,,,,,,,Click vào block Global Switcher trên Canvas để hiện Quick Bar.,N/A,Hide: Block ẩn khỏi Canvas (vẫn ở Layer panel).,
+,,,,,,,,,,,,,,,,Click chọn icon con mắt (Hide).,,"Save as template: Hiển thị popup, lưu thành công báo Toast message.",
+,,,,,,,,,,,,,,,,"Click chọn icon ""Save as template"".",,Duplicate/Delete hoạt động bình thường.,
+,,,,,,,,,,,,,,,,"Tại popup ""Save block as template"":
+   - Nhập tên vào ô ""Template name"".
+   - Chọn hoặc nhập Library mới.
+   - Nhập Tags (optional).
+   - Tick chọn Store type bất kì.
+   - Click button ""Save"".",,,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị Toast message.,,,
+,,,,,,,,,,,,,,,,Thực hiện Duplicate và Delete block bản sao.,,,
+,,,Verify khả năng hoạt động thực tế ngoài Storefront (Full Flow),,,Verify khả năng hoạt động thực tế ngoài Storefront (Full Flow),N/A,,,,,,,,,Truy cập trang Storefront.,N/A,Popup mở/đóng mượt mà.,
+,,,,,,,,,,,,,,,,Click vào block Global Switcher.,,"Toàn bộ website (Giá tiền, Menu, Text) cập nhật chính xác theo lựa chọn mới mà không cần refresh thủ công.",
+,,,,,,,,,,,,,,,,Thay đổi sang một Currency và Language bất kỳ.,,,
+,,,,,,,,,,,,,,,,"Click button ""Save"" trên popup.",,,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị tiền tệ và ngôn ngữ trên toàn trang web.,,,

@@ -1,0 +1,28 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify Defaults và hiển thị cơ bản,,,Verify Defaults và hiển thị cơ bản,Đang ở trang bất kỳ có 1 blank section,,,,,,,,,"Click Insert ( + ), tìm kiếm 'Wishlist' và kéo vào trang.",N/A,Block được thêm vào trang.,
+,,,,,,,,,,,,,,,,Kiểm tra các giá trị mặc định trong tab Design.,,Tab Design mặc định: Type: Icon only; Icon size: M; Badge position: Right Top; Color: Black; Badge color: Gray; Align: Center.,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị mặc định của block.,,"Block hiển thị với Icon heart mặc định, Badge số lượng hiển thị đúng vị trí.",
+,,,Kiểm tra Type: Icon only,,,Kiểm tra Type: Icon only,Block Wishlist đã thêm,,,,,,,,,"1. Vào tab Design > Type chọn ""Icon only""","Type: ""icon_only""","1. Chỉ hiển thị Icon Heart.
+2. Label ""Wishlist"" bị ẩn hoàn toàn.",
+,,,Kiểm tra Type: Text only,,,Kiểm tra Type: Text only,Block Wishlist đã thêm,,,,,,,,,"1. Vào tab Design > Type chọn ""Text only""","Type: ""text_only""","1. Chỉ hiển thị text ""Wishlist"".
+2. Icon Heart và Badge số lượng bị ẩn hoàn toàn.",
+,,,Kiểm tra Type: Icon & Text,,,Kiểm tra Type: Icon & Text,Block Wishlist đã thêm,,,,,,,,,"1. Vào tab Design > Type chọn ""Icon & Text""","Type: ""icon_text""","1. Hiển thị cả Icon Heart và text ""Wishlist"".
+2. Text ""Wishlist"" nằm bên phải icon (có margin-left 8px - class `ml-8`).",
+,,,Kiểm tra Icon Size,,,Kiểm tra Icon Size,Block Wishlist đã thêm,,,,,,,,,1. Thay đổi giá trị Icon Size (S/M/L),"size: 24, 32...",1. Kích thước icon thay đổi tương ứng qua biến CSS `--wishlist-icon-size`.,
+,,,Kiểm tra Badge Position (4 góc),,,Kiểm tra Badge Position (4 góc),Có sản phẩm trong Wishlist,,,,,,,,,"1. Thay đổi Badge position lần lượt: Right Top, Right Bottom, Left Top, Left Bottom","Right Top, Right Bottom, Left Top, Left Bottom","1. Vị trí Badge thay đổi tương ứng (tính toán qua biến `--wishlist-badge-position`).
+2. Nếu chọn vị trí Left và Type là Icon & Text, block có thêm padding-left 10px (class `pl-10`).",
+,,,Kiểm tra Color (Icon/Text),,,Kiểm tra Color (Icon/Text),Block Wishlist đã thêm,,,,,,,,,1. Thay đổi Color trong tab Design,Hex code,1. Màu của Icon và Text thay đổi theo màu đã chọn (biến `--wishlist-color`).,
+,,,Kiểm tra Badge Color,,,Kiểm tra Badge Color,Có sản phẩm trong Wishlist,,,,,,,,,1. Thay đổi Badge color trong tab Design,Hex code,1. Màu nền của Badge thay đổi tương ứng (biến `--wishlist-badge-color`).,
+,,,"Verify các thiết lập Design chung (Bg, Border, Shadow, Align, Width)",,,"Verify các thiết lập Design chung (Bg, Border, Shadow, Align, Width)",Block Wishlist đã thêm,,,,,,,,,Thêm Background (màu hoặc ảnh).,N/A,"Các thuộc tính Background, Border, Shadow hiển thị đúng trên block Wishlist.",
+,,,,,,,,,,,,,,,,"Thiết lập Border (chọn kiểu viền, độ dày, màu sắc).",,Độ mờ (Opacity) và bo góc (Radius) áp dụng chính xác.,
+,,,,,,,,,,,,,,,,"Thay đổi Opacity, Radius và Shadow.",,Khoảng cách Padding/Margin thay đổi tương ứng.,
+,,,,,,,,,,,,,,,,Chỉnh sửa Padding và Margin.,,Block căn chỉnh đúng vị trí (Left/Center/Right).,
+,,,,,,,,,,,,,,,,"Thay đổi 'Align' (Left, Center, Right).",,,
+,,,Kiểm tra click block trong Web Builder (Preview),,,Kiểm tra click block trong Web Builder (Preview),Đang ở chế độ Edit (isPreview = true),,,,,,,,,1. Click vào block Wishlist,isPreview = true,"1. Không chuyển trang.
+2. Block được focus/select trong Web Builder (gọi hàm `selectElement`).",
+,,,Kiểm tra click block tại Storefront,,,Kiểm tra click block tại Storefront,Đang ở live site (isPreview = false),,,,,,,,,1. Click vào block Wishlist,isPreview = false,1. Trình duyệt chuyển hướng đến trang `/my-wishlist`.,
+,,,Kiểm tra Hover effect,,,Kiểm tra Hover effect,Block Wishlist đã thêm,,,,,,,,,1. Hover chuột vào block,N/A,1. Icon phóng to ra khi hover,
+,,,Kiểm tra Badge khi Wishlist trống,,,Kiểm tra Badge khi Wishlist trống,Wishlist không có sản phẩm nào,,,,,,,,,1. Xem hiển thị block Wishlist,Wishlist length = 0,1. Badge số lượng bị ẩn hoàn toàn (vùng `wishlist__badge` không render).,
+,,,Kiểm tra hiển thị số lượng sản phẩm,,,Kiểm tra hiển thị số lượng sản phẩm,Wishlist có 5 sản phẩm,,,,,,,,,"1. Thêm 5 sản phẩm vào Wishlist
+2. Xem hiển thị block",Wishlist length = 5,"1. Badge hiển thị số ""5"".",
+,,,Kiểm tra hiển thị khi số lượng > 99,,,Kiểm tra hiển thị khi số lượng > 99,Wishlist có 105 sản phẩm,,,,,,,,,1. Thêm 105 sản phẩm vào Wishlist,Wishlist length = 105,"1. Badge hiển thị text ""99+"".",

@@ -1,0 +1,629 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+92229,1766,SB_WEB_BUILDER_LB_TP_01,Verify kéo thả block [Trustpilot] ở các page,1,,"Verify kéo thả block [Trustpilot] ở các page
+
+","- Login dashboard shop: au-trust-pilot-dev.myshopbase.net  
+
+acc: front-qe-1@beeketing.net / Front@123  
+
+- Open website builder
+
+",1,0,0,0,1,307,,0,"- Choose [All products] page  
+
+- Open Insert panel, dnd block [Trustpilot]
+
+",,"- Kéo thả thành công block vào webfront  
+
+- Sidebar open settings của block [Trustpilot]
+
+",50
+,,,,,,,,,,,,,,,,"- Điền data hợp lệ vào field Domain
+
+","Domain = shopbase.com
+
+",,50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"- Show block [Trustpilot] giống dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Back website builder -> Choose [Home] page  
+
+- Open Insert panel, dnd block [Trustpilot]
+
+",,"- Kéo thả thành công block vào webfront  
+
+- Sidebar open settings của block [Trustpilot]
+
+",50
+,,,,,,,,,,,,,,,,"- Điền data hợp lệ vào field Domain
+
+","Domain = shopbase.com
+
+",,50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"- Show block [Trustpilot] giống dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Choose [Produc detail] page  
+
+- Open Insert panel, dnd block [Trustpilot]
+
+",,"- Kéo thả thành công block vào webfront  
+
+- Sidebar open settings của block [Trustpilot]
+
+",50
+,,,,,,,,,,,,,,,,"- Điền data hợp lệ vào field Domain
+
+","Domain = shopbase.com
+
+",,50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"- Show block [Trustpilot] giống dashboard
+
+",50
+92230,1766,SB_WEB_BUILDER_LB_TP_02,Verify default data của block [Trustpilot],1,,"Verify default data của block [Trustpilot]
+
+","- Login dashboard shop: au-trust-pilot-dev.myshopbase.net  
+
+acc: front-qe-1@beeketing.net / Front@123  
+
+- Open website builder
+
+",1,0,0,0,2,307,,0,"- Choose [All products] page  
+
+- Open Insert panel, dnd block [Trustpilot]
+
+",,"- Kéo thả thành công block vào webfront  
+
+- Sidebar open settings của block [Trustpilot] với giao diện như design:  
+
+https://prnt.sc/N4BMlkAorATt  
+
+- Preview hiển thị như design: https://prnt.sc/5T2Nwr7vX5KM
+
+",50
+,,,,,,,,,,,,,,,,"- Click Save -> Open ngoài storefront
+
+",,"Không hiển thị block Trust pilot reviews
+
+",50
+,,,,,,,,,,,,,,,,"- Back lại website builder -> Nhập domain tồn tại ở Trustpilot với domain shop có plan = free -> Ấn Enter
+
+","Domain = chuc-newecom.onshopbase.com
+
+","- Sidebar: field Type được enable và default chọn [Micro review count] như design:  
+
+https://prnt.sc/g0U9wmRqiiTK  
+
+- Preview show: https://prnt.sc/tLB\_po33Ndgb
+
+",50
+,,,,,,,,,,,,,,,,"- Click [Save]-> Open ngoài storefront
+
+",,"Show block với content như dashboard https://prnt.sc/tLB\_po33Ndgb
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào Trustpilot ngoài storefront
+
+",,"Open new tab và redirect to https://www.trustpilot.com/review/chuc-newecom.onshopbase.com
+
+",50
+92231,1766,SB_WEB_BUILDER_LB_TP_03,Verify block [Trustpilot] có domain plan Free,1,,"Verify block [Trustpilot] 
+
+","- Login dashboard shop: au-trust-pilot-dev.myshopbase.net  
+acc: front-qe-1@beeketing.net / Front@123  
+- Open website builder
+
+",1,0,0,0,3,307,,0,"- Add section -> Click button [Add block] -> Chọn block [Trust pilot] -> Nhập domain tồn tại ở Trustpilot với domain shop có plan = free, shop không có review -> Ấn Enter
+
+","Domain = shop-multi-sb-2023.onshopbase.com
+
+","- Sidebar: Type default chọn Micro review count  
+- Preview show: https://prnt.sc/wQD\_InFf6iPI
+
+",50
+,,,,,,,,,,,,,,,,"- Click [Save]-> Open ngoài storefront
+
+",,"- Ngoài SF hiển thị như trong dashboard 
+
+",50
+,,,,,,,,,,,,,,,,"- Back lại website builder -> Click dropdown [Type]
+
+",,"- Trong dropdown có 2 option:   
++ Review Collector   
++ Micro review count  
+https://prnt.sc/BCs1tGwr3lEh
+
+",50
+,,,,,,,,,,,,,,,,"- Hover vào type: Micro Review count 
+
+",,"Hiển thị tooltip tên type [Micro Review count]
+
+",50
+,,,,,,,,,,,,,,,,"- Hover vào type: Review Collector
+
+",,"Hiển thị tooltip tên type [Review Collector]
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn Type = Review Collector
+
+",,"- Ở preview, show https://prnt.sc/J1XXuHQw2mlB
+
+",50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"Ngoài SF block trusting pilot show đúng như preview
+
+",50
+,,,,,,,,,,,,,,,,"- Click trustpilot ngoài storefront
+
+",,"Open new tab và redirect to https://www.trustpilot.com/review/shop-multi-sb-2023.onshopbase.com
+
+",50
+,,,,,,,,,,,,,,,,"- Back lại dashboard -> Nhập domain tồn tại ở Trustpilot với domain shop có plan = free, shop có review -> Ấn Enter
+
+","Domain = chuc-newecom.onshopbase.com
+
+","- Sidebar: Type default chọn Micro review count  
+- Preview show: https://prnt.sc/lqLzOKDiT3QW
+
+",50
+,,,,,,,,,,,,,,,,"- Click Save -> Open ngoài storefront
+
+",,"- Hiển thị Trustpilot giống dashboard
+
+",50
+,,,,,,,,,,,,,,,,"- Click trustpilot ngoài storefront
+
+",,"- Open new tab và redirect to https://www.trustpilot.com/review/chuc-newecom.onshopbase.com
+
+",50
+,,,,,,,,,,,,,,,,"- Back website builder -> Click dropdown [Type]
+
+",,"- Trong dropdown có 2 option:   
++ Review Collector   
++ Micro review count  
+https://prnt.sc/BCs1tGwr3lEh
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn Type = Review Collector
+
+",,"- Ở preview, show content:  
+https://prnt.sc/f57XpXlA4squ
+
+",50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"Ngoài SF block [Trustpilot] show đúng như preview
+
+",50
+92232,1766,SB_WEB_BUILDER_LB_TP_04,Verify block [Trustpilot] có domain plan Standard,1,,"Verify block [Trustpilot] có domain plan Standard với data default
+
+","- Login dashboard shop: au-trust-pilot-dev.myshopbase.net  
+acc: front-qe-1@beeketing.net / Front@123  
+- Open website builder
+
+",1,0,0,0,4,307,,0,"- Drag and drop block vào preview -> Nhập domain tồn tại ở Trustpilot với domain shop có plan = Standard -> Ấn Enter
+
+","Domain = [https://www.dugood.org](https://www.dugood.org/)
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)","- Sidebar: Type default chọn Micro Combo  
+- Preview show: https://prnt.sc/W7k-s9lLEsnm
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"- Click [Save]-> Open ngoài storefront
+
+",,"Show block với content: https://prnt.sc/6B1MkWDlJjvk
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào Trustpilot ngoài storefront
+
+",,"Open new tab và redirect to https://www.trustpilot.com/review/www.dugood.org
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"- Back lại dashboard -> Click dropdown [Type]
+
+",,"- Trong dropdown có 6 option hiển thị như design:  
+https://prnt.sc/yZblIA-bi5QR
+
+",50
+,,,,,,,,,,,,,,,,"- Hover vào type [Review Collector]
+
+",,"Show tooltip type name [Review Collector]
+
+",50
+,,,,,,,,,,,,,,,,"- Hover vào type [Micro Button]
+
+",,"Show tooltip type name [Micro Button]
+
+",50
+,,,,,,,,,,,,,,,,"- Hover vào type [Micro Trustscore]
+
+",,"Show tooltip type name [Micro Trustscore]
+
+",50
+,,,,,,,,,,,,,,,,"- Hover vào type [Micro Review Count]
+
+",,"Show tooltip type name [Micro Review Count]
+
+",50
+,,,,,,,,,,,,,,,,"- Hover vào type [Micro Star]
+
+",,"Show tooltip type name [Micro Star]
+
+",50
+,,,,,,,,,,,,,,,,"- Hover vào type [Micro Combo]
+
+",,"Show tooltip type name [Micro Combo]
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn Type = Micro Review count
+
+",,"- Ở preview, show content:  
+https://prnt.sc/JV15XyZ3dq\_B
+
+",50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"Ngoài SF block trusting pilot show đúng như preview
+
+",50
+,,,,,,,,,,,,,,,,"- Click Trustpilot ngoài storefront
+
+",,"Open new tab và redirect to https://www.trustpilot.com/review/{domain}
+
+",50
+,,,,,,,,,,,,,,,,"- Back lại Dashboard -> Chọn Type = Micro Button
+
+",,"- Ở preview, show content:  
+https://prnt.sc/sJ35FI6B57MW
+
+",50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"Ngoài SF block trusting pilot show đúng như preview
+
+",50
+,,,,,,,,,,,,,,,,"- Click block [Trustpilot]
+
+",,"Open new tab và redirect to https://www.trustpilot.com/review/trendingcustom.com
+
+",50
+,,,,,,,,,,,,,,,,"- Back lại website builder -> Chọn Type = MICRO TRUSTSCORE
+
+",,"- Ở preview, show content:  
+https://prnt.sc/rtEMiigHnfjJ
+
+",50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"Ngoài SF block trusting pilot show đúng như preview
+
+",50
+,,,,,,,,,,,,,,,,"- Click block [Trustpilot] trên SF
+
+",,"Open new tab và redirect to https://www.trustpilot.com/review/trendingcustom.com
+
+",50
+,,,,,,,,,,,,,,,,"- Back lại website builder -> Chọn Type = Micro Star
+
+",,"- Ở preview, show content:  
+https://prnt.sc/5IR4xXuCMEsF
+
+",50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"Ngoài SF block trusting pilot show đúng như preview
+
+",50
+,,,,,,,,,,,,,,,,"- Click block [Trustpilot] ngoài storefront
+
+",,"Open new tab và redirect to https://www.trustpilot.com/review/trendingcustom.com
+
+",50
+,,,,,,,,,,,,,,,,"- Back lại dashboard -> Chọn Type = Review Collector
+
+",,"- Ở preview, show content:  
+https://prnt.sc/n\_0P3PvhyPBx
+
+",50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"Ngoài SF block trusting pilot show đúng như preview
+
+",50
+,,,,,,,,,,,,,,,,"- Click block [Trustpilot]
+
+",,"Open new tab và redirect to https://www.trustpilot.com/review/trendingcustom.com
+
+",50
+92233,1766,SB_WEB_BUILDER_LB_TP_05,Verify không show block [Trustpilot] với domain không hợp lệ,1,,,"- Login dashboard shop: au-trust-pilot-dev.myshopbase.net  
+
+acc: front-qe-1@beeketing.net / Front@123  
+
+- Open website builder
+
+",1,0,0,0,5,307,,0,"- Drag and drop block vào preview -> Nhập domain không tồn tại ở Trustpilot  
+
+- Ấn Enter
+
+","Domain = ahihi.com
+
+","- Sidebar show message: ""No Trustpilot account was found""  
+
+- Preview show: https://prnt.sc/xZJQQUs57l0b
+
+",50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"Ngoài SF, không show block trust pilot
+
+",50
+,,,,,,,,,,,,,,,,"- Back lại website builder -> Nhập domain sai định dạng
+
+","vw.trendie.c
+
+","- Sidebar show message: ""Invalid domain""  
+
+- Preview show: https://prnt.sc/xZJQQUs57l0b""
+
+",50
+,,,,,,,,,,,,,,,,"- Click button Save -> Open ngoài storefront
+
+",,"Ngoài SF, không show block trust pilot
+
+",50
+92234,1766,SB_WEB_BUILDER_LB_TP_06,Verify show block [Trustpilot] khi thay đổi data + resize block,1,,,"- Login dashboard shop: au-trust-pilot-dev.myshopbase.net  
+acc: front-qe-1@beeketing.net / Front@123  
+- Open website builder
+
+",1,0,0,0,6,307,,0,"- Drag and drop block vào preview -> Nhập domain tồn tại ở Trustpilot với domain shop có plan = Standard, shop có review -> Ấn Enter
+
+","Domain = vetpetni.co.uk
+
+","- Sidebar: Type default chọn Micro Combo  
+- Preview show: https://prnt.sc/W7k-s9lLEsnm""  
+- Default Width = Fill
+
+",50
+,,,,,,,,,,,,,,,,"- Kéo giãn block theo chiều ngang
+
+",,"Kéo được block, show được content theo width kéo
+
+",50
+,,,,,,,,,,,,,,,,"- Thu hẹp block theo chiều ngang
+
+",,"Kéo được block, kéo quá nhỏ so với width default của block thì ẩn text thừa đi
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn type bất kỳ
+
+","Type = Micro review count
+
+","Preview hiển thị https://prnt.sc/vwwtpc9QIy2y
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,"- Back dashboard, edit data :  
++ Align = right  
++ Width = 50%  
++ Background = có ảnh  
++ Border = có border  
++ Opacity = 100%  
++ Radius = 13  
++ Shadow = soft  
++ Padding = 5 5 5 5  
++ Margin = 20 40 0 30
+
+",,"- Trên preview desktop + mobile, block trust pilot show:  
++ Width block đúng = 50% width content, text không show đủ sẽ ẩn giống bên trust pilot  
++ Các setting khác apply đúng  
++ Màu text + màu của star trong block này không bị thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"Save > Preview ngoài SF
+
+",,"Ngoài SF,  show block trust pilot giống trong preview
+
+",50
+,,,,,,,,,,,,,,,,"- Back dashboard, edit data :  
++ Align = center  
++ Width = fill  
++ Background = none  
++ Border = có border  
++ Opacity = 100%  
++ Radius = 0  
++ Shadow = hard  
++ Padding = 0 0 0 0  
++ Margin = 20 40 0 30
+
+",,"- Trên preview desktop + mobile, block trust pilot show:  
++ Width block đúng =  width khoảng trống còn thừa của block trong column, text không show đủ sẽ ẩn đi giống trust pilot  
++ Các setting khác apply đúng  
++ Màu text + màu của star trong block này không bị thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"Save > Preview ngoài SF
+
+",,"Ngoài SF,  show block trust pilot giống trong preview
+
+",50
+,,,,,,,,,,,,,,,,"- Back lại dashboard, edit data:  
++ Align = center  
++ Width = 3000px  
++ Background = none  
++ Border = none  
++ Opacity = 0%  
++ Radius = 0  
++ Shadow = none  
++ Padding = 0 0 0 0  
++ Margin = 0 0 0 0
+
+",,"- Trên sidebar, width tự động chuyển về data max của block  
+- Trên preview desktop + mobile, block trust pilot show trắng
+
+",50
+,,,,,,,,,,,,,,,,"Save > Preview ngoài SF
+
+",,"Ngoài SF,  show block trust pilot giống trong preview
+
+",50
+92235,1766,SB_WEB_BUILDER_LB_TP_07,Check show quickbar settings ở block [Trustpilot],1,,,"- Login dashboard shop:  
+acc: front-qe-1@beeketing.net / Front@123  
+- Open website builder
+
+",1,0,0,0,7,307,,0,"- Drag and drop block vào preview -> Nhập domain tồn tại ở Trustpilot với domain shop có plan = Standard, shop có review -> Ấn Enter
+
+","Domain = vetpetni.co.uk
+
+","- Sidebar: Type default chọn Micro Combo  
+- Preview show: https://prnt.sc/W7k-s9lLEsnm""  
+- Default Width = Fill
+
+",50
+,,,,,,,,,,,,,,,,"- click vào preview block [Trustpilot]
+
+",,"- Trên preview show quickbar setting:  
++ Icon move up  
++ Icon move down  
++ Icon duplicate  
++ Icon hide  
++ Icon Save as template  
++ Icon Replace library  
++ Icon xóa
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Click icon move up
+
+",,"Dịch chuyển block trust pilot lên trên các block cùng cha
+
+",50
+,,,,,,,,,,,,,,,,"Save > Preview ngoài SF
+
+",,"Hiển thị đúng vị trí của block như trong preview
+
+",50
+,,,,,,,,,,,,,,,,"Click icon move down
+
+",,"Dịch chuyển block trust pilot đi xuống dưới các block cùng cha
+
+",50
+,,,,,,,,,,,,,,,,"Save > Preview ngoài SF
+
+",,"Hiển thị đúng vị trí của block như trong preview
+
+",50
+,,,,,,,,,,,,,,,,"Click icon duplicate
+
+",,"- Duplicate block trust pilot thành công  
+- Block được duplicate có setting và preview giống với block duplicate
+
+",50
+,,,,,,,,,,,,,,,,"Save > Preview ngoài SF
+
+",,"Hiển thị đúng block trust pilot như trong preview
+
+",50
+,,,,,,,,,,,,,,,,"Click icon hide
+
+",,"- Ẩn block trust pilot trên preview  
+- Trên sidebar, tab layer, hide block trust pilot
+
+",50
+,,,,,,,,,,,,,,,,"Save > Preview ngoài SF
+
+",,"Không show block trust pilot
+
+",50
+,,,,,,,,,,,,,,,,"Click icon show trên layout
+
+",,"Trên preview, show lại block trust pilot
+
+",50
+,,,,,,,,,,,,,,,,"Save > Preview ngoài SF
+
+",,"Show lại đúng block trust pilot vừa hide
+
+",50
+,,,,,,,,,,,,,,,,"Click icon Save as template
+
+",,"Show popup nhập thông tin để save as
+
+",50
+,,,,,,,,,,,,,,,,"Nhập đầy đủ thông tin > save
+
+",,"- Save as thành công  
+- Trên insert panel, show đúng ảnh của block trust pilot
+
+",50
+,,,,,,,,,,,,,,,," 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",," 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,," 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",," 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,," 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",," 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,," 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",," 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Click icon xóa
+
+",,"Xóa block thành công, không show block trust pilot trên preview + layer
+
+",50
+,,,,,,,,,,,,,,,,"Save > Preview ngoài SF
+
+",,"Không show block trust pilot vừa xóa
+
+",50
+92236,1766,SB_WEB_BUILDER_LB_TP_08,Verify xóa block trust pilot thành công,1,,,"- Login dashboard shop:  
+acc: front-qe-1@beeketing.net / Front@123  
+- Open website builder
+
+",1,0,0,0,8,307,,0,"- Drag and drop block vào preview -> Nhập domain tồn tại ở Trustpilot với domain shop có plan = Standard, shop có review -> Ấn Enter
+
+","Domain = vetpetni.co.uk
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)","- Sidebar: có button Delete ở phía cuối  
+- Preview show: https://prnt.sc/SqVO9vRTZSh4
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Trên sidebar tab content, click button Delete block
+
+",,"Xóa block thành công, không show block trust pilot trên preview + layer
+
+",50
+,,,,,,,,,,,,,,,,"Save > Preview ngoài SF
+
+",,"Không show block trust pilot vừa xóa
+
+",50

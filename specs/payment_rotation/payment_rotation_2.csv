@@ -1,0 +1,163 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+98753,1878,SB_SET_SMP_SB_PR_64,"Verify payment method SMP khi buyer thực hiện checkout, với địa chỉ IP của buyer được config exclude, chỉ active 1 account SMP",0,,"Verify payment method SMP khi buyer thực hiện checkout, với địa chỉ IP của buyer được config exclude, chỉ active 1 account SMP
+
+","Account:  
+
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net   
+
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-update-price.onshopbase.com   
+
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-update-price.onshopbase.com   
+
+Config payment method  
+
+- Payment provider: SMP  
+
+Setting chỉ 1 account SMP support  
+
+Buyer có địa chỉ IP là Việt nam
+
+",0,0,0,0,50,38,,0,"Go to storefront > Search product > Add to cart > Go to checkout page > Inspect > Search API ""Payment-method.json"" > Verify payment method
+
+","Product: A
+
+","Payment method:  
+
+- Provide account id = X
+
+",50
+,,,,,,,,,,,,,,,,"Vào django > Search provider account id > Setting exculde Việt Nam > Save > Chờ hết cache (10p) > Reload checkout page > Search API ""Payment-method.json"" > Verify payment method
+
+","Django  
+
+- Dev: https://jan.shopbase.net   
+
+- Prodtest: https://jan-prod-test.shopbase.com   
+
+- Prod: https://jan.shopbase.com 
+
+","Nếu duy nhât 1 payment method support, sẽ bỏ qua logic exclude  
+
+Payment method:  
+
+- Provider account id = X
+
+",50
+,,,,,,,,,,,,,,,,"Complete order
+
+",,"Checkout thành công,  hiển thị màn thank you page
+
+",50
+98752,1878,SB_SET_SMP_SB_PR_63,"Verify payment method SMP khi buyer thực hiện checkout, với địa chỉ IP của buyer được config exclude",0,,"Verify payment method SMP khi buyer thực hiện checkout, với địa chỉ IP của buyer được config exclude
+
+","Account:  
+
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net   
+
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-update-price.onshopbase.com   
+
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-update-price.onshopbase.com   
+
+Config payment method  
+
+- Payment provider: SMP  
+
+Setting có hơn 1 account SMP support  
+
+Buyer có địa chỉ IP là Việt nam
+
+",0,0,0,0,50,38,,0,"Go to storefront > Search product > Add to cart > Go to checkout page > Inspect > Search API ""Payment-method.json"" > Verify payment method
+
+","Product: A
+
+","Payment method:  
+
+- Provide account id = X
+
+",50
+,,,,,,,,,,,,,,,,"Vào django > Search provider account id > Setting exculde Việt Nam > Save > Chờ hết cache (10p) > Reload checkout page > Search API ""Payment-method.json"" > Verify payment method
+
+","Django  
+
+- Dev: https://jan.shopbase.net   
+
+- Prodtest: https://jan-prod-test.shopbase.com   
+
+- Prod: https://jan.shopbase.com 
+
+","Sẽ không get payment method của buyer country exclude  
+
+Payment method:  
+
+- Provider account id = Y (Y khác X)
+
+",50
+,,,,,,,,,,,,,,,,"Complete order
+
+",,"Checkout thành công,  hiển thị màn thank you page
+
+",50
+98751,1878,SB_SET_SMP_SB_PR_62,"Verify payment method khi buyer thực hiện checkout, với địa chỉ IP của buyer được config exclude, store có duy nhất một payment method",0,,"Verify payment method khi buyer thực hiện checkout, với địa chỉ IP của buyer được config exclude, store có duy nhất một payment method
+
+","Account:  
+
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net   
+
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-update-price.onshopbase.com   
+
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-update-price.onshopbase.com   
+
+Config payment method  
+
+- Stripe 1: Exclude Việt Nam
+
+",0,0,0,0,50,38,,0,"Go to storefront > Search product > Add to cart > Go to checkout page > Inspect > Search API ""Payment-method.json"" > Verify payment method
+
+","Product: A
+
+","Nếu duy nhât 1 payment method support, sẽ bỏ qua logic exclude  
+
+Payment method:  
+
+- Stripe 1
+
+",50
+,,,,,,,,,,,,,,,,"Complete order
+
+",,"Checkout thành công,  hiển thị màn thank you page
+
+",50
+98750,1878,SB_SET_SMP_SB_PR_61,"Verify payment method khi buyer thực hiện checkout, với địa chỉ IP của buyer được config exclude",0,,"Verify payment method khi buyer thực hiện checkout, với địa chỉ IP của buyer được config exclude
+
+","Account:  
+
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net   
+
+Prod-test: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-update-price.onshopbase.com   
+
+Prod: shopbase3@beeketing.net /aAeg*PJR4.t6V:P/ plb-update-price.onshopbase.com   
+
+Config payment method  
+
+- Stripe 1: Exclude Việt Nam  
+
+- Stripe 2: Không exclude Việt Nam  
+
+Buyer có địa chỉ IP là Việt nam
+
+",0,0,0,0,50,38,,0,"Go to storefront > Search product > Add to cart > Go to checkout page > Inspect > Search API ""Payment-method.json"" > Verify payment method
+
+","Product: A
+
+","Sẽ không get payment method của buyer country exclude  
+
+Payment method:  
+
+- Stripe 2
+
+",50
+,,,,,,,,,,,,,,,,"Complete order
+
+",,"Checkout thành công,  hiển thị màn thank you page
+
+",50

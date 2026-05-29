@@ -1,0 +1,22 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check hiển thị mặc định khi chưa có Data Source,,,Check hiển thị mặc định khi chưa có Data Source,Đang ở Web Builder,,,,,,,,,Kéo thả block Product Rating vào Canvas.,N/A,Canvas hiển thị Badge 'Product Rating: missing data'.,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị mặc định trên Canvas và Sidebar.,,Hiển thị 5 ngôi sao rỗng và text '(0) 0 review'.,
+,,,,,,,,,,,,,,,,,,Sidebar hiển thị 'No product yet'.,
+,,,Check hiển thị khi bind sản phẩm thành công,,,Check hiển thị khi bind sản phẩm thành công,"Sản phẩm test đã có đánh giá (VD: 4.9 sao, 25 reviews)",,,,,,,,,"1. Tại tab Content, chọn Data source là một sản phẩm cụ thể.
+2. Nhấn Save và verify ngoài Storefront.",Sản phẩm có review,1. Block hiển thị đúng số sao trung bình và số lượng review của sản phẩm đó.,
+,,,Check Toggle 'Number of review',,,Check Toggle 'Number of review',Đã chọn Data Source,,,,,,,,,Lần lượt bật/tắt toggle 'Number of review'.,N/A,Khi OFF: Chỉ hiển thị các ngôi sao.,
+,,,,,,,,,,,,,,,,Verify ngoài Storefront.,,Khi ON: Hiển thị thêm text '(x.x) x review' bên cạnh hoặc bên dưới.,
+,,,Check Toggle 'Hover for details',,,Check Toggle 'Hover for details',Đã chọn Data Source,,,,,,,,,"1. Bật toggle 'Hover for details'.
+2. Ra ngoài Storefront/Preview thực hiện hover chuột vào block.",N/A,1. Xuất hiện một Popover (Tooltip) hiển thị biểu đồ chi tiết % đánh giá từ 1 đến 5 sao.,
+,,,Check logic tính toán trong Popover,,,Check logic tính toán trong Popover,Sản phẩm có các mức đánh giá khác nhau,,,,,,,,,Hover vào block để hiện Popover.,Dữ liệu sản phẩm,Các thanh progress bar hiển thị đúng tỷ lệ % của từng mức sao.,
+,,,,,,,,,,,,,,,,Đối chiếu số liệu % với dữ liệu thực tế của sản phẩm.,,Tổng số review ở cuối popover khớp với thực tế.,
+,,,Check thay đổi Layout In-line vs List,,,Check thay đổi Layout In-line vs List,Đang ở tab Design,,,,,,,,,Lần lượt chọn Layout In-line và List.,N/A,In-line: Stars và Text nằm trên 1 hàng ngang.,
+,,,,,,,,,,,,,,,,Verify cấu trúc hiển thị.,,"List: Stars nằm hàng trên, Text nằm hàng dưới.",
+,,,"Check thay đổi Icon size S, M, L",,,"Check thay đổi Icon size S, M, L",Đang ở tab Design,,,,,,,,,"1. Thay đổi Icon size qua các mức S, M, L.",N/A,1. Kích thước các ngôi sao thay đổi tương ứng (Lớn dần từ S đến L).,
+,,,Check thiết lập Popover Radius,,,Check thiết lập Popover Radius,"Đang ở tab Design, bật Hover for details",,,,,,,,,"1. Thay đổi giá trị Popover Radius (VD: 8px).
+2. Hover vào block ngoài SF để kiểm tra.",N/A,1. Các góc của Popover được bo tròn đúng theo giá trị đã thiết lập.,
+,,,Check Align item (trong mode List) và Align chung,,,Check Align item (trong mode List) và Align chung,Layout = List,,,,,,,,,"1. Lần lượt chọn Align item: Left, Center, Right.
+2. Thay đổi Align chung của block.",N/A,"1. Các thành phần bên trong (Stars, Text) và toàn bộ block căn lề chính xác theo thiết lập.",
+,,,"Check thiết lập Design chung (Background, Border, Opacity, Radius, Shadow, Padding, Margin)",,,"Check thiết lập Design chung (Background, Border, Opacity, Radius, Shadow, Padding, Margin)",Đang ở tab Design,,,,,,,,,"1. Thay đổi các thuộc tính: Background, Border, Opacity (slider), Radius, Shadow, Padding, Margin.
+2. Nhấn Save và verify.",N/A,1. Block áp dụng chính xác toàn bộ các style thiết kế đã chỉnh sửa.,
+,,,Check các thao tác trên Quick Bar,,,Check các thao tác trên Quick Bar,N/A,,,,,,,,,"1. Thử nghiệm các nút Hide, Duplicate, Delete trên Quick Bar của block.",N/A,1. Các tính năng hoạt động đúng logic chung của Web Builder.,

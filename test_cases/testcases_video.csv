@@ -1,0 +1,56 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check default state when adding new Video block,,,Check default state when adding new Video block,,,,,,,,,,"1. Open Web Builder
+2. Insert a new Video block",,"1. Default state is applied: Content Source=Default video, Width=50%, Height=Auto, Background=none, Opacity=100%, Radius=0px, Autoplay=OFF, Mute=ON, Show player control=ON, Loop=OFF",
+,,,Add video via YouTube link,,,Add video via YouTube link,,,,,,,,,,Select Video block,Link: https://www.youtube.com/watch?v=JtLcTYFx09E,Video renders correctly in editor and storefront.,
+,,,,,,,,,,,,,,,,Click Add from URL,,Radius style is disabled for this block.,
+,,,,,,,,,,,,,,,,Input YouTube link,,,
+,,,,,,,,,,,,,,,,Save and Preview,,,
+,,,Add video via Vimeo link,,,Add video via Vimeo link,,,,,,,,,,Select Video block,Link: https://vimeo.com/76979871,Video renders correctly in editor and storefront.,
+,,,,,,,,,,,,,,,,Click Add from URL,,Radius style is disabled for this block.,
+,,,,,,,,,,,,,,,,Input Vimeo link,,,
+,,,,,,,,,,,,,,,,Save and Preview,,,
+,,,Add video via Wistia link (Undocumented Feature),,,Add video via Wistia link (Undocumented Feature),,,,,,,,,,"1. Select Video block
+2. Click Add from URL
+3. Input Wistia link
+4. Save and Preview",Link: https://fast.wistia.net/embed/iframe/test_id,1. Video renders correctly as Wistia iframe,
+,,,Add invalid video link format,,,Add invalid video link format,,,,,,,,,,"1. Select Video block
+2. Click Add from URL
+3. Input invalid link
+4. Click Add",Link: https://google.com,1. Show error message: URL format invalid. Please try another URL.,
+,,,Upload valid video file,,,Upload valid video file,,,,,,,,,,Select Video block,"File: test_video.mp4, Size: 15MB",Show progress upload and processing status,
+,,,,,,,,,,,,,,,,"Upload valid video file (mp4, mov, avi, webm)",,Show success toast after upload,
+,,,,,,,,,,,,,,,,Wait for processing,,Render preview in storefront within 1s using first frame,
+,,,Upload invalid video file (Size > 50MB),,,Upload invalid video file (Size > 50MB),,,,,,,,,,"1. Select Video block
+2. Upload oversized video file","File: large_video.mp4, Size: 60MB",1. Show error message indicating size limit exceeded (<= 50MB),
+,,,Remove video source,,,Remove video source,,,,,,,,,,Select Video block with existing source,,Video is removed,
+,,,,,,,,,,,,,,,,Click remove video,,Preview returns to default placeholder,
+,,,,,,,,,,,,,,,,,,Upload action becomes enabled again,
+,,,"Custom Duration (Start At, End At) - YouTube",,,"Custom Duration (Start At, End At) - YouTube",,,,,,,,,,Select Video block with YouTube source,"Start At: 00:20
+End At: 00:40",Video plays from 00:20 to 00:40.,
+,,,,,,,,,,,,,,,,Set Start At and End At,,iframe URL query contains start=20&end=40,
+,,,,,,,,,,,,,,,,Save and Preview,,,
+,,,Custom Duration (Start At) - Vimeo,,,Custom Duration (Start At) - Vimeo,,,,,,,,,,Select Video block with Vimeo source,Start At: 01:10,Video starts at 01:10.,
+,,,,,,,,,,,,,,,,Set Start At,,iframe URL query contains #t=1m10s. End At is ignored.,
+,,,,,,,,,,,,,,,,Save and Preview,,,
+,,,Autoplay and Mute behavior on scroll,,,Autoplay and Mute behavior on scroll,,,,,,,,,,Select Video block,Autoplay: ON,Mute is automatically forced ON.,
+,,,,,,,,,,,,,,,,Toggle Autoplay ON,,Video automatically plays only when scrolled into viewport.,
+,,,,,,,,,,,,,,,,Save and view in storefront (scroll down to view video),,,
+,,,Custom Thumbnail - Upload and Remove,,,Custom Thumbnail - Upload and Remove,,,,,,,,,,Select Video block,Image: custom_thumb.jpg,Custom thumbnail covers block and updates within 1s,
+,,,,,,,,,,,,,,,,Toggle Custom Thumbnail ON,,"When OFF, reverts to default placeholder/source thumbnail",
+,,,,,,,,,,,,,,,,Upload Image,,,
+,,,,,,,,,,,,,,,,Toggle OFF / Remove,,,
+,,,Player Controls & Loop Settings,,,Player Controls & Loop Settings,,,,,,,,,,Select Video block,"Show player control: OFF
+Loop: ON",Controls are hidden (controls=0),
+,,,,,,,,,,,,,,,,Toggle Show player control OFF,,Video loops after ending,
+,,,,,,,,,,,,,,,,Toggle Loop ON,,,
+,,,,,,,,,,,,,,,,Save and Preview,,,
+,,,"Style Settings (Width, Padding, Margin)",,,"Style Settings (Width, Padding, Margin)",,,,,,,,,,"1. Select Video block
+2. Apply width, padding, margin
+3. Save and Preview","Width: 75%
+Padding: 10px
+Margin: 5px",1. Styles are accurately applied to the video container block,
+,,,Description length validation,,,Description length validation,,,,,,,,,,Select Video block,Description: 256 characters string,Show error message,
+,,,,,,,,,,,,,,,,Input description over 255 chars,,Prevent user from entering more than 255 chars,
+,,,Custom Duration exceeding video length,,,Custom Duration exceeding video length,,,,,,,,,,"1. Select Video block
+2. Set Start At / End At larger than video duration
+3. Save and Preview",Start At: 30:00,"1. Video displays till the end, does not play (based on legacy TC)",

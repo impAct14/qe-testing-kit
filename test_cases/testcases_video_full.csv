@@ -1,0 +1,45 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra dữ liệu mặc định khi thêm mới Video block,,,Kiểm tra dữ liệu mặc định khi thêm mới Video block,,,,,,,,,,Thêm mới block Video từ Inserter panel.,,"Content: Video default hiển thị, Autoplay=OFF, Mute=ON, Show Controls=ON.",
+,,,,,,,,,,,,,,,,Kiểm tra các tab Content và Design.,,"Design: Width=50%, Height=Auto, Align=Center, Border=None, Opacity=100.",
+,,,Thiết lập Video từ link YouTube,,,Thiết lập Video từ link YouTube,,,,,,,,,,"Tại tab Content, nhập link YouTube hợp lệ.",URL: https://www.youtube.com/watch?v=JtLcTYFx09E,Video render đúng iframe YouTube.,
+,,,,,,,,,,,,,,,,Save và Preview ngoài Storefront.,,Radius bị disable trong settings (theo AC).,
+,,,Thiết lập Video từ link Vimeo,,,Thiết lập Video từ link Vimeo,,,,,,,,,,"Tại tab Content, nhập link Vimeo hợp lệ.",URL: https://vimeo.com/76979871,Video render đúng iframe Vimeo.,
+,,,,,,,,,,,,,,,,Save và Preview ngoài Storefront.,,Radius bị disable trong settings.,
+,,,Thiết lập Video từ link Wistia (Tính năng ẩn trong code),,,Thiết lập Video từ link Wistia (Tính năng ẩn trong code),,,,,,,,,,"1. Nhập link Wistia vào ô Video Source.
+2. Save và Preview.",URL: Wistia video link,1. Video render đúng iframe Wistia.,
+,,,Validate link video không hợp lệ,,,Validate link video không hợp lệ,,,,,,,,,,"1. Nhập link không phải YouTube/Vimeo/Wistia (vd: google.com).
+2. Kiểm tra thông báo lỗi.",URL: https://google.com,1. Hiển thị thông báo: URL format invalid. Please try another URL.,
+,,,Upload video trực tiếp (Local file),,,Upload video trực tiếp (Local file),,,,,,,,,,Chọn hình thức Upload.,File: .mp4 / .mov (< 50MB),"Upload thành công, có toast thông báo.",
+,,,,,,,,,,,,,,,,Chọn file video hợp lệ (< 50MB).,,Hiển thị preview bằng frame đầu tiên của video.,
+,,,,,,,,,,,,,,,,Chờ quá trình processing.,,,
+,,,Validate dung lượng file upload tối đa,,,Validate dung lượng file upload tối đa,,,,,,,,,,"1. Upload file video > 50MB.
+2. Kiểm tra thông báo.",File size: 60MB,1. Chặn upload và hiển thị thông báo lỗi vượt quá giới hạn 50MB.,
+,,,Kiểm tra tính năng Custom Thumbnail,,,Kiểm tra tính năng Custom Thumbnail,,,,,,,,,,Bật Custom Thumbnail.,Image: .jpg / .png,Khi bật: Ảnh upload hiển thị đè lên video.,
+,,,,,,,,,,,,,,,,Upload 1 ảnh bất kỳ.,,Khi tắt: Revert về ảnh mặc định của video source.,
+,,,,,,,,,,,,,,,,Tắt Custom Thumbnail.,,,
+,,,Thiết lập Start time và End time (YouTube),,,Thiết lập Start time và End time (YouTube),,,,,,,,,,"1. Nhập Start at và End at hợp lệ.
+2. Lưu và Preview.","Start at: 00:20, End at: 01:00",1. Video bắt đầu phát từ giây thứ 20 và dừng ở giây thứ 60 (start=20&end=60).,
+,,,Kiểm tra Start time cho Vimeo (End at không hỗ trợ),,,Kiểm tra Start time cho Vimeo (End at không hỗ trợ),,,,,,,,,,"1. Nhập Start at cho video Vimeo.
+2. Lưu và Preview.",Start at: 01:10,1. Video bắt đầu phát từ 1p10s. Query string có dạng #t=1m10s.,
+,,,Validate thời gian Custom Duration vượt quá thời lượng video,,,Validate thời gian Custom Duration vượt quá thời lượng video,,,,,,,,,,"1. Nhập Start at lớn hơn tổng thời gian video.
+2. Lưu và Preview.",Start at: 99:99,1. Video không phát hoặc hiển thị đến frame cuối cùng.,
+,,,Kiểm tra Autoplay kết hợp Mute,,,Kiểm tra Autoplay kết hợp Mute,,,,,,,,,,Bật Autoplay.,Autoplay: ON,Mute tự động bật (ON) và bị disable (không cho tắt) để tuân thủ chính sách trình duyệt.,
+,,,,,,,,,,,,,,,,Kiểm tra trạng thái Mute.,,Video tự phát khi load trang/vào viewport.,
+,,,,,,,,,,,,,,,,Save và xem ngoài Storefront.,,,
+,,,Kiểm tra tương tác Scroll-to-play (Lazy Autoplay),,,Kiểm tra tương tác Scroll-to-play (Lazy Autoplay),,,,,,,,,,"1. Đặt video ở cuối trang. Bật Autoplay.
+2. Load trang (không scroll).
+3. Scroll xuống đến vị trí block video.",,1. Video chỉ thực sự play (render iframe) khi user scroll đến đúng vị trí block.,
+,,,Kiểm tra tương tác Click-to-play (Tối ưu PageSpeed),,,Kiểm tra tương tác Click-to-play (Tối ưu PageSpeed),,,,,,,,,,Tắt Autoplay.,,Ban đầu chỉ load ảnh thumbnail (tăng tốc độ tải trang).,
+,,,,,,,,,,,,,,,,"Ra Storefront, click vào ảnh Thumbnail/Icon Play.",,"Sau khi click, iframe mới được render và bắt đầu phát video.",
+,,,Kiểm tra hiển thị Alt Text cho Video,,,Kiểm tra hiển thị Alt Text cho Video,,,,,,,,,,"1. Nhập nội dung Alt text.
+2. Inspect mã nguồn iframe ngoài Storefront.","Alt: ""Giới thiệu sản phẩm""",1. Thuộc tính title của iframe chứa nội dung Alt text đã nhập.,
+,,,Kiểm tra tính năng Loop (Vòng lặp),,,Kiểm tra tính năng Loop (Vòng lặp),,,,,,,,,,"1. Bật tính năng Loop.
+2. Chờ video chạy hết.",Loop: ON,1. Video tự động phát lại từ đầu sau khi kết thúc.,
+,,,Kiểm tra Responsive trên Mobile,,,Kiểm tra Responsive trên Mobile,,,,,,,,,,"1. Chuyển sang chế độ xem Mobile.
+2. Kiểm tra kích thước block.",,"1. Video hiển thị full 100% width của column, height tự động tính theo tỉ lệ.",
+,,,Sử dụng Quick Bar: Duplicate block,,,Sử dụng Quick Bar: Duplicate block,,,,,,,,,,"1. Click chọn block Video.
+2. Click icon Duplicate trên Quick Bar.",,1. Một block Video mới được tạo ra ngay bên dưới với toàn bộ settings giống hệt block cũ.,
+,,,Sử dụng Quick Bar: Delete block,,,Sử dụng Quick Bar: Delete block,,,,,,,,,,"1. Click chọn block Video.
+2. Click icon Delete (thùng rác).",,1. Block Video bị xóa khỏi trang.,
+,,,Thay đổi kích thước block (Resize gesture),,,Thay đổi kích thước block (Resize gesture),,,,,,,,,,"1. Dùng chuột kéo các nút resize ở góc block.
+2. Kiểm tra tỉ lệ video.",,1. Video cho phép resize tự do (Free Transform) nhưng tỉ lệ khung hình (ratio) luôn được giữ nguyên.,

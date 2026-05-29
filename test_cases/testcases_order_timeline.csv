@@ -1,0 +1,18 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra Timeline tracking khi Checkout bằng các Payment Methods (Data-Driven),,,Kiểm tra Timeline tracking khi Checkout bằng các Payment Methods (Data-Driven),"Có cửa hàng (store) đang hoạt động, thiết lập đủ các cổng thanh toán (COD, Bank Transfer, Stripe, Paypal).",,,,,,,,,"1. Lên storefront thực hiện checkout order theo phương thức thanh toán trong Test Data.
+2. Truy cập Dashboard > Order Detail > Tìm đến mục Order Timeline.
+3. Đối chiếu các dòng text log được sinh ra ứng với kết quả tương ứng.","Data 1 [Bank Transfer]: Timeline hiện `A {{amount}} {{currency}} payment is pending on Bank Transfer`.
+Data 2 [COD]: Timeline hiện `A {{amount}} {{currency}} payment is pending on Cash on Delivery (COD)`.
+Data 3 [Paypal + Mua Upsell PPC]: Timeline hiển thị 2 dòng log thanh toán thành công với 2 `Paypal transaction ID` khác nhau.
+Data 4 [Credit Card Failed]: Timeline hiện `Unable to process a payment for {{amount}} {{currency}} via {{gateway}} on the {{card type}} ending in {{last 4 digits}}. Reason: ""{{reason}}""`.
+Data 5 [Non-card Failed]: Timeline hiện `Unable to process a payment... via {{gateway}}. Reason: ""{{reason}}""`.","- Timeline hiển thị chính xác dòng text log, bao gồm các biến số {{amount}}, {{currency}}, {{reason}}, {{transaction id}}. Format text không bị lỗi, không sai chính tả.",
+,,,Kiểm tra Timeline tracking khi Merchant thực hiện Edit Order,,,Kiểm tra Timeline tracking khi Merchant thực hiện Edit Order,Có 1 order hợp lệ đã thanh toán (hoặc authorized) gồm ít nhất 2 items.,,,,,,,,,"1. Mở order detail, click Edit order.
+2. Thực hiện lần lượt các thao tác Edit: Xóa item A, Thêm item B, Điều chỉnh giá tiền tăng thêm, click gửi Checkout link.
+3. Lưu lại và mở Order Timeline để kiểm tra nội dung text.","Thao tác Edit: [Remove Item, Add Item, Adjust Amount, Send Checkout Link]","- Xóa item sinh log: `Removed: {{qty}} {{variant}}`.
+- Thêm item sinh log: `Added: {{qty}} {{variant}}`.
+- Cập nhật tiền (tăng lên) sinh log: `Adjust amount to collect from $x to $y`.
+- Gửi link thanh toán sinh log: `Checkout link for payment collection` (Đảm bảo link dùng primary domain của merchant).",
+,,,Kiểm tra Timeline log khi vận hành (Cancel/Fulfill/Refund Combo),,,Kiểm tra Timeline log khi vận hành (Cancel/Fulfill/Refund Combo),"Đã tạo các orders test sẵn ứng với từng kịch bản (Order PrintBase, Order có Combo, Order sẵn sàng Fulfill).",,,,,,,,,"1. Thực hiện các thao tác vận hành từ bảng Test Data: Cancel đơn trên Hive PrintBase, Gửi yêu cầu Fulfill, hoặc Refund một sản phẩm Combo.
+2. Mở Order Detail tại store merchant và đối chiếu Order Timeline (và Activity log nếu có).","Data 1 [PrintBase Cancel]: Log in ra `PrintBase cancel this order: Reason: CC01` (hoặc Buyer changed mind).
+Data 2 [PlusHub Fulfill]: Log in ra `{{Staff name}} sent fulfillment request to PlusHub`.
+Data 3 [Refund Combo]: Order Timeline log lại tên của cụm `Combo line item`, trong khi Activity log lại log rõ ràng từng `Unit line items` cấu thành nên combo đó.","- Các thao tác của nhân viên nội bộ hệ sinh thái sinh ra dòng log chuẩn format, in đúng lý do và tên nhân viên thao tác.",

@@ -1,0 +1,81 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+7527,151,SB_CHE_PP_29,Check tracking number sync lên paypal transaction khi update tracking number mới,1,,Check tracking number sync lên paypal transaction khi update tracking number mới,"1. Setting > Payment Provider > Activated Paypal gateway  
+2. Tạo thành công 1 order checkout với Paypal, order đã được fulfilled  
+3. Vào paypal payment setting: Order Info Synchronization > check checkbox ""Tracking information (Number, Carrier, URL)""  
+Shop test:  
+- Shop name: au-paypal-gateway-pcp  
+Account:   
+- Prod: shopbase2@beeketing.net / \*esAS!z(:YeZ-5q  
+- Prodtest: shopbase2@beeketing.net / \*esAS!z(:YeZ-5q  
+- Staging: shopbase@beeketing.net / Pn!af{DO?5>AA1x",1,1,0,0,1,383,,0,"Tại Dashboard > vào Order detail của order đã tạo >  Cancel fulfillment > Fulfill order với tracking number khá
+
+","Tracking number : YT2111621236003789  
+Tracking carrier: Yun Express","Fulfill order thành công, order status = Fulfilled
+
+",50
+,,,,,,,,,,,,,,,,"Tại order detail > Order timeline > Lấy ra Paypal Transaction
+
+",,"Order timeline có 1 Paypal Transaction
+
+",50
+,,,,,,,,,,,,,,,,"Vào Paypal sandbox dashboard >Activity > All transaction > Search theo transaction ID vừa lấy ra, check tracking number của transaction",Account sandbox: seller@shopbase.com/123456@a,"- Sync tracking number đã fulfill lên transaction  
+- Giữ nguyên tracking ban đầu và tạo thêm line tracking number mới",50
+7526,151,SB_CHE_PP_28,"Check tracking number sync lên paypal transaction khi ""Cancel fulfilment"" và add tracking number mới",1,,"Check tracking number sync lên paypal transaction khi ""Cancel fulfilment"" và add tracking number mới","1. Setting > Payment Provider > Activated Paypal gateway  
+2. Tạo thành công 1 order checkout với Paypal, order đã được fulfilled  
+3. Vào paypal payment setting: Order Info Synchronization > check checkbox ""Tracking information (Number, Carrier, URL)""  
+Shop test:  
+- Shop name: au-paypal-gateway-pcp  
+Account:   
+- Prod: shopbase2@beeketing.net / \*esAS!z(:YeZ-5q  
+- Prodtest: shopbase2@beeketing.net / \*esAS!z(:YeZ-5q  
+- Staging: shopbase@beeketing.net / Pn!af{DO?5>AA1x",1,0,0,0,1,383,,0,"Tại Dashboard > vào Order detail của order đã tạo >  Cancel fulfillment > Fulfill order với tracking number khác
+
+","Tracking number : YT2111621236003789  
+Tracking carrier: Yun Express","Fulfill order thành công, order status = Fulfilled
+
+",50
+,,,,,,,,,,,,,,,,"Tại order detail > Order timeline > Lấy ra Paypal Transaction
+
+",,"Order timeline có 1 Paypal Transaction
+
+",50
+,,,,,,,,,,,,,,,,"Vào Paypal sandbox dashboard >Activity > All transaction > Search theo transaction ID vừa lấy ra, check tracking number của transaction",Account sandbox: seller@shopbase.com/123456@a,"- Sync tracking number đã fulfill lên transaction  
+- Giữ nguyên tracking ban đầu và tạo thêm line tracking number mới",50
+7524,151,SB_CHE_PP_26,Kiểm tra tracking number sync lên paypal transaction với tracking number cho line item,1,,Kiểm tra tracking number sync lên paypal transaction với tracking number cho line item,"1. Setting > Payment Provider > Activated Paypal gateway  
+2. Tạo thành công 1 order có 2 item A và B, checkout với Paypal  
+3. Vào paypal payment setting: Order Info Synchronization > check checkbox ""Tracking information (Number, Carrier, URL)""  
+Shop test:  
+- Shop name: au-paypal-gateway-pcp  
+Account:   
+- Prod: shopbase2@beeketing.net / \*esAS!z(:YeZ-5q  
+- Prodtest: shopbase2@beeketing.net / \*esAS!z(:YeZ-5q  
+- Staging: shopbase@beeketing.net / Pn!af{DO?5>AA1x",1,0,0,0,1,383,,0,"Tại Dashboard > vào Order detail của order đã tạo > Mark as fulfilled Item A > Nhập tracking number > Fulfill order
+
+","Tracking number : YT2111621236003789  
+Tracking carrier: Yun Express","Fulfill order thành công, order status = Partially Fulfilled
+
+",50
+,,,,,,,,,,,,,,,,Tại order detail > Chọn Mark as fulfilled item B,"Tracking number : LP144111643CN  
+Tracking carrier: China Post","Fulfill order thành công, order status = Fulfilled
+
+",50
+,,,,,,,,,,,,,,,,Tại order detail > Order timeline > Lấy ra Paypal Transaction,,Order timeline có 1 Paypal Transaction,50
+,,,,,,,,,,,,,,,,"Vào Paypal sandbox dashboard >Activity > All transaction > Search theo transaction ID vừa lấy ra, check tracking number của transaction",Account sandbox: seller@shopbase.com/123456@a,"- Sync tất cả các tracking number đã fulfill lên transaction  
+- Hiển thị carrier: YUNEXPRESS",50
+7523,151,SB_CHE_PP_25,Kiểm tra tracking number sync lên paypal transaction với 1 tracking number cho cả order,1,,Kiểm tra tracking number sync lên paypal transaction với 1 tracking number cho cả order,"1. Setting > Payment Provider > Activated Paypal gateway  
+2. Tạo thành công 1 order checkout với Paypal  
+3. Vào paypal payment setting: Order Info Synchronization > check checkbox ""Tracking information (Number, Carrier, URL)""  
+Shop test:  
+- Shop name: au-paypal-gateway-pcp  
+Account:   
+- Prod: shopbase2@beeketing.net / \*esAS!z(:YeZ-5q  
+- Prodtest: shopbase2@beeketing.net / \*esAS!z(:YeZ-5q  
+- Staging: shopbase@beeketing.net / Pn!af{DO?5>AA1x",1,1,0,0,1,383,,0,"Tại Dashboard > vào Order detail của order đã tạo > Mark as fulfilled > Nhập tracking number > Fulfill order
+
+","Tracking number : YT2111621236003789  
+Tracking carrier: Yun Express","Fulfill order thành công, order status = Fulfilled
+
+",50
+,,,,,,,,,,,,,,,,Tại order detail > Order timeline > Lấy ra Paypal Transaction,,Order timeline có 1 Paypal Transaction,50
+,,,,,,,,,,,,,,,,"Vào Paypal sandbox dashboard >Activity > All transaction > Search theo transaction ID vừa lấy ra, check tracking number của transaction",Account sandbox: seller@shopbase.com/123456@a,Sync tracking number đã fulfill lên transaction,50
+,,,,,,,,,,,,,,,,Fail => do bug bên Paypal,,,50

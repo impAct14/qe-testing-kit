@@ -1,0 +1,42 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify UI default khi thêm mới Button block,,,Verify UI default khi thêm mới Button block,- Mở Web Builder,,,,,,,,,"- Tại Insert Panel, kéo block Button vào trang",-,"Hiển thị button mặc định (Primary, label 'Enroll Now', Text color/Background/Radius theo Web/Page Style)",
+,,,Verify Add to Cart với physical product (Không có variant),,,Verify Add to Cart với physical product (Không có variant),"- Shop bán Physical Products
+- Section kết nối với data source là Product (Available)",,,,,,,,,"1. Chọn action Add to Cart
+2. Lưu và mở SF
+3. Click button Add to Cart",-,Button hoạt động. Sản phẩm được thêm vào cart và hiển thị Cart Drawer/Cart Page tùy cấu hình cart.,
+,,,Verify Buy Now với physical product,,,Verify Buy Now với physical product,"- Shop bán Physical Products
+- Section kết nối Product (Available)",,,,,,,,,"1. Chọn action Buy Now
+2. Lưu và mở SF
+3. Click button Buy Now",-,Chuyển hướng trực tiếp đến Checkout Page với sản phẩm đã chọn.,
+,,,Verify Add to Cart mở Variant Selector Popup,,,Verify Add to Cart mở Variant Selector Popup,"- Product có multiple variants
+- Button không nằm trong block có sẵn Variant Picker",,,,,,,,,"1. Thiết lập action Add to Cart
+2. Click button trên SF khi chưa chọn variant",-,"Popup Variant Selector hiển thị. Sau khi chọn variant hợp lệ, sản phẩm được add vào cart.",
+,,,Verify hiển thị khi chọn Variant Unavailable / Sold Out,,,Verify hiển thị khi chọn Variant Unavailable / Sold Out,- Product có variant đang hết hàng (Sold out) hoặc không khả dụng (Unavailable),,,,,,,,,"1. Chọn variant bị Unavailable/Sold Out
+2. Quan sát Button",-,Button bị disable. Label chuyển thành 'Sold out' hoặc 'Unavailable'. Không thể click add to cart.,
+,,,Verify disable Add to Cart / Buy Now với Digital Product,,,Verify disable Add to Cart / Buy Now với Digital Product,"- Shop bán Digital Products
+- Section kết nối với Digital Product",,,,,,,,,"1. Insert Button block
+2. Cố gắng chọn action Add to Cart / Buy Now",-,Action Add to Cart/Buy Now bị disable trong danh sách. Hiển thị tooltip cảnh báo không khả dụng cho Digital product.,
+,,,Verify cảnh báo Missing Data khi Section không có Data Source Product,,,Verify cảnh báo Missing Data khi Section không có Data Source Product,- Section KHÔNG kết nối với Product Data Source,,,,,,,,,"1. Insert Button block
+2. Chọn action Add to Cart",-,"Hiển thị cảnh báo 'missing data' trong Web Builder. Trên SF button bị disable, click không có tác dụng.",
+,,,Verify non-commerce action: Open a link / Go to Page,,,Verify non-commerce action: Open a link / Go to Page,- Không yêu cầu Data Source,,,,,,,,,"1. Chọn action Open a link
+2. Nhập URL hợp lệ
+3. Click trên SF",URL: 'https://ocg.to',Mở URL đúng địa chỉ. Mở tab mới nếu chọn 'Open in new tab'.,
+,,,Verify non-commerce action: Copy to Clipboard,,,Verify non-commerce action: Copy to Clipboard,- Không yêu cầu Data Source,,,,,,,,,"1. Chọn action Copy to Clipboard
+2. Nhập text
+3. Click trên SF",Text: 'DISCOUNT50',"Text được copy vào clipboard thiết bị, hiển thị thông báo toast 'Copied successfully'.",
+,,,Verify action 'Go to checkout' khi Cart rỗng,,,Verify action 'Go to checkout' khi Cart rỗng,- Action 'Go to checkout' được chọn (nếu có),,,,,,,,,"1. Làm rỗng giỏ hàng
+2. Quan sát button trên SF",-,Button bị disable (isDisableCheckout = true) không thể click.,
+,,,Verify thay đổi Button Label từ Language Editor (Translate label),,,Verify thay đổi Button Label từ Language Editor (Translate label),- Chọn chức năng Translate label,,,,,,,,,"1. Nhập từ khóa search key
+2. Chọn 1 key có sẵn
+3. Lưu và kiểm tra SF",Key: 'Add_to_cart',Label của button hiển thị text đã được dịch tương ứng với key được chọn.,
+,,,Verify gửi Campaign AI metadata khi Add to Cart (Logic ẩn),,,Verify gửi Campaign AI metadata khi Add to Cart (Logic ẩn),"- Product là loại Campaign AI
+- Đã thực hiện render ảnh (có image_preview_id)",,,,,,,,,1. Click Add to Cart trên SF,-,Call API add to cart chứa 'image_preview_id' và 'fulfill_artwork' trong payload/metadata.,
+,,,Verify Button Animations (Hover & Auto Effects),,,Verify Button Animations (Hover & Auto Effects),- Tab Effects,,,,,,,,,"1. Thiết lập Effect Auto = 'Pulse'
+2. Thiết lập Effect Hover = 'Glow'
+3. Quan sát trên Preview và SF",-,Animation hiển thị chính xác theo delay và loop đã thiết lập.,
+,,,Verify Dynamic Checkout Button,,,Verify Dynamic Checkout Button,"- Action = Buy Now
+- Enable Dynamic Checkout = ON",,,,,,,,,"1. Mở SF
+2. Kiểm tra UI button",-,"Hiển thị các nút thanh toán nhanh (PayPal, Apple Pay...) thay vì nút Buy Now thông thường (nếu khả dụng).",
+,,,Verify non-commerce action: Go to section / Open a popup,,,Verify non-commerce action: Go to section / Open a popup,- Đã có Section A / Popup B,,,,,,,,,"1. Set action Go to section/Popup
+2. Trỏ target đến A hoặc B
+3. Xóa A/B, kiểm tra Button",-,Button bị vô hiệu lực khi target bị xóa.,

@@ -1,0 +1,40 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check setting mặc định khi add block Social Bar,,,Check setting mặc định khi add block Social Bar,Shop đã active theme Website Builder,,,,,,,,,"1. Tại màn hình Customize, chọn Add block Social Bar
+2. Thực hiện kéo thả block vào Webfront
+3. Check các setting mặc định tại Sidebar",N/A,"- Setting Content: Method: Link to, 4 icon (FB, IG, Twitter, TikTok), Switch profile: OFF, Open new tab: ON.
+- Setting Style: Brand color: ON, Shape: None, Icon Align: Left, Size: M (24px), Align: Center, Padding/Margin: 0.",
+,,,Check đổi Method từ Link to sang Sharing,,,Check đổi Method từ Link to sang Sharing,Block Social Bar đã được add,,,,,,,,,"1. Tại tab Content, thay đổi dropdown Action thành 'Sharing'
+2. Kiểm tra danh sách icon hiển thị
+3. Lưu và check hiển thị ngoài SF",Action: Sharing,"- Danh sách icon tự động lọc các platform hỗ trợ sharing.
+- Ngoài SF: Click vào icon sẽ mở popup sharing kèm URL của page hiện tại (url.value).",
+,,,Check lấy dữ liệu từ Social Profile (Use social profile = ON),,,Check lấy dữ liệu từ Social Profile (Use social profile = ON),Đã thiết lập Profile links trong Admin,,,,,,,,,"1. Tại tab Content, bật switch 'Use social profile' = ON
+2. Kiểm tra list icon và link tương ứng",Profile: FB, Pinterest,
+,,,Check logic tự động nhận diện Icon từ URL,,,Check logic tự động nhận diện Icon từ URL,Block Social Bar mode Link to,,,,,,,,,"1. Click 'Add Social'
+2. Nhập URL của các MXH khác nhau (zalo, telegram, discord...)
+3. Check icon hiển thị tại preview",URL: zalo.me, t.me,
+,,,Check logic tự động thêm prefix https:// cho link,,,Check logic tự động thêm prefix https:// cho link,Block Social Bar mode Link to,,,,,,,,,"1. Edit 1 item social
+2. Nhập link không có giao thức (ví dụ: 'facebook.com/abc')
+3. Save và click link ngoài SF",Link: facebook.com/abc,Ngoài SF click vào icon hệ thống vẫn redirect đúng (do code tự động append 'https://' nếu link thiếu http).,
+,,,Check thao tác CRUD (Add/Edit/Delete/Drag) item,,,Check thao tác CRUD (Add/Edit/Delete/Drag) item,Block Social Bar mode Link to,,,,,,,,,"1. Thực hiện Add/Delete icon
+2. Edit Label và Link của 1 icon
+3. Kéo thả (Drag handle) để thay đổi vị trí",N/A,Các thay đổi được cập nhật realtime lên preview và lưu thành công sau khi nhấn Save.,
+,,,Check Brand Color ON/OFF kết hợp với Shape,,,Check Brand Color ON/OFF kết hợp với Shape,Block có nhiều icon MXH,,,,,,,,,"1. Set Brand color = ON, chọn các Shape: Square, Round, Circle
+2. Set Brand color = OFF, chọn màu Custom, chọn Shape: None",Custom color: Red,"- Brand color ON + Shape: Background lấy màu MXH, icon màu trắng.
+- Brand color OFF + None: Icon lấy màu Custom, không background.",
+,,,Check Icon Size presets (S,,,Check Icon Size presets (S, M,,,,,,,,, L, XL),Block Social Bar được chọn,
+,,,Check đồng bộ Align icon và Align block,,,Check đồng bộ Align icon và Align block,Block Social Bar width < 100%,,,,,,,,,"1. Chỉnh Icon Align (Left, Center, Right)
+2. Chỉnh Align của cả khối block (Left, Center, Right)",N/A,"- Icon Align: căn các icon bên trong khối.
+- Align (Block): căn cả khối bar so với column container.",
+,,,Check Spacing giữa các icon (Slider),,,Check Spacing giữa các icon (Slider),Block có nhiều icon,,,,,,,,,"1. Điều chỉnh thanh trượt Spacing
+2. Check khoảng cách giữa các icon tại preview",Spacing: 24px,Khoảng cách giãn ra đúng theo thông số (biến --social-spacing cập nhật đúng CSS).,
+,,,Check logic Wrapping khi resize block,,,Check logic Wrapping khi resize block,Block có nhiều icon,,,,,,,,,"1. Thực hiện resize bóp nhỏ Width của block trên Webfront
+2. Check hiển thị icon",N/A,Các icon tự động rớt dòng (wrap) khi chạm viền block và giữ đúng spacing giữa các dòng.,
+,,,Check các tính năng trên Quick Bar (Duplicate,,,Check các tính năng trên Quick Bar (Duplicate, Hide,,,,,,,,, Move),Block Social Bar được chọn,"1. Click Duplicate icon
+2. Click Hide icon (hình mắt)
+3. Click Arrow Up/Down icon",
+,,,Check setting Background,,,Check setting Background, Border,,,,,,,,, Shadow cho toàn khối,Block Social Bar được chọn,"1. Chọn màu Background và Shadow
+2. Setting Border Solid 2px màu Xanh",
+,,,Check setting Opacity và Radius,,,Check setting Opacity và Radius,Block Social Bar được chọn,,,,,,,,,"1. Kéo Opacity block xuống 50%
+2. Chỉnh Radius = 20px (khi block có BG color)",N/A,Độ trong suốt của block giảm và các góc của block (hoặc background) được bo tròn.,
+,,,Check ẩn block khi method Sharing mà URL page rỗng,,,Check ẩn block khi method Sharing mà URL page rỗng,Page không định danh được URL,,,,,,,,,"1. Set block method = Sharing
+2. Render page trong context rỗng (url.value = '')",N/A,Block tự động ẩn đi (isShowSocial = false) để tránh lỗi chia sẻ.,

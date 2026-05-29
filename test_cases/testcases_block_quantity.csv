@@ -1,0 +1,33 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify hiển thị UI mặc định khi add block Quantity,,,Verify hiển thị UI mặc định khi add block Quantity,- Đang ở màn hình thiết kế Website Builder (Product Details Page),,,,,,,,,"- 1. Tại Insert panel, tìm và kéo thả block Quantity vào blank section.
+- 2. Kiểm tra hiển thị mặc định của block trên web builder và tab Content/Design.",N/A,"- Block hiển thị dạng Stepper, kích thước mặc định (VD: Size M).
+- Các tab Content/Design hiển thị đúng các thuộc tính mặc định.",
+,,,Verify thay đổi Size và Align của block Quantity,,,Verify thay đổi Size và Align của block Quantity,- Đã thêm block Quantity,,,,,,,,,"- 1. Tại tab Design, thay đổi Size (S, M, L).
+- 2. Thay đổi Align (Left, Center, Right).
+- 3. Nhấn Save và verify hiển thị ngoài Storefront.","Size: S/M/L, Align: Left/Center/Right",- 1. Block thay đổi kích thước và vị trí căn lề chính xác trên SF.,
+,,,"Verify thay đổi Text Color, Background và Opacity",,,"Verify thay đổi Text Color, Background và Opacity",- Đã thêm block Quantity,,,,,,,,,"- 1. Tại tab Design, đổi Text color.
+- 2. Đổi Background color.
+- 3. Kéo thanh trượt Opacity.
+- 4. Nhấn Save và verify hiển thị ngoài Storefront.","Text color: #FF0000, Background: #000000, Opacity: 50%","- 1. Màu text, màu nền và độ mờ thay đổi chính xác trên SF.",
+,,,"Verify thay đổi Border, Radius và Shadow",,,"Verify thay đổi Border, Radius và Shadow",- Đã thêm block Quantity,,,,,,,,,"- 1. Tại tab Design, chọn Border và đổi màu, độ dày.
+- 2. Chỉnh Radius (VD: 10px).
+- 3. Chọn Shadow (VD: Small, Medium).
+- 4. Nhấn Save và verify hiển thị ngoài Storefront.","Border: solid 1px red, Radius: 10px, Shadow: Medium","- 1. Viền, bo góc và đổ bóng hiển thị chính xác trên SF.",
+,,,"Verify thay đổi khoảng cách (Width, Margin, Padding)",,,"Verify thay đổi khoảng cách (Width, Margin, Padding)",- Đã thêm block Quantity,,,,,,,,,"- 1. Tại tab Design, nhập Width (VD: 200px).
+- 2. Thay đổi Padding (VD: 10,10,10,10).
+- 3. Thay đổi Margin (VD: 20,20,20,20).
+- 4. Nhấn Save và verify hiển thị ngoài Storefront.","Width: 200px, Padding: 10px, Margin: 20px",- 1. Chiều rộng và khoảng cách Padding/Margin cập nhật chính xác trên SF.,
+,,,Verify logic clip content khi resize width < 112px (Overflow Hidden),,,Verify logic clip content khi resize width < 112px (Overflow Hidden),- Đã thêm block Quantity,,,,,,,,,"- 1. Resize width của block > 112px.
+- 2. Resize width của block < 112px.
+- 3. Nhấn Save và verify hiển thị ngoài Storefront.
+- 4. Check class 'overflow-hidden' trong DOM và hiển thị UI ngoài SF.","width: 100px, 112px, 200px","- 1. UI hiển thị bình thường ngoài SF.
+- 2. Khi width < 112px, block tự động thêm class 'overflow-hidden' (clip content) ngoài SF. Setting shadow có thể bị ảnh hưởng do min-width.",
+,,,"Verify các tính năng trên Quick Bar (Move, Duplicate, Hide, Save as template, Delete)",,,"Verify các tính năng trên Quick Bar (Move, Duplicate, Hide, Save as template, Delete)","- Đang mở Web Builder, chọn block Quantity",,,,,,,,,"- 1. Click icon Move Up / Move Down.
+- 2. Click icon Duplicate.
+- 3. Click icon Hide.
+- 4. Click icon Save as template.
+- 5. Click icon Delete.",N/A,"- 1. Block di chuyển lên/xuống vị trí tương ứng trong section.
+- 2. Block được nhân bản ngay bên dưới, giữ nguyên setting.
+- 3. Block hiển thị trạng thái ẩn trên Web Builder và không hiển thị trên Webfront.
+- 4. Block được lưu thành template thành công.
+- 5. Block bị xoá hoàn toàn khỏi section.",

@@ -1,0 +1,172 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify tạo mới Shipping Zone với nhiều quốc gia,,,Verify tạo mới Shipping Zone với nhiều quốc gia,"1. Tài khoản test Shop:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-multipleshipping-plb.myshopbase.net
+- Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-multipleshipping-plb-prodtest.onshopbase.com
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-multipleshipping-plb.onshopbase.com
+2. Tài khoản Odoo:
+- Dev: http://odoo.dev.shopbase.net (demo/demo)
+- Prod-test/Prod: https://erp-plus.shopbase.dev (Login cá nhân)
+3. Shop Template:
+- Dev: phuongpham@beeketing.net / 123456 / plusbase-checkout.myshopbase.net
+- Prod-test: qas@beeketing.net / 123456 / plusbase-templateprodtest.onshopbase.com
+4. Truy cập Settings > Shipping.",,,,,,,,,"(*Lưu ý: Step có thể thay đổi tùy theo UI thực tế sau khi dev build.*)
+1. Nhấn 'Add shipping zone'.
+2. Nhập tên Zone: 'US & Canada'.
+3. Chọn danh sách quốc gia: 'United States', 'Canada'.
+4. Nhấn 'Save'.","Zone Name: US & Canada, Countries: US, CA",Hệ thống tạo zone mới thành công và hiển thị đúng danh sách quốc gia đã chọn.,
+,,,Verify cấu hình Markup dương (+) cho shipping method,,,Verify cấu hình Markup dương (+) cho shipping method,"1. Đã login tài khoản test shopbase3@beeketing.net.
+2. Shipping Zone đã được tạo.",,,,,,,,,"(*Lưu ý: Step có thể thay đổi tùy theo UI thực tế sau khi dev build.*)
+1. Tại Shipping Zone vừa tạo, chọn một shipping method (VD: Standard Shipping).
+2. Chọn dấu '+'.
+3. Nhập giá trị markup: 3.00.
+4. Nhấn 'Save'.","Method: Standard, Markup: +3.00",Setting được lưu thành công. UI hiển thị giá trị +$3.00.,
+,,,Verify cấu hình Markup âm (-) cho shipping method,,,Verify cấu hình Markup âm (-) cho shipping method,"1. Đã login tài khoản test shopbase3@beeketing.net.
+2. Shipping Zone đã được tạo.",,,,,,,,,"(*Lưu ý: Step có thể thay đổi tùy theo UI thực tế sau khi dev build.*)
+1. Tại Shipping Zone vừa tạo, chọn một shipping method (VD: Eco Shipping).
+2. Chọn dấu '-'.
+3. Nhập giá trị markup: 2.00.
+4. Nhấn 'Save'.","Method: Eco, Markup: -2.00",Setting được lưu thành công. UI hiển thị giá trị -$2.00.,
+,,,Verify tìm kiếm quốc gia trong modal 'Search countries',,,Verify tìm kiếm quốc gia trong modal 'Search countries',Đang ở màn hình Add/Edit Shipping Zone,,,,,,,,,"(*Lưu ý: Step có thể thay đổi tùy theo UI thực tế sau khi dev build.*)
+1. Nhấn vào nút chọn quốc gia.
+2. Nhập tên quốc gia vào ô search: 'Viet'.
+3. Kiểm tra kết quả hiển thị.",Search Keyword: Viet,Hiển thị đúng các quốc gia khớp với từ khóa (VD: Vietnam).,
+,,,Verify cập nhật giá trị Markup hiện có,,,Verify cập nhật giá trị Markup hiện có,Đã có markup setting cho một zone,,,,,,,,,"(*Lưu ý: Step có thể thay đổi tùy theo UI thực tế sau khi dev build.*)
+1. Nhấn Edit tại Shipping Zone.
+2. Thay đổi giá trị markup của một method từ 3.00 sang 5.00.
+3. Nhấn 'Save'.","Old: 3.00, New: 5.00",Giá trị markup được cập nhật thành công thành +$5.00.,
+,,,Verify Estimated Profit trong Campaign Editor có áp dụng Markup,,,Verify Estimated Profit trong Campaign Editor có áp dụng Markup,"1. Đã cấu hình Markup +$5.00 cho US.
+2. Tài khoản test: shopbase3@beeketing.net.",,,,,,,,,"1. Truy cập Campaign Editor (Pricing tab).
+2. Chọn quốc gia target là US.
+3. Quan sát mục Estimated Profit.","Target: US, Markup: +5.00",Giá shipping fee hiển thị đã bao gồm +$5.00 markup và Estimated Profit được tính toán dựa trên giá này.,
+,,,Verify Checkout thành công với quốc gia khớp Markup (+),,,Verify Checkout thành công với quốc gia khớp Markup (+),"1. Cửa hàng đã cấu hình Markup +$3.00 cho US.
+2. Thông tin thẻ (Card):
+- Number: 4242 4242 4242 4242
+- Name: Shopbase
+- Expiry: 12/34
+- CVV: 113
+- Method: Credit card",,,,,,,,,"1. Mở Storefront, thêm sản phẩm vào cart.
+2. Điền thông tin shipping address tại US.
+3. Kiểm tra giá shipping method tại bước thanh toán.
+4. Nhập thông tin thẻ và hoàn tất checkout.","Address: Houston, TX, US",Giá Shipping Method hiển thị đúng = [Giá Template] + $3.00. Checkout thành công và chuyển đến trang Thank-you.,
+,,,Verify Checkout thành công với quốc gia khớp Markup (-),,,Verify Checkout thành công với quốc gia khớp Markup (-),"1. Cửa hàng đã cấu hình Markup -$2.00 cho UK.
+2. Thông tin thẻ (Card):
+- Number: 4242 4242 4242 4242
+- Name: Shopbase
+- Expiry: 12/34
+- CVV: 113
+- Method: Credit card",,,,,,,,,"1. Mở Storefront, thêm sản phẩm vào cart.
+2. Điền thông tin shipping address tại UK.
+3. Kiểm tra giá shipping method tại bước thanh toán.
+4. Nhập thông tin thẻ và hoàn tất checkout.","Address: London, UK",Giá Shipping Method hiển thị đúng = [Giá Template] - $2.00. Checkout thành công.,
+,,,Verify Checkout với quốc gia KHÔNG khớp bất kỳ zone nào (Template Default),,,Verify Checkout với quốc gia KHÔNG khớp bất kỳ zone nào (Template Default),"1. Đã cấu hình các zone cụ thể nhưng không có 'Rest of World'.
+2. Thông tin thẻ (Card):
+- Number: 4242 4242 4242 4242
+- Name: Shopbase
+- Expiry: 12/34
+- CVV: 113
+- Method: Credit card",,,,,,,,,"1. Mở Storefront, thêm sản phẩm vào cart.
+2. Điền thông tin shipping address tại một quốc gia chưa được cấu hình zone (VD: Japan).
+3. Kiểm tra giá shipping.
+4. Hoàn tất checkout.",Address: Tokyo; Japan,Hệ thống lấy giá shipping mặc định từ shop template. Checkout thành công.,
+,,,Verify Checkout đơn hàng nhiều sản phẩm với các Markup khác nhau,,,Verify Checkout đơn hàng nhiều sản phẩm với các Markup khác nhau,"1. Sản phẩm A và B có cấu hình markup khác nhau.
+2. Thông tin thẻ (Card):
+- Number: 4242 4242 4242 4242
+- Name: Shopbase
+- Expiry: 12/34
+- CVV: 113
+- Method: Credit card",,,,,,,,,"1. Thêm Sản phẩm A (Markup +1$) và Sản phẩm B (Markup +2$) vào cart.
+2. Điền address.
+3. Kiểm tra tổng shipping fee.
+4. Hoàn tất checkout.","A(+1$), B(+2$)",Tổng shipping fee hiển thị đúng bằng tổng giá shipping của từng sản phẩm đã áp dụng markup tương ứng.,
+,,,Verify thông tin Adjustment trong Order Detail,,,Verify thông tin Adjustment trong Order Detail,Đơn hàng đã được thanh toán thành công có markup,,,,,,,,,"1. Vào Dashboard > Orders.
+2. Mở chi tiết đơn hàng vừa tạo.
+3. Tìm section Shipping information.",Order ID: #1001,Hiển thị thông tin Adjustment ứng với tổng số markup của các line item trong order (VD: $3.00).,
+,,,Verify Profit của Order bao gồm Markup Shipping Fee,,,Verify Profit của Order bao gồm Markup Shipping Fee,"1. Đơn hàng đã được thanh toán thành công.
+2. Tài khoản: shopbase3@beeketing.net.",,,,,,,,,"1. Vào Dashboard > Orders.
+2. Kiểm tra phần Profit calculation của đơn hàng.",Order ID: #1001,Công thức tính Profit phải bao gồm `markup_shipping_fee` như trong spec.,
+,,,Verify Refund đơn hàng có Markup Shipping tại Hive-PBase,,,Verify Refund đơn hàng có Markup Shipping tại Hive-PBase,"1. Đơn hàng đã Paid.
+2. Tài khoản Hive có quyền admin.",,,,,,,,,"1. Truy cập Hive-PBase.
+2. Tìm đơn hàng và thực hiện Refund/Cancel.
+3. Kiểm tra số tiền hoàn lại cho seller.",Order ID: #1001,Số tiền refund/cancel được tính toán chính xác bao gồm cả phần điều chỉnh từ markup shipping.,
+,,,Verify Activity Log khi thay đổi cấu hình Markup,,,Verify Activity Log khi thay đổi cấu hình Markup,Admin thực hiện thay đổi setting,,,,,,,,,"1. Thay đổi giá trị markup từ 3 sang 5.
+2. Truy cập Activity Log.
+3. Kiểm tra log tương ứng.", nội dung thay đổi giá trị markup.,Ghi nhận log chính xác: người thực hiện,
+,,,Verify Validation: Nhập giá trị markup không phải số,,,Verify Validation: Nhập giá trị markup không phải số,Đang ở màn hình edit markup,,,,,,,,,"(*Lưu ý: Step có thể thay đổi tùy theo UI thực tế sau khi dev build.*)
+1. Nhập ký tự 'abc' vào ô giá trị markup.
+2. Nhấn 'Save'.",Markup Value: abc,Hệ thống hiển thị lỗi validation hoặc không cho phép lưu.,
+,,,Verify Validation: Tạo zone với danh sách quốc gia trống,,,Verify Validation: Tạo zone với danh sách quốc gia trống,Đang ở màn hình Add Zone,,,,,,,,,"(*Lưu ý: Step có thể thay đổi tùy theo UI thực tế sau khi dev build.*)
+1. Nhập tên zone nhưng không chọn quốc gia nào.
+2. Nhấn 'Done'.",Zone Name: Empty Zone,Hệ thống yêu cầu chọn ít nhất một quốc gia.,
+,,,Verify UI hiển thị thông tin hỗ trợ ship và quốc gia bị loại trừ tại Product Detail,,,Verify UI hiển thị thông tin hỗ trợ ship và quốc gia bị loại trừ tại Product Detail,1. Đã cấu hình markup cho một số quốc gia và một số quốc gia không được hỗ trợ vận chuyển.,,,,,,,,,Mở trang Product Detail trên Storefront.,Setting: Support 50 countries,"Hiển thị đúng text: ""This product can be shipped to X countries"".",
+,,,,,,,,,,,,,,,,Tìm section Shipping information.,,Danh sách các quốc gia không hỗ trợ (Excluded countries) hiển thị đúng theo cấu hình thực tế từ Odoo/Template.,
+,,,,,,,,,,,,,,,,Click xem chi tiết danh sách quốc gia.,,,
+,,,,,,,,,,,,,,,,Kiểm tra danh sách các quốc gia không hỗ trợ ship (Excluded).,,,
+,,,Verify đồng bộ Markup Setting sang DB (Backend),,,Verify đồng bộ Markup Setting sang DB (Backend),Admin nhấn Save setting,,,,,,,,,"1. Thực hiện save markup setting trên UI.
+2. Kiểm tra record trong table markup_settings ở DB checkout.","Repo: sbase-checkout-payment, Table: markup_settings",Dữ liệu trong DB khớp với UI (Lưu ý: dấu '-' phải được lưu đúng thành số âm).,
+,,,Verify Checkout với zone 'Rest of World',,,Verify Checkout với zone 'Rest of World',"1. Đã cấu hình zone 'Rest of World' with markup +$1.00.
+2. Thông tin thẻ (Card):
+- Number: 4242 4242 4242 4242
+- Name: Shopbase
+- Expiry: 12/34
+- CVV: 113
+- Method: Credit card",,,,,,,,,"1. Điền address tại một quốc gia nằm trong Rest of World (VD: Brazil).
+2. Kiểm tra giá shipping.
+3. Hoàn tất checkout.","Country: Brazil, Markup: +1.00",Giá shipping áp dụng đúng markup +$1.00 của zone Rest of World.,
+,,,Verify tính năng ước tính Profit khi thay đổi +/- markup,,,Verify tính năng ước tính Profit khi thay đổi +/- markup,Đang ở trang Pricing/Markup setting,,,,,,,,,"1. Chuyển đổi giữa dấu '+' và '-'.
+2. Quan sát sự thay đổi của Estimated Profit.",Switch +$2.00 to -$2.00,Estimated Profit tự động cập nhật giảm xuống khi chuyển từ markup dương sang markup âm.,
+,,,Verify Checkout với mã Discount Free Shipping khi có Markup,,,Verify Checkout với mã Discount Free Shipping khi có Markup,"1. Store đã có markup +$5.00 cho US.
+2. Tạo Discount code 'FREESHIP' (Loại Free shipping).
+3. Thông tin thẻ (Card):
+- Number: 4242 4242 4242 4242
+- Name: Shopbase
+- Expiry: 12/34
+- CVV: 113
+- Method: Credit card",,,,,,,,,Thêm sản phẩm vào cart -> Checkout đi US.,Discount: FREESHIP,Shipping fee phải chuyển về $0.00 (mã Free shipping bao phủ cả phần giá gốc và markup).,
+,,,,,,,,,,,,,,,,Apply code 'FREESHIP'.,,Order summary hiển thị đúng thông tin giảm giá.,
+,,,,,,,,,,,,,,,,Kiểm tra Shipping fee.,,,
+,,,,,,,,,,,,,,,,Hoàn tất checkout.,,,
+,,,Verify Checkout với sản phẩm thuộc nhiều Shipping Group khác nhau,,,Verify Checkout với sản phẩm thuộc nhiều Shipping Group khác nhau,"1. Sản phẩm A thuộc Group 'Standard' (Markup +$2).
+2. Sản phẩm B thuộc Group 'Fast' (Markup +$5).
+3. Thông tin thẻ (Card):
+- Number: 4242 4242 4242 4242
+- Name: Shopbase
+- Expiry: 12/34
+- CVV: 113
+- Method: Credit card",,,,,,,,,"1. Thêm Sản phẩm A và Sản phẩm B vào cart.
+2. Checkout đi US.
+3. Kiểm tra danh sách Shipping Method hiển thị.","Group A: Standard, Group B: Fast",Hệ thống chỉ hiển thị các Shipping Method chung (là giao thoa của các group). Giá ship áp dụng markup tương ứng cho từng line item rồi cộng tổng.,
+,,,Verify logic tính toán Profit với mã Discount Percentage trên Shipping,,,Verify logic tính toán Profit với mã Discount Percentage trên Shipping,"1. Markup +$5.00 cho US.
+2. Tạo Discount code 'SHIP50' (Giảm 50% phí ship).
+3. Thông tin thẻ (Card):
+- Number: 4242 4242 4242 4242
+- Name: Shopbase
+- Expiry: 12/34
+- CVV: 113
+- Method: Credit card",,,,,,,,,Checkout đơn hàng đi US.,Discount: SHIP50,Phí ship cuối cùng = ([Giá Template] + $5.00) * 50%.,
+,,,,,,,,,,,,,,,,Apply code 'SHIP50'.,,Profit ghi nhận chính xác theo công thức tính toán sau giảm giá.,
+,,,,,,,,,,,,,,,,Kiểm tra phí ship cuối cùng và Profit ghi nhận.,,,
+,,,Verify set up custom markup rates (First/Additional item) và Profit preview,,,Verify set up custom markup rates (First/Additional item) và Profit preview,"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Tại màn Shipping Settings, chọn 1 line (VD: Standard).
+3. Chọn 'Edit rate'.",,,,,,,,,Nhập giá First item: 10$.,"First: 10$, Add: 5$",Dashboard hiển thị Profit dự kiến thay đổi tương ứng với giá ship vừa nhập.,
+,,,,,,,,,,,,,,,,Nhập giá Each additional item: 5$.,,Dashboard lưu giá thành công.,
+,,,,,,,,,,,,,,,,Quan sát phần 'Estimated Profit' hiển thị phía dưới/bên cạnh.,,Giá này được dùng để tính phí ship ngoài SF.,
+,,,,,,,,,,,,,,,,Click 'Save'.,,,
+,,,Verify markup option 'Apply to all products',,,Verify markup option 'Apply to all products',"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Store đang có sẵn các sản phẩm.",,,,,,,,,"(*Lưu ý: Step có thể thay đổi tùy theo UI thực tế sau khi dev build.*)
+1. Thực hiện edit markup và chọn 'Apply to all products'.
+2. Click 'Confirm'.",,1. Tất cả sản phẩm trong store được cập nhật giá ship mới.,
+,,,Verify markup option 'Only apply to product in this list',,,Verify markup option 'Only apply to product in this list',"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Đang có 5 sản phẩm trong Import List.
+3. Store đã có sẵn 10 sản phẩm cũ.",,,,,,,,,"(*Lưu ý: Step có thể thay đổi tùy theo UI thực tế sau khi dev build.*)
+1. Edit markup và chọn 'Only apply to product in this list' -> Confirm.",,1. Chỉ 5 sản phẩm trong Import List được cập nhật giá markup mới. Sản phẩm cũ giữ nguyên.,
+,,,Verify markup option 'Only apply to products after saving',,,Verify markup option 'Only apply to products after saving',"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Đang có sản phẩm A đã import vào store.",,,,,,,,,Edit markup và chọn 'Only apply to products after saving'.,,Sản phẩm A giữ nguyên giá cũ.,
+,,,,,,,,,,,,,,,,Import thêm sản phẩm B mới từ Catalog.,,Sản phẩm B được áp dụng giá markup mới.,

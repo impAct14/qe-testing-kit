@@ -1,0 +1,67 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra giá trị default khi thêm mới block Rating,,,Kiểm tra giá trị default khi thêm mới block Rating,"- Shop đã cài theme website builder, override style = Off
+- Đã mở Customize website builder
+- Có sẵn Section",,,,,,,,,"1. Click icon '+' mở Insert panel
+2. Kéo thả block Rating vào Section",,"- Block Rating hiển thị 5 icon Star
+- Sidebar Settings hiển thị: Icon = Star, Rating = 4.5
+- Sidebar Style hiển thị: Rating color = #EEA920, Spacing = 2 (theo UI thực tế), Background/Border = none, Padding/Margin = 0",
+,,,Kiểm tra thay đổi giá trị Rating,,,Kiểm tra thay đổi giá trị Rating,Đã thêm block Rating vào Section,,,,,,,,,"1. Chọn block Rating, mở tab Content
+2. Kéo slider hoặc nhập giá trị Rating các mức khác nhau
+3. Save & Preview ngoài SF","rating: 0, 1.5, 3, 4.5, 5","- Với rating=0: Cả 5 icon đều ở trạng thái Inactive
+- Với rating=1.5: 1 icon Active, 1 icon Active một nửa, 3 icon Inactive
+- Với rating=5: Cả 5 icon Active
+- Hiển thị ngoài SF khớp với preview trong editor",
+,,,Kiểm tra thay đổi kiểu Icon,,,Kiểm tra thay đổi kiểu Icon,Đã thêm block Rating vào Section,,,,,,,,,"1. Chọn block Rating, mở tab Design
+2. Click chọn kiểu Icon khác từ dropdown
+3. Save & Preview ngoài SF","icon_type: 'Star', 'Star rounded', 'Heart'","- Pop-over library icon hiển thị đúng 3 loại icon.
+- Icon trên webfront cập nhật đúng kiểu được chọn
+- Hiển thị ngoài SF khớp with preview",
+,,,Kiểm tra thay đổi Rating Color,,,Kiểm tra thay đổi Rating Color,Đã thêm block Rating vào Section,,,,,,,,,"1. Chọn block Rating, mở tab Design
+2. Chọn Rating color mới bằng Color Picker
+3. Save & Preview ngoài SF","color: #DB1515, opacity: 80%","- Các icon Active được fill màu vừa chọn (#DB1515, opacity 80%)
+- Các icon Inactive có fill=none, outline stroke=2px với màu tương ứng (hoặc theo logic render của component)
+- Hiển thị ngoài SF khớp với preview",
+,,,Kiểm tra thay đổi Spacing giữa các Icon,,,Kiểm tra thay đổi Spacing giữa các Icon,Đã thêm block Rating vào Section,,,,,,,,,"1. Chọn block Rating, mở tab Design
+2. Nhập giá trị Spacing
+3. Save & Preview ngoài SF","spacing: 10, 24","- Khoảng cách giữa 5 icon thay đổi tương ứng theo spacing đã nhập
+- Hiển thị ngoài SF khớp với preview",
+,,,Kiểm tra tính năng Resize block Rating,,,Kiểm tra tính năng Resize block Rating,Đã thêm block Rating vào Section,,,,,,,,,"1. Chọn block Rating
+2. Kéo thả handle để resize block
+3. Kiểm tra tỷ lệ width/height của icon",,"- Block Rating được resize theo tỷ lệ Fix Ratio (Width/Height kéo theo tỷ lệ đồng đều)
+- Icon không bị méo lệch",
+,,,Kiểm tra xóa block Rating,,,Kiểm tra xóa block Rating,Đã thêm block Rating vào Section,,,,,,,,,"1. Chọn block Rating
+2. Click icon Thùng rác trên Toolbar nhanh để Remove block
+3. Save & Preview ngoài SF",,"- Block Rating bị xóa khỏi Section trong editor
+- Không hiển thị ngoài SF",
+,,,Kiểm tra tính toán data-rating khi giá trị rating nhập không hợp lệ,,,Kiểm tra tính toán data-rating khi giá trị rating nhập không hợp lệ,Đã thêm block Rating vào Section,,,,,,,,,"1. Chọn block Rating
+2. Truyền giá trị rating ngoài khoảng 0-5 thông qua Dev Tool hoặc API config","rating: -1, 6","- Code fallback xử lý hiển thị đúng: rating < 0 hiển thị 0 sao, rating > 5 hiển thị 5 sao
+- Icon không bị lỗi crash UI",
+,,,Kiểm tra tính năng Căn lề (Align) của cụm icon,,,Kiểm tra tính năng Căn lề (Align) của cụm icon,"Block Rating đã được thêm, width block > width 5 icon",,,,,,,,,"1. Chọn block Rating, mở tab Design
+2. Click chọn lần lượt các icon Align: Left, Center, Right
+3. Quan sát vị trí cụm icon trên canvas","Align: Left, Center, Right","- Cụm icon di chuyển sát lề trái, giữa, hoặc lề phải của khung block tương ứng.",
+,,,"Kiểm tra các thuộc tính Style nâng cao (Opacity, Radius, Shadow)",,,"Kiểm tra các thuộc tính Style nâng cao (Opacity, Radius, Shadow)",Block Rating đã được thêm,,,,,,,,,"1. Thay đổi thanh trượt Opacity
+2. Thay đổi Radius (nếu block có background)
+3. Chọn các kiểu Shadow khác nhau
+4. Save & Preview ngoài SF","Opacity: 50, Shadow: M","- Block thay đổi độ hiển thị (mờ đi), bo góc và đổ bóng đúng theo cấu hình.",
+,,,Kiểm tra nút 'Change icon' trên Toolbar nhanh,,,Kiểm tra nút 'Change icon' trên Toolbar nhanh,Block Rating đã được chọn trên canvas,,,,,,,,,"1. Click nút 'Change icon' trên toolbar nổi phía trên block
+2. Chọn 1 icon khác trong list pop-over",Icon: Heart,"- Library icon hiển thị ngay lập tức.
+- Kiểu icon của block thay đổi sau khi chọn.",
+,,,Kiểm tra tính năng Nhân bản (Duplicate) block,,,Kiểm tra tính năng Nhân bản (Duplicate) block,Block Rating đã được thêm,,,,,,,,,1. Click icon 'Duplicate' trên toolbar nhanh của block,,- Một block Rating mới được tạo ra ngay phía dưới/trong cùng row với các thông số cấu hình y hệt block gốc.,
+,,,Kiểm tra tính năng Ẩn (Hide) block,,,Kiểm tra tính năng Ẩn (Hide) block,Block Rating đã được thêm,,,,,,,,,"1. Click icon 'Eye' (Ẩn) trên toolbar nhanh
+2. Save & Preview ngoài SF",,"- Block bị mờ đi/biến mất trong Editor (tùy setting layer).
+- Ngoài Storefront không hiển thị block này.",
+,,,Kiểm tra hiển thị Responsive trên Mobile,,,Kiểm tra hiển thị Responsive trên Mobile,Block Rating đã được cấu hình style cụ thể,,,,,,,,,"1. Click icon Mobile trên toolbar hoặc thanh header để chuyển sang view Mobile
+2. Quan sát hiển thị block trên giao diện mobile
+3. Preview ngoài SF bằng device mode",,- Block hiển thị đúng theo cấu hình và tỉ lệ của Mobile.,
+,,,Kiểm tra logic làm tròn hiển thị của giá trị Rating lẻ,,,Kiểm tra logic làm tròn hiển thị của giá trị Rating lẻ,Block Rating đã được thêm,,,,,,,,,"1. Nhập thủ công các giá trị lẻ vào ô input Rating (không dùng slider)
+2. Quan sát số lượng icon Active hiển thị","Rating: 4.1, 4.8",- Cả 2 giá trị 4.1 và 4.8 đều hiển thị là 4 sao full và 1 sao nửa (4.5 stars) do logic code (number - rating < 1).,
+,,,Kiểm tra các lựa chọn trong danh sách Icon dropdown,,,Kiểm tra các lựa chọn trong danh sách Icon dropdown,"Block Rating đã được thêm, tab Design đang mở",,,,,,,,,"1. Click vào dropdown 'Icon'
+2. Kiểm tra các item hiển thị trong danh sách","List: Star, Star Rounded, Heart","- Danh sách hiển thị đúng 3 lựa chọn với icon và text tương ứng.
+- Khi hover vào từng item, có hiệu ứng highlight.",
+,,,Kiểm tra chọn màu từ danh sách Swatches (màu mẫu),,,Kiểm tra chọn màu từ danh sách Swatches (màu mẫu),"Block Rating đã được thêm, tab Design đang mở",,,,,,,,,"1. Click vào ô màu 'Rating color' để mở Color Picker
+2. Click chọn 1 ô màu bất kỳ trong bảng Swatches
+3. Quan sát màu sắc của cụm icon trên canvas",Color: Red (swatch thứ 3),"- Cụm icon (Active) đổi sang màu đỏ ngay lập tức.
+- Ô màu ở sidebar cập nhật đúng màu đã chọn.",
+,,,Kiểm tra tính năng chọn màu trong suốt (Transparent) cho Icon,,,Kiểm tra tính năng chọn màu trong suốt (Transparent) cho Icon,"Block Rating đã được thêm, tab Design đang mở",,,,,,,,,"1. Click vào 'Rating color'
+2. Click chọn ô màu có gạch chéo (Transparent) ở cuối bảng màu
+3. Lưu và preview",Color: Transparent,- Cụm icon Active sẽ không hiển thị màu fill (trở nên trong suốt hoặc chỉ còn outline tùy logic).,

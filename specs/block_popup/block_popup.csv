@@ -1,0 +1,3196 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+79681,1675,SB_WEB_BUILDER_WBP_10,Kiểm tra vị trí hiển thị popup khi config position tương ứng,0,,"Kiểm tra vị trí hiển thị popup khi config position tương ứng
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin  
+  
+env prod:  
+- [trangle@beeketing.net](mailto:trangle@beeketing.net) / trang14021998  
+- shop sb: https://ne-sb-prod.onshopbase.com/admin  
+- shop pb: https://ne-pb-prod.onshopbase.com/admin  
+- shop plb: https://ne-plb-prod.onshopbase.com/admin  
+- shop creator: https://sb-creator-prod.onshopbase.com/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid   
+3. Thực hiện insert popup từ Insert panel thành công  
+  
+Tại web builder, click vào popup
+
+",1,1,0,0,2,268,136,0,"Tại tab Design, kiểm tra hiển thị các option mục Position 
+
+",,"- Mục Position có 9 vị trí: top-left, top-center, top-right, middle-left, middle-center, middle-right, bottom-left, bottom-center, bottom-right như ảnh: <https://www.screencast.com/t/qzWxBVkRHAI>        
+- Popup khi vừa được insert thì hiển thị ở vị trí top-center so với viewport
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí Top-left ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront  
+3. Setting Push page down = on
+
+",,"1. - Ở tab Design, hiển thị thêm setting Push page down, default turn off.     
+- Ở màn preivew, vị trí của popup nằm ở phía trên bên trái so với viewport, sát với lề trên và lề trái của viewport, (vẫn che nội dung page)    
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên bên trái so với viewport, sát với lề trên và lề trái của viewport (không che nội dung page)như ảnh: <https://www.screencast.com/t/aHPrb5xCpn>      
+Khi On Push page down, overlay luôn = 0, scroll được page  
+3. Ở màn hình preview, popup nằm ở phía trên bên trái so với viewport, sát với lề trên và lề trái của viewport, (che một phần nội dung page)       
+- Popup có Z-index cao hơn các section trong page.      
+4. Vị trí của popup khi hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên phía bên trái so với viewport, sát với lề trên và lề trái của viewport, (che một phần nội dung page)        
+- Popup có Z-index cao hơn các section trong page.
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí Top-center ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront  
+3. Setting Push page down = on
+
+",,"1. - Ở tab Design, hiển thị thêm setting Push page down, default turn off     
+- Ở màn preivew, vị trí của popup nằm ở phía trên ở giữa so với viewport, sát với lề trên của viewport, (vẫn che nội dung page)     
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên ở giữa so với viewport, sát với lề trên của viewport, (không che nội dung page)    như ảnh: <https://www.screencast.com/t/aHPrb5xCpn>      
+3. Ở màn hình preview, popup nằm ở phía trên ở giữa so với viewport, sát với lề trên của viewport, (che một phần nội dung page).      
+- Popup có Z-index cao hơn các section trong page.      
+4. Vị trí của popup khi hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên ở giữa so với viewport, sát với lề trên của viewport, (che một phần nội dung page).      
+- Popup có Z-index cao hơn các section trong page.
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí Top-right ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront  
+3. Setting Push page down = on
+
+",,"1. - Ở tab Design, hiển thị thêm setting Push page down, default turn off      
+- Ở màn preivew, vị trí của popup nằm ở phía trên bên phải so với viewport, sát với lề trên và lề phải của viewport,  (vẫn che nội dung page)   
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên bên phải so với viewport, sát với lề trên và lề phải của viewport,       
+3. Ở màn hình preview, popup nằm ở phía trên bên phải so với viewport, sát với lề trên và lề phải của viewport, (che một phần nội dung page).      
+- Popup có Z-index cao hơn các section trong page.      
+4. Vị trí của popup khi hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên phía bên phải so với viewport, sát với lề trên và lề phải của viewport, (che một phần nội dung page).      
+- Popup có Z-index cao hơn các section trong page. 
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí middle left ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.      
+- Ở màn preivew, vị trí của popup nằm ở giữa bên trái so với viewport, sát với lề trái của viewport, (che 1 phần nội dung page).      
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở giữa phía bên trái so với viewport, sát với lề trái của viewport,
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí middle center ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.      
+- Ở màn preivew, vị trí của popup nằm ở vị trí trung tâm so với viewport (che 1 phần nội dung page) như ảnh: <https://www.screencast.com/t/cqhmSKBrMa> .      
+- Popup có Z-index cao hơn các section trong page.      
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở vị trí trung tâm so với viewport (che 1 phần nội dung page).      
+- Popup có Z-index cao hơn các section trong page.
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí middle right ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.      
+- Ở màn preivew, vị trí của popup nằm ở giữa phía bên phải so với viewport, sát với lề phải của viewport,  (che 1 phần nội dung page).      
+- Popup có Z-index cao hơn các section trong page.      
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở giữa phía bên phải so với viewport, sát với lề phải của viewport, (che 1 phần nội dung của page).      
+- Popup có Z-index cao hơn các section trong page.
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí bottom-left ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.      
+- Ở màn preivew, vị trí của popup nằm ở dưới phía bên trái so với viewport, sát với lề trái và lề dưới của viewport, (che 1 phần nội dung page) như ảnh: <https://www.screencast.com/t/kggyzedzic>  .      
+- Popup có Z-index cao hơn các section trong page.      
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở dưới phía bên trái so với viewport, sát với lề trái và lề dưới của viewport, (che 1 phần nội dung page).      
+- Popup có Z-index cao hơn các section trong page.
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí bottom center ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.      
+- Ở màn preivew, vị trí của popup nằm ở giữa phía dưới so với viewport, sát với lề dưới của viewport, (che 1 phần nội dung page).      
+- Popup có Z-index cao hơn các section trong page.      
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở giữa phía dưới so với viewport, sát với lề dưới của viewport, (che 1 phần nội dung page).      
+- Popup có Z-index cao hơn các section trong page.
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí bottom-right ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.      
+- Ở màn preivew, vị trí của popup nằm ở dưới phía bên phải so với viewport, sát với lề phải và lề dưới của viewport,  (che 1 phần nội dung page).      
+- Popup có Z-index cao hơn các section trong page.      
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở dưới phía bên phải so với viewport, sát với lề phải và lề dưới của viewport, (che 1 phần nội dung của page).      
+- Popup có Z-index cao hơn các section trong page.
+
+",50
+79682,1675,SB_WEB_BUILDER_WBP_11,Kiểm tra hiển thị popup và nội dung page khi config overlay,0,,"Kiểm tra hiển thị popup và nội dung page khi config overlay
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin  
+  
+env prod:  
+- [trangle@beeketing.net](mailto:trangle@beeketing.net) / trang14021998  
+- shop sb: https://ne-sb-prod.onshopbase.com/admin  
+- shop pb: https://ne-pb-prod.onshopbase.com/admin  
+- shop plb: https://ne-plb-prod.onshopbase.com/admin  
+- shop creator: https://sb-creator-prod.onshopbase.com/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid   
+3. Thực hiện insert popup từ Insert panel thành công
+
+",1,1,0,0,3,268,136,0,"1. Click vào popup  
+2. Preview ngoài SF, click vào overlay
+
+",,"1. Giá trị default overlay = 24  
+2. Overlay có giá trị = 24, click vào biến mất
+
+",50
+,,,,,,,,,,,,,,,,"1. Nhập opacity = 0  
+2. Preview ngoài SF, click vào overlay
+
+",,"1. Giá trị overlay trong wb = 0  
+2. Ngoài SF overlay có giá trị là 0, có thể tương tác với các nội dung khác nằm ngoài popup (scroll, click), popup vẫn hiển thị
+
+",50
+,,,,,,,,,,,,,,,,"1. Nhập giá trị opacity = 50  
+2. Preview ngoài SF, click vào overlay
+
+",,"1. Giá trị overlay trong wb = 50  
+2. Ngoài SF overlay có giá trị là 50, có hiển thị overlay
+
+",50
+,,,,,,,,,,,,,,,,"1. Nhập giá trị opacity = 100  
+2. Preview ngoài SF, click vào overlay",,"1. Giá trị overlay trong wb = 100  
+2. Ngoài SF overlay có giá trị là 100, có hiển thị overlay
+
+",50
+87882,1675,SB_NEWECOM_NP_09,Check close popup bằng phím ESC,0,,"Check close popup bằng phím ESC
+
+","Chuẩn bị shop new ecom đã publish theme v3      
+env dev:         
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6           
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin      
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin      
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design       
+2. Tại phần current template, click btn Customize để mở web buid     
+3. Đã set thành công popup ở web-build của homepage của shop với các điều kiện trigger, customer trigger giống trong file data: https://docs.google.com/spreadsheets/d/1tLfKuU1XhiMJ1obLfDts3fyetVZuqCZ2Gq4Qu-pH0IM/edit#gid=1064797146&range=A21:D51    
+
+
+Note: Các popup của app thì không áp dụng cách close này
+
+",1,0,0,0,4,268,136,0,"Tại Web Builder, click chọn popup tại sidebar, click sang vùng preview, bấm phím ESC  
+  
+
+
+",,"Khi click chọn popup thì popup hiển thị, bấm ESC thì popup biến mất (lưu ý: con trỏ chuột cần active ở vùng preview thì bấm ESC mới biến mất  
+  
+  
+
+
+",50
+,,,,,,,,,,,,,,,,"Mở SF, đợi popup hiển thị lên và bấm phím ESC",,Popup hiển thị. Sau khi bấm esc thì popup ẩn đi ,50
+79683,1675,SB_WEB_BUILDER_WBP_12,"Kiểm tra width, height popup",0,,"Kiểm tra width, height popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid   
+3. Thực hiện insert popup từ Insert panel thành công
+
+",1,1,0,0,4,268,136,0,"1. Tại tab Design, kiểm tra hiển thị default width, height  
+2. Mở tab mới ngoài storefront
+
+",,"1. default width = 500px, height = auto  
+2. Tại WB preview, popup có width và height đúng như setting  
+3. Ngoài SF, popup có width và height đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"1. Tại tab design, setting width theo data, click save  
+2. Mở web ngoài storefront trên mobile
+
+","1. width = 200, unit Px  
+2. width = Auto  
+3. width = 50, unit %  
+4. width = 100, unit %","1. Sidebar setting hiển thị đúng giá trị width đã setting  
+2. WB preview hiển thị đúng kích thước của popup đã config  
+
+
+2. Ở storefront, hiển thị đúng kích thước popup như đã config
+
+",50
+,,,,,,,,,,,,,,,,"1. Tại tab design, setting height theo data, click save  
+2. Mở web ngoài storefront trên mobile
+
+","1. height = 200, unit Px  
+2. height = Auto  
+3. height = 50, unit %  
+4. height = 100, unit %","1. Sidebar setting hiển thị đúng giá trị width đã setting  
+2. WB preview hiển thị đúng kích thước của popup đã config  
+
+
+2. Ở storefront, hiển thị đúng kích thước popup như đã config
+
+",50
+79685,1675,SB_WEB_BUILDER_WBP_14,Kiểm tra background popup,0,,"Kiểm tra border popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid  
+3. Thực hiện insert popup từ Insert panel thành công
+
+",1,1,0,0,6,268,136,0,"Click tab Design, click vào trường background
+
+",,"-  Hiển thị popup chọn màu/upload ảnh  
+
+
++ Color: bộ 5 màu của page Design + option customize color + option None  
+
+
++ Image: Upload file/select from your library <https://prnt.sc/3SBRlOC3HvGL>  
+
+",50
+,,,,,,,,,,,,,,,,"Chọn màu backgound trong bộ 5 màu:  
+
+
+1. Chọn color là 1 trong 5 bộ màu của tab Design + không upload ảnh. >kiểm tra màu backgound ở màn hình preview   
+
+
+2. Click buttn Save > mở sf shop, đi đến trang đã config popup > kiểm tra background popup ở storefront
+
+","- chọn color 2  
+- opacity color 100","1. Trên preview, popup hiển thị đúng màu background đã chọn, không làm ảnh hưởng đến background của block khác.  
+
+
+2. Ở SF, popup hiển thị đúng màu background đã chọn, không làm ảnh hưởng đến background của block khác
+
+",50
+,,,,,,,,,,,,,,,,"Chọn màu background bằng custom color:  
+
+
+1. Chọn color = custom color + có opacity color < 100 + không upload ảnh > kiểm tra màu backgound ở màn hình preview.   
+
+
+2. Click buttn Save > mở sf shop, đi đến trang đã config popup > kiểm tra background popup ở storefront
+
+",,"1. Trên preview, popup hiển thị đúng màu background đã chọn, không làm ảnh hưởng đến background của block khác. 
+
+
+2. Ở SF, popup hiển thị đúng màu background đã chọn, không làm ảnh hưởng đến background của block khác
+
+",50
+,,,,,,,,,,,,,,,,"Chọn màu background = none:  
+
+
+1. Chọn color = none + không upload ảnh > kiểm tra màu backgound ở màn hình preview  
+
+
+2. Click buttn Save > mở sf shop, đi đến trang đã config popup > kiểm tra background popup ở storefront
+
+",,"1. Trên preview, hiển thị popup không có background, không làm ảnh hưởng đến background của block khác. 
+
+
+2. Ở SF, popup hiển thị không có background, không làm ảnh hưởng đến background của block khác
+
+",50
+,,,,,,,,,,,,,,,,"Upload ảnh background, không chọn color:  
+
+
+1. Upload ảnh = ảnh hợp lệ (jpg, png, jpeg, gif, dung lượng < 10MB) + chọn position + không chọn color > kiểm tra backgound ở màn hình preview  
+
+
+2. Click buttn Save > mở sf shop, đi đến trang đã config popup > kiểm tra background popup ở storefront 
+
+",,"1. Trên preview, background của popup hiển thị ảnh vừa upload
+
+
+2. Ở SF,  background của popup hiển thị ảnh vừa upload
+
+",50
+,,,,,,,,,,,,,,,,"1. Upload ảnh = ảnh không hợp lệ (khác jpg, png, jpeg, gif, dung lượng >= 10MB) + chọn position + không chọn color > kiểm tra backgound ở màn hình preview  
+
+
+2. Click buttn Save > mở sf shop, đi đến trang đã config popup > kiểm tra background popup ở storefront
+
+",,"1. Hiển thị message thông báo lỗi:  
+- File không đúng định dạng: ""Your file extension are not supported.""  
+- File > 10 mb: ""Please import an Image under 10 MB."" or ""Please upload an Image under 10 MB.""  
++ không hiển thị ảnh background của popup 
+
+
+2. Ở SF, không hiển thị ảnh background ở popup
+
+",50
+,,,,,,,,,,,,,,,,"1. Chọn ảnh từ your library + chọn position + có chọn overlay color  > kiểm tra backgound ở màn hình preview 
+
+
+2. Click buttn Save > mở sf shop, đi đến trang đã config popup > kiểm tra background popup ở storefront
+
+",,"1. Trên preview, popup hiển thị ảnh background + có color phủ lên ảnh  
+
+
+2. Ở SF,  popup hiển thị ảnh background + có color phủ lên ảnh 
+
+",50
+,,,,,,,,,,,,,,,,Check hiển thị popup khi set background = link video hợp lệ,https://www.youtube.com/watch?v=xhjQVKQYMQE,"preview + SF:  
+Background của popup: hiển thị video đúng link",50
+,,,,,,,,,,,,,,,,Check hiển thị popup khi không set link hoặc set background = link video không hợp lệ,https://docs.ocg.to/books/,"preview + SF:  
+Background của popup: hiển thị background màu trắng",50
+,,,,,,,,,,,,,,,,"Check trường overlay:  
+Set video URL hợp lệ  
+Set overlay = màu 3, 50%",https://www.youtube.com/watch?v=xhjQVKQYMQE,"preview + SF:  
+Background của popup: hiển thị video đúng link với overlay = color 3, 50% như đã set",50
+,,,,,,,,,,,,,,,,"Check trường Parallax:  
+Set video URL hợp lệ  
+Set Parallax = on/off",https://www.youtube.com/watch?v=xhjQVKQYMQE,"preview + SF:  
+Background của popup: hiển thị video đúng link với:  
+- parallax = on: hiển thị căn giữa video đối với popup  
+- parallax = off: hiển thị video tự nhiên, không căn giữa",50
+79686,1675,SB_WEB_BUILDER_WBP_15,Kiểm tra border của popup,0,,"Kiểm tra border của popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid  
+3. Thực hiện insert popup từ Insert panel thành công
+
+",1,1,0,0,7,268,136,0,"1. Chọn popup  
+2. Preview trên màn mobile ngoài SF 
+
+",,"- Mặc định popup có hiển thị border = none  
+- Hiển thị tại sidebar chọn option none  
+- Hiển thị tại wb đúng với vị trí được setting  
+- Hiển thị tại SF đúng với vị trí được setting
+
+",50
+,,,,,,,,,,,,,,,,"1. Chọn border lần lượt theo list data.  
+2. Click vào icon Preview 
+
+","- Border:  
+1. thickness = S, style = solid, side = all, color = preset 1  
+  
+2. thickness = M, style = dash, side = top & bottom, color = #400D73  
+  
+3. thickness = L, style = solid, side = left & right, color = preset 5  
+  
+4. thickness = custom, size = 11, style = dash, side = all, color = preset 4
+
+","2. Trên preview, popup hiển thị border giống với giá trị ở cột Result trong file data.
+
+
+3. Ở SF, hiển thị border popup giống với giá trị ở cột Result trong file data.
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+79687,1675,SB_WEB_BUILDER_WBP_16,"Kiểm tra radius, shadow, padding, margin của popup",0,,"Kiểm tra radius, shadow, padding, margin của popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid    
+3. Thực hiện insert popup từ Insert panel thành công
+
+",1,1,0,0,8,268,136,0,"1. Click tab Design, setting radius, shadow, padding, margin của poup > kiểm tra hiển thị radius, shadow, padding, margin của popup ở màn preview. 
+
+
+2.  Click button Save > mở sf shop, đi đến trang đã config popup > kiểm tra radius, shadow, padding, margin của popup ở SF
+
+","1.  
+
+
+{  
+
+
+- radius = 50  
+
+
+- shadow = none  
+
+
+- padding = 5px 10px 5px 10px  
+
+
+- margin = 15px 20px 15px 20px  
+
+
+};
+
+
+2.  
+
+
+{  
+
+
+- radius = 20  
+
+
+- shadow = soft, size M, direction : top right
+
+
+- padding = 5px 0px 5px 0px  
+
+
+- margin = 0px 20px 15px 20px  
+
+
+};
+
+
+3.   
+
+
+{  
+
+
+- radius = 0  
+
+
+- shadow = hard, size L, direction: bottom
+
+
+- padding = 0px 0px 0px 0px  
+
+
+- margin = 0px 0px 0px 0px  
+
+
+};    
+    
+- page:  home page
+
+","1. Trên preview, popup hiển thị đúng radius, shadow, padding, margin như setting. 
+
+
+2. Ở SF, hiển thị radius, shadow, padding, margin popup như đã setting
+
+",50
+79688,1675,SB_WEB_BUILDER_WBP_17,"Kiểm tra setting popup name, Icon, Close button",0,,"Kiểm tra setting popup name, Icon, Close button
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid    
+3. Thực hiện insert popup từ Insert panel thành công
+
+",1,1,0,0,9,268,136,0,"Kiểm tra popup name default
+
+",,"Vẫn hiển thị là name default là Popup
+
+",50
+,,,,,,,,,,,,,,,,"Nhập >100 kí tự vào trường Popup name > click ra ngoài textbox Popup name > hover vào popup ở màn preview > kiểm tra hiển thị tên popup 
+
+","popup name = ""Popup, this is a very long string, more than 100 characters, to test popup name cannot be longer than 100 chars"" 
+
+","Không thể nhập trên 100 kí tự vào trường Popup name. Chuỗi kí tự bị trim đúng 100 kí tự
+
+",50
+,,,,,,,,,,,,,,,,"Nhập <= 100 kí tự vào trường Popup name > click ra ngoài textbox Popup name     
+>hover vào popup ở màn preview, kiểm tra hiển thị tên popup.
+
+
+> kiểm tra update tên popup ở Layers.
+
+","- popup name1 = ""Popup, this is a string with exactly 100 characters, to test popup name can be 100 characters length"" 
+
+","- Hiển thị đúng tên đã nhập khi hover vào popup ở màn preview.   
+
+
+- Tên popup ở sidebar cũng được update thành chuỗi đã nhập    
+
+
+- Ở Layers, tên popup cũng được update thành chuỗi đã nhập   
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Comtent, click droplist field Icon  
+> hover vào các icon > kiểm tra hiển thị tên icon",,"Hiển thị bộ các icon và thanh search như ảnh: <https://www.screencast.com/t/K8fYxioh>  
+- Hiển thị tooltip tên icon khi hover",50
+,,,,,,,,,,,,,,,,Nhập tên icon vào thanh search > kiểm tra kết quả search,"1. Tên icon không tồn tại: abcd  
+2. Popup","1. Hiển thị message: ""No icons found.""  
+2. Hiển thị icon có tên là Popup, không phân biệt chữ hoa, thường khi search",50
+,,,,,,,,,,,,,,,,"Click vào icon popup > click btn Save  
+> Click vào Layer ở thanh hearder > kiểm tra icon của popup",,"Hiển thị icon và tên icon ở field Icon, lưu thành công icon cho popup.  
+- Tại side bar Layers, hiển thị đúng icon đã chọn cho popup ở popup (ví dụ: <https://www.screencast.com/t/TDF0Jgdw>)",50
+,,,,,,,,,,,,,,,,"- Tại tab Content, kiểm tra button close default  
+- click droplist",,"- Hiển thị btn default là Line: <https://www.screencast.com/t/XoMw9O0KT>     
+- Hiện thị 4 lựa chọn: None, Line, Ellipse, Rectangle: https://www.screencast.com/t/kLAUEJF8GSJ",50
+,,,,,,,,,,,,,,,,"Lần lượt click vào từng lựa chọn -> kiểm tra hiển thị icon x ở phần popup màn preview  
+> Click btn Save > mở SF của shop, tại trang hiển thị popup, kiểm tra hiển thị icon close tương ứng đã chọn","1. Click None  
+2. Click Line  
+3. Click Ellipse  
+4. Click Rectangle","1. Ở popup không hiển thị icon x: <https://www.screencast.com/t/Y764Nys1w/>  
+- Lưu thành công lựa chọn Close button.  
+- Ở SF shop, không hiển thị btn close ở popup.  
+2. Ở popup hiện icon x ở góc trái phía trên giống với icon Line đã chọn: <https://www.screencast.com/t/qOdgN0q4>   
+- Lưu thành công lựa chọn Close button.  
+- Ở SF shop, hiển thị btn close ở popup.  
+3. Ở popup hiện icon x ở góc trái phía trên giống với icon Ellipse đã chọn: <https://www.screencast.com/t/hW430TXvg1L>   
+- Lưu thành công lựa chọn Close button.  
+- Ở SF shop, hiển thị btn close ở popup.  
+4. Ở popup hiện icon x ở góc trái phía trên giống với icon Rectangle đã chọn: <https://www.screencast.com/t/xcRQhaCtMY>    
+- Lưu thành công lựa chọn Close button.  
+- Ở SF shop, hiển thị btn close ở popup.",50
+79689,1675,SB_WEB_BUILDER_WBP_18,Kiểm tra setting trigger hiện popup,0,,"Kiểm tra setting trigger hiện popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid  
+3. Thực hiện insert popup từ Insert panel thành công
+
+",1,0,0,0,10,268,136,0,"Ở sidebar, tại tab Content > click droplist Trigger > kiểm tra hiển thị các option trigger   
+Check tooltip
+
+",,"Hiển thị các option: Delay, Page scroll, Exit intent,  như ảnh: <https://www.screencast.com/t/HFMGs4qJw85r>    
+**- Update: thêm trigger Mouse Click  
+Tooltip: http://joxi.ru/l2Z0YRzcVZn3xr**
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Delay > kiểm tra hiển thị setting delay time
+
+",,"Hiển thị thêm custom thời gian từ 0 > 60s, đơn vị là giây (s), default = 5s, như ảnh: <https://www.screencast.com/t/A1iw0xf5eC>  
+
+",50
+,,,,,,,,,,,,,,,,"Kéo chuột trên progress bar custom delay time > click button Save > kiểm tra hiển thị message save thành công 
+
+","0s, x(s), 60s
+
+","Hiển thị message save thành công, hiển thị đúng số giây đã chọn ở mục delay time trường Trigger  
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Content, click droplist Trigger > chọn option Page scroll > kiểm tra hiển thị custom % scroll page 
+
+",,"Hiển thị thêm setting custom % scroll page, (default 10%), như ảnh: <https://www.screencast.com/t/tVeP5OgFZSlG>  
+
+",50
+,,,,,,,,,,,,,,,,"Custom % page scroll > click button Save > kiểm tra hiển thị message save thành công 
+
+","0%, x%, 100%","Hiển thị message save thành công, hiển thị đúng % đã chọn ở mục custom page scroll trường Trigger 
+
+",50
+,,,,,,,,,,,,,,,,"Click droplist Trigger > chọn option Exit intent > click button Save 
+
+",,"Hiển thị message save thành công, hiển thị đúng lựa chọn Exit intent trường Trigger: desktop: di chuột khỏi viewport; mobile: scroll lên
+
+",50
+,,,,,,,,,,,,,,,,Click droplist Trigger > chọn option Mouse Click > click button Save,,"Hiển thị message save thành công, hiển thị đúng lựa chọn Mouse Click trường Trigger",50
+,,,,,,,,,,,,,,,,"Check preview trong web builder không ảnh hưởng trigger, popup luôn hiện khi đang mở setting popup",,http://joxi.ru/n2YG0apf0pKO0r,50
+,,,,,,,,,,,,,,,,"Option exit content check với desktop, mobile",,"desktop: di chuột khỏi viewport => show popup  
+mobile: scroll lên header => show popup",50
+,,,,,,,,,,,,,,,,"Case Mouse click:  
+1. Add thêm popup   
+2. Popup nằm ở footer, button nằm ở page bất kì   
+3. Popup nằm ở page A(khác footer), button nằm ở page B  
+4. Popup nằm ở page A(khác footer), button nằm page A ",,"1. Content của button update tương ứng tại trường Select/Open popup http://joxi.ru/KAgQJoRCOkqLQm  
+2. click button luôn mở được popup  
+3. không có option popup page A trong button  
+4. luôn có option popup trong button http://joxi.ru/KAgQJoRCOkqLQm",50
+79690,1675,SB_WEB_BUILDER_WBP_19,Kiểm tra setting Customer trigger popup,0,,"Kiểm tra setting Customer trigger popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid   
+3. Thực hiện insert popup từ Insert panel thành công
+
+",1,0,0,0,11,268,136,0,"Ở sidebar, click tab Content > click droplist Customer Trigger > Kiểm tra hiển thị các option   
+Check tooltip
+
+",,"Hiển thị các option: All Customers, New visitor, Returning visitors như ảnh: <https://www.screencast.com/t/T2ZyxxVR49>  
+
+",50
+,,,,,,,,,,,,,,,,"1. Chọn All customer > click button Save   
+2. Thao tác ngoài SF: tất cả người dùng đều nhìn thấy popup khi thực hiện trigger
+
+",,"Hiển thị message save thành công
+
+",50
+,,,,,,,,,,,,,,,,"Ở sidebar, click tab Content > click droplist Customer Trigger > chọn New visitors > click button Save   
+2. Thao tác ngoài SF: chỉ người dùng vào lần đầu nhìn thấy popup khi thực hiện trigger; người dùng đã từng vào website không thấy popup
+
+",,"Hiển thị message save thành công
+
+",50
+,,,,,,,,,,,,,,,,"1. Ở sidebar, click tab Content > click droplist Customer Trigger > chọn Returning visitors     
+2. Click lựa chọn Custom ở mục After leave > kiểm tra hiển thị giá trị custom.    
+3. Click droplist After leave > chọn 1 trong 3 option: Immediate, 1 day, 1 week > click button Save.      
+4. Click lại vào droplist After leave > click Custom > kéo chuột trên progress bar để chọn ngày > click btn Save   
+5. Thao tác ngoài SF: người dùng đã từng vào website cách đây số time = After leave nhìn thấy popup khi thực hiện trigger
+
+",,"1. Hiển thị thêm setting After leave gồm các option Immediate, 1 day, 1 week, Custom (default: 1 day) như ảnh: <https://www.screencast.com/t/6CMkUWqVru5>        
+2. Hiển thị giá trị là 1 (D) (giá trị này đang ăn theo giá trị đã chọn ở thời điểm trước đó, ví dụ: trước đó chọn 1week > sau đó click Custom thì thanh bar hiển thị 7d; trước đó chọn Immediate sau đó chọn Custom thì thanh bar hiển thị 0day).    
+3. Hiển thị message save thành công.        
+4. Hiển thị progress bar custom, có thể custom từ 0 > 30 ngày, giá trị đang chọn là      
+- Hiển thị message save thành công   
+
+",50
+79691,1675,SB_WEB_BUILDER_WBP_20,Kiểm tra hiển edit layout popup khi click các button ở Quick bar,0,,"Kiểm tra hiển edit layout popup khi click các button ở Quick bar
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid  
+3. Thực hiện insert popup từ Insert panel thành công. Footer layer lúc này có 3 section:  
+- Footer  
+- Sample section for automation  
+- Popup
+
+",1,0,0,0,12,268,136,0,"Kiểm tra vị trí popup khi click up/down button ở Quick bar:      
+1. Tại màn preview, kiểm tra hiển thị quick bar setting ở màn preview   
+  
+2. Khi popup ở vị trí cuối cùng, verify Down button      
+  
+3. Click Up button > kiểm tra vị trí popup  
+  
+4. Click up button để đẩy popup lên vị trí đầu tiên.  
+  
+5. Click Down button > kiểm tra vị trí popup  
+  
+
+
+",,"1. Hiển thị quick bar setting ngay dưới section, có các button như design: <http://joxi.ru/1A5jJxEH4gRVwr>       
+     
+- Up      
+- Down      
+- Hide      
+- Duplicate      
+- Save as template      
+- Delete      
+- Done  
+  
+2. Down button được disable đi  
+  
+3. Popup A được đẩy lên trên section ""Sample section for automation""     
+  
+4. Button up được disable.  
+  
+2. Popup được đẩy xuống dưới section ""Footer""  
+  
+
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra ẩn/hiện popup khi click Hide button:      
+1. Ở Quick bar setting, click Hide button trên quick bar > kiểm tra ẩn popup A ở màn preview > click btn Save  
+2. Mở SF, kiểm tra hiển thị popup.  
+3. Trong web-builder, mở side bar của popup A, click visible > kiểm tra hiển thị lại popup ở preview > click btn Save  
+4. Mở SF, kiểm tra hiển thị popup.
+
+",,"1. Ở màn preview không còn hiện popup A nữa    
+2. Không hiển thị popup    
+3. Ở màn preview hiển thị lại popup A nữa  
+4. Hiển thị popup
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra duplicate popup khi click button duplicate:      
+1. Tại màn preview, click vào popup > Click duplicate button > kiểm tra hiển thị thêm 1 popup giống popup A
+
+",,"1. Nhân bản section mới ngay dưới selected popup bao gồm: Các thiết lập bố cục và toàn bộ nội dung của popup A
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra lưu popup khi click Add to library button:      
+1. Tại màn preview, click vào popup > Click Save as template button trên quick bar      
+2. Nhấn cancel      
+3.  Click Save as template button trên quick bar > Điền các trường hợp lệ, nhấn save       
+4. Mở library vừa chọn > popup template
+
+",,"1. Mở popup Save this popup to library như design <https://www.screencast.com/t/O2NRsRWUN9Ji>       
+2. Đóng popup, không có messeage nào cả      
+3. Mở lại popup Save this popup to library như design <https://www.screencast.com/t/O2NRsRWUN9Ji>       
+- Đóng popup, thông báo save successfully      
+4. Popup template vừa save hiển thị trong library với đúng, đủ thông tin
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra xóa popup khi click delete button:      
+1. Tạo thành công popup B -> click button Save >mở SF shop,  đi đến page config popup > kiểm tra hiển thị popup    
+2. Quay lại web-builder page đã setting popup B, tại màn preview, click vào popup > Click delete button trên quick bar > kiểm tra tồn tại popup B > Click btn Save  
+3. Mở SF shop, đi đến page đã setting popup B > kiểm tra hiển thị popup B
+
+",,"1. Hiển thị popup B.    
+2. popup B không còn hiển thị trên ở màn preview và side bar nữa        
+3. Không hiển thị popup B nữa
+
+",50
+79692,1675,SB_WEB_BUILDER_WBP_25,Kiểm tra các action ở Quick bar của row,0,,"Kiểm tra các action ở Quick bar của row
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid   
+3. Thực hiện insert popup từ Insert panel thành công (popup A nằm trên 1 section B)
+
+",1,0,0,0,17,25,136,0,"Tại layer, click vào row của popup
+
+",,"Focus vào row đã chọn, hiển thị quick bar bao gồm các btn: Up; Down, Duplicate, Delete
+
+",50
+,,,,,,,,,,,,,,,,"Check Up/Down các row:    
+1. Click Down button trên thanh quick bar row setting row C. > kiểm tra vị trí 3 row.    
+    
+2. Click Down button trên thanh quick bar row setting row A > kiểm tra vị trí 3 row.    
+    
+3.  Click Up button trên thanh quick bar row setting row B. > kiểm tra vị trí 3 row.    
+    
+4.  Click Up button trên thanh quick bar row setting row C. > kiểm tra vị trí 3 row.
+
+","popup có 3 row A, B, C (thứ tự vị trí row từ trên xuống dưới A, B, C)
+
+","1. Không thay đổi vị trí 3 row.    
+2. Row A nằm dưới row B, trên row C.    
+3 Không thay đổi vị trí 3 row row B nằm trên row A, C    
+4. Row C nằm trên row A, dưới row B
+
+",50
+,,,,,,,,,,,,,,,,"Check xóa row:    
+1. Click Delete button trên thanh quick bar row setting row C    
+2. Click cancel    
+3. Click lại Delete button trên thanh quick bar row setting row C -> Click delete > kiểm tra hiển thị row C
+
+","popup có 3 row A, B, C (từ hệ quả của step trên thì thứ tự các row từ trên xuống là: B, C, A)
+
+","1. Mở popup delete như design, gồm 2 button cancel và delete.    
+2. Đóng popup, không có messeage nào cả, không có row nào bị xóa.    
+3. Đóng popup, thông báo delete success, row C không còn hiển thị trên web front và side bar nữa, row A được đẩy lên vị trí của row C
+
+",50
+79693,1675,SB_WEB_BUILDER_WBP_26,Kiểm tra column layout setting của row trong popup,0,,"Kiểm tra column layout setting của row trong popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid   
+3. Thực hiện insert popup từ Insert panel thành công (popup A nằm trên 1 section B)
+
+",1,0,0,0,18,25,136,0,"Tại layer, chọn row của popup > kiểm tra hiển thị setting row
+
+",,"mở quick bar setting của row R1 đầu trên trong popupđồng thời mở sidebar setting của row đó:  
+- Side bar hiển thị các setting: column default 1 column, spacing 16, height auto, border none, padding: top, bottum: 10, margin 0: <https://imgur.com/1SKju2b>   
+- màn hình preview hiện quick bả có btn move, up, duplicate, remove  
+- Hiện icon ""+"" ở cạnh trên và dưới của row trong popup, khi hover vào hiển thị btn text Add row
+
+",50
+,,,,,,,,,,,,,,,,"Ở side bar, chọn Column > kiểm tra hiển thị các column",,"Mở popup hiển thị bố cục các column(có 6 bố cục), highlight bố cục hiện tại là 1 column 
+
+
+ 
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn layout column khác
+
+",chọn 3 column,"- layout column popup: highlight layout vừa chọn  
+
+
+- Web front: Hiển thị row R1 với bố cục 3 column vừa chọn 
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thay đổi giá trị spacing xuống 0px
+
+",,"Không còn khoảng cách giữa các column
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thay đổi giá trị spacing lên 32px
+
+",,"Khoảng cách giữa các column thay đổi theo, mỗi column cách nhau 32px 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon ""+"" ở cạnh trên của row > kiểm tra hiển thị thêm row mới",,"Hiển thị thêm row mới ở phía trên của row đã chọn, có kích thước bằng row đã chọn, khi này height của popup cũng thay đổi theo",50
+,,,,,,,,,,,,,,,,"Click vào icon ""+"" ở cạnh dưới của row > kiểm tra hiển thị thêm row mới",,"Hiển thị thêm row mới ở phía dưới của row đã chọn, có kích thước bằng row đã chọn, khi này height của popup cũng thay đổi theo",50
+79696,1675,SB_WEB_BUILDER_WBP_29,Kiểm tra insert các block vào popup,0,,"Kiểm tra insert các block vào popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid   
+3. Thực hiện insert popup từ Insert panel thành công
+
+",1,0,0,0,21,25,136,0,"Hover vào row trong popup > click button Add block > chọn Heading  > kiểm tra hiển thị heading trong popup ở màn preview 
+
+",,"- Bên màn preview:  
+
+
++ Hiển thị block Heading ở vị trí vừa add block  
+
+
++ Nội dung mặc định: "" Edit your title here""  
+
+
++ Font-size: Heading 1  
+
+
++ Tag:     
++ Block Heading có font, font Design, font size, color ăn theo font, font Design, font size, color của Website Design      
+  
+
+
+- Bên sidebar:   
+
+
++ Width = Auto  
+
+
++ Height = Auto  
+
+
++ Background = none  
+
+
++ Border = none  
+
+
++ Opacity = 100%  
+
+
++ Radius = 0px  
+
+
++ Shadow = none  
+
+
++ Padding = 0  
+
+
++ Margin = 0  
+
+
++ Z-Index = 0
+
+",50
+,,,,,,,,,,,,,,,,"Click vào layer > chọn row của popup > click Add row để tạo thêm row > hover vào row vừa được thêm trong popup > click button Add block > chọn Paragraph > kiểm tra hiển thị paragraph trong popup ở màn preview  
+
+",,"- Hiển thị block Paragraph ở vị trí vừa add block + hiển thị setting block bên sidebar
+
+
+- Bên sidebar:   
+
+
++ Width = Auto  
+
+
++ Height = Auto  
+
+
++ Background = none  
+
+
++ Border = none  
+
+
++ Opacity = 100%  
+
+
++ Radius = 0px  
+
+
++ Shadow = none  
+
+
++ Padding = 0  
+
+
++ Margin = 0  
+
+
++ Z-Index = 0
+
+
+- Bên preview:  
+
+
++ Nội dung mặc định: "" Edit your paragraph here""  
+
+
++ Font-size: Paragraph 2  
+
+
++ Tag:   
+
+
++ Block Paragraph có font, font Design, font size, color ăn theo font, font Design, font size, color của Website Design 
+
+",50
+,,,,,,,,,,,,,,,,"Add thêm row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Icon > kiểm tra hiển thị Icon block trong popup ở màn preview 
+
+",,"- Hiển thị block Icon ở vị trí vừa add block + hiển thị setting block bên sidebar
+
+
+- Bên sidebar:   
+
+
+Design Tab:  
+
+
+- Color: màu 3 trong bảng preset  
+
+
+- Position: Auto  
+
+
+- Align: Center  
+
+
+- Width: 24Px  
+
+
+- Height: Auto  
+
+
+- Background: none  
+
+
+- Border: none  
+
+
+- Opacity: 100  
+
+
+- Radius: 0  
+
+
+- Shadow: 0  
+
+
+- Padding: 0,0,0,0  
+
+
+- Margin: 0,0,0,0  
+
+
+Content Tab:   
+
+
+- Icon: Done  
+
+
+- Action: Open a link
+
+
+- Bên Web front:  
+
+
++ Hiển thị mặc định Icon Done 
+
+",50
+,,,,,,,,,,,,,,,,"Add thêm row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Image > kiểm tra hiển thị Image block trong popup ở màn preview 
+
+",,"- Hiển thị block Image ở vị trí vừa add block + hiển thị setting block bên sidebar  
+
+
+- Bên sidebar, tab Designs:  
+
+
++ Shape = Rectangle  
+
+
++ Position = Auto/Manual (phụ thuộc vào lúc kéo/add)  
+
+
++ Align = center  
+
+
++ width = 50%  
+
+
++ height = auto  
+
+
++ Background = none  
+
+
++ Border = none  
+
+
++ Opacity = 100  
+
+
++ Radius = 0  
+
+
++ Shadow = 0  
+
+
++ Padding = 0 0 0 0  
+
+
++ Margin = 0 0 0 0
+
+
+- Bên sidebar, tab Content:  
+
+
++ Upload image =  image default  
+
+
++ Text chú thích Image size must be under 10MB  
+
+
++ Alt text = trống  
+
+
++ Action = Open a link
+
+
+- Trên preview show đúng image theo data default ở vị trí auto  
+
+",50
+,,,,,,,,,,,,,,,,"Add thêm row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Video > kiểm tra hiển thị Video block trong popup ở màn preview 
+
+",,"- Hiển thị block video ở vị trí vừa add block + hiển thị setting block bên sidebar  
+
+
+- Bên sidebar, tab Designs:  
+
+
++ Position = Auto/Manual (phụ thuộc vào lúc kéo/add)  
+
+
++ Align = center  
+
+
++ width = 50%  
+
+
++ height = auto  
+
+
++ Background = none  
+
+
++ Border = none  
+
+
++ Opacity = 100  
+
+
++ Shadow = 0  
+
+
++ Padding = 0 0 0 0  
+
+
++ Margin = 0 0 0 0
+
+
+- Bên sidebar, tab setting:  
+
+
++ Video = có video default  
+
+
++ Custom thumnail = OFF  
+
+
++ Alt text = trống + icon chú thích  
+
+
++ Autoplay = uncheck + icon chú thích  
+
+
++ Show player control = checked
+
+
+- Trên preview show đúng video theo data default ở vị trí auto  
+
+",50
+,,,,,,,,,,,,,,,,"Add thêm row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Button > kiểm tra hiển thị Button block trong popup ở màn preview 
+
+",,"- Hiển thị block button ở vị trí vừa add block + hiển thị setting block bên sidebar  
+
+
+- Bên sidebar, tab Designs:  
+
+
++ Button Type: Primary + Secondary (Mặc định chọn primary)  
+
+
++ Text Color: Theo Web/Page Design (color1 F7F9FC)  
+
+
++ Width: Auto   
+
+
++ Height = px (Theo Size button của Web/Page Design)  
+
+
++ Background = Theo Web/Page Design  
+
+
++ Border = Theo Web/Page Design  
+
+
++ Opacity = 100%  
+
+
++ Radius = Theo Web/Page Design  
+
+
++ Shadow = none  
+
+
++ Padding = Left,Right Theo Web/Page Design (Size)  
+
+
++ Margin = 0  
+
+
++ Position = ON
+
+
+- Bên sidebar, tab setting:  
+
+
++ Icon = None  
+
+
++ Label = Enroll Now  
+
+
++ Action = Select
+
+
+- Bên webfront:   
+
+
++ Hiển thị button mặc định 
+
+",50
+,,,,,,,,,,,,,,,,"Add thêm row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Divider > kiểm tra hiển thị Divider block trong popup ở màn preview 
+
+",,"- Hiển thị block divider ở vị trí vừa add block + hiển thị setting block bên sidebar  
+
+
+- Bên sidebar, chỉ có tab Designs:  
+
+
++ Position = Auto/Manual (phụ thuộc vào lúc kéo/add)  
+
+
++ Align = center  
+
+
++ width = 50%  
+
+
++ height = 2px  
+
+
++ Background = màu 5  
+
+
++  Border = none  
+
+
++ Opacity = 100  
+
+
++ Radius = 0  
+
+
++ Shadow = 0  
+
+
++ Padding = 0 0 0 0  
+
+
++ Margin = 30 0 30 0
+
+
+- Bên preview: Show đúng divider theo data setting  
+
+
++ Căn giữa column  
+
+
++ width block = 1/2 column  
+
+
++ height = 2px  
+
+
++ background màu #0A141F  
+
+
++ không có border  
+
+
++ opacity = 100  
+
+
++ không bo viền các góc  
+
+
++ shadow = 0  
+
+
++ padding = 0 0 0 0  
+
+
++ margin = 30 0 30 0
+
+",50
+,,,,,,,,,,,,,,,,"Add thêm row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Accordion > kiểm tra hiển thị Accodion block trong popup ở màn preview 
+
+",,"- Hiển thị block accordion ở vị trí vừa add block + hiển thị setting block bên sidebar  
+
+",50
+,,,,,,,,,,,,,,,,"Add thêm row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Social > kiểm tra hiển thị Social block trong popup ở màn preview 
+
+",,"- Hiển thị block Social ở vị trí vừa add block 
+
+
++ Hiển thị mặc định 4 social default: Facebook, Instagram, Twitter, Tiktok
+
+",50
+79697,1675,SB_WEB_BUILDER_WBP_30,Kiểm tra hiển thị popup ở SF theo điều kiện trigger đã setting,0,,"Kiểm tra hiển thị popup ở SF theo điều kiện trigger đã setting
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+- Đã set thành công popup ở web-build của 1 page của shop với các điều kiện trigger, customer trigger giống trong file data: <https://docs.google.com/spreadsheets/d/1tLfKuU1XhiMJ1obLfDts3fyetVZuqCZ2Gq4Qu-pH0IM/edit#gid=1064797146&range=A21:D51>      
+  
+
+
+",1,0,0,0,22,268,136,0,"Mở SF của shop > đi đến page đã config popup > kiểm tra hiển thị popup
+
+",home page,"Kiểm tra result tương ứng với mỗi popup tại cột result trong file data: <https://docs.google.com/spreadsheets/d/1tLfKuU1XhiMJ1obLfDts3fyetVZuqCZ2Gq4Qu-pH0IM/edit#gid=1064797146&range=A21:D51>  
+
+",50
+79698,1675,SB_WEB_BUILDER_WBP_31,Kiểm tra thứ tự ưu tiên hiển thị popup trên page ở SF khi page có nhiều popup,0,,"Kiểm tra thứ tự ưu tiên hiển thị popup trên page ở SF khi page có nhiều popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: dpro-qe-1@beeketing.net  
+- shop: <https://manual-prodtest-ne-01.onshopbase.com>  
+  
+setup các popup sau:  
+- name = ""Popup exit, o=0"", trigger = exit intent, overlay = 0  
+- name = ""Popup click, o=24"", trigger = click, overlay = 24  
+- name = ""Popup scroll, o=10"", trigger = scroll 10%, overlay = 20  
+- name = ""Popup delay=30, o=10"", trigger = delay 20s, overlay = 10  
+- name = ""Popup delay=20, o=20"", trigger = delay 10s, overlay = 20  
+  
+Setup 1 button để trigger popup:  
+- name = ""Open popup"", action = trigger popup, popup = ""Popup click, o=24""  
+  
+
+
+",1,0,0,0,23,268,136,0,"Mở SF home, scroll xuống 10% page",,"Hiển thị popup ""Popup scroll, o=10""
+
+",50
+,,,,,,,,,,,,,,,,Click close popup,,"Popup scroll, o=10 được close
+
+",50
+,,,,,,,,,,,,,,,,Di chuột lên phía trên thanh URL để trigger even exit intent,,"Popup ""Popup exit, o=0"" được hiển thị, overlay = 0",50
+,,,,,,,,,,,,,,,,Thực hiện close popup,,"Popup ""Popup exit, o=0"" được đóng",50
+,,,,,,,,,,,,,,,,"Click button ""Open popup""",,"Popup ""Popup click, o=24"" được hiển thị, nằm phía trên ""Popup exit""",50
+,,,,,,,,,,,,,,,,Chờ 40s để tất cả các popup được load lên,,"Popup ""Popup click"" vẫn hiển thị trên cùng",50
+,,,,,,,,,,,,,,,,Thực hiện close popup,,"Hiển thị Popup ""Delay 30, o=10""",50
+,,,,,,,,,,,,,,,,Thực hiện close popup,,"Hiển thị Popup ""Delay 20, o=20""",50
+,,,,,,,,,,,,,,,,Thực hiện close popup,,"Đóng Popup ""Delay 20, o=20""",50
+79700,1675,SB_WEB_BUILDER_WBP_33,[Mobile] Kiểm tra vị trí hiển thị popup khi config position tương ứng,0,,"[Mobile]  Kiểm tra vị trí hiển thị popup khi config position tương ứng
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin  
+  
+env production:  
+- account: [dpro-qe-1@beeketing.net](mailto:dpro-qe-1@beeketing.net) / Wb]$s>mZIm6We,x  
+- shop creator: au-creator-popup-position-mobile.onshopbase.com 
+
+
+Tại web builder, click vào popup
+
+",1,1,0,0,25,268,136,0,"Tại tab Design, kiểm tra hiển thị các option mục Position 
+
+",,"- Mục Position có 9 vị trí: top-left, top-center, top-right, middle-left, middle-center, middle-right, bottom-left, bottom-center, bottom-right như ảnh: <https://www.screencast.com/t/qzWxBVkRHAI>    
+
+
+- Popup khi vừa được insert thì hiển thị ở vị trí middle-center so với viewport 
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí Top-left ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront  
+3. Setting Push page down = on
+
+",,"1. - Ở tab Design, hiển thị thêm setting Push page down, default turn off
+
+
+- Ở màn preivew, vị trí của popup nằm ở phía trên bên trái so với viewport (không che nội dung page) như ảnh: <https://www.screencast.com/t/aHPrb5xCpn>    
+
+
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên bên trái so với viewport (không che nội dung page).   
+
+
+3. Ở màn hình preview, popup nằm ở phía trên bên trái so với viewport (che một phần nội dung page)    
+
+
+- Popup có Z-index cao hơn các section trong page.  
+
+
+4. Vị trí của popup khi hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên phía bên trái so với viewport (che một phần nội dung page)   
+
+
+- Popup có Z-index cao hơn các section trong page.
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí Top-center ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront  
+3. Setting Push page down = on
+
+",,"1. - Ở tab Design, hiển thị thêm setting Push page down, default turn off
+
+
+- Ở màn preivew, vị trí của popup nằm ở phía trên ở giữa so với viewport (không che nội dung page) như ảnh: <https://www.screencast.com/t/aHPrb5xCpn>    
+
+
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên ở giữa so với viewport (không che nội dung page)   
+
+
+3. Ở màn hình preview, popup nằm ở phía trên ở giữa so với viewport (che một phần nội dung page).   
+
+
+- Popup có Z-index cao hơn các section trong page.  
+
+
+4. Vị trí của popup khi hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên ở giữa so với viewport (che một phần nội dung page).   
+
+
+- Popup có Z-index cao hơn các section trong page.
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí Top-right ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront  
+3. Setting Push page down = on
+
+",,"1. - Ở tab Design, hiển thị thêm setting Push page down, default turn off   
+
+
+- Ở màn preivew, vị trí của popup nằm ở phía trên bên phải so với viewport  (không che nội dung page) như ảnh: <https://www.screencast.com/t/aHPrb5xCpn>    
+
+
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên bên phải so với viewport    
+
+
+3. Ở màn hình preview, popup nằm ở phía trên bên phải so với viewport (che một phần nội dung page).   
+
+
+- Popup có Z-index cao hơn các section trong page.  
+
+
+4. Vị trí của popup khi hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở phía trên phía bên phải so với viewport (che một phần nội dung page).   
+
+
+- Popup có Z-index cao hơn các section trong page. 
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí middle left ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.  
+
+
+- Ở màn preivew, vị trí của popup nằm ở giữa bên trái so với viewport (che 1 phần nội dung page).  
+
+
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở giữa phía bên trái so với viewport. 
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí middle center ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.  
+
+
+- Ở màn preivew, vị trí của popup nằm ở vị trí trung tâm so với viewport (che 1 phần nội dung page) như ảnh: <https://www.screencast.com/t/cqhmSKBrMa> .  
+
+
+- Popup có Z-index cao hơn các section trong page.  
+
+
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở vị trí trung tâm so với viewport (che 1 phần nội dung page) .  
+
+
+- Popup có Z-index cao hơn các section trong page.
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí middle right ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.  
+
+
+- Ở màn preivew, vị trí của popup nằm ở giữa phía bên phải so với viewport  (che 1 phần nội dung page).   
+
+
+- Popup có Z- index cao hơn các section trong page.  
+
+
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở giữa phía bên phải so với viewport (che 1 phần nội dung của page).  
+
+
+- Popup có Z-index cao hơn các section trong page
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí bottom-left ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.  
+
+
+- Ở màn preivew, vị trí của popup nằm ở dưới phía bên trái so với viewport (che 1 phần nội dung page) như ảnh: <https://www.screencast.com/t/kggyzedzic>  .  
+
+
+- Popup có Z-index cao hơn các section trong page.   
+
+
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở dưới phía bên trái so với viewport (che 1 phần nội dung page).   
+
+
+- Popup có Z-index cao hơn các section trong page. 
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí bottom center ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.  
+
+
+- Ở màn preivew, vị trí của popup nằm ở giữa phía dưới so với viewport (che 1 phần nội dung page).  
+
+
+- Popup có Z-index cao hơn các section trong page.   
+
+
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở giữa phía dưới so với viewport (che 1 phần nội dung page).   
+
+
+- Popup có Z-index cao hơn các section trong page. 
+
+",50
+,,,,,,,,,,,,,,,,"1. Click vị trí bottom-right ở mục Position  
+2. Save lại, preview trên màn mobile ngoài storefront
+
+",,"1. - Ở tab Design, không có setting Push page down.  
+
+
+- Ở màn preivew, vị trí của popup nằm ở dưới phía bên phải so với viewport  (che 1 phần nội dung page).   
+
+
+- Popup có Z-index cao hơn các section trong page.  
+
+
+2. Vị trí của popup khi ở hiển thị ở sf giống với hiển thị ở màn preview: popup nằm ở dưới phía bên phải so với viewport (che 1 phần nội dung của page).   
+
+
+- Popup có Z-index cao hơn các section trong page. 
+
+",50
+79701,1675,SB_WEB_BUILDER_WBP_34,[Mobile] Kiểm tra hiển thị popup và nội dung page khi config overlay,0,,"[Mobile] Kiểm tra hiển thị popup và nội dung page khi config overlay
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid  
+3. Thực hiện insert popup từ Insert panel thành công > Ở web-builder, trên thanh Navigation, click button Switch to mobile view > hiển thị màn preview mobile > thực hiện insert popup từ Insert panel.
+
+",1,1,0,0,26,268,136,0,"1. Click vào popup  
+2. Preview ngoài SF, click vào overlay
+
+",,"1. Giá trị default overlay = 24  
+2. Overlay có giá trị = 24, click vào biến mất",50
+,,,,,,,,,,,,,,,,"1. Nhập opacity = 0  
+2. Preview ngoài SF, click vào overlay",,"1. Giá trị overlay trong wb = 0  
+2. Ngoài SF overlay có giá trị là 0, click outside thì popup vẫn hiển thị; có thể scroll page
+
+",50
+,,,,,,,,,,,,,,,,"1. Nhập giá trị opacity = 50  
+2. Preview ngoài SF, click vào overlay",,"1. Giá trị overlay trong wb = 50  
+2. Ngoài SF overlay có giá trị là 50, có hiển thị overlay
+
+",50
+,,,,,,,,,,,,,,,,"1. Nhập giá trị opacity = 100  
+2. Preview ngoài SF, click vào overlay",,"1. Giá trị overlay trong wb = 100  
+2. Ngoài SF overlay có giá trị là 100, có hiển thị overlay",50
+,,,,,,,,,,,,,,,,"WB:  Nhập giá trị overlay > 0  -> Preview ngoài SF, click mở popup -> Back ra page home",,"Page home không có style=""overflow: hidden""",50
+79702,1675,SB_WEB_BUILDER_WBP_35,"[Mobile] Kiểm tra width, height popup",0,,"[Mobile] Kiểm tra width, height popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid.    
+3. Thực hiện insert popup từ Insert panel thành công > Ở web-builder, trên thanh Navigation, click button Switch to mobile view > hiển thị màn preview mobile > thực hiện insert popup từ Insert panel
+
+",1,1,0,0,27,268,136,0,"1. Tại tab Design, kiểm tra hiển thị default width, height  
+2. Mở tab mới ngoài storefront
+
+",,"1. default width = 500px, height = auto  
+2. Tại WB preview, popup có width và height đúng như setting  
+3. Ngoài SF, popup có width và height đúng như setting",50
+,,,,,,,,,,,,,,,,"1. Tại tab design, setting width theo data, click save  
+2. Mở web ngoài storefront trên mobile","1. width = 200, unit Px  
+2. width = Auto  
+3. width = 50, unit %  
+4. width = 100, unit %","1. Sidebar setting hiển thị đúng giá trị width đã setting  
+2. WB preview hiển thị đúng kích thước của popup đã config  
+
+
+2. Ở storefront, hiển thị đúng kích thước popup như đã config
+
+",50
+,,,,,,,,,,,,,,,,"1. Tại tab design, setting height theo data, click save  
+2. Mở web ngoài storefront trên mobile
+
+","1. height = 200, unit Px  
+2. height = Auto  
+3. height = 50, unit %  
+4. height = 100, unit %","1. Sidebar setting hiển thị đúng giá trị width đã setting  
+2. WB preview hiển thị đúng kích thước của popup đã config  
+
+
+2. Ở storefront, hiển thị đúng kích thước popup như đã config
+
+",50
+79704,1675,SB_WEB_BUILDER_WBP_37,[Mobile] Kiểm tra background popup,0,,"[Mobile] Kiểm tra border popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid   
+3. Thực hiện insert popup từ Insert panel thành công > Ở web-builder, trên thanh Navigation, click button Switch to mobile view > hiển thị màn preview mobile > thực hiện insert popup từ Insert panel
+
+",1,1,0,0,29,268,136,0,"1. Chọn popup  
+2. Preview trên màn mobile ngoài SF 
+
+",,"1. Mặc định background popup = #FFFFFF  
+2. Ở storefront, popup có background đúng như setting",50
+,,,,,,,,,,,,,,,,"1. Tại wb, setting background color lần lượt theo list data và bấm save  
+2. Preview trên màn mobile ngoài SF 
+
+","1. color = pallet 3, opacity = 80  
+2. image = from gallery, size = cover, position = 5, overlay = none  
+3. video = <https://www.youtube.com/watch?v=n_PxYUOvwJA>","1. Sidebar web builder thay đổi đúng theo config  
+2. WB preview hiển thị đúng setting  
+3. Ở storefront, popup có background đúng như setting
+
+",50
+79705,1675,SB_WEB_BUILDER_WBP_38,[Mobile] Kiểm tra border của popup,0,,"[Mobile] Kiểm tra border của popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid.    
+3. Thực hiện insert popup từ Insert panel thành công > Ở web-builder, trên thanh Navigation, click button Switch to mobile view > hiển thị màn preview mobile > thực hiện insert popup từ Insert panel
+
+",1,1,0,0,30,268,136,0,"1. Chọn popup  
+2. Preview trên màn mobile ngoài SF 
+
+",,"- Mặc định popup có hiển thị border = none  
+- Hiển thị tại sidebar chọn option none  
+- Hiển thị tại wb đúng với vị trí được setting  
+- Hiển thị tại SF đúng với vị trí được setting
+
+",50
+,,,,,,,,,,,,,,,,"1. Chọn border lần lượt theo list data.  
+2. Click vào icon Preview 
+
+","- Border:  
+1. thickness = S, style = solid, side = all, color = preset 1  
+  
+2. thickness = M, style = dash, side = top & bottom, color = #400D73  
+  
+3. thickness = L, style = solid, side = left & right, color = preset 5  
+  
+4. thickness = custom, size = 11, style = dash, side = all, color = preset 4
+
+","2. Trên preview, popup hiển thị border giống với giá trị ở cột Result trong file data.
+
+
+3. Ở SF, hiển thị border popup giống với giá trị ở cột Result trong file data.
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+79706,1675,SB_WEB_BUILDER_WBP_39,"[Mobile] Kiểm tra radius, shadow, padding, margin của popup",0,,"[Mobile] Kiểm tra radius, shadow, padding, margin của popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid  
+3. Thực hiện insert popup từ Insert panel thành công > Ở web-builder, trên thanh Navigation, click button Switch to mobile view > hiển thị màn preview mobile > thực hiện insert popup từ Insert panel
+
+",1,1,0,0,31,268,136,0,"1. Setting radius, shadow, padding, margin theo danh sách data  
+  
+2. Preview ngoài SF trên mobile
+
+","1.  
+
+
+{  
+
+
+- radius = 50  
+
+
+- shadow = none  
+
+
+- padding = 5px 10px 5px 10px  
+
+
+- margin = 15px 20px 15px 20px  
+
+
+};
+
+
+2.  
+
+
+{  
+
+
+- radius = 20  
+
+
+- shadow = soft, size M, direction : top right
+
+
+- padding = 5px 0px 5px 0px  
+
+
+- margin = 0px 20px 15px 20px  
+
+
+};
+
+
+3.   
+
+
+{  
+
+
+- radius = 0  
+
+
+- shadow = hard, size L, direction: bottom
+
+
+- padding = 0px 0px 0px 0px  
+
+
+- margin = 0px 0px 0px 0px  
+
+
+};    
+    
+- page:  home page
+
+","1. Trên preview, popup hiển thị đúng radius, shadow, padding, margin như setting.  
+
+
+2. Ở SF, hiển thị radius, shadow, padding, margin popup như đã setting
+
+",50
+79708,1675,SB_WEB_BUILDER_WBP_41,[Mobile] Kiểm tra hiển edit layout popup khi click các button ở Quick bar,0,,"[Mobile] Kiểm tra hiển edit layout popup khi click các button ở Quick bar
+
+","env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop: web-builder-popup.myshopbase.net/admin 
+
+
+1. Login on dashboard shop -> click Webssite ở menu sidebar  >> Pages.     
+2. Tại màn hình Page List, click button Customize 1 page (page Privacy Policy)    
+(đã chọn template cho page).    
+3. Ở web-builder, trên thanh Navigation, click button Switch to mobile view > hiển thị màn preview mobile > thực hiện insert popup từ Insert panell (popup A nằm trên 1 section B)
+
+",1,0,0,0,33,25,136,0,"Kiểm tra vị trí popup khi click up/down button ở Quick bar:      
+1. Tại màn preview, kiểm tra hiển thị quick bar setting ở màn preview       
+2. Click Down button > kiểm tra vị trí popup A so với section B ở layers  
+3. Click Up button > kiểm tra vị trí popup A so với section B ở layers  
+4. Khi popup ở vị trí cuối cùng, click Down button      
+5. Khi popup ở vị trí trên cùng của page, Click Up button > kiểm tra vị trí popup A     
+
+",,"1. Hiển thị quick bar setting ngay dưới section, có các button như design: <http://joxi.ru/1A5jJxEH4gRVwr>        
+- Up      
+- Down      
+- Hide      
+- Duplicate      
+- Save as template      
+- Delete      
+2. Popup A được đẩy xuống dưới section B      
+3. Popup A được đẩy lên trên section B      
+4. Không có gì xảy ra nếu popup A đã nằm dưới cùng của page       
+5. Không có gì xảy ra do popup A đã nằm trên cùng của page 
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra ẩn/hiện popup khi click Hide button:      
+1. Tại màn preview, click vào popup A > Click Hide button trên quick bar > kiểm tra ẩn popup A ở màn preview       
+2. Mở side bar của popup A, click visible > kiểm tra hiển thị lại popup ở preview 
+
+",,"1. Ở màn preview không còn hiện popup A nữa      
+2. Ở màn preview hiển thị lại popup A nữa
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra duplicate popup khi click button duplicate:       
+1. Tại màn preview, click vào popup > Click duplicate button > kiểm tra hiển thị thêm 1 popup giống popup A 
+
+",,"1. Nhân bản section mới ngay dưới selected popup bao gồm: Các thiết lập bố cục và toàn bộ nội dung của popup A 
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra lưu popup khi click Add to library button:      
+1. Tại màn preview, click vào popup > Click Save as template button trên quick bar       
+2. Nhấn cancel      
+3.  Click Save as template button trên quick bar > Điền các trường hợp lệ, nhấn save        
+4. Mở library vừa chọn > section template
+
+",,"1. Mở popup Save this popup to library như design <https://www.screencast.com/t/O2NRsRWUN9Ji>       
+2. Đóng popup, không có messeage nào cả      
+3. Mở lại popup Save this popup to library như design <https://www.screencast.com/t/O2NRsRWUN9Ji>         
+- Đóng popup, thông báo save successfully      
+4. Section template vừa save hiển thị trong library với đúng, đủ thông tin 
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra xóa popup khi click delete button:      
+1. Tạo thành công popup B -> click button Save >trên trình duyệt điện thoại đi đến page config popup > kiểm tra hiển thị popup    
+2. Quay lại web-builder page đã setting popup B, tại màn preview, click vào popup > Click delete button trên quick bar > kiểm tra hiển thị popup delete       
+3. Click cancel      
+4. Click delete button trên quick bar > Click delete > kiểm tra tồn tại popup B    
+5. Trên trình duyệt điện thoại, đi đến page đã setting popup B > kiểm tra hiển thị popup B
+
+","page:  Privacy Policy ( https://{domain}/pages/privacy-policy?)
+
+","1. Hiển thị popup B.    
+2. Mở popup delete như design, gồm 2 button cancel và delete       
+3. Đóng popup, không có messeage nào cả      
+4. Đóng popup, thông báo delete success, popup B không còn hiển thị trên ở màn preview và side bar nữa       
+5. Không hiển thị popup B nữa
+
+",50
+79709,1675,SB_WEB_BUILDER_WBP_45,[Mobile] Kiểm tra các action ở Quick bar của row,0,,"[Mobile] Kiểm tra các action ở Quick bar của row
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid.    
+3. Thực hiện insert popup từ Insert panel thành công > Ở web-builder, trên thanh Navigation, click button Switch to mobile view > hiển thị màn preview mobile > thực hiện insert popup từ Insert panel
+
+",1,0,0,0,37,25,136,0,"Tại layer, click vào row của popup
+
+",,"Focus vào row đã chọn, hiển thị quick bar bao gồm các btn: Up; Down, Duplicate, Delete
+
+",50
+,,,,,,,,,,,,,,,,"Check Up/Down các row:    
+1. Click Down button trên thanh quick bar row setting row C. > kiểm tra vị trí 3 row.    
+    
+2. Click Down button trên thanh quick bar row setting row A > kiểm tra vị trí 3 row.    
+    
+3.  Click Up button trên thanh quick bar row setting row B. > kiểm tra vị trí 3 row.    
+    
+4.  Click Up button trên thanh quick bar row setting row C. > kiểm tra vị trí 3 row.
+
+","popup có 3 row A, B, C (thứ tự vị trí row từ trên xuống dưới A, B, C)
+
+","1. Không thay đổi vị trí 3 row.    
+2. Row A nằm dưới row B, trên row C.    
+3 Không thay đổi vị trí 3 row row B nằm trên row A, C    
+4. Row C nằm trên row A, dưới row B
+
+",50
+,,,,,,,,,,,,,,,,"Check xóa row:    
+1. Click Delete button trên thanh quick bar row setting row C    
+2. Click cancel    
+3. Click lại Delete button trên thanh quick bar row setting row C -> Click delete > kiểm tra hiển thị row C
+
+","popup có 3 row A, B, C (từ hệ quả của step trên thì thứ tự các row từ trên xuống là: B, C, A)
+
+","1. Mở popup delete như design, gồm 2 button cancel và delete.    
+2. Đóng popup, không có messeage nào cả, không có row nào bị xóa.    
+3. Đóng popup, thông báo delete success, row C không còn hiển thị trên web front và side bar nữa, row A được đẩy lên vị trí của row C
+
+",50
+,,,,,,,,,,,,,,,,Click btn Duplicate > kiểm tra tạo thêm row,,"Nhân bản thêm row mới có nội dung, bố cục giống row đã chọn",50
+79710,1675,SB_WEB_BUILDER_WBP_46,[Mobile] Kiểm tra column layout setting của row trong popup,0,,"[Mobile] Kiểm tra column layout setting của row trong popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid 
+
+
+3. Thực hiện insert popup từ Insert panel thành công > Ở web-builder, trên thanh Navigation, click button Switch to mobile view > hiển thị màn preview mobile > thực hiện insert popup từ Insert panel
+
+",1,0,0,0,38,25,136,0,"Tại layer, chọn row của popup > kiểm tra hiển thị setting row
+
+",,"mở quick bar setting của row R1 đầu trên trong popupđồng thời mở sidebar setting của row đó:  
+- Side bar hiển thị các setting: column default 1 column, spacing 0, height auto, border none, padding: top, bottum: 10, margin 0: <https://imgur.com/1SKju2b>   
+- màn hình preview hiện quick bả có btn move, up, duplicate, remove  
+- Hiện icon ""+"" ở cạnh trên và dưới của row trong popup, khi hover vào hiển thị btn text Add row
+
+",50
+,,,,,,,,,,,,,,,,"Ở side bar, chọn Column > kiểm tra hiển thị các column
+
+",,"Chỉ có 1 lựa chọn: 1 column
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon ""+"" ở cạnh trên của row > kiểm tra hiển thị thêm row mới
+
+",,"Hiển thị thêm row mới ở phía trên của row đã chọn, có kích thước bằng row đã chọn, khi này height của popup cũng thay đổi theo
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon ""+"" ở cạnh dưới của row > kiểm tra hiển thị thêm row mới
+
+",,"Hiển thị thêm row mới ở phía dưới của row đã chọn, có kích thước bằng row đã chọn, khi này height của popup cũng thay đổi theo
+
+",50
+79713,1675,SB_WEB_BUILDER_WBP_49,[Mobile] Kiểm tra insert các block vào popup,0,,"[Mobile] Kiểm tra insert các block vào popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+1. Login dashboard shop -> click Online store ở menu sidebar  >> Design     
+2. Tại phần current template, click btn Customize để mở web buid    
+3. Thực hiện insert popup từ Insert panel thành công > Ở web-builder, trên thanh Navigation, click button Switch to mobile view > hiển thị màn preview mobile > thực hiện insert popup từ Insert panel
+
+",1,0,0,0,41,25,136,0,"Hover vào row trong popup > click button Add block > chọn Heading  > kiểm tra hiển thị heading trong popup ở màn preview 
+
+",,"- Bên màn preview:  
+
+
++ Hiển thị block Heading ở vị trí vừa add block  
+
+
++ Nội dung mặc định: "" Edit your title here""  
+
+
++ Font-size: Heading 1  
+
+
++ Tag:     
++ Block Heading có font, font Design, font size, color ăn theo font, font Design, font size, color của Website Design.
+
+
+ 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào popup ở màn preview > click Edit layout > chọn Add row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Paragraph > kiểm tra hiển thị paragraph trong popup ở màn preview 
+
+",,"- Hiển thị block Paragraph ở vị trí vừa add block + hiển thị setting block bên sidebar
+
+
+- Bên preview:  
+
+
++ Nội dung mặc định: "" Edit your paragraph here""  
+
+
++ Font-size: Paragraph 1  
+
+
++ Tag:   
+
+
++ Block Paragraph có font, font Design, font size, color ăn theo font, font Design, font size, color của Website Design 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào popup ở màn preview > click Edit layout > chọn Add row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Icon > kiểm tra hiển thị Icon block trong popup ở màn preview  
+
+",,"- Hiển thị block Icon ở vị trí vừa add block + hiển thị setting block bên sidebar 
+
+
+- Bên sidebar:   
+
+
+- Bên Web front:  
+
+
++ Hiển thị mặc định Icon Done
+
+",50
+,,,,,,,,,,,,,,,,"Click vào popup ở màn preview > click Edit layout > chọn Add row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Image > kiểm tra hiển thị Image block trong popup ở màn preview 
+
+",,"- Hiển thị block Image ở vị trí vừa add block + hiển thị setting block bên sidebar  
+
+
+- Trên preview show đúng image theo data default ở vị trí auto  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào popup ở màn preview > click Edit layout > chọn Add row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Video > kiểm tra hiển thị Video block trong popup ở màn preview 
+
+",,"- Hiển thị block video ở vị trí vừa add block + hiển thị setting block bên sidebar  
+
+
+- Trên preview show đúng video theo data default ở vị trí auto 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào popup ở màn preview > click Edit layout > chọn Add row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Button > kiểm tra hiển thị Button block trong popup ở màn preview 
+
+",,"- Hiển thị block button ở vị trí vừa add block + hiển thị setting block bên sidebar   
+
+
+- Bên webfront:   
+
+
++ Hiển thị button mặc định
+
+",50
+,,,,,,,,,,,,,,,,"Click vào popup ở màn preview > click Edit layout > chọn Add row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Divider > kiểm tra hiển thị Divider block trong popup ở màn preview 
+
+",,"- Hiển thị block divider ở vị trí vừa add block + hiển thị setting block bên sidebar   
+
+
+- Bên preview: Show đúng divider theo data setting   
+
+
++ Căn giữa column  
+
+
++ width block = 1/2 column  
+
+
++ height = 2px  
+
+
++ background màu #0A141F  
+
+
++ không có border  
+
+
++ opacity = 100  
+
+
++ không bo viền các góc  
+
+
++ shadow = 0  
+
+
++ padding = 0 0 0 0  
+
+
++ margin = 30 0 30 0
+
+",50
+,,,,,,,,,,,,,,,,"Click vào popup ở màn preview > click Edit layout > chọn Add row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Accordion > kiểm tra hiển thị Accodion block trong popup ở màn preview 
+
+",,"- Hiển thị block accordion ở vị trí vừa add block + hiển thị setting block bên sidebar  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào popup ở màn preview > click Edit layout > chọn Add row  > hover vào row vừa được thêm trong popup > click button Add block > chọn Social > kiểm tra hiển thị Social block trong popup ở màn preview 
+
+",,"- Hiển thị block Social ở vị trí vừa add block + hiển thị setting block bên sidebar  
+
+
++ Hiển thị mặc định 4 social default: Facebook, Instagram, Twitter, Tiktok 
+
+",50
+79714,1675,SB_WEB_BUILDER_WBP_50,[Mobile] Kiểm tra hiển thị popup ở SF theo điều kiện trigger đã setting,0,,"[Mobile] tra hiển thị popup ở SF theo điều kiện trigger đã setting
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+env dev:       
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6      
+- shop creatore: web-builder-popup.myshopbase.net/admin     
+- shop shopbase: web-buider-popup-sb.myshopbase.net/admin    
+- shop printbase: web-buider-popup-pb.myshopbase.net/admin    
+- shop plb: web-buider-popup-plb.myshopbase.net/admin
+
+
+- Đã set thành công popup ở web-build 1 page của shop với các điều kiện trigger, customer trigger giống trong file data: <https://docs.google.com/spreadsheets/d/1tLfKuU1XhiMJ1obLfDts3fyetVZuqCZ2Gq4Qu-pH0IM/edit#gid=1064797146&range=F1:I32>      
+- page:  Homepage
+
+
+
+ 
+",1,0,0,0,42,25,136,0,"Setting trigger = delay, theo từng loại customer trigger
+
+",<https://docs.google.com/spreadsheets/d/1tLfKuU1XhiMJ1obLfDts3fyetVZuqCZ2Gq4Qu-pH0IM/edit#gid=1064797146&range=J3:O8>,"Kiểm tra result tương ứng với mỗi popup tại cột result trong file data
+
+",50
+,,,,,,,,,,,,,,,,"Setting trigger = page scroll, theo từng loại customer trigger",<https://docs.google.com/spreadsheets/d/1tLfKuU1XhiMJ1obLfDts3fyetVZuqCZ2Gq4Qu-pH0IM/edit#gid=1064797146&range=J9:M26>,"Kiểm tra result tương ứng với mỗi popup tại cột result trong file data
+
+",50
+,,,,,,,,,,,,,,,,"Setting trigger = exist intent, theo từng loại customer trigger",<https://docs.google.com/spreadsheets/d/1tLfKuU1XhiMJ1obLfDts3fyetVZuqCZ2Gq4Qu-pH0IM/edit#gid=1064797146&range=J27:M32>,"Kiểm tra result tương ứng với mỗi popup tại cột result trong file data
+
+",50
+79715,1675,SB_WEB_BUILDER_WBP_51,[Mobile] Kiểm tra thứ tự ưu tiên hiển thị popup trên page ở SF khi page có nhiều popup,0,,"[Mobile] Kiểm tra thứ tự ưu tiên hiển thị popup trên page ở SF khi page có nhiều popup
+
+","Chuẩn bị các shop creator, new ecom đã publish theme v3    
+  
+- account: dpro-qe-1@beeketing.net  
+- shop: <https://manual-prodtest-ne-01.onshopbase.com>  
+  
+setup các popup sau:  
+- name = ""Popup exit, o=0"", trigger = exit intent, overlay = 0  
+- name = ""Popup click, o=24"", trigger = click, overlay = 24  
+- name = ""Popup scroll, o=10"", trigger = scroll 10%, overlay = 20  
+- name = ""Popup delay=30, o=10"", trigger = delay 20s, overlay = 10  
+- name = ""Popup delay=20, o=20"", trigger = delay 10s, overlay = 20  
+  
+Setup 1 button để trigger popup:  
+- name = ""Open popup"", action = trigger popup, popup = ""Popup click, o=24""  
+  
+
+
+",1,1,0,0,43,268,136,0,"Mở SF home, scroll xuống 10% page
+
+",,"Hiển thị popup ""Popup scroll, o=10""
+
+",50
+,,,,,,,,,,,,,,,,"Click close popup
+
+",,"Popup scroll, o=10 được close
+
+",50
+,,,,,,,,,,,,,,,,"Vuốt ngược lên top của trang
+
+",,"Popup ""Popup exit, o=0"" được hiển thị, overlay = 0
+
+",50
+,,,,,,,,,,,,,,,,"Click button ""Open popup""
+
+",,"Popup ""Popup click, o=24"" được hiển thị, nằm phía trên ""Popup exit""
+
+",50
+,,,,,,,,,,,,,,,,"Chờ 40s để tất cả các popup được load lên
+
+",,"Popup ""Popup click"" vẫn hiển thị trên cùng
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện close popup
+
+",,"Hiển thị Popup ""Popup exit""
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện close popup
+
+",,"Hiển thị Popup ""Delay 30, o=10""
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện close popup
+
+",,"Hiển thị Popup ""Delay 20, o=20""
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện close popup
+
+",,"Đóng Popup ""Delay 20, o=20""
+
+",50
+87173,1675,SB_NEWECOM_NP_08,Mobile\_Kiểm tra hiển thị animation popup khi set effects = Slide,0,,"Mobile\_Kiểm tra hiển thị animation popup khi set effects = Slide
+
+","- Chuẩn bị shop có sẵn product: Sherpa blanket và đang publish theme V3.  
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+sb: https://manual-animation-popup.myshopbase.net/admin
+
+
+1. Login dashboard shop, sau đó open web builder, click Switch to mobile view  
+2. Insert và setting 1 popup:  
+ + Popup name: popup animation none,   
+ + Postion = center - center,   
+ + Trigger = delay time 5s,   
+ + Kéo block vào popup > popup có các block theo thứ tự: block A, block B, block C, block D.  
+- Shop có sẵn popup Cart drawer từ theme template, postion mặc định center - right  
+3. Đóng popup, mở Styling setting, chọn Scroll effects  
+- Toggle Snap to... = OFF
+
+",0,0,0,0,50,25,,0,"Tại Layer, click chọn popup đã setting ở precondition
+
+",,"Webfront hiển thị popup đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Click mở dropdown Effects và chọn icon thứ 4: Slide
+
+",,"- Highlight icon Slide, hiển button preview  
+- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Slide: block A > block B > block C1 > block D (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"Click btn Preview ở sidebar
+
+",,"- Webfront: các block trong popup lần lượt hiển thị dạng Slide: Khung popup xuất hiện từ dưới lên, sau đó block A > block B > block C1 > block D. (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"- Đóng popup  
+- Click btn Save ở Navigation  
+- Mở lại popup ở Layer
+
+",,"- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Slide: block A > block B > block C1 > block D. (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).
+
+",50
+,,,,,,,,,,,,,,,,"Trên trình duyệt điện thoại, đi đến trang SF shop
+
+","Home page
+
+","Hiển thị Home page, sau khi load xong page khoảng 5s sau đó thì hiển thị popup có animation mô tả như sau: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Slide: block A > block B > block C1 > block D (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).
+
+",50
+,,,,,,,,,,,,,,,,"Trong wb, tại Layer, click chọn Card drawer
+
+",,"- Webfront: hiển thị popup Cart drawwer có animation được mô tả như sau: Khung popup xuất hiện từ bên phải, sau đó các block trong popup lần lượt hiển thị dạng Slide (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).
+
+",50
+,,,,,,,,,,,,,,,,"- Trên trình duyệt điện thoại, đi đến trang detail 1 product trên SF shop.  
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation: Khung popup xuất hiện từ bên phải, sau đó các block trong popup lần lượt hiển thị dạng Slide(các block dần xuất hiện, di chuyển theo hướng từ dưới lên).
+
+",50
+87172,1675,SB_NEWECOM_NP_07,Desktop\_Kiểm tra hiển thị animation popup khi set effects = Slide,0,,"Desktop\_Kiểm tra hiển thị animation popup khi set effects = Slide
+
+","- Chuẩn bị shop có sẵn product: Sherpa blanket và đang publish theme V3.  
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+sb: https://manual-animation-popup.myshopbase.net/admin
+
+
+1. Login dashboard shop, sau đó open web builder  
+2. Insert và setting 1 popup:  
+ + Popup name: popup animation none,   
+ + Postion = center - center,   
+ + Trigger = delay time 5s,   
+ + Kéo block vào popup > popup có các block theo thứ tự: block A, block B, block C, block D.  
+- Shop có sẵn popup Cart drawer từ theme template, postion mặc định center - right  
+3. Đóng popup, mở Styling setting, chọn Scroll effects  
+- Toggle Snap to... = OFF
+
+",0,0,0,0,50,25,,0,"Tại Layer, click chọn popup đã setting ở precondition
+
+",,"Webfront hiển thị popup đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Click mở dropdown Effects và chọn icon thứ 4: Slide
+
+",,"- Highlight icon Slide, hiển button preview  
+- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Slide: block A > block B > block C1 > block D (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"Click btn Preview ở sidebar
+
+",,"- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Slide: block A > block B > block C1 > block D. (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"- Đóng popup  
+- Click btn Save ở Navigation  
+- Mở lại popup ở Layer
+
+",,"- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Slide: block A > block B > block C1 > block D. (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).
+
+",50
+,,,,,,,,,,,,,,,,"Click preview page 
+
+",,"HIển thị trang preview page ở SF, sau khi load xong page khoảng 5s sau đó thì hiển thị popup có animation mô tả như sau: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Slide: block A > block B > block C1 > block D. (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến trang SF shop
+
+","Home page
+
+","Hiển thị Home page, sau khi load xong page khoảng 5s sau đó thì hiển thị popup có animation mô tả như sau: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Slide: block A > block B > block C1 > block D (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).
+
+",50
+,,,,,,,,,,,,,,,,"Trong wb, tại Layer, click chọn Card drawer
+
+",,"- Webfront: hiển thị popup Cart drawwer có animation được mô tả như sau: Khung popup xuất hiện từ bên phải, sau đó các block trong popup lần lượt hiển thị dạng Slide (các block dần xuất hiện, di chuyển theo hướng từ dưới lên).
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến trang detail 1 product trên SF shop.  
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation: Khung popup xuất hiện từ bên phải, sau đó các block trong popup lần lượt hiển thị dạng Slide(các block dần xuất hiện, di chuyển theo hướng từ dưới lên).
+
+",50
+87171,1675,SB_NEWECOM_NP_06,Mobile\_Kiểm tra hiển thị animation popup khi set effects = Scale,0,,"Mobile\_Kiểm tra hiển thị animation popup khi set effects = Scale
+
+","- Chuẩn bị shop có sẵn product: Sherpa blanket và đang publish theme V3.  
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+sb: https://manual-animation-popup.myshopbase.net/admin
+
+
+1. Login dashboard shop, sau đó open web builder, click Switch to mobile view.   
+2. Insert và setting 1 popup:  
+ + Popup name: popup animation none,   
+ + Postion = center - center,   
+ + Trigger = delay time 5s,   
+ + Kéo block vào popup > popup có các block theo thứ tự: block A, block B, block C, block D.  
+- Shop có sẵn popup Cart drawer từ theme template, postion mặc định center - right  
+3. Đóng popup, mở Styling setting, chọn Scroll effects  
+- Toggle Snap to... = OFF
+
+",0,0,0,0,50,25,,0,"Tại Layer, click chọn popup đã setting ở precondition
+
+",,"Webfront hiển thị popup đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Click mở dropdown Effects và chọn icon thứ 3: Scale
+
+",,"- Highlight icon Scale, hiển button preview  
+- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Scale: block A > block B > block C1 > block D (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"Click btn Preview ở sidebar
+
+",,"- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Scale: block A > block B > block C1 > block D. (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"- Đóng popup  
+- Click btn Save ở Navigation  
+- Mở lại popup ở Layer
+
+",,"- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Scale: block A > block B > block C1 > block D. (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)
+
+",50
+,,,,,,,,,,,,,,,,"Trên trình duyệt điện thoại, đi đến trang SF shop
+
+","Home page
+
+","Hiển thị Home page, sau khi load xong page khoảng 5s sau đó thì hiển thị popup có animation mô tả như sau: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Scale: block A > block B > block C1 > block D. (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)
+
+",50
+,,,,,,,,,,,,,,,,"Trong wb, tại Layer, click chọn Card drawer
+
+",,"- Webfront: hiển thị popup Cart drawwer có animation được mô tả như sau: Khung popup xuất hiện từ bên phải, sau đó các block trong popup lần lượt hiển thị dạng Scale (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)
+
+",50
+,,,,,,,,,,,,,,,,"- Trên trình duyệt điện thoại, đi đến trang detail 1 product trên SF shop.  
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation: Khung popup xuất hiện từ bên phải, sau đó các block trong popup lần lượt hiển thị dạng Scale (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)
+
+",50
+87170,1675,SB_NEWECOM_NP_05,Desktop\_Kiểm tra hiển thị animation popup khi set effects = Scale,0,,"Desktop\_Kiểm tra hiển thị animation popup khi set effects = Scale
+
+","- Chuẩn bị shop có sẵn product: Sherpa blanket và đang publish theme V3.  
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+sb: https://manual-animation-popup.myshopbase.net/admin
+
+
+1. Login dashboard shop, sau đó open web builder  
+2. Insert và setting 1 popup:  
+ + Popup name: popup animation none,   
+ + Postion = center - center,   
+ + Trigger = delay time 5s,   
+ + Kéo block vào popup > popup có các block theo thứ tự: block A, block B, block C, block D.  
+- Shop có sẵn popup Cart drawer từ theme template, postion mặc định center - right  
+3. Đóng popup, mở Styling setting, chọn Scroll effects  
+- Toggle Snap to... = OFF
+
+",0,0,0,0,50,25,,0,"Tại Layer, click chọn popup đã setting ở precondition
+
+",,"Webfront hiển thị popup đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Click mở dropdown Effects và chọn icon thứ 3: Scale
+
+",,"- Highlight icon Scale, hiển button preview  
+- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Scale: block A > block B > block C1 > block D (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"Click btn Preview ở sidebar
+
+",,"- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Scale: block A > block B > block C1 > block D. (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"- Đóng popup  
+- Click btn Save ở Navigation  
+- Mở lại popup ở Layer
+
+",,"- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Scale: block A > block B > block C1 > block D. (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)
+
+",50
+,,,,,,,,,,,,,,,,"Click preview page 
+
+",,"HIển thị trang preview page ở SF, sau khi load xong page khoảng 5s sau đó thì hiển thị popup có animation mô tả như sau: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Scale: block A > block B > block C1 > block D. (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến trang SF shop
+
+","Home page
+
+","Hiển thị Home page, sau khi load xong page khoảng 5s sau đó thì hiển thị popup có animation mô tả như sau: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng Scale: block A > block B > block C1 > block D. (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)
+
+",50
+,,,,,,,,,,,,,,,,"Trong wb, tại Layer, click chọn Card drawer
+
+",,"- Webfront: hiển thị popup Cart drawwer có animation được mô tả như sau: Khung popup xuất hiện từ bên phải, sau đó các block trong popup lần lượt hiển thị dạng Scale (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến trang detail 1 product trên SF shop.  
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation: Khung popup xuất hiện từ bên phải, sau đó các block trong popup lần lượt hiển thị dạng Scale (các block thay đổi kích thước, mở rộng theo 1 tỉ lệ nhất định)
+
+",50
+87169,1675,SB_NEWECOM_NP_04,Mobile\_Kiểm tra hiển thị animation popup khi set effects= Fade,0,,"Mobile\_Kiểm tra hiển thị animation popup khi set effects= Fade
+
+","- Chuẩn bị shop có sẵn product: Sherpa blanket và đang publish theme V3.  
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+sb: https://manual-animation-popup.myshopbase.net/admin
+
+
+1. Login dashboard shop, sau đó open web builder, click Switch to mobile view.  
+2. Insert và setting 1 popup:  
+ + Popup name: popup animation none,   
+ + Postion = center - center,   
+ + Trigger = delay time 5s,   
+ + Kéo block vào popup > popup có các block theo thứ tự: block A, block B, block C, block D.  
+- Shop có sẵn popup Cart drawer từ theme template, postion mặc định center - right  
+3. Đóng popup, mở Styling setting, chọn Scroll effects  
+- Toggle Snap to... = OFF
+
+",0,0,0,0,50,25,,0,"Tại Layer, click chọn popup đã setting ở precondition
+
+",,"Webfront hiển thị popup đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Click mở dropdown Effects và chọn icon thứ 2: Fade
+
+",,"- Highlight icon Fade, hiển button preview  
+- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade: block A > block B > block C1 > block D  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"Click btn Preview ở sidebar
+
+",,"- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade: block A > block B > block C1 > block D.  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"- Đóng popup  
+- Click btn Save ở Navigation  
+- Mở lại popup ở Layer
+
+",,"- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade: block A > block B > block C1 > block D.
+
+",50
+,,,,,,,,,,,,,,,,"Trên trình duyệt điện thoại, đi đến trang SF shop
+
+","Home page
+
+","Hiển thị Home page, sau khi load xong page khoảng 5s sau đó thì hiển thị popup có animation mô tả như sau: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade: block A > block B > block C1 > block D.
+
+",50
+,,,,,,,,,,,,,,,,"Trong wb, tại Layer, click chọn Card drawer
+
+",,"- Webfront: hiển thị popup Cart drawwer có animation được mô tả như sau: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade
+
+",50
+,,,,,,,,,,,,,,,,"- Trên trình duyệt điện thoại, đi đến trang detail 1 product trên SF shop.  
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation: Khung popup xuất hiện từ bên phải, sau đó các block trong popup lần lượt hiển thị dạng fade theo thứ tự block từ trên xuống
+
+",50
+87168,1675,SB_NEWECOM_NP_03,Desktop\_Kiểm tra hiển thị animation popup khi set effects= Fade,0,,"Desktop\_Kiểm tra hiển thị animation popup khi set effects= Fade
+
+","- Chuẩn bị shop có sẵn product: Sherpa blanket và đang publish theme V3.  
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+sb: https://manual-animation-popup.myshopbase.net/admin
+
+
+1. Login dashboard shop, sau đó open web builder  
+2. Insert và setting 1 popup:  
+ + Popup name: popup animation none,   
+ + Postion = center - center,   
+ + Trigger = delay time 5s,   
+ + Kéo block vào popup > popup có các block theo thứ tự: block A, block B, block C, block D.  
+- Shop có sẵn popup Cart drawer từ theme template, postion mặc định center - right  
+3. Đóng popup, mở Styling setting, chọn Scroll effects  
+- Toggle Snap to... = OFF
+
+",0,0,0,0,50,25,,0,"Tại Layer, click chọn popup đã setting ở precondition
+
+",,"Webfront hiển thị popup đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Click mở dropdown Effects và chọn icon thứ 2: Fade
+
+",,"- Highlight icon Fade, hiển button preview  
+- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade: block A > block B > block C1 > block D (các block dần xuất hiện một cách mượt mà, nhẹ nhàng)  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"Click btn Preview ở sidebar
+
+",,"- Webfront:  Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade: block A > block B > block C1 > block D.(các block dần xuất hiện một cách mượt mà, nhẹ nhàng)  
+- Phần section trong page phía dưới popup cũng có animation tương tự
+
+",50
+,,,,,,,,,,,,,,,,"- Đóng popup  
+- Click btn Save ở Navigation  
+- Mở lại popup ở Layer
+
+",,"- Webfront: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade: block A > block B > block C1 > block D.(các block dần xuất hiện một cách mượt mà, nhẹ nhàng)
+
+",50
+,,,,,,,,,,,,,,,,"Click preview page 
+
+",,"Hiển thị trang preview page ở SF, sau khi load xong page khoảng 5s sau đó thì hiển thị popup có animation mô tả như sau: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade: block A > block B > block C1 > block D.(các block dần xuất hiện một cách mượt mà, nhẹ nhàng)
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến trang SF shop
+
+","Home page
+
+","Hiển thị Home page, sau khi load xong page khoảng 5s sau đó thì hiển thị popup có animation mô tả như sau:  Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade: block A > block B > block C1 > block D. (các block dần xuất hiện một cách mượt mà, nhẹ nhàng)
+
+",50
+,,,,,,,,,,,,,,,,"Trong wb, tại Layer, click chọn Card drawer
+
+",,"- Webfront: hiển thị popup Cart drawwer có animation được mô tả như sau: Khung popup xuất hiện từ dưới lên, sau đó các block trong popup lần lượt hiển thị dạng fade. (các block dần xuất hiện một cách mượt mà, nhẹ nhàng)
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến trang detail 1 product trên SF shop.  
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation: Khung popup xuất hiện từ bên phải, sau đó các block trong popup lần lượt hiển thị dạng fade theo thứ tự từ trên xuống (các block dần xuất hiện một cách mượt mà, nhẹ nhàng)
+
+",50
+87167,1675,SB_NEWECOM_NP_02,Mobile\_Kiểm tra hiển thị animation popup khi set effects= None,0,,"Mobile\_Kiểm tra hiển thị animation popup khi set effects= None
+
+","- Chuẩn bị shop có sẵn product: Sherpa blanket và đang publish theme V3.  
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+sb: https://manual-animation-popup.myshopbase.net/admin
+
+
+1. Login dashboard shop, sau đó open web builder, click Switch to mobile view  
+
+2. Insert và setting 1 popup:  
+
+ + Popup name: popup animation none,   
+
+ + Postion = center - center,   
+
+ + Trigger = delay time 5s,   
+
+ + Kéo block vào popup > popup có các block theo thứ tự: block A, block B, block C, block D.  
+
+- Shop có sẵn popup Cart drawer từ theme template, postion mặc định center - right  
+
+3. Đóng popup, mở Styling setting, chọn Scroll effects  
+
+- Toggle Snap to... = OFF
+
+",0,0,0,0,50,25,,0,"Click mở dropdown Effects và chọn None
+
+",,"Highlight None, không có button preview
+
+",50
+,,,,,,,,,,,,,,,,"Tại Layer, click chọn popup đã setting ở precondition
+
+","popup ở vị trí: center - center
+
+","- Webfront hiển thị cả khối popup có animation xuất hiện từ dưới lên như link demo: https://test-animation-df834c.webflow.io/ chọn Open popup.
+
+",50
+,,,,,,,,,,,,,,,,"Trên trình duyệt điện thoại, mở SF shop
+
+","Test với các thiết bị: IOS, Android
+
+","Hiển thị cả khối popup có animation xuất hiện từ dưới lên ở SF như link demo: https://test-animation-df834c.webflow.io/ chọn Open popup.
+
+",50
+,,,,,,,,,,,,,,,,"-  Trong WB, setting postion popup = center - left.   
+
+- Click btn Save, đóng popup và bật lại popup ở Layer
+
+",,"- Webfront hiển thị cả khối popup có animation xuất hiện từ bên trái.
+
+",50
+,,,,,,,,,,,,,,,,"Trên trình duyệt điện thoại, mở SF shop
+
+","Test với các thiết bị: IOS, Android
+
+","Hiển thị cả khối popup có animation xuất hiện từ bên trái.
+
+",50
+,,,,,,,,,,,,,,,,"- Trong WB, setting postion popup = center - right.   
+
+- Click btn Save, đóng popup và bật lại popup ở Layer
+
+",,"- Webfront hiển thị cả khối popup có animation xuất hiện từ bên phải, tương tự như link demo: https://test-animation-df834c.webflow.io/ chọn open Cart Indraw
+
+",50
+,,,,,,,,,,,,,,,,"Trên trình duyệt điện thoại, mở SF shop
+
+","Test với các thiết bị: IOS, Android
+
+","Hiển thị cả khối popup có animation xuất hiện từ bên phải, tương tự như link demo: https://test-animation-df834c.webflow.io/  chọn open Cart Indraw 
+
+",50
+,,,,,,,,,,,,,,,,"- Trong WB, setting postion popup = top và không turn off toggle Push page down.   
+
+- Click btn Save, đóng popup và bật lại popup ở Layer
+
+","lần lượt test khi set popup với các vị trí popup: top - center; top - left, top - right
+
+","- Webfront hiển thị cả khối popup có animation xuất hiện từ trên xuống.
+
+",50
+,,,,,,,,,,,,,,,,"Trên trình duyệt điện thoại, mở SF shop
+
+","Test với các thiết bị: IOS, Android
+
+","Hiển thị cả khối popup có animation xuất hiện từ trên xuống
+
+",50
+,,,,,,,,,,,,,,,,"- Trong WB, turn on toggle Push page down.  
+
+- Click btn Save, đóng popup và bật lại popup ở Layer
+
+","lần lượt test khi set popup với các vị trí popup: top - center; top - left, top - right
+
+","- Webfront hiển thị cả khối popup có animation xuất hiện từ trên xuống.
+
+",50
+,,,,,,,,,,,,,,,,"Trên trình duyệt điện thoại, mở SF shop
+
+","Test với các thiết bị: IOS, Android
+
+","Hiển thị cả khối popup có animation xuất hiện từ trên xuống
+
+",50
+,,,,,,,,,,,,,,,,"- Setting postion popup = bottom.   
+
+- Click btn Save, đóng popup và bật lại popup ở Layer
+
+","lần lượt test khi set popup với các vị trí popup: bottom - center; bottom - left, bottom - right
+
+","- Webfront hiển thị cả khối popup có animation xuất hiện  từ dưới lên.
+
+",50
+,,,,,,,,,,,,,,,,"Trên trình duyệt điện thoại, mở SF shop
+
+","Test với các thiết bị: IOS, Android
+
+","Hiển thị cả khối popup có animation xuất hiện từ dưới lên
+
+",50
+,,,,,,,,,,,,,,,,"Trong WB, tại Layer, click chọn Card drawer
+
+",,"- Webfront hiển thị popup Cart drawer có animation xuất hiện từ bên phải, tương tự như link demo: https://test-animation-df834c.webflow.io/ chọn open Cart Indraw
+
+",50
+,,,,,,,,,,,,,,,,"- Trên trình duyệt điện thoại, đi đến trang detail 1 product trên SF shop.  
+
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation xuất hiện từ bên phải, tương tự như link demo: https://test-animation-df834c.webflow.io/  chọn open Cart Indraw 
+
+",50
+,,,,,,,,,,,,,,,,"- Trong WB, setting postion popup Cart drawer = center - left.   
+
+- Click btn Save, đóng popup Cart drawer và bật lại popup ở Layer
+
+",,"- Webfront hiển thị popup Cart drawer có animation xuất hiện từ bên trái.
+
+",50
+,,,,,,,,,,,,,,,,"- Trên trình duyệt điện thoại, đi đến trang detail 1 product trên SF shop.  
+
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation xuất hiện từ bên trái, 
+
+",50
+,,,,,,,,,,,,,,,,"- Trong WB, setting postion popup Cart drawer = center - center.   
+
+- Click btn Save, đóng popup Cart drawer và bật lại popup ở Layer
+
+",,"- Webfront hiển thị popup Cart drawer có animation xuất hiện từ dưới lên, vị trí popup cart drawer: ở giữa viewport
+
+",50
+,,,,,,,,,,,,,,,,"- Trên trình duyệt điện thoại, đi đến trang detail 1 product trên SF shop.  
+
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation xuất hiện từ dưới lên, vị trí popup cart drawer: ở giữa viewport
+
+",50
+87166,1675,SB_NEWECOM_NP_01,Desktop\_Kiểm tra hiển thị animation popup khi set effects = None,0,,"Desktop\_Kiểm tra hiển thị animation popup khi set effects = None
+
+","- Chuẩn bị shop có sẵn product: Sherpa blanket và đang publish theme V3.  
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+sb: https://manual-animation-popup.myshopbase.net/admin
+
+
+1. Login dashboard shop, sau đó open web builder  
+2. Insert và setting 1 popup:  
+ + Popup name: popup animation none,   
+ + Postion = center - center,   
+ + Trigger = delay time 5s,   
+ + Kéo block vào popup > popup có các block theo thứ tự: block A, block B, block C, block D.  
+- Shop có sẵn popup Cart drawer từ theme template, postion mặc định center - right  
+3. Đóng popup, mở Styling setting, chọn Scroll effects  
+- Toggle Snap to... = OFF
+
+",0,0,0,0,50,25,,0,"Click mở dropdown Effects và chọn None
+
+",,"Highlight None, không có button preview
+
+",50
+,,,,,,,,,,,,,,,,"Tại Layer, click chọn popup đã setting ở precondition
+
+","popup ở vị trí: center - center
+
+","- Webfront hiển thị cả khối popup có animation xuất hiện từ dưới lên như link demo: <https://test-animation-df834c.webflow.io/>  chọn Open popup.  
+- Preview page: hiển thị cả khối popup có animation xuất hiện từ dưới lên ở trang preview như link demo: https://test-animation-df834c.webflow.io/ chọn Open popup.  
+- SF: hiển thị cả khối popup có animation xuất hiện từ dưới lên ở SF như link demo: https://test-animation-df834c.webflow.io/ chọn Open popup
+
+",50
+,,,,,,,,,,,,,,,,"- Setting postion popup = center - left.   
+- Click btn Save, đóng popup và bật lại popup ở Layer
+
+",,"- Webfront hiển thị cả khối popup có animation xuất hiện từ bên trái.  
+- Preview page: hiển thị cả khối popup có animation xuất hiện từ bên trái.  
+- SF: hiển thị cả khối popup có animation xuất hiện từ bên trái.
+
+",50
+,,,,,,,,,,,,,,,,"- Setting postion popup = center - right.   
+- Click btn Save, đóng popup và bật lại popup ở Layer
+
+",,"- Webfront hiển thị cả khối popup có animation xuất hiện từ bên phải, tương tự như link demo: https://test-animation-df834c.webflow.io/ chọn open Cart Indraw  
+- Preview page: hiển thị cả khối popup có animation xuất hiện từ bên phải, tương tự như link demo: https://test-animation-df834c.webflow.io/  chọn open Cart Indraw  
+- SF: hiển thị cả khối popup có animation xuất hiện từ bên phải, tương tự như link demo: https://test-animation-df834c.webflow.io/  chọn open Cart Indraw 
+
+",50
+,,,,,,,,,,,,,,,,"- Setting postion popup = top và không turn off toggle Push page down.   
+- Click btn Save, đóng popup và bật lại popup ở Layer
+
+","lần lượt test khi set popup với các vị trí popup: top - center; top - left, top - right
+
+","- Webfront hiển thị cả khối popup có animation xuất hiện từ trên xuống.  
+- Preview page: hiển thị cả khối popup có animation xuất hiện từ trên xuống  
+- SF: hiển thị cả khối popup có animation xuất hiện từ trên xuống
+
+",50
+,,,,,,,,,,,,,,,,"- Turn on toggle Push page down.  
+- Click btn Save, đóng popup và bật lại popup ở Layer
+
+","lần lượt test khi set popup với các vị trí popup: top - center; top - left, top - right
+
+","- Webfront hiển thị cả khối popup có animation xuất hiện từ trên xuống.  
+- Preview page:  hiển thị cả khối popup có animation xuất hiện từ trên xuống  
+- SF: hiển thị cả khối popup có animation xuất hiện từ trên xuống
+
+",50
+,,,,,,,,,,,,,,,,"- Setting postion popup = bottom.   
+- Click btn Save, đóng popup và bật lại popup ở Layer
+
+","lần lượt test khi set popup với các vị trí popup: bottom - center; bottom - left, bottom - right
+
+","- Webfront hiển thị cả khối popup có animation xuất hiện  từ dưới lên.  
+- Preview page: hiển thị cả khối popup có animation xuất hiện từ dưới lên  
+- SF: hiển thị cả khối popup có animation xuất hiện từ dưới lên
+
+",50
+,,,,,,,,,,,,,,,,"Tại Layer, click chọn Card drawer
+
+",,"- Webfront hiển thị popup Cart drawer có animation xuất hiện từ bên phải, tương tự như link demo: https://test-animation-df834c.webflow.io/ chọn open Cart Indraw
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến trang detail 1 product trên SF shop.  
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation xuất hiện từ bên phải, tương tự như link demo: https://test-animation-df834c.webflow.io/  chọn open Cart Indraw 
+
+",50
+,,,,,,,,,,,,,,,,"- Trong WB, setting postion popup Cart drawer = center - left.   
+- Click btn Save, đóng popup Cart drawer và bật lại popup ở Layer
+
+",,"- Webfront hiển thị popup Cart drawer có animation xuất hiện từ bên trái.
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến trang detail 1 product trên SF shop.  
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation xuất hiện từ bên trái, 
+
+",50
+,,,,,,,,,,,,,,,,"- Trong WB, setting postion popup Cart drawer = center - center.   
+- Click btn Save, đóng popup Cart drawer và bật lại popup ở Layer
+
+",,"- Webfront hiển thị popup Cart drawer có animation xuất hiện từ dưới lên, vị trí popup cart drawer: ở giữa viewport
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến trang detail 1 product trên SF shop.  
+- Add to card product
+
+","product: Sherpa blanket
+
+","Hiển thị popup Cart drawer có animation xuất hiện từ dưới lên, vị trí popup cart drawer: ở giữa viewport
+
+",50
+79509,1675,SB_WEB_BUILDER_LB_BB_21,[Mobile] Tab setting\_Check setting button với action = Close current popup,0,,"[Mobile] Tab setting\_Check setting button với action = Close current popup
+
+","env dev:   
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6  
+- shop: web-builder-popup.myshopbase.net/admin    
+  
+env prod:  
+- [trangle@beeketing.net](mailto:trangle@beeketing.net) / trang14021998  
+- shop sb: https://ne-sb-prod.onshopbase.com/admin  
+- shop pb: https://ne-pb-prod.onshopbase.com/admin  
+- shop plb: https://ne-plb-prod.onshopbase.com/admin  
+- shop creator: https://sb-creator-prod.onshopbase.com/admin
+
+
+1. Login on dashboard shop -> click Webssite ở menu sidebar  >> Pages  
+2. Tại màn hình Page List, click button Customize 1 page (page Privacy Policy),  
+-> insert và tạo popup A không có overlay, customer trigger = All customer, trigger hiện popup A là Delay time = 3s.  
+-> insert block button 1 trong popup A.  
+3. Trên thanh bar, click Switch to mobile view -> Màn hình preview chuyển sang chế độ view mobile.  
+4. Popup được setup sẵn có 1 button bên trong, label ""Close popup"", action ""Close current popup""
+
+",1,1,0,0,50,268,136,0,"Kiểm tra chức năng button close popup ở trên SF mobile:  
+1. Trên trình duyệt điện thoại, mở SF của shop sang tab mới, đi đến trang vừa mới customize -> đợi 3s sau khi load xong page để hiện popup A  
+2. Click button Close trong popup
+
+","page: Home page
+
+","1. Hiển thị popup A. Trong popup A hiển thị button có icon X, label Close.  
+2. Đóng popup A
+
+",50
+79508,1675,SB_WEB_BUILDER_LB_BB_20,[Mobile] Tab setting\_Check setting button với action = Open a pop-up,0,,"[Mobile] Tab setting\_Check setting button với action = Open a pop-up
+
+","env dev:   
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6  
+- shop: web-builder-popup.myshopbase.net/admin    
+  
+env prod:  
+- [trangle@beeketing.net](mailto:trangle@beeketing.net) / trang14021998  
+- shop sb: https://ne-sb-prod.onshopbase.com/admin  
+- shop pb: https://ne-pb-prod.onshopbase.com/admin  
+- shop plb: https://ne-plb-prod.onshopbase.com/admin  
+- shop creator: https://sb-creator-prod.onshopbase.com/admin
+
+
+1. Login on dashboard shop -> click Webssite ở menu sidebar  >> Pages  
+2. Tại màn hình Page List, click button Customize 1 page (page Privacy Policy).  
+-> insert lần lượt 4 block button trong đó: button A, B thuộc section 1, button C,D vào section 2.  
+-> insert và tạo 4 popup: trong đó popup X, Y, Z, H ở trạng thái Show.  
+  
+Popup X có overlay (opacity = 100%)  
+popup Y có overlay (opacity 80%)  
+popup Z không có overlay (opacity 0%)  
+popup H có overlay (opacity 0%)  
+các popup đều được setting Customer trigger = All customer, Trigger = Mouse click  
+  
+
+
+
+- Setting button A trong section 1:  
++ Label = Button A  
++ Action = Open a pop-up  
++ Pop-up = popup X
+
+
+- Setting button B trong section 1:  
++ Label = Button B   
++ Action = Open a pop-up  
++ Pop-up = popup Y
+
+
+- Setting button C trong section 2:  
++ Label = Button C   
++ Action = Open a pop-up  
++ Pop-up = popup Z
+
+
+- Setting button D trong section 2:  
++ Label = Button D   
++ Action = Open a pop-up  
++ Pop-up = popup H  
+  
+- Chuyển sang chế độ mobile view
+
+",1,0,0,0,50,268,136,0,"Kiểm tra hoạt động của các button khi preview page on new tab:  
+1. Click vào button A  -> click button X ở góc phải phía trên popup  
+2. Click vào button C   
+3. Click vào button B   
+4. Click vào button D 
+
+",,"1. Hiển thị popup X -> đóng popup  
+2. Hiển thị popup Z (không có overlay), có thể tương tác với các nội dung khác trên page.  
+3. Hiển thị popup Y có overlay và nằm phía bên trên popup Z, không thể tương tác với các nội dung khác của page.  
+4. Hiển thị popup H không có overlay
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra hoạt động của các button khi view page ở SF:  
+1. Mở SF của shop, đi đến trang vừa mới customize -> click button D  > click button X  
+2. Click vào button A -> click button X ở góc phải phía trên popup.  
+3. Click vào button C   
+4. Click vào button B 
+
+",,"1. Hiển thị popup H không có overlay.-> click btn X thì tắt popup H.  
+2. Hiển thị popup X có overlay, không thể tương tác với các nội dung khác của page  
+3. Hiển thị popup Z (không có overlay), có thể tương tác với các nội dung khác trên page.  
+4. Hiển thị popup Y có overlay và nằm phía bên trên popup Z, không thể tương tác với các nội dung khác của page.
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra hoạt động của button khi đã xóa popup:  
+1. Tại tab web-builder đang setting block button, xóa popup Y -> click button Save   
+2. Click icon preview trên thanh bar -> click button B -> kiểm tra hiển thị popup Y  
+3. Click vào button A  -> click button X ở góc phải phía trên popup.
+
+",,"2. Không có action gì xảy ra  
+  
+3. Hiển thị popup X có overlay, không thể tương tác với các nội dung khác của page
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra hoạt động của button khi đã ẩn popup:  
+1. Tại tab web-builder đang setting block button, hide popup H -> click button Save.  
+2. Click icon preview trên thanh bar -> click button D -> kiểm tra hiển thị popup H  
+3. Mở SF của shop, đi đến trang vừa mới customize -> click button D   
+4. Click vào button A -> click button X ở góc phải phía trên popup.
+
+",,"2. Không có gì xảy ra, không hiển thị popup H.  
+3. Không có gì xảy ra, không hiển thị popup H.  
+4. Hiển thị popup X có overlay, không thể tương tác với các nội dung khác của page
+
+",50
+79507,1675,SB_WEB_BUILDER_LB_BB_19,Tab setting\_Check setting button với action = Close current popup,0,,"Tab setting\_Check setting button với action = Close current popup
+
+","env dev:   
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6  
+- shop: web-builder-popup.myshopbase.net/admin    
+  
+env prod:  
+- [trangle@beeketing.net](mailto:trangle@beeketing.net) / trang14021998  
+- shop sb: https://ne-sb-prod.onshopbase.com/admin  
+- shop pb: https://ne-pb-prod.onshopbase.com/admin  
+- shop plb: https://ne-plb-prod.onshopbase.com/admin  
+- shop creator: https://sb-creator-prod.onshopbase.com/admin
+
+
+1. Login on dashboard shop -> click Webssite ở menu sidebar  >> Pages  
+2. Tại màn hình Page List, click button Customize 1 page (page Privacy Policy),  
+-> insert và tạo popup A không có overlay, customer trigger = All customer, trigger hiện popup A là Delay time = 3s.  
+-> insert block button 1 trong popup A.
+
+",1,0,0,0,50,268,136,0,"Setting block button 1:  
+1. Ở màn preview, click block button 1  
+2. Chọn tab setting trên sidebar.  
++ Chọn Icon.  
++ Nhập Label button.  
++ Click Button Action chọn Close current popup  
+-> kiểm tra hiển thị icon và label trên block button ở màn preview
+
+","- Icon: X  
+- Label: Close  
+- Button Action: Close current popup
+
+","1. Hiển thị block setting ở sidebar  
+2. Ở màn preview, hiển thị đúng icon X và text Close trên block button 1
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra chức năng button close popup ở trang preview on new tab:  
+1. Click button save > click icon preview trên thanh bar -> kiểm tra hiển thị button Close trong popup.  
+2. Click vào button Close trong popup -> kiểm tra tắt popup
+
+",,"1. Mở trang preview sang tab mới, sau khi load xong page thì 3s sau hiển thị popup A. Trong popup A hiển thị button có icon X, label Close.  
+2. Đóng popup A
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra chức năng button close popup ở trên SF:  
+1. Mở SF của shop sang tab mới, đi đến trang vừa mới customize -> đợi 3s sau khi load xong page để hiện popup A  
+2. Click button Close trong popup
+
+","page Privacy Policy: https://{domain}/pages/privacy-policy? 
+
+","1. Hiển thị popup A. Trong popup A hiển thị button có icon X, label Close.  
+2. Đóng popup A
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra chức năng của button sau khi dịch chuyển vị trí khỏi popup:  
+1. Tại tab đang setting block button ở web-builder, edit vị trí button ra khỏi popup A   
+2. Thay đổi overlay popup A về 0 -> click button save  
+3. Click icon preview trên thanh bar, đợi 3s sau khi load xong page để hiện popup A -> click button Close -> kiểm tra đóng popup.  
+4. Mở SF của shop sang tab mới, đi đến trang vừa mới customize -> đợi 3s sau khi load xong page để hiện popup A -> click button Close -> kiểm tra đóng popup
+
+","page Privacy Policy: https://{domain}/pages/privacy-policy? 
+
+","1. Cho phép thay đổi vị trí của button ra khỏi popup.  
+2. Không còn overlay quanh popup nữa  
+3. Không có action gì xảy ra, popup vẫn mở.  
+4. Không có action gì xảy ra, popup vẫn mở.
+
+",50
+79506,1675,SB_WEB_BUILDER_LB_BB_18,Tab setting\_Check setting button với action = Open a pop-up,0,,"Tab setting\_Check setting button với action = Open a pop-up
+
+","env dev:   
+- account: shopbase1@beeketing.net / F|0cGtp4dQL-&s6  
+- shop: web-builder-popup.myshopbase.net/admin    
+env prod:  
+- [trangle@beeketing.net](mailto:trangle@beeketing.net) / trang14021998  
+- shop sb: https://ne-sb-prod.onshopbase.com/admin  
+- shop pb: https://ne-pb-prod.onshopbase.com/admin  
+- shop plb: https://ne-plb-prod.onshopbase.com/admin  
+- shop creator: https://sb-creator-prod.onshopbase.com/admin
+
+
+1. Login on dashboard shop -> click Webssite ở menu sidebar  >> Pages  
+2. Tại màn hình Page List, click button Customize 1 page (page Privacy Policy).  
+-> insert lần lượt 4 block button trong đó: button A, B thuộc section 1, button C,D vào section 2.  
+-> insert và tạo 4 popup: trong đó popup X, Y, Z, H ở trạng thái Show.  
+  
+Popup X có overlay (opacity = 100%)  
+popup Y có overlay (opacity 80%)  
+popup Z không có overlay (opacity 0%)  
+popup H có overlay (opacity 0%)  
+các popup đều được setting Customer trigger = All customer, Trigger = Mouse click  
+  
+
+
+
+- Setting button A trong section 1:  
++ Label = Button A  
++ Action = Open a pop-up  
++ Pop-up = popup X
+
+
+- Setting button B trong section 1:  
++ Label = Button B   
++ Action = Open a pop-up  
++ Pop-up = popup Y
+
+
+- Setting button C trong section 2:  
++ Label = Button C   
++ Action = Open a pop-up  
++ Pop-up = popup Z
+
+
+- Setting button D trong section 2:  
++ Label = Button D   
++ Action = Open a pop-up  
++ Pop-up = popup H
+
+",1,0,0,0,50,268,136,0,"Kiểm tra hoạt động của các button khi preview page on new tab:  
+1. Click vào button A  -> click button X ở góc phải phía trên popup  
+2. Click vào button C   
+3. Click vào button B   
+4. Click vào button D 
+
+",,"1. Hiển thị popup X -> đóng popup  
+2. Hiển thị popup Z (không có overlay), có thể tương tác với các nội dung khác trên page.  
+3. Hiển thị popup Y có overlay và nằm phía bên trên popup Z, không thể tương tác với các nội dung khác của page.  
+4. Hiển thị popup H không có overlay
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra hoạt động của các button khi view page ở SF:  
+1. Mở SF của shop, đi đến trang vừa mới customize -> click button D  > click button X  
+2. Click vào button A -> click button X ở góc phải phía trên popup.  
+3. Click vào button C   
+4. Click vào button B 
+
+","page: Home page
+
+","1. Hiển thị popup H không có overlay.-> click btn X thì tắt popup H.  
+2. Hiển thị popup X có overlay, không thể tương tác với các nội dung khác của page  
+3. Hiển thị popup Z (không có overlay), có thể tương tác với các nội dung khác trên page.  
+4. Hiển thị popup Y có overlay và nằm phía bên trên popup Z, không thể tương tác với các nội dung khác của page.
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra hoạt động của button khi đã xóa popup:  
+1. Tại tab web-builder đang setting block button, xóa popup Y -> click button Save   
+2. Click icon preview trên thanh bar -> click button B -> kiểm tra hiển thị popup Y  
+3. Click vào button A  -> click button X ở góc phải phía trên popup.
+
+","page: Home page
+
+","2. Không có action gì xảy ra  
+  
+3. Hiển thị popup X có overlay, không thể tương tác với các nội dung khác của page
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra hoạt động của button khi đã ẩn popup:  
+1. Tại tab web-builder đang setting block button, hide popup H -> click button Save.  
+2. Click icon preview trên thanh bar -> click button D -> kiểm tra hiển thị popup H  
+3. Mở SF của shop, đi đến trang vừa mới customize -> click button D   
+4. Click vào button A -> click button X ở góc phải phía trên popup.",,"2. Không có gì xảy ra, không hiển thị popup H.  
+3. Không có gì xảy ra, không hiển thị popup H.  
+4. Hiển thị popup X có overlay, không thể tương tác với các nội dung khác của page",50

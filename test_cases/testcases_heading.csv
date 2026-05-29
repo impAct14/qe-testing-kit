@@ -1,0 +1,35 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check setting mặc định khi add block Heading vào section,,,Check setting mặc định khi add block Heading vào section,Shop add theme website builder. Đã add section.,,,,,,,,,Drag and drop block Heading.,"Content: ""Edit your title here""","Nội dung: ""Edit your title here"".",
+,,,,,,,,,,,,,,,,Check content mặc định và các trị số Sidebar.,,"Sidebar: Width/Height = Auto, Opacity = 100, Border/Shadow = None, Padding/Margin = 0.",
+,,,Check bảo mật XSS và render mã HTML qua Code View,,,Check bảo mật XSS và render mã HTML qua Code View,Đã add block Heading.,,,,,,,,,"1. Mở Code View trong Editor.
+2. Nhập mã script và các thẻ HTML đặc biệt.
+3. Save và check ngoài SF.","Data: ""<script>alert(1)</script><mark>Text</mark>""","Mã script bị loại bỏ hoặc render dạng text, thẻ <mark> hiển thị đúng format highlight.",
+,,,Check thiết lập Background (Màu và Ảnh) cho block,,,Check thiết lập Background (Màu và Ảnh) cho block,Đã add block Heading.,,,,,,,,,"1. Chọn màu nền có Opacity 50%.
+2. Upload ảnh nền.
+3. Check hiển thị layer màu và ảnh.","Color: Blue, Image: bg.jpg","Ảnh nền hiển thị. Nếu ảnh có khoảng trống hoặc trong suốt, màu nền xanh sẽ hiển thị phía dưới.",
+,,,"Check thiết lập Border, Radius và Shadow trong Sidebar",,,"Check thiết lập Border, Radius và Shadow trong Sidebar",Đã add block Heading.,,,,,,,,,"1. Set Border: Solid, 2px, Red.
+2. Set Radius: 20px.
+3. Set Shadow: Strong.",,Block Heading hiển thị viền đỏ bo góc và có bóng đổ đổ xuống đúng như setting.,
+,,,Check căn lề (Align) từ Sidebar,,,Check căn lề (Align) từ Sidebar,Đã add block Heading.,,,,,,,,,"1. Click chọn các icon Align Left, Center, Right trong Sidebar.",,Toàn bộ khối text trong block dịch chuyển theo hướng tương ứng.,
+,,,Check tính năng Duplicate (Nhân bản) block Heading,,,Check tính năng Duplicate (Nhân bản) block Heading,Đã add block Heading và nhập nội dung custom.,,,,,,,,,"1. Click icon Duplicate trên Quickbar.
+2. Check content và setting của block mới.","Content: ""Custom Title""","Block mới được sinh ra ngay phía dưới, giữ nguyên nội dung ""Custom Title"" và toàn bộ style của block gốc.",
+,,,Check tính năng Hide/Show (Ẩn/Hiện) block Heading,,,Check tính năng Hide/Show (Ẩn/Hiện) block Heading,Đã add block Heading.,,,,,,,,,Click icon Eye (Hide) trên Quickbar.,,Khi ẩn: Block biến mất ngoài SF nhưng vẫn thấy mờ trong Editor.,
+,,,,,,,,,,,,,,,,Save và check ngoài SF.,,Khi hiện: Block hiển thị bình thường.,
+,,,,,,,,,,,,,,,,Bật lại Eye (Show) và check lại.,,,
+,,,Check tự động xuống dòng và thay đổi chiều cao (Responsive Height),,,Check tự động xuống dòng và thay đổi chiều cao (Responsive Height),Đã add block Heading.,,,,,,,,,"1. Nhập text dài.
+2. Co giãn chiều ngang block bằng handle.
+3. Check chiều cao block và layer cha.",,Text xuống dòng theo border. Chiều cao block và section tự động tăng để chứa hết text.,
+,,,Check dán nội dung từ clipboard (Strip format & images),,,Check dán nội dung từ clipboard (Strip format & images),Đã add block Heading.,,,,,,,,,Copy text kèm ảnh từ website khác.,,Ảnh bị loại bỏ.,
+,,,,,,,,,,,,,,,,Dán vào block Heading.,,"Format cũ bị xóa, text nhận font style hiện tại của Heading.",
+,,,Check chèn và hiển thị Variable (Biến số),,,Check chèn và hiển thị Variable (Biến số),Shop có biến {{shop.name}}.,,,,,,,,,"1. Nhập ""Welcome to {{shop.name}}"".
+2. Save và check ngoài Storefront.",,"Ngoài SF hiển thị tên thật của Shop (VD: ""Welcome to MyStore"").",
+,,,Check thao tác Move Up/Down (Di chuyển vị trí),,,Check thao tác Move Up/Down (Di chuyển vị trí),Đã add nhiều block trong 1 section.,,,,,,,,,"1. Chọn block Heading, click mũi tên Up/Down trên Quickbar.",,Vị trí của block Heading thay đổi thứ tự so với các block khác trong cùng section.,
+,,,Check tính năng Remove Format và Backcolor trong Editor,,,Check tính năng Remove Format và Backcolor trong Editor,Đã add block Heading.,,,,,,,,,Tô màu nền cho text (Backcolor).,Data: Yellow backcolor,Text có highlight vàng.,
+,,,,,,,,,,,,,,,,Click 'Remove format'.,,"Sau khi remove: Text trở về màu mặc định, mất highlight.",
+,,,Check đồng bộ Tag SEO khi đổi Font Style trên Desktop vs Mobile,,,Check đồng bộ Tag SEO khi đổi Font Style trên Desktop vs Mobile,Đã add block Heading.,,,,,,,,,"1. Desktop: Đổi sang Heading 2 (thẻ h2).
+2. Mobile: Đổi sang Paragraph 1.
+3. Check thẻ tag HTML.",,Desktop: h2. Mobile: Vẫn là thẻ h2 (Style đổi nhưng Tag không đổi trên mobile).,
+,,,Check thiết lập Padding và Margin,,,Check thiết lập Padding và Margin,Đã add block Heading.,,,,,,,,,"1. Nhập giá trị Padding và Margin (trái, phải, trên, dưới).
+2. Quan sát khoảng cách trong Editor.","Padding: 20, Margin: 30",Block tạo khoảng trống bên trong (Padding) và khoảng cách với các block xung quanh (Margin) chính xác.,
+,,,Check hiển thị Hyperlink và Interaction Animation,,,Check hiển thị Hyperlink và Interaction Animation,Đã add block Heading.,,,,,,,,,"1. Gắn link cho 1 từ.
+2. Ra SF hover vào từ đó.",Link: /collections/all,"Hiện underline animation chạy từ trái qua phải khi hover, và ẩn đi từ phải qua trái khi hover out.",

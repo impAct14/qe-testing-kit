@@ -1,0 +1,448 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+80129,1553,SB_WEB_BUILDER_LB_BL_QT_01,Inser panel\\\_ Verify hiển thị UI default khi add block quantity,1,268,"Inser panel\_ Verify hiển thị UI default khi add block quantity
+
+","- Shop: https://sbase-production.onshopbase.com/  
+
+
+- Acc: hoanguyen3@beeketing.net / Hoa1510@   
+
+
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Product: Test block Quantity selector   
+
+
+- Đã add blank section
+
+
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=17889-304250&t=7JbWE9Q5yoLTBRTn-4
+
+",1,1,0,0,1,42,,0,,,"Hiển thị drawer Insert block
+
+",50
+,,,,,,,,,,,,,,,," Click add block Quantity trong blank section
+
+",,"Hiển thị block ở vị trí vừa add block + hiển thị setting block bên sidebar:
+
+
+- Bên tab Content: Data source auto connect đến current product, hiển thị tooltip {{Product Name}}
+
+
+- Bên Design:    
+
+
++ Size: default M (3 size S, M, L)    
+
+
++ Common setting của 1 block:    
+
+
+Align: Left    
+
+
+Width: 112 px    
+
+
+Background = none    
+
+
+Border = Small, Color 5, opacity 0.2    
+
+
+Opacity = 100    
+
+
+Radius = 0    
+
+
+Shadow = none    
+
+
+Padding = 0,0,0,0    
+
+
+Margin = 0,0,0,0    
+
+
+  
+
+
+State: Stepper
+
+
+Note color:     
+
+
+Default:     
+
+
+text color: màu 5     
+
+
+icon color: màu 5     
+
+
+background color: #FFF     
+
+
+border color: màu 5, opacity 0.2    
+
+
+  
+
+
+Hover:     
+
+
+text color: màu 5     
+
+
+icon color: màu 5     
+
+
+background color: #FFF     
+
+
+border color: màu 5, opacity 0.4     
+
+
+  
+
+
++ Size S: 40 px, M: 48 px, L: 56 px  
+
+
+- Hiển thị preview tương ứng với các setting, giá trị default = 1  <https://imgur.com/w5TIcGq>
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+84806,1553,SB_WEB_BUILDER_LB_BL_QT_07,Verify chỉnh sửa setting Quick bar của block,1,268,"Verify chỉnh sửa setting Quick bar của block
+
+","- Shop: https://sbase-production.onshopbase.com/  
+
+
+- Acc: hoanguyen3@beeketing.net / Hoa1510@   
+
+
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block quantity"" và add block Quantity  
+
+
+- Đi đến màn WB chỉnh sửa block quantity    
+
+
+- Đi đến web front của product đang edit
+
+
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=17889-304250&t=7JbWE9Q5yoLTBRTn-4
+
+",1,1,0,0,2,42,,0,"Click vào block, click duplicate (hoặc Ctrl+D)
+
+",,"Block được duplicate đúng giá trị đang hiển thị, preview và SF hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, click Hide
+
+",,"Block được ẩn đi, preview và Sf hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Action Bar -> Layer -> Section chứa block -> Click hiển thị lại block
+
+",,"Block hiển thị ra, preview và Sf hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, Delete
+
+",,"Block bị xóa mất đi, preview và SF hiển thị tương ứng
+
+",50
+80131,1553,SB_WEB_BUILDER_LB_BL_QT_03,Verify chỉnh sửa tab design của block Quantity,1,268,"Verify chỉnh sửa tab design của block Quantity
+
+","- Shop: https://sbase-production.onshopbase.com/  
+
+
+- Acc: hoanguyen3@beeketing.net / Hoa1510@   
+
+
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page 
+
+
+ 
+
+
+- Đi đến web front của product đang edit
+
+
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=17889-304250&t=7JbWE9Q5yoLTBRTn-4
+
+",1,1,0,0,3,42,,0,Add block  Quantity trong blank section,,Block được add vào webfront,1
+,,,,,,,,,,,,,,,,"Chỉnh sửa setting text color và size 
+
+","Color: Red  
+
+
+Size S,M,L
+
+","Tại preview và webfront của product hiển thị block quantity với màu của text là màu đỏ với các kích thước Height: lần lượt là: 40px, 48 px, 56 px tương ứng  
+
+",50
+,,,,,,,,,,,,,,,,"Edit các common setting của 1 block theo input data   
+
+","Data table: https://docs.google.com/spreadsheets/d/1sfpZnjgKDzF\_uxH8r\_loziBGOQVLTgp1/edit#gid=829793137
+
+","Tại preview và webfront preview hiển thị tương ứng các thay đổi vừa setting trong sidebar
+
+",50
+84807,1553,SB_WEB_BUILDER_LB_BL_QT_08,Verify resize width của block quantity,1,268,"Verify resize width của block quantity
+
+","- Shop: https://sbase-production.onshopbase.com/  
+
+
+- Acc: hoanguyen3@beeketing.net / Hoa1510@   
+
+
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block quantity"" và add block Quantity  
+
+
+- Đi đến màn WB chỉnh sửa block quantity    
+
+
+- Đi đến web front của product đang edit
+
+
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=17889-304250&t=7JbWE9Q5yoLTBRTn-4
+
+",1,1,0,0,4,42,,0,"Resize giảm width của block
+
+",,"Min width = 112px, **khi resize nhỏ hơn 112px thì clip content.**    
+
+
+Chỉ resize được width     
+
+
+**Note: Khi clip content thì setting shadow sẽ không work đúng vì không thể active đồng thời min-width và shadow**\*
+
+",50
+,,,,,,,,,,,,,,,,"Resize tăng width của block
+
+","1. Width = 200  
+
+
+2. Width = 400
+
+","- Chỉ resize được width     
+
+
+- Hiển thị preview thay đổi width tương ứng    
+
+
+- Webfront thay đổi tương ứng setting trong web builder 
+
+",50
+84808,1553,SB_WEB_BUILDER_LB_BL_QT_09,Verify chỉnh sửa giá trị quantity và thực hiện Add to cart,1,268,"Verify chỉnh sửa giá trị quantity và thực hiện Add to cart
+
+","- Shop: https://sbase-production.onshopbase.com/  
+
+
+- Acc: hoanguyen3@beeketing.net / Hoa1510@   
+
+
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block quantity"" và add block Quantity  
+
+
+- Đi đến màn WB chỉnh sửa block quantity    
+
+
+- Đi đến web front của product đang edit
+
+
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=17889-304250&t=7JbWE9Q5yoLTBRTn-4
+
+",1,1,0,0,5,42,,0,"1.Click btn -   
+
+
+2. Click btn Add to cart
+
+",,"1.Trong WB, btn - và Add to cart bị disable   
+
+
+- Preview và SF: giá trị quantity giảm từng đơn vị theo từng lần click btn -, nếu giá trị = 1 thì không thể click giảm số lượng được nữa  
+
+
+2. Product được add vào cart theo đúng số lượng đã chọn
+
+",50
+,,,,,,,,,,,,,,,,"1.Click btn +   
+
+
+2. Click btn Add to cart
+
+",,"1.Trong WB, btn - và Add to cart bị disable   
+
+
+- Preview và SF: giá trị quantity tăng từng đơn vị theo từng lần click btn +  
+
+
+2. Product được add vào cart theo đúng số lượng đã chọn
+
+",50
+,,,,,,,,,,,,,,,,"1. Input giá trị vào block quantity  
+
+
+2. Click btn ATC
+
+","1. Qty = 10  
+2. Qty = 100  
+3. Qty = 1000  
+4. Qty = 10000
+
+","1. Giá trị quantity thay đổi tương ứng theo giá trị đã input  
+
+
+2. trong WB btn ATC bị disable, preview và SF: Product được add vào cart theo đúng số lượng đã input
+
+",50
+84809,1553,SB_WEB_BUILDER_LB_BL_QT_10,Verify block quantity không có ở shop creator,1,268,"Verify block quantity không có ở shop creator
+
+","- Shop: https://Creator-production.onshopbase.com/    
+- Acc: hoanguyen3@beeketing.net / Hoa1510@     
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page    
+- Đã add black section
+
+",1,1,0,0,6,42,,0,"Click ""Add block"" trong blank section
+
+",,"Hiển thị drawer Insert block
+
+",50
+,,,,,,,,,,,,,,,,"Search ""quantity"" trên drawer Insert block
+
+",,"Không tồn tại block ""Quantity""
+
+",50
+80259,1553,SB_WEB_BUILDER_PRD_24,block\_quantity\_Verify hiển thị UI default khi add block quantity,0,,Inser panel\_ Verify hiển thị UI default khi add block quantity,"- Shop: https://wb-block-button.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product không có custom option > Design sale page > Apply Blank page   
+- Đã add blank section",1,0,0,,24,10,,0,"Tại Action bar, click Insert Panel",product: Test block Quantity selector,Hiển thị drawer Insert Quantity,50
+,,,,,,,,,,,,,,,,Click add block Quantity trong blank section. Check UI default  sidebar tại tab styles,,"- Hiển thị block  ở vị trí vừa add block + hiển thị setting block bên sidebar  
+- Bên sidebar, tab styles:  
++ Type: Dạng droplist vói các options: Stepper, Dropdown  
+ + Size: 3 size S, M, L  
+ + Shape: Dạng droplist với các options: Rectangle, Rounded (fixed 4px), Pill   
++ Common setting của 1 block:  
+ Align: căn giữa  
+ Width: 112 px  
+ Height = Auto  
+ Background = Theo Web/Page Style  
+ Border = Theo Web/Page Style  
+ Opacity = 100%  
+ Radius = Theo Web/Page Style  
+ Shadow = none  
+Padding = Left ,Right Theo Web/Page Style (30,30,30,30)  
+Margin = 30,30,30,30  
+  
++ Disable:  
+text color: màu 5, opacity 0.3  
+background color: màu 5, opacity 0.05  
+border color: màu 5, opacity 0.1  
+icon color: màu 5, opacity 0.3
+
+
+- Hiển thị preview tương ứng với các setting  
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=17889%3A304250&t=stV29QAYb7Iz22rw-4> 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Tại sidebar, click tab Setting. Check UI default tab Settings.",,"- Bên sidebar, tab Settings:  
+Mặc định bật toggle switch hiển thị label Quantity",50
+,,,,,,,,,,,,,,,,Chọn type dạng Stepper. Hover vào,,"Trạng thái của block quantity tương ứng:  
++ Default:  
+text color: màu 5  
+icon color: màu 5  
+background color: #FFF  
+border color: màu 5, opacity 0.2  
++ Hover:  
+text color: màu 5  
+icon color: màu 5  
+background color: #FFF  
+border color: màu 5, opacity 0.4",50
+,,,,,,,,,,,,,,,,Chọn type dạng Stepper. Hover vào,,"Trạng thái của block quantity tương ứng:  
++ Default:  
+text color: màu 5  
+background color: #FFF  
+border color: màu 5, opacity 0.2  
+icon color: màu 5  
++ Hover:  
+text color: màu 5  
+background color: #FFF  
+border color: màu 5, opacity 0.4  
+icon color: màu 5",50
+,,,,,,,,,,,,,,,,Select chọn option trong droplist option dropdown,,"Trạng thái của block quantity tương ứng:  
++ Selected:  
+text color: màu 5  
+background color: #FFF  
+border color: màu 3  
+icon color: màu 5  
++ Show max 5 option, nếu nhiều hơn 5 option thì hiện scrollbar",50
+80260,1553,SB_WEB_BUILDER_PRD_25,block\_quantity\_Verify chỉnh sửa tắt bật label Quantity,0,,Verify chỉnh sửa tắt bật label Quantity ,"- Shop: https://wb-block-button.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Đã có product ""Test block quantity"" đã add block Variant""  
+- Đi đến màn WB chỉnh sửa block quantity",1,0,0,,25,10,,0,"Tại sidebar, click tab Setting. Check UI default tab Settings. ",,"- Bên sidebar, tab Settings:  
+Mặc định bật toggle switch hiển thị label Quantity",50
+,,,,,,,,,,,,,,,,Edit label Quantity selector => Save ,Edit label thành : Quanlity box,Đổi label block đang setting thành Quantity box tại màn preview ,50
+,,,,,,,,,,,,,,,,"Mở tab mới, truy cập vào web front của product vừa edit. Check hiển thị box Quantity ",,Hiển thị quantity box với label: Quantity box,50
+,,,,,,,,,,,,,,,,"Vào lại dashboard, tại block Quantity box trong web builder của product vừa edit. Tắt toggle switch label quantity ",,Trong phần preview ẩn label quantity,50
+,,,,,,,,,,,,,,,,"Mở tab mới, truy cập vào web front của product vừa edit. Check hiển thị box Quantity ",,Tại product vừa edit ẩn label quantity,50
+80261,1553,SB_WEB_BUILDER_PRD_26,block\_quantity\_Verify chỉnh sửa style của block Quantity,0,,Verify chỉnh sửa style của block Quantity,"- Shop: https://wb-block-button.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Đã có product ""Test block quantity"" đã add block Variant""  
+- Đi đến màn WB chỉnh sửa block quantity  
+- Đi đến web front của product đang edit",1,0,0,,50,10,,0,"Tại styles trên sidebar, chọn type Stepper, shape: rectangle, size lần lượt là: small, medium, large, text color: red. Check hiển thị tại preview và webfront của product đang setting",,"- Tại preview và webfront của product hiển thị block quantity với type stepper, shape: rectangle, màu của text là màu đỏ với các kích thước lần lượt là: 40px, 48 px, 56 px tương ứng  
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=17889%3A304250&t=55vp0AmhzqatVPkX-4>    
+- Khoảng cách từ title Stepper đến feilds là 8 px, mind-width: 112 px, Max-width = parrent chứa block",50
+,,,,,,,,,,,,,,,,"Tại styles trên sidebar, chọn type Stepper, shape: rounded, text color: green, size lần lượt là: small, medium, large. Check hiển thị tại preview và webfront của product đang setting",,"- Tại preview và webfront của product hiển thị block quantity với type stepper, shape: rounded, màu của text là màu xanh, với các kích thước lần lượt là: 40px, 48 px, 56 px tương ứng  
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=17889%3A304250&t=55vp0AmhzqatVPkX-4>    
+- Khoảng cách từ title Stepper đến feilds là 8 px, mind-width: 112 px, Max-width = parrent chứa block",50
+,,,,,,,,,,,,,,,,"Tại styles trên sidebar, chọn type Stepper, shape:pill, size lần lượt là: small, medium, large. Check hiển thị tại preview và webfront của product đang setting",,"- Tại preview và webfront của product hiển thị block quantity với type stepper, shape: pill, với các kích thước lần lượt là: 40px, 48 px, 56 px tương ứng  
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=17889%3A304250&t=55vp0AmhzqatVPkX-4>    
+- Khoảng cách từ title Stepper đến feilds là 8 px, mind-width: 112 px, Max-width = parrent chứa block",50
+,,,,,,,,,,,,,,,,"Tại styles trên sidebar, chọn type Dropdown, shape: rectangle, size lần lượt là: small, medium, large. Check hiển thị tại preview và webfront của product đang setting",,"- Tại preview và webfront của product hiển thị block quantity với type dropdown với các kích thước lần lượt là: 40px, 48 px, 56 px tương ứng  
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=17889%3A304250&t=55vp0AmhzqatVPkX-4>    
+- Khoảng cách từ title Dropdown đến feilds là 8 px, mind-width: 112 px, Max-width = parrent chứa block",50
+,,,,,,,,,,,,,,,,"Tại styles trên sidebar, chọn type Dropdown, shape: rounded, size lần lượt là: small, medium, large. Check hiển thị tại preview và webfront của product đang setting",,"- Tại preview và webfront của product hiển thị block quantity với type dropdown, shape: rounded với các kích thước lần lượt là: 40px, 48 px, 56 px tương ứng  
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=17889%3A304250&t=55vp0AmhzqatVPkX-4>    
+- Khoảng cách từ title Dropdown đến feilds là 8 px, mind-width: 112 px, Max-width = parrent chứa block",50
+,,,,,,,,,,,,,,,,"Tại styles trên sidebar, chọn type Dropdown, shape: pill, size lần lượt là: small, medium, large. Check hiển thị tại preview và webfront của product đang setting",,"- Tại preview và webfront của product hiển thị block quantity với type dropdown, shape: pill với các kích thước lần lượt là: 40px, 48 px, 56 px tương ứng  
+<https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=17889%3A304250&t=55vp0AmhzqatVPkX-4>    
+- Khoảng cách từ title Dropdown đến feilds là 8 px, mind-width: 112 px, Max-width = parrent chứa block",50
+,,,,,,,,,,,,,,,,"Tại styles trên sidebar, edit các thuộc tính common của 1 block:   
+Align; căn trái  
+ Width: 100%  
+ Height = 600 px  
+ Background = color  
+ Border = Thinkness size M  
+ Opacity = 120  
+ Radius = 20  
+ Shadow = Light  
+Padding = 24,24,24,24  
+Margin = 24,24,24,24
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"- Hiển thị preview thay đổi với các setting tương ứng   
+- Webfront thay đổi tương ứng với các setting trong web builder",50
+,,,,,,,,,,,,,,,,"Edit các common setting của 1 block:  
+Algin: căn giữa  
+ Width: 650px  
+Background = click background từ device  
+ Border = 20 px  
+ Opacity = 150%  
+ Radius = 5 px  
+ Shadow =  strong  
+Padding = 25, 25, 25, 25  
+Margin = 30, 30, 30, 30
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,Tại preview và webfront preview hiển thị tương ứng các thay đổi vừa setting trong sidebar,50
+,,,,,,,,,,,,,,,,"Edit các common setting của 1 block:  
+Algin: căn giữa  
+ Width: 100px  
+Background = click background từ device  
+ Border = 10 px  
+ Opacity = 100%  
+ Radius = 15 px  
+ Shadow =  strong  
+Padding = 30, 30, 30, 30  
+Margin = 25, 25, 25, 25
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,Tại preview và webfront hiển thị tương ứng các thay đổi vừa setting trong sidebar,50

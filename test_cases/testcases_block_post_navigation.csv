@@ -1,0 +1,22 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check kéo thả và hiển thị mặc định (Sample Data),,,Check kéo thả và hiển thị mặc định (Sample Data),Đang ở Web Builder,,,,,,,,,Kéo thả block Post Navigation vào Canvas (Trang Blog Post).,N/A,Canvas hiển thị dữ liệu mẫu (Sample blog post) cho cả 2 phần Previous và Next.,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị mặc định khi bài viết chưa có dữ liệu điều hướng (hoặc đang ở mode preview).,,Sidebar hiển thị đầy đủ các toggle thiết lập.,
+,,,Check hiển thị Post Navigation với dữ liệu thực tế,,,Check hiển thị Post Navigation với dữ liệu thực tế,Đã add block Post Navigation,,,,,,,,,Truy cập vào một trang Blog Post có bài viết trước và sau.,Blog có > 3 bài post,Hiển thị đúng tiêu đề và thumbnail của bài post thực tế.,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị tiêu đề và thumbnail thực tế.,,"Nếu là bài đầu tiên, phần Previous bị trống. Nếu là bài cuối cùng, phần Next bị trống.",
+,,,Check hiển thị khi bài viết không có Thumbnail,,,Check hiển thị khi bài viết không có Thumbnail,Bài post không có Feature Image,,,,,,,,,"1. Truy cập bài post thực tế không có ảnh thumbnail.
+2. Kiểm tra phần thumbnail trong block.",N/A,1. Phần thumbnail hiển thị trống (hoặc placeholder) nhưng không làm vỡ layout.,
+,,,"Check Toggle hiển thị Arrows, Post Title, Thumbnail",,,"Check Toggle hiển thị Arrows, Post Title, Thumbnail",Đang ở WB,,,,,,,,,"1. Lần lượt bật/tắt các toggle: Arrows, Post Title, Thumbnail.
+2. Nhấn Save và verify ngoài Storefront.",N/A,"1. UI thay đổi tương ứng: ẩn/hiện icon mũi tên, tiêu đề bài viết và ảnh thumbnail chính xác.",
+,,,Check chuyển hướng khi Click vào Navigation Item,,,Check chuyển hướng khi Click vào Navigation Item,Đang ở Storefront,,,,,,,,,Click vào phần Previous Post.,N/A,Chuyển hướng đúng đến bài post tương ứng.,
+,,,,,,,,,,,,,,,,Click vào phần Next Post.,,Dữ liệu bài post mới được load chính xác.,
+,,,Check giới hạn ký tự tiêu đề (60 chars),,,Check giới hạn ký tự tiêu đề (60 chars),Bài post có tiêu đề dài (> 100 ký tự),,,,,,,,,1. Kiểm tra hiển thị tiêu đề bài viết trong block.,Title > 60 chars,"1. Tiêu đề chỉ hiển thị tối đa 60 ký tự.
+2. Phần dư thừa bị cắt (truncate) bằng dấu '...'.",
+,,,Check Responsive theo các mốc Width,,,Check Responsive theo các mốc Width,Đang ở WB,,,,,,,,,"1. Resize width block qua các mốc: 864px, 696px, 544px, 264px.",N/A,"1. > 864px: Giảm spacing (min 32px).
+2. 696px - 864px: Giảm title width (min 200px).
+3. 544px - 696px: Ẩn Thumbnail.
+4. 264px - 544px: Ẩn Title (chỉ hiện Arrow).
+5. < 264px: Bắt đầu clip content.",
+,,,"Check thiết lập Design chung (Align, Width, Background, Border, Opacity, Radius, Shadow, Padding, Margin)",,,"Check thiết lập Design chung (Align, Width, Background, Border, Opacity, Radius, Shadow, Padding, Margin)",Đã add block Post Navigation,,,,,,,,,"1. Thay đổi lần lượt các thuộc tính: Align, Width, Background, Border, Opacity, Radius, Shadow, Padding, Margin.
+2. Nhấn Save và verify ngoài Storefront.",N/A,1. Block áp dụng chính xác các thiết lập về style và khoảng cách cho khung điều hướng ngoài Storefront.,
+,,,Check các thao tác Quick Bar,,,Check các thao tác Quick Bar,N/A,,,,,,,,,"1. Click chọn block để hiện Quick Bar.
+2. Thử nghiệm Duplicate, Delete.",N/A,"1. Hoạt động đúng logic: Duplicate tạo bản sao, Delete xóa block.",

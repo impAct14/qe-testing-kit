@@ -1,0 +1,38 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check dữ liệu mặc định và gán Data Source cho block Accessories,,,Check dữ liệu mặc định và gán Data Source cho block Accessories,1. Store có sản phẩm và offer Accessories hợp lệ.,,,,,,,,,"Click vào icon ""+"" (Insert panel) để tìm kiếm block ""Accessories"".",Sản phẩm có offer,Block hiển thị đúng các sản phẩm Accessories của Sản phẩm A.,
+,,,,,,,,,,,,,,,,Thực hiện kéo block vào vị trí mong muốn trên Preview (Canvas).,,"Default Content: Heading = ON, Button Action = Continue shopping.",
+,,,,,,,,,,,,,,,,"Tại tab Content, chọn Data source cho block (VD: Sản phẩm A).",,"Default Design: Content align = Left, Shape = Rectangle.",
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị các sản phẩm gợi ý.,,,
+,,,Check toggle Heading của block,,,Check toggle Heading của block,N/A,,,,,,,,,"Tại tab Content, toggle OFF Heading.",N/A,"OFF: Tiêu đề ""Suggested Accessories"" bị ẩn.",
+,,,,,,,,,,,,,,,,Toggle ON Heading.,,ON: Tiêu đề hiển thị lại ở phía trên block.,
+,,,Check các tùy chọn của Button Action,,,Check các tùy chọn của Button Action,N/A,,,,,,,,,"Tại tab Content, lần lượt chọn Button Action:
+   - Go to checkout page
+   - Go to cart page
+   - Continue shopping",N/A,Go to checkout page: Chuyển hướng đến trang Checkout.,
+,,,,,,,,,,,,,,,,"Kiểm tra hành vi sau khi nhấn nút ""Add"" ngoài Storefront.",,Go to cart page: Chuyển hướng đến trang Giỏ hàng.,
+,,,,,,,,,,,,,,,,,,Continue shopping: Buyer ở lại trang hiện tại sau khi thêm sản phẩm.,
+,,,"Check Content Alignment (Trái, Giữa, Phải)",,,"Check Content Alignment (Trái, Giữa, Phải)",N/A,,,,,,,,,"1. Tại tab Design, click chọn các icon Content align: Left, Center, Right.",N/A,"1. Toàn bộ nội dung (Ảnh, Tên SP, Nút Add) căn lề chính xác theo cấu hình.",
+,,,"Check Shape settings (Rectangle, Rounded, Pill)",,,"Check Shape settings (Rectangle, Rounded, Pill)",N/A,,,,,,,,,"1. Tại tab Design, chọn các option trong dropdown Shape:
+   - Rectangle
+   - Rounded
+   - Pill",N/A,"1. Rectangle: Các phần tử có góc vuông.
+2. Rounded: Các phần tử được bo góc nhẹ.
+3. Pill: Các phần tử được bo tròn tối đa (dạng viên thuốc).",
+,,,Check các thuộc tính Common Style,,,Check các thuộc tính Common Style,N/A,,,,,,,,,"1. Tại tab Design, group Common:
+2. Thay đổi Align, Width, Background, Border, Opacity, Radius, Shadow, Padding, Margin.",N/A,1. Block Accessories áp dụng các style chính xác theo cấu hình.,
+,,,Check hiển thị và chuyển đổi giữa các Offer (Pagination),,,Check hiển thị và chuyển đổi giữa các Offer (Pagination),1. Target product có > 1 offer active.,,,,,,,,,1. Quan sát block và click các nút mũi tên (Next/Back) ngoài Storefront.,N/A,"1. Hiển thị mũi tên điều hướng.
+2. Click Next/Back chuyển đổi mượt mà giữa các offer khác nhau.",
+,,,Check hiển thị trên Mobile,,,Check hiển thị trên Mobile,N/A,,,,,,,,,"1. Chuyển sang Mobile view.
+2. Kiểm tra layout của block Accessories.",N/A,1. Block tự động điều chỉnh layout (thường là 1 cột dọc) để tối ưu trên màn hình nhỏ.,
+,,,Check các thao tác trên Quick Bar (Toolbar),,,Check các thao tác trên Quick Bar (Toolbar),N/A,,,,,,,,,Click vào block Accessories trên Canvas để hiện Quick Bar.,N/A,Edit text: Sidebar tự động focus vào tab Content.,
+,,,,,,,,,,,,,,,,"Click chọn icon ""Edit text"".",,Hide: Block ẩn khỏi Canvas (vẫn tồn tại ở Layer panel).,
+,,,,,,,,,,,,,,,,Click chọn icon con mắt (Hide).,,Save as template: Hiển thị popup với đầy đủ các field. Click Save đóng popup và báo Toast message thành công.,
+,,,,,,,,,,,,,,,,"Click chọn icon ""Save as template"".",,Duplicate/Delete hoạt động bình thường.,
+,,,,,,,,,,,,,,,,"Tại popup ""Save block as template"":
+   - Nhập tên vào ô ""Template name"".
+   - Chọn hoặc nhập Library mới.
+   - Nhập Tags (optional).
+   - Tick chọn Store type bất kì.
+   - Click button ""Save"".",,,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị Toast message.,,,
+,,,,,,,,,,,,,,,,Thực hiện Duplicate và Delete block bản sao.,,,

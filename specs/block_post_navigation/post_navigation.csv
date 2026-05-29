@@ -1,0 +1,785 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+85796,1699,SB_SC_LPC_BP_14,Kiểm tra chức năng của Post navigation block khi được kéo thả trong page Blog post,0,,"Post navigation block là block dùng để next hoặc back các bài post
+
+","Prod:    
+
+   - Shop: au-blog-comment    
+
+   - Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+Prod-test:    
+
+   - Shop: au-blog-comment-prodtest    
+
+   - Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
+Dev:    
+
+   - Shop: au-blog-comment-prodtest    
+
+   - Acc: shopbase@beeketing.net / S#|j>m2N[q    
+
+    
+
+- Đi đến màn Blog post > Add blog post
+
+
+- Tạo blog post cho blog gồm:    
+
+[    
+
+{    
+
++ Title : ""Falling behind""    
+
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.  
+
+  
+
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.  
+
+  
+
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.  
+
+  
+
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""    
+
++ image: data/shopbase/BD\_1.png    
+
+},    
+
+{  
+
+
++ Title : ""Avoid false proxies""    
+
++ Content: ""
+
+
+They’re toxic, wasteful and a tempting trap.  
+
+  
+
+It’s one of the most important topics in my new book.  
+
+  
+
+(And here’s a new podcast on it).  
+
+  
+
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.  
+
+  
+
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.  
+
+  
+
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.  
+
+  
+
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.  
+
+  
+
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.  
+
+  
+
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.  
+
+  
+
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.  
+
+  
+
+""  
+
++ image: data/shopbase/BD\_2.png  
+
+    
+
+},     
+
+{    
+
++ ""Title: Volition and placebos""    
+
++ Content :   
+
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?  
+
+  
+
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?  
+
+  
+
+Can luxury goods, spiritual practices or a change in the weather change our situation?  
+
+  
+
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?  
+
+  
+
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.  
+
+  
+
+And yet, every time we look closely, the opposite appears to be true.  
+
+  
+
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.  
+
+  
+
+“It’s all in your head.” Where else would it be?    
+
++ image : data/shopbase/BD\_3.png  
+
+    
+
+},    
+
+{    
+
++ Title : Productive assets and useful flows    
+
++ content:   
+
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.  
+
+  
+
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.  
+
+  
+
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.  
+
+  
+
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:  
+
+  
+
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?  
+
+  
+
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?  
+
+  
+
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.  
+
++ Image : data/shopbase/BD\_4.png    
+
+}  
+
+    
+
+    
+
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+
+- Đi đến màn Customzie theme
+
+",1,0,0,0,16,42,,0,"- Đi đến Page Blog Post    
+
+- click vào block Post navigation
+
+",,"- Show giao diện giống với wireframe     
+
+    
+
+- Hiển thị các bài post tạo trước và sau của blog post hiện tại    
+
+- Default enable toggle Arrows, Post title, Thumbnail    
+
+- Default width = 1120px, Min width: 900px    
+
+- Show preview bao gồm thumbnail là ảnh feature của blog post, trường hợp không có ảnh sẽ show rỗng    
+
+- Show arrow next và previous post    
+
+- Show title của post được bold đậm    
+
+-Fixed Image  64x64px    
+
+- Post title Fixed 284px, Hiển thị tối đa 60 ký tự, dài hơn sẽ truncate    
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=21186-422098&t=zbrVlVxiNQLHRMsg-4> 
+
+",50
+,,,,,,,,,,,,,,,,"View blog post ngoài SF
+
+",,"Show giao diện giống với wireframe     
+
+- Hiển thị đúng các bài post tạo trước và sau của blog post hiện tại    
+
+- Default enable toggle Arrows, Post title, Thumbnail    
+
+- Default width = 1120px, Min width: 900px    
+
+- Show preview bao gồm thumbnail là ảnh feature của blog post, trường hợp không có ảnh sẽ show rỗng    
+
+- Show arrow next và previous post    
+
+- Show title của post được bold đậm    
+
+-Fixed Image  64x64px    
+
+- Post title Fixed 284px, Hiển thị tối đa 60 ký tự, dài hơn sẽ truncate    
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=21186-422098&t=zbrVlVxiNQLHRMsg-4> 
+
+",50
+,,,,,,,,,,,,,,,,"CLick icon Next tại Post navigate
+
+",,"Đi đến blog post tiếp theo    
+
+Hiển thị đúng data của blog post mới
+
+",50
+,,,,,,,,,,,,,,,,"CLick icon Previous tại Post navigate
+
+",,"Đi đến blog post trước đó    
+
+Hiển thị đúng data của blog post mới
+
+",50
+80100,1551,SB_OLS_BL_BLG_ECOM_16,Kiểm tra chức năng của Post navigation block khi được kéo thả trong page Blog post,1,,"Post navigation block là block dùng để next hoặc back các bài post
+
+","Prod:  
+   - Shop: au-blog-comment  
+   - Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+Prod-test:  
+   - Shop: au-blog-comment-prodtest  
+   - Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+Dev:  
+   - Shop: au-blog-comment-prodtest  
+   - Acc: shopbase@beeketing.net / S#|j>m2N[q  
+  
+- Đi đến màn Blog post > Add blog post
+
+
+- Tạo blog post cho blog gồm:  
+[  
+{  
++ Title : ""Falling behind""  
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.
+ 
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.
+ 
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.
+ 
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""  
++ image: data/shopbase/BD\_1.png  
+},  
+{  
+
++ Title : ""Avoid false proxies""  
++ Content: ""
+
+
+
+They’re toxic, wasteful and a tempting trap.
+ 
+It’s one of the most important topics in my new book.
+ 
+(And here’s a new podcast on it).
+ 
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.
+ 
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.
+ 
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.
+ 
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.
+ 
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.
+ 
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.
+ 
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.
+ 
+""
++ image: data/shopbase/BD\_2.png
+  
+},   
+{  
++ ""Title: Volition and placebos""  
++ Content :   
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?
+ 
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?
+ 
+Can luxury goods, spiritual practices or a change in the weather change our situation?
+ 
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?
+ 
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.
+ 
+And yet, every time we look closely, the opposite appears to be true.
+ 
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.
+ 
+“It’s all in your head.” Where else would it be?  
++ image : data/shopbase/BD\_3.png
+  
+},  
+{  
++ Title : Productive assets and useful flows  
++ content:   
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.
+ 
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.
+ 
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.
+ 
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:
+ 
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?
+ 
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?
+ 
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.
++ Image : data/shopbase/BD\_4.png  
+}
+  
+  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme
+
+",1,1,0,0,16,10,,0,"- Đi đến Page Blog Post  
+- click vào block Post navigation
+
+",,"- Show giao diện giống với wireframe   
+  
+- Hiển thị các bài post tạo trước và sau của blog post hiện tại  
+- Default enable toggle Arrows, Post title, Thumbnail  
+- Default width = 1120px, Min width: 900px  
+- Show preview bao gồm thumbnail là ảnh feature của blog post, trường hợp không có ảnh sẽ show rỗng  
+- Show arrow next và previous post  
+- Show title của post được bold đậm  
+-Fixed Image  64x64px  
+- Post title Fixed 284px, Hiển thị tối đa 60 ký tự, dài hơn sẽ truncate  
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=21186-422098&t=zbrVlVxiNQLHRMsg-4> 
+
+",50
+,,,,,,,,,,,,,,,,"View blog post ngoài SF
+
+",,"Show giao diện giống với wireframe   
+- Hiển thị đúng các bài post tạo trước và sau của blog post hiện tại  
+- Default enable toggle Arrows, Post title, Thumbnail  
+- Default width = 1120px, Min width: 900px  
+- Show preview bao gồm thumbnail là ảnh feature của blog post, trường hợp không có ảnh sẽ show rỗng  
+- Show arrow next và previous post  
+- Show title của post được bold đậm  
+-Fixed Image  64x64px  
+- Post title Fixed 284px, Hiển thị tối đa 60 ký tự, dài hơn sẽ truncate  
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=21186-422098&t=zbrVlVxiNQLHRMsg-4> 
+
+",50
+,,,,,,,,,,,,,,,,"CLick icon Next tại Post navigate
+
+",,"Đi đến blog post tiếp theo  
+Hiển thị đúng data của blog post mới
+
+",50
+,,,,,,,,,,,,,,,,CLick icon Previous tại Post navigate,,"Đi đến blog post trước đó  
+Hiển thị đúng data của blog post mới",50
+85797,1699,SB_SC_LPC_BP_15,Kiểm tra setting content của Post navigation block khi được kéo thả vào Page,0,,"Post navigation block là block dùng để next hoặc back các bài post
+
+","Shop: au-blog    
+
+Acc:     
+
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+
+- Đi đến màn Blog post > Add blog post
+
+
+- Tạo blog post cho blog gồm:    
+
+[    
+
+{    
+
++ Title : ""Falling behind""    
+
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.  
+
+  
+
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.  
+
+  
+
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.  
+
+  
+
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""    
+
++ image: data/shopbase/BD\_1.png    
+
+},    
+
+{  
+
+
++ Title : ""Avoid false proxies""    
+
++ Content: ""
+
+
+They’re toxic, wasteful and a tempting trap.  
+
+  
+
+It’s one of the most important topics in my new book.  
+
+  
+
+(And here’s a new podcast on it).  
+
+  
+
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.  
+
+  
+
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.  
+
+  
+
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.  
+
+  
+
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.  
+
+  
+
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.  
+
+  
+
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.  
+
+  
+
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.  
+
+  
+
+""  
+
++ image: data/shopbase/BD\_2.png  
+
+    
+
+},     
+
+{    
+
++ ""Title: Volition and placebos""    
+
++ Content :   
+
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?  
+
+  
+
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?  
+
+  
+
+Can luxury goods, spiritual practices or a change in the weather change our situation?  
+
+  
+
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?  
+
+  
+
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.  
+
+  
+
+And yet, every time we look closely, the opposite appears to be true.  
+
+  
+
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.  
+
+  
+
+“It’s all in your head.” Where else would it be?    
+
++ image : data/shopbase/BD\_3.png  
+
+    
+
+},    
+
+{    
+
++ Title : Productive assets and useful flows    
+
++ content:   
+
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.  
+
+  
+
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.  
+
+  
+
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.  
+
+  
+
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:  
+
+  
+
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?  
+
+  
+
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?  
+
+  
+
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.  
+
++ Image : data/shopbase/BD\_4.png    
+
+}  
+
+    
+
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+
+- Đi đến màn Customzie theme
+
+",1,0,0,0,17,42,,0,"Kiểm tra hiên thị của blog navigate trên màn hình mobile    
+
+   - Sử dụng thiết bị android hoặc ios để test
+
+",,"Trên mobile sử dụng dạng tối giản, fix width 375px    
+
+    
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=21186-422098&t=zbrVlVxiNQLHRMsg-4>
+
+",50
+,,,,,,,,,,,,,,,,"Kiểm tra khi resize block
+
+",,"- Resize Block khi width > 864px > Giảm spacing giữa 2 post (min 32px)    
+
+- Resize Block khi width > 696px và < 864px  -> Giảm title width (min 200px)    
+
+- Resize Block khi width > 544px và < 696px  -> Ẩn thumbnail    
+
+- Resize Block khi width > 264px và < 544px  -> Ẩn title    
+
+- Start clip content nếu width nhỏ hơn 264px    
+
+- Resize Block về min 80px -> chặn resize    
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=1536-101830&t=jTDQ4V2sL4p567Go-0>
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến màn Blog post > - Click block Post navigation    
+
+- Tại tab Content > Setting value    
+
++ Arrows: OFF    
+
++ Post title: OFF    
+
++ Thumbnail: OFF    
+
+Click button save    
+
+Check màn hiển thị màn preview
+
+",,"Chỉ hiển thị thanh post nav và text Next , Previous    
+
+Hiển thị như design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=36757-341431&t=zbrVlVxiNQLHRMsg-4>
+
+",50
+,,,,,,,,,,,,,,,,"View blog post ngoài SF
+
+",,"Chỉ hiển thị thanh post nav và text Next , Previous    
+
+Hiển thị như design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=36757-341431&t=zbrVlVxiNQLHRMsg-4>
+
+",50
+80101,1551,SB_OLS_BL_BLG_ECOM_17,Kiểm tra setting content của Post navigation block khi được kéo thả vào Page,1,,"Post navigation block là block dùng để next hoặc back các bài post
+
+","Shop: au-blog  
+Acc:   
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Blog post > Add blog post
+
+
+- Tạo blog post cho blog gồm:  
+[  
+{  
++ Title : ""Falling behind""  
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.
+ 
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.
+ 
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.
+ 
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""  
++ image: data/shopbase/BD\_1.png  
+},  
+{  
+
++ Title : ""Avoid false proxies""  
++ Content: ""
+
+
+
+They’re toxic, wasteful and a tempting trap.
+ 
+It’s one of the most important topics in my new book.
+ 
+(And here’s a new podcast on it).
+ 
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.
+ 
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.
+ 
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.
+ 
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.
+ 
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.
+ 
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.
+ 
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.
+ 
+""
++ image: data/shopbase/BD\_2.png
+  
+},   
+{  
++ ""Title: Volition and placebos""  
++ Content :   
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?
+ 
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?
+ 
+Can luxury goods, spiritual practices or a change in the weather change our situation?
+ 
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?
+ 
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.
+ 
+And yet, every time we look closely, the opposite appears to be true.
+ 
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.
+ 
+“It’s all in your head.” Where else would it be?  
++ image : data/shopbase/BD\_3.png
+  
+},  
+{  
++ Title : Productive assets and useful flows  
++ content:   
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.
+ 
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.
+ 
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.
+ 
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:
+ 
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?
+ 
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?
+ 
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.
++ Image : data/shopbase/BD\_4.png  
+}
+  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme",1,0,0,0,17,10,,0,"- Đi đến màn Blog post > - Click block Post navigation  
+- Tại tab Content > Setting value  
++ Arrows: OFF  
++ Post title: OFF  
++ Thumbnail: OFF  
+Click button save  
+Check màn hiển thị màn preview",,"Chỉ hiển thị thanh post nav và text Next , Previous  
+Hiển thị như design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=36757-341431&t=zbrVlVxiNQLHRMsg-4>",48
+,,,,,,,,,,,,,,,,View blog post ngoài SF,,"Chỉ hiển thị thanh post nav và text Next , Previous  
+Hiển thị như design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=36757-341431&t=zbrVlVxiNQLHRMsg-4>",49
+,,,,,,,,,,,,,,,,Kiểm tra khi resize block,,"- Resize Block khi width > 864px > Giảm spacing giữa 2 post (min 32px)  
+- Resize Block khi width > 696px và < 864px  -> Giảm title width (min 200px)  
+- Resize Block khi width > 544px và < 696px  -> Ẩn thumbnail  
+- Resize Block khi width > 264px và < 544px  -> Ẩn title  
+- Start clip content nếu width nhỏ hơn 264px  
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=1536-101830&t=jTDQ4V2sL4p567Go-0>",50
+,,,,,,,,,,,,,,,,"Kiểm tra hiên thị của blog navigate trên màn hình mobile  
+   - click button Switch mobile",,"Trên mobile sử dụng dạng tối giản, fix width 375px  
+https://prnt.sc/DpqkT-5kLxlV  
+  
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=21186-422098&t=zbrVlVxiNQLHRMsg-4>",51
+29765,93,SB_OLS_NVG_129,Navigation\_Blog\_Check Blog post trên link,0,,Check Blog post trên link,"Mở Online store
+Chọn Navigation
+Click Add menu/ Add menu item",0,0,0,0,50,188,106,0,"Click vào field Link, chọn Blog post
+
+",,"Hiển thị gợi ý tất cả các blog post
+
+",50
+,,,,,,,,,,,,,,,,"Chọn 1 blog post
+Click Save menu
+
+",,"Lưu thành công
+
+",50
+,,,,,,,,,,,,,,,,"Check ngoài SF
+
+",,"Hiển thị blog post ở menu
+
+",50

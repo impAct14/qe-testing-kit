@@ -1,0 +1,4466 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+94854,1412,SB_WEB_BUILDER_SECTION_SETTING_44,"Check section, row, column với data default",1,,"Check section, row, column với data default
+
+","- Shop: https://au-sections.onshopbase.com/  
+
+- acc: front-qe-1@beeketing.net / Front@123
+
+
+- Shop public theme v3 và đang customize theme public
+
+",1,0,0,0,1,30,,0,"Click icon + Insert Panel trên thanh bar > Kéo Single column vào preview 
+
+",,"- Kéo thả section thành công trên webfront  
+
+- Bên sidebar show:  
+
++ Tab content: default chọn  
+
++ Tab design  
+
+- Tab content show:  
+
++ Section name = Single column  
+
++ Icon = Section  
+
++ Data source = None  
+
++ Button delete 
+
+
+- Trên preview show  
+
++ Section trống  
+
++ Section ở trạng thái selected, có đường viền bao quanh Section  
+
++ Hiển thị nút Thêm Section ở phía trước hoặc sau Section đang được chọn  
+
++ Hiển thị quickbar setting có: icon move up, move down, duplicate, hide, Save as template, Replace library, icon xóa
+
+
+https://prnt.sc/TascUabX-07i
+
+",50
+,,,,,,,,,,,,,,,,"Click vào tab design trên sidebar
+
+",,"- Hiển thị các trường:  
+
++ Full width = OFF  
+
++ Make sticky = OFF + icon chú thích  
+
++ Border = None  
+
++ Background = None  
+
++ Padding = 64,0,64,0  
+
++ Margin = 0,0,0,0  
+
+https://prnt.sc/ssXWaQl5qO3y
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào section
+
+",,"- Hiển thị các đường viền của column, row.  
+
+- Viền row > viền column  
+
+https://prnt.sc/pPz841jEJu4T
+
+",50
+,,,,,,,,,,,,,,,,"Click vào vùng của row 
+
+",,"- Bên sidebar show row setting:  
+
++ Spacing = 32px  
+
++ Border = None  
+
++ Background = None  
+
++ Padding = 16,0,16,0  
+
++ Margin = 0,0,0,0  
+
++ Button delete 
+
+
+- Trên preview show  
+
++ Row trống  
+
++ Row ở trạng thái selected, có đường viền bao quanh Row  
+
++ Hiển thị nút Thêm Row ở phía trước hoặc sau Row đang được chọn  
+
++ Hiển thị quickbar setting có: Add row, icon move up, move down, duplicate, icon xóa  
+
+https://prnt.sc/NhKHOWzzcLjj
+
+",50
+,,,,,,,,,,,,,,,,"Click vào vùng của column 
+
+",,"- Bên sidebar show column setting:  
+
++ Layout = Vertical  
+
++ Spacing = 0  
+
++ Clipping content = OFF  
+
++ Border = None  
+
++ Background = None  
+
++ Padding = 0,0,0,0  
+
++ Button delete 
+
+
+- Trên preview show  
+
++ column trống  
+
++ column ở trạng thái selected, có đường viền bao quanh column  
+
++ Hiển thị nút Thêm column ở bên trái hoặc phải column đang được chọn  
+
++ Hiển thị quickbar setting có: Add column, icon move left, move right, duplicate, icon xóa  
+
+https://prnt.sc/jfAy\_AVfcaKV
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị section, row, column ngoài SF
+
+",,"Hiển thị section, row, column trắng tinh ngoài SF
+
+",50
+83842,1412,SB_WEB_BUILDER_SECTION_SETTING_26,By mouse gesture\_Check edit margin của block có sử dụng text editor,1,,"By mouse gesture\_Check edit margin của block có sử dụng text editor 
+
+","Shop: margin-margin.onshopbase.com    
+
+Acc: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+Shop đã tạo 1 product page có 1 section-1 row- 1 column có 2 block   
+
+- Block Heading có margin = 0 0 0 0   
+
+- Block Bullet có margin = 60 60 60 60
+
+",1,0,0,0,1,38,,0,"- Select vào block Heading  
+
+- Hover vào margin top/bottom/left/right của block Heading
+
+",,"- Hiển thị margin line nằm ở bên ngoài cạnh trên/dưới/trái/phải của block Heading  
+
+- Hiển thị tooltip value margin top/bottom/left/right của block =0px
+
+",50
+,,,,,,,,,,,,,,,,"Double click vào block Heading để vào luồng edit text
+
+",,"Block Heading hiển thị ko có resize holder
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào bên ngoài cạnh trên/dưới/trái/phải của block Heading
+
+",,"Ko hiển thị margin line nằm ở bên ngoài cạnh trên/dưới/trái/phải của block Heading
+
+",50
+,,,,,,,,,,,,,,,,"- Click ra ngoài block Heading   
+
+- Select chọn lại block Heading  
+
+- Hover vào margin top/bottom/left/right của block
+
+",,"- Hiển thị margin line nằm ở bên ngoài cạnh trên/dưới/trái/phải của block Heading  
+
+- Hiển thị tooltip value margin top/bottom/left/right của block =0px
+
+",50
+,,,,,,,,,,,,,,,,"Edit margin của Heading bằng việc kéo thả margin line 
+
+","margin left=20  
+
+margin right=20
+
+","- Khoảng cách giữa block Heading và element bên trái/phải = 20px
+
+",50
+82227,1412,SB_WEB_BUILDER_SECTION_SETTING_02,Section background video\_Check setting background của row/column/block,1,,"Section background video\_Check setting background của row/column/block
+
+","- Shop: https://wb-block-video.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A có 1 row, 2 column, add thêm block Heading vào column 1
+
+",1,1,0,0,1,38,,0,"- CLick expand section A ở Layer panel  
+- Chọn row của section A   
+- Click setting Background của Row
+
+",,"Open Popup setting background như: https://prnt.sc/O\_KE2G\_Ctjh8 (chỉ có tab color và image, mặc đính mở tab Color
+
+",50
+,,,,,,,,,,,,,,,,"Setting color background là màu 3 trong bộ màu preset
+
+",,"Webfront hiển thị section A có Row có background là màu 3 trong bộ màu preset
+
+",50
+,,,,,,,,,,,,,,,,"Setting color background là màu custom: #EF9D9D8F
+
+",,"Webfront hiển thị section A có Row có background là màu  #EF9D9D8F như vừa set
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview > Scroll đến section A
+
+",,"SF hiển thị section A có Row có background là màu  #EF9D9D8F như vừa set
+
+",50
+,,,,,,,,,,,,,,,,"- CLose SF  
+- Click setting Background ở Sidebar của row ở section A  
+- Click tab Image ở popup setting Background
+
+",,"Tab setting Image background hiển thị đúng như: https://prnt.sc/MVKUaWh2raZm có các setting default:   
+- Image = trống  
+- Size = Cover  
+- Position = center-center  
+- Overlay = none  
+- Repeat = off  
+Webfront hiển thị section A có row không có background
+
+",50
+,,,,,,,,,,,,,,,,"Setting background image  
+- Upload/ chọn 1 ảnh từ thư viện   
+- Size cover  
+- Position = center-center  
+- Overlay = none  
+- Repeat = off
+
+",,"Webfront hiển thị section A có row có background là ảnh vừa upload, đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"Setting background image  
+- Upload/ chọn 1 ảnh từ thư viện   
+- Size= contain  
+- Position = center-left  
+- Overlay = màu #EF9D9D8F  
+- Repeat = on
+
+",,"Webfront hiển thị section A có row có background là ảnh vừa upload, màu overlay đè lên ảnh đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview > Scroll đến section A
+
+",,"SF hiển thị section A có row có background image đúng như setting 
+
+",50
+,,,,,,,,,,,,,,,,"- Click back ở headerbar, chọn column của section A  
+- Click setting background của column
+
+",,"Open Popup setting background như: https://prnt.sc/O\_KE2G\_Ctjh8 (chỉ có tab color và image, mặc đính mở tab Color
+
+",50
+,,,,,,,,,,,,,,,,"Setting color background là màu 3 trong bộ màu preset
+
+",,"Webfront hiển thị section A có column có background là màu 3 trong bộ màu preset
+
+",50
+,,,,,,,,,,,,,,,,"Setting color background là màu custom: #EF9D9D8F
+
+",,"Webfront hiển thị section A có column có background là màu  #EF9D9D8F như vừa set
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview > Scroll đến section A
+
+",,"SF hiển thị section A có column có background là màu  #EF9D9D8F như vừa set
+
+",50
+,,,,,,,,,,,,,,,,"- CLose SF  
+- Click setting Background ở Sidebar của row ở section A  
+- Click tab Image ở popup setting Background
+
+",,"Tab setting Image background hiển thị đúng như: https://prnt.sc/MVKUaWh2raZm có các setting default:   
+- Image = trống  
+- Size = Cover  
+- Position = center-center  
+- Overlay = none  
+- Repeat = off  
+Webfront hiển thị section A có row không có background
+
+",50
+,,,,,,,,,,,,,,,,"Setting background image  
+- Upload/ chọn 1 ảnh từ thư viện   
+- Size cover  
+- Position = center-center  
+- Overlay = none  
+- Repeat = off
+
+",,"Webfront hiển thị section A có row có background là ảnh vừa upload, đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"Setting background image  
+- Upload/ chọn 1 ảnh từ thư viện   
+- Size= contain  
+- Position = center-left  
+- Overlay = màu #EF9D9D8F  
+- Repeat = on
+
+",,"Webfront hiển thị section A có row có background là ảnh vừa upload, màu overlay đè lên ảnh đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview > Scroll đến section A
+
+",,"SF hiển thị section A có row có background image đúng như setting 
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Heading, click setting background của block
+
+",,"Open Popup setting background như: https://prnt.sc/O\_KE2G\_Ctjh8 (chỉ có tab color và image, mặc đính mở tab Color
+
+",50
+,,,,,,,,,,,,,,,,"Setting color background là màu 3 trong bộ màu preset
+
+",,"Webfront hiển thị block Heading có background là màu 3 trong bộ màu preset
+
+",50
+,,,,,,,,,,,,,,,,"Setting color background là màu custom: #EF9D9D8F
+
+",,"Webfront hiển thị block Heading có background là màu  #EF9D9D8F như vừa set
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview 
+
+",,"SF hiển thị block Heading có background là màu  #EF9D9D8F như vừa set
+
+",50
+,,,,,,,,,,,,,,,,"- CLose SF  
+- Click setting Background ở Sidebar của block Heading  
+- Click tab Image ở popup setting Background
+
+",,"Tab setting Image background hiển thị đúng như: https://prnt.sc/MVKUaWh2raZm có các setting default:   
+- Image = trống  
+- Size = Cover  
+- Position = center-center  
+- Overlay = none  
+- Repeat = off  
+Webfront hiển thị block Heading không có background
+
+",50
+,,,,,,,,,,,,,,,,"Setting background image  
+- Upload/ chọn 1 ảnh từ thư viện   
+- Size cover  
+- Position = center-center  
+- Overlay = none  
+- Repeat = off
+
+",,"Webfront hiển thị block Heading có background là ảnh vừa upload, đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"Setting background image  
+- Upload/ chọn 1 ảnh từ thư viện   
+- Size= contain  
+- Position = center-left  
+- Overlay = màu #EF9D9D8F  
+- Repeat = on
+
+",,"Webfront hiển thị block Heading có background là ảnh vừa upload, màu overlay đè lên ảnh đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview
+
+",,"SF hiển thị block Heading có background image đúng như setting 
+
+",50
+82226,1412,SB_WEB_BUILDER_SECTION_SETTING_01,Section background video\_Check setting background cho section,1,,"Section background video\_Check setting background cho section
+
+","- Shop: https://wb-block-video.onshopbase.com/  
+
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+
+- Product page> Add mới product > Design sale page > Apply Blank page   
+
+- Đã add blank section A 
+
+",1,1,0,0,1,38,,0,"Click setting Background ở Sidebar của section A
+
+",,"Open Popup setting background như: https://prnt.sc/O\_KE2G\_Ctjh8, mặc đính mở tab Color
+
+",50
+,,,,,,,,,,,,,,,,"Setting color background là màu 3 trong bộ màu preset
+
+",,"Webfront hiển thị section A có background là màu 3 trong bộ màu preset
+
+",50
+,,,,,,,,,,,,,,,,"Setting color background là màu custom: #EF9D9D8F
+
+",,"Webfront hiển thị section A có background là màu  #EF9D9D8F như vừa set
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview > Scroll đến section A
+
+",,"SF hiển thị section A có background là màu  #EF9D9D8F như vừa set
+
+",50
+,,,,,,,,,,,,,,,,"- CLose SF  
+
+- Click setting Background ở Sidebar của section A  
+
+- Click tab Image ở popup setting Background
+
+",,"Tab setting Image background hiển thị đúng như: https://prnt.sc/MVKUaWh2raZm có các setting default:   
+
+- Image = trống  
+
+- Size = Cover  
+
+- Position = center-center  
+
+- Overlay = none  
+
+- Repeat = off  
+
+Webfront hiển thị section A không có background
+
+",50
+,,,,,,,,,,,,,,,,"Setting background image  
+
+- Upload/ chọn 1 ảnh từ thư viện   
+
+- Size cover  
+
+- Position = center-center  
+
+- Overlay = none  
+
+- Repeat = off
+
+",,"Webfront hiển thị section A có background là ảnh vừa upload, đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"Setting background image  
+
+- Upload/ chọn 1 ảnh từ thư viện   
+
+- Size= contain  
+
+- Position = center-left  
+
+- Overlay = màu #EF9D9D8F  
+
+- Repeat = on
+
+",,"Webfront hiển thị section A có background là ảnh vừa upload, màu overlay đè lên ảnh đúng như setting
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview > Scroll đến section A
+
+",,"SF hiển thị section A có background image đúng như setting 
+
+",50
+,,,,,,,,,,,,,,,,"- CLose SF  
+
+- Click setting Background ở Sidebar của section A  
+
+- Click tab Video ở popup setting Background
+
+",,"Tab setting Video background hiển thị đúng như: https://prnt.sc/Q8QWxcdmdNcc  có các setting default:   
+
+- Video URL = trống  
+
+- Overlay = none  
+
+- Fallback image = trống   
+
+Webfront hiển thị section A không có background
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào tooltip cạnh Video URL
+
+",,"Hiển thị tooltip: Support video from  
+
+Youtube & Vimeo
+
+",50
+,,,,,,,,,,,,,,,,"Nhập link video không hợp lệ
+
+","https://google/com
+
+","Webfront hiển thị section A không có background
+
+",50
+,,,,,,,,,,,,,,,,"Upload fallback image
+
+",,"Webfront hiển thị section A không có background
+
+",50
+,,,,,,,,,,,,,,,,"Nhập link youtube/vimeo hợp lệ
+
+",,"- Section A hiển thị có background là video vừa setting, ko phát video
+
+",50
+,,,,,,,,,,,,,,,,"Setting background video  
+
+- overlay = màu #EF9D9D8F
+
+",,"- Section A hiển thị có background là video vừa setting, ko phát video, có màu overlay đè lên video
+
+",50
+,,,,,,,,,,,,,,,,"Click Save > Preview > Scroll đến section A
+
+",,"- Section A hiển thị ngoài SF có background là video vừa setting, tự động phát video, ko có tiếng
+
+",50
+,,,,,,,,,,,,,,,,"Reload lại SF > Scroll đến section A
+
+",,"Video background section A phát lại từ đầu
+
+",50
+94855,1412,SB_WEB_BUILDER_SECTION_SETTING_45,Section\_Check setting data content + design của section,1,,"Section\_Check setting data content + design của section
+
+","- Shop: https://au-sections.onshopbase.com/  
+
+- acc: front-qe-1@beeketing.net / Front@123
+
+
+- Shop public theme v3 và đang customize theme public
+
+",1,0,0,0,2,30,,0,"Click icon + Insert Panel trên thanh bar > Kéo 3 Single column vào preview 
+
+",,"Kéo section thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Section 1 > Chọn tab content và nhập thông tin
+
+","- Section name = Section 1
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Chọn tab design của section 1 và nhâp thông tin
+
+","- Full width = ON  
+
+- Border = S, solid, all, màu 3  
+
+- Background = color màu 2  
+
+- Padding = 10,5,12,11  
+
+- Margin = 40,3,2,0
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Section 2 > Chọn tab content và nhập thông tin
+
+","- Section name = Section 2
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Chọn tab design của section 2 và nhâp thông tin
+
+","- Full width = OFF  
+
+- Border = M, dash, top, màu  custom  
+
+- Background = upload image  
+
+- Padding = 0,10,0,10  
+
+- Margin = 40,3,2,0
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Section 3 > Chọn tab content và nhập thông tin
+
+","- Section name = Section 3
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Chọn tab design của section 3 và nhâp thông tin
+
+","- Full width = ON  
+
+- Border = custom, 10px, dash, all, màu 5  
+
+- Background = upload video  
+
+- Padding = 0,10,0,10  
+
+- Margin = 20,0,0,5
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Check hiển thị 3 section trên preview
+
+",,"- Section 1 hiển thị đúng với data đã setting  
+
++ Hiển thị tên Section 1 ở viền trên cùng bên trái của section  
+
++ Hiển thị section full màn + có border + background + padding + margin
+
+
+- Section 2 hiển thị đúng với data đã setting  
+
++ Hiển thị tên Section 2 ở viền trên cùng bên trái của section  
+
++ Hiển thị section không full màn + có border + background là ảnh + padding + margin
+
+
+- Section 3 hiển thị đúng với data đã setting  
+
++ Hiển thị tên Section 3 ở viền trên cùng bên trái của section  
+
++ Hiển thị section full màn + có border + background là video + padding + margin
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị section ngoài SF
+
+",,"Hiển thị 3 section giống như trong preview với các data đã setting
+
+",50
+94856,1412,SB_WEB_BUILDER_SECTION_SETTING_46,Row\_Check setting data design của row,1,,"Row\_Check setting data design của row
+
+","- Shop: https://au-sections.onshopbase.com/  
+
+- acc: front-qe-1@beeketing.net / Front@123
+
+
+- Shop public theme v3 và đang customize theme public
+
+",1,0,0,0,3,30,,0,"Click icon + Insert Panel trên thanh bar > Kéo 1 Single column vào preview 
+
+",,"Kéo section thành công
+
+",50
+,,,,,,,,,,,,,,,,"Trên preview, click vào row > click icon + Add thêm 3 row
+
+",,"Add 3 row có nhiều column
+
+",50
+,,,,,,,,,,,,,,,,"Chọn row 1 và click button delete
+
+",,"Delete row 1 thành công
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Row 2 và nhâp thông tin
+
+","- Spacing = 0px  
+
+- Border = S, solid, all, màu 3  
+
+- Background = color màu 2  
+
+- Padding = 10,5,12,11  
+
+- Margin = 40,3,2,0
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Row 3 và nhâp thông tin
+
+","- Spacing = 5px  
+
+- Border = M, dash, top, màu  custom  
+
+- Background = upload image  
+
+- Padding = 0,10,0,10  
+
+- Margin = 40,3,2,0
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Row 4 và nhâp thông tin
+
+","- Spacing = 32px  
+
+- Border = custom, 10px, dash, all, màu 5  
+
+- Background = upload video  
+
+- Padding = 0,10,0,10  
+
+- Margin = 20,0,0,5
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Check hiển thị 3 Row trên preview
+
+",,"- Row 2 hiển thị đúng với data đã setting  
+
++ Hiển thị tên Row ở viền trên cùng bên trái của Row  
+
++ Hiển thị Row có các column có spacing = 0 + row có border + background + padding + margin
+
+
+- Row 3 hiển thị đúng với data đã setting  
+
++ Hiển thị tên Row ở viền trên cùng bên trái của Row  
+
++ Hiển thị Row có các column có spacing = 5px + row có border + background là ảnh + padding + margin
+
+
+- Row 4 hiển thị đúng với data đã setting  
+
++ Hiển thị tên Row ở viền trên cùng bên trái của Row  
+
++ Hiển thị Row có các column có spacing = 32px + có border + background là video + padding + margin
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị Row ngoài SF
+
+",,"Hiển thị 3 Row giống như trong preview với các data đã setting
+
+",50
+94857,1412,SB_WEB_BUILDER_SECTION_SETTING_47,Column\_Check setting data design của Column,1,,"Column\_Check setting data design của Column
+
+","- Shop: https://au-sections.onshopbase.com/  
+
+- acc: front-qe-1@beeketing.net / Front@123
+
+
+- Shop public theme v3 và đang customize theme public
+
+",1,0,0,0,4,30,,0,"Click icon + Insert Panel trên thanh bar > Kéo 1 Single column vào preview 
+
+",,"Kéo section thành công
+
+",50
+,,,,,,,,,,,,,,,,"Trên preview, click vào column > click icon + Add thêm 3 Column
+
+",,"Add thêm 3 Column thành công
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Column 1 và nhâp thông tin
+
+","- Border = S, solid, all, màu 3  
+
+- Background = color màu 2  
+
+- Padding = 10,5,12,11
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Column 2 và nhâp thông tin
+
+","- Border = M, dash, top, màu  custom  
+
+- Background = upload image  
+
+- Padding = 0,10,0,10
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Column 3 và nhâp thông tin
+
+","- Border = custom, 10px, dash, all, màu 5  
+
+- Background = upload video  
+
+- Padding = 0,10,0,10
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Column 4 và nhâp thông tin
+
+","- Border = custom, 10px, dash, all, màu none  
+
+- Background = color 4  
+
+- Padding = 0,0,0,0
+
+","Nhập data thành công
+
+",50
+,,,,,,,,,,,,,,,,"Check hiển thị 4 Column trên preview
+
+",,"- Column 1 hiển thị đúng với data đã setting  
+
++ Hiển thị tên Column ở viền trên cùng bên trái của Column  
+
++ Hiển thị Column có border + background + padding
+
+
+- Column 2 hiển thị đúng với data đã setting  
+
++ Hiển thị tên Column ở viền trên cùng bên trái của Column  
+
++ Hiển thị Column có border + background + padding
+
+
+- Column 3 hiển thị đúng với data đã setting  
+
++ Hiển thị tên Column ở viền trên cùng bên trái của Column  
+
++ Hiển thị Column có border + background + padding
+
+
+- Column 4 hiển thị đúng với data đã setting  
+
++ Hiển thị tên Column ở viền trên cùng bên trái của Column  
+
++ Hiển thị Column không có border + có background + không có padding
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị Column ngoài SF
+
+",,"Hiển thị 4 Column giống như trong preview với các data đã setting
+
+",50
+83667,1412,SB_WEB_BUILDER_SECTION_SETTING_22,By mouse gesture\_Check edit margin của block normal,1,,"By mouse gesture\_Check edit margin của block normal
+
+","Shop: margin-margin.onshopbase.com    
+Acc: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop đã tạo 1 product page có 1 section-1 row- 1 column có 2 block   
+- Block Image có margin = 0 0 0 0   
+- Block Video có margin = 60 60 60 60
+
+",1,0,0,0,7,38,,0,"- Select vào block Image  
+- Hover vào margin top/bottom/left/right của block 
+
+",,"- Hiển thị margin line nằm ở bên ngoài cạnh trên/dưới/trái/phải của block Image  
+- Hiển thị tooltip value margin top/bottom/left/right của block =0px
+
+",50
+,,,,,,,,,,,,,,,,"Edit margin top/bottom của block Image = 80px bằng việc kéo thả margin line
+
+",,"- Tăng khoảng cách giữa block Image và element phía trên/dưới lên 80px  
+- Side bar setting của block Heading hiển thị margin 80 0 80 0
+
+",50
+,,,,,,,,,,,,,,,,"Edit margin left/right của block Image bằng việc edit bên sidebar setting
+
+","margin left=20  
+margin right=20
+
+","- Tăng khoảng cách giữa block Image và element bên trái/phải lên 20px
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào margin left/right của block Image
+
+",,"- Hiển thị tooltip value margin left/right của block Image = 20px
+
+",50
+,,,,,,,,,,,,,,,,"- Select vào block Video  
+- Hover vào margin top/bottom/left/right của block Video
+
+",,"- Hiển thị margin line nằm ở bên ngoài cạnh trên/dưới/trái/phải của block Video  
+- Hiển thị tooltip value margin top/bottom/left/right của block =60px
+
+",50
+,,,,,,,,,,,,,,,,"Edit margin top/bottom của block Video  = 80px bằng việc kéo thả margin line
+
+",,"- Tăng khoảng cách giữa block Video và element phía trên/dưới lên 80px  
+- Side bar setting của block Video hiển thị margin 80 60 80 60
+
+",50
+,,,,,,,,,,,,,,,,"Edit margin left/right của block Video bằng việc edit bên sidebar setting
+
+","margin left=20  
+margin right=20
+
+","- Khoảng cách giữa block Video và element bên trái/phải = 20px
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào margin left/right của block Video
+
+",,"- Hiển thị tooltip value margin left/right của block Video = 20px
+
+",50
+99834,1412,SB_WEB_BUILDER_SECTION_SETTING_48,Sticky section\_Check hiển thị text block cho toggle Make sticky default của section,0,,Sticky section\_Check hiển thị text block cho toggle Make sticky default của section,"Shop: sticky-column.onshopbase.com   
+Acc: front-qe-1@beeketing.net   
+Pass: Front@123 - Shop đang sử dụng theme v3,
+
+",0,0,0,,50,62,384,0,"Click select section bất kỳ  
+-> Verify hiển thị text block",WF link: https://www.figma.com/design/PtzakmSYnhFOeL0mMGwPh4/Web-Builder-(wireframe)?node-id=53362-16927&node-type=text&m=dev,"hiển thị text block: This setting makes the section stay fixed  as you scroll. This only works when preview on storefront!  
+-> như WF",50
+88778,1412,SB_WEB_BUILDER_SECTION_SETTING_43,Verify section height thấp,0,,"Verify hiển thị những page có section height thấp preview ngoài sf
+
+","""1. Acc: shopbase@beeketing.net  
+- Dev: front-improve-wb-ux  
+- Prodtest: front-improve-wb-ux-prodtest  
+- Prod: front-improve-wb-ux-dev
+
+
+2. shop setting theme V3.   
+3. page A có header footer và 1 section có high thấp (50px)
+
+",0,0,0,0,50,38,,0,"1. Mở page A > custom page A 
+
+",,"1. Mở wb page A 
+
+",50
+,,,,,,,,,,,,,,,,"2. Click vào preview 
+
+"," - heigh browser 1080 px   
+ - heigh browser 2160 px 
+
+","2.   
+- height của header + section + footer = height của màn hình browser  
+- height của header và footer vẫn giữ nguyên giống trong wb  
+- height của section = height browser - height header - height footer
+
+",50
+,,,,,,,,,,,,,,,,"3. Check hiển thị ngoài sf
+
+",,"3. Hiển thị tỷ lệ giống preview
+
+",50
+85675,1412,SB_WEB_BUILDER_SECTION_SETTING_42,Width/Height\_Check hiển thị width của block,0,,"Check hiển thị width của block
+
+","Account: shopbase@beeketing.net    
+Pass: Q(f!3Kx+6n;?Us%F    
+Shop: https://au-wsb-sections.onshopbase.com/    
+- Shop add theme website builder và đang ở Web front của theme này    
+- Section có 1 row, 1 column và có 4 block:  
++ Block Heading  
++ Block Paragraph  
++ Block Image  
++ Block Button  
+- Section 2 có 1 row, 1 column, có block container có set layout ngang, block container có setting width = 1120px  
++ Block Heading và Block paragraph nằm bên trong container
+
+",1,0,0,0,50,38,,0,"Ở section 1, Click vào block Heading, setting width = px
+
+","Input width = 500px
+
+","- Hiển thị đúng kích thước đã input  
+- Hiển thị block Heading có width = 500px
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block Paragraph, setting width = auto
+
+",,"Width của block hug content bên trong block
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block Image, setting width = %
+
+","Input width = 60%
+
+","Hiển thị đúng kích thước đã input  
+- Width của block = 60% so với width của section chứa nó
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block Button, setting width = fill
+
+",,"Width của block fill width của section
+
+",50
+,,,,,,,,,,,,,,,,"Ở section 2, click vào block Heading, setting width = px
+
+","Input width = 500px
+
+","- Hiển thị đúng kích thước đã input  
+- Hiển thị block Heading có width =500px
+
+",50
+,,,,,,,,,,,,,,,,"Ở block Paragraph, setting width = fill 
+
+",,"Width của block fill phần width còn lại của block Container, width của block Paragraph = 1120-500 = 620px
+
+",50
+84058,1412,SB_WEB_BUILDER_SECTION_SETTING_30,Width/Height\_Check hiển thị height block,1,,"Check hiển thị height block
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Template có 1 section có setting height = auto, có 2 row:  
+*Row 1 setting height = auto có:   
++ Block Heading: có position = auto  
++ Block Image: có position = auto* Row 2 gồm có 2 column, row setting height = auto có:  
+Column 1 chứa: Block Paragraph: có position: auto  
+Column 2 chứa: block Button có position = auto và block Image có position = auto  
+Column 2 cao hơn column 1
+
+",1,0,0,0,50,38,,0,"Tại row 1, setting height của block = auto
+
+",,"Height của block hug content bên trong block
+
+",50
+,,,,,,,,,,,,,,,,"Tại row 1, setting height của block = px
+
+","- Row 1:  
++ Block Heading = 30px  
++ Block Image = 200px
+
+","Height của block bằng đúng với giá trị đã input
+
+",50
+,,,,,,,,,,,,,,,,"Tịa row 1, Setting height của block = %
+
+","- Row 1:  
++ Block Heading = 30%
+
+","- Height của block = 30% height của row chứa nó
+
+",50
+,,,,,,,,,,,,,,,,"Tại row 1, setting height của row = 300px, setting height của block = fill container
+
+","- Row 1:  
++ Block Heading = 30px  
++ Block Image = fill container  
+  
+
+
+","Height của block Image fill phần height còn lại của row, height của block = 300-30=270px",50
+83781,1412,SB_WEB_BUILDER_SECTION_SETTING_25,Check setting shadow ở Product thuộc Website Settings,1,,"Check setting data đồng bộ ở tab style
+
+","Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+Shop: https://au-wsb-sections.onshopbase.com/  
+
+- Shop add theme website builder và đang ở Web front của theme này  
+
+- Add 1 blank section vào màn webfront  
+
+- Add block Upsell Widget 
+
+",1,0,0,0,50,38,,0,"Mở Website settings -> Product
+
+",,"Hiển thị field Shadow ở Product Card
+
+",50
+,,,,,,,,,,,,,,,,"Ở sidebar, click vào widget Shadow
+
+",,"Hiển thị popup gồm có 3 types: None, Soft, Hard http://joxi.ru/KAgVx5RUOV7gn2
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào lần lượt vào các type None/Soft/Hard
+
+",,"- Highlight type tương ứng  
+
+- Hiển thị text ở bên trên option http://joxi.ru/Dr8YXazuDpdWOm
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option = None
+
+",,"- Sidebar: Shadow = None  
+
+- Webfront: Product card ko có shadow
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option = Soft
+
+",,"- Sidebar: Hiển thị 2 field ngay bên dưới  
+
++ Size: S/M/L, default size = S  
+
++ Direction = Bottom Right  
+
+- Webfront: Hiển thị Product card có: http://joxi.ru/DmBYQgKu6jvYlr  
+
++ X Offset = 4px  
+
++ Y Offset = 4px  
+
++ Blur: 12 px  
+
++ Spread: -4px  
+
++ Color: #000000 - 6%
+
+",50
+,,,,,,,,,,,,,,,,"Click vào field Direction
+
+",,"Hiển thị dropdown list gồm có 5 options: Top Right, Top Left, Bottom Right, Botton Left, Bottom http://joxi.ru/n2YJQLpc0RpV8A  http://joxi.ru/EA4YRd0u0KqZlr
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn size = S/M/L  
+
+- Chọn Direction = Top Right
+
+",,"- Sidebar: hiển thị đúng giá trị đã chọn  
+
+- Webfront: Hiển thị Product card có:  
+
+Size S:   
+
++ X Offset = 4px  
+
++ Y Offset = -4px  
+
++ Blur: 12 px  
+
++ Spread: -4px  
+
++ Color: #000000 - 6%  
+
+Size M:  
+
++ X Offset = 8px  
+
++ Y Offset = -8px  
+
++ Blur: 24 px  
+
++ Spread: -8px  
+
++ Color: #000000 - 12%  
+
+Size L:  
+
++ X Offset = 12px  
+
++ Y Offset = -12px  
+
++ Blur: 48 px  
+
++ Spread: -12px  
+
++ Color: #000000 - 16%
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn size = S/M/L  
+
+- Chọn Direction = Top Left
+
+",,"- Sidebar: hiển thị đúng giá trị đã chọn  
+
+- Webfront: Hiển thị Product card có:  
+
+Size S:   
+
++ X Offset = -4px  
+
++ Y Offset = -4px  
+
++ Blur: 12 px  
+
++ Spread: -4px  
+
++ Color: #000000 - 6%  
+
+Size M:  
+
++ X Offset = -8px  
+
++ Y Offset = -8px  
+
++ Blur: 24 px  
+
++ Spread: -8px  
+
++ Color: #000000 - 12%  
+
+Size L:  
+
++ X Offset = -12px  
+
++ Y Offset = -12px  
+
++ Blur: 48 px  
+
++ Spread: -12px  
+
++ Color: #000000 - 16%
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn size = S/M/L  
+
+- Chọn Direction = Bottom Right
+
+",,"- Sidebar: hiển thị đúng giá trị đã chọn  
+
+- Webfront: Hiển thị Product card có:  
+
+Size S:   
+
++ X Offset = 4px  
+
++ Y Offset = 4px  
+
++ Blur: 12 px  
+
++ Spread: -4px  
+
++ Color: #000000 - 6%  
+
+Size M:  
+
++ X Offset = 8px  
+
++ Y Offset = 8px  
+
++ Blur: 24 px  
+
++ Spread: -8px  
+
++ Color: #000000 - 12%  
+
+Size L:  
+
++ X Offset = 12px  
+
++ Y Offset = 12px  
+
++ Blur: 48 px  
+
++ Spread: -12px  
+
++ Color: #000000 - 16%
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn size = S/M/L  
+
+- Chọn Direction = Bottom Left
+
+",,"- Sidebar: hiển thị đúng giá trị đã chọn  
+
+- Webfront: Hiển thị Product card có:  
+
+Size S:   
+
++ X Offset = -4px  
+
++ Y Offset = 4px  
+
++ Blur: 12 px  
+
++ Spread: -4px  
+
++ Color: #000000 - 6%  
+
+Size M:  
+
++ X Offset = -8px  
+
++ Y Offset = 8px  
+
++ Blur: 24 px  
+
++ Spread: -8px  
+
++ Color: #000000 - 12%  
+
+Size L:  
+
++ X Offset = -12px  
+
++ Y Offset = 12px  
+
++ Blur: 48 px  
+
++ Spread: -12px  
+
++ Color: #000000 - 16%
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn size = S/M/L  
+
+- Chọn Direction = Bottom
+
+",,"- Sidebar: hiển thị đúng giá trị đã chọn  
+
+- Webfront: Hiển thị Product card có:  
+
+Size S:   
+
++ X Offset = 0px  
+
++ Y Offset = 4px  
+
++ Blur: 12 px  
+
++ Spread: -4px  
+
++ Color: #000000 - 6%  
+
+Size M:  
+
++ X Offset = 0px  
+
++ Y Offset = 8px  
+
++ Blur: 24 px  
+
++ Spread: -8px  
+
++ Color: #000000 - 12%  
+
+Size L:  
+
++ X Offset = 0px  
+
++ Y Offset = 12px  
+
++ Blur: 48 px  
+
++ Spread: -12px  
+
++ Color: #000000 - 16%
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option = Hard
+
+",,"- Sidebar: Hiển thị 2 field ngay bên dưới: Size và Direction  
+
+- Field Size và Direction được giữ nguyên ko thay đổi khi thay đổi style của Shadow
+
+",50
+,,,,,,,,,,,,,,,,"Click vào field Direction
+
+",,"Hiển thị dropdown list gồm có 5 options: Top Right, Top Left, Bottom Right, Botton Left, Bottom http://joxi.ru/VrwxByGHg5dvDm
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn size = S/M/L  
+
+- Chọn Direction = Top Right
+
+",,"- Sidebar: hiển thị đúng giá trị đã chọn  
+
+- Webfront: Hiển thị Product card có:  
+
+Size S:   
+
++ X Offset = 4px  
+
++ Y Offset = -4px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%  
+
+Size M:  
+
++ X Offset = 8px  
+
++ Y Offset = -8px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%  
+
+Size L:  
+
++ X Offset = 12px  
+
++ Y Offset = -12px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn size = S/M/L  
+
+- Chọn Direction = Top Left
+
+",,"- Sidebar: hiển thị đúng giá trị đã chọn  
+
+- Webfront: Hiển thị Product card có:  
+
+Size S:   
+
++ X Offset = -4px  
+
++ Y Offset = -4px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%  
+
+Size M:  
+
++ X Offset = -8px  
+
++ Y Offset = -8px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%  
+
+Size L:  
+
++ X Offset = -12px  
+
++ Y Offset = -12px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn size = S/M/L  
+
+- Chọn Direction = Bottom Right
+
+",,"- Sidebar: hiển thị đúng giá trị đã chọn  
+
+- Webfront: Hiển thị Product card có:  
+
+Size S:   
+
++ X Offset = 4px  
+
++ Y Offset = 4px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%  
+
+Size M:  
+
++ X Offset = 8px  
+
++ Y Offset = 8px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%  
+
+Size L:  
+
++ X Offset = 12px  
+
++ Y Offset = 12px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn size = S/M/L  
+
+- Chọn Direction = Bottom Left
+
+",,"- Sidebar: hiển thị đúng giá trị đã chọn  
+
+- Webfront: Hiển thị Product card có:  
+
+Size S:   
+
++ X Offset = -4px  
+
++ Y Offset = 4px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%  
+
+Size M:  
+
++ X Offset = -8px  
+
++ Y Offset = 8px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%  
+
+Size L:  
+
++ X Offset = -12px  
+
++ Y Offset = 12px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%
+
+",50
+,,,,,,,,,,,,,,,,"- Chọn size = S/M/L  
+
+- Chọn Direction = Bottom
+
+",,"- Sidebar: hiển thị đúng giá trị đã chọn  
+
+- Webfront: Hiển thị Product card có:  
+
+Size S:   
+
++ X Offset = 0px  
+
++ Y Offset = 4px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%  
+
+Size M:  
+
++ X Offset = 0px  
+
++ Y Offset = 8px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%  
+
+Size L:  
+
++ X Offset = 0px  
+
++ Y Offset = 12px  
+
++ Blur: 0 px  
+
++ Spread: 0 px  
+
++ Color: #000000 - 100%
+
+",50
+83780,1412,SB_WEB_BUILDER_SECTION_SETTING_24,Check setting shadow với data đồng bộ thuộc Styling settings,1,,"Check setting data đồng bộ ở tab style
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Page 1 đang setting Override website style = off  
+
+- Đã add section A gồm 1 row, 1 column, block button 1 
+
+",1,0,0,0,50,38,,0,"Mở Styling settings -> Buttons, setting data đồng bộ với block Button
+
+","Primary:  
+
+- Font: Paragraph 2  
+
+- Text color: #DD8C3C  
+
+- Shape: Square  
+
+- Size: Medium  
+
+- Background: #61401F  
+
+- Border: M  
+
+- Shadow: Hard, size M, Bottom Right  
+
+Secondary:  
+
+- Font: Paragraph 3  
+
+- Text color: #61401F  
+
+- Shape: Rounded  
+
+- Size: Small  
+
+- Background: #41C42D  
+
+- Border: S  
+
+- Shadow: Soft, size L, Bottom Left
+
+","Hiển thị đúng giá trị đã input
+
+",50
+,,,,,,,,,,,,,,,,"Drag 2 block Button vào webfront
+
+","Block Button 1 set primary button  
+
+Block Button 2 set secondary button
+
+","Block Button có data đồng bộ với data của Buttons thuộc Styling settings
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi data bất kì thuộc data đồng bộ của block Button
+
+","Shadow = Soft
+
+","Hiển thị link Reset all changes
+
+",50
+,,,,,,,,,,,,,,,,"Click link Reset all change
+
+",,"- Data đồng bộ sẽ show đúng giá trị trong button website/page style  
+
+- Trên webfront show đúng button theo data đồng bộ + độc lập
+
+",50
+82946,1412,SB_WEB_BUILDER_SECTION_SETTING_15,Section\_Check hiển thị khi setting section có overflow = scroll và setting row có overflow = scroll,1,,"Check hiển thị khi setting section có overflow = scroll và setting row có overflow = scroll
+
+","Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+Shop: https://au-wsb-sections.onshopbase.com/  
+
+- Shop add theme website builder và đang ở Web front của theme này  
+
+- Template gồm có 1 section, 3 rows  
+
++ Row 1: setting overflow = scroll, height của row < tổng height của block  
+
++ Row 2: setting overflow = scroll, height của row > tổng height của block  
+
++ Row 3: setting overflow = visible  
+
++ Height của section < tổng height của row
+
+",1,0,0,0,50,38,,0,"Hover vào row 2
+
+",,"Không hiển thị thanh scroll
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào row 1
+
+",,"Hiển thị thanh scroll
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện scroll row 1
+
+",,"- Cho phép scroll hết row 1
+
+",50
+,,,,,,,,,,,,,,,,"Tiếp tục scroll
+
+",,"Scroll section từ row 2 đến hết row 3
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào Section
+
+",,"Hiển thị thanh scroll
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện scroll section
+
+",,"- Scroll từ row 1 đến hêt row 3  
+
+-Tại row 1, ko scroll hết content của row 1, chỉ scroll hết height của row 1
+
+",50
+82945,1412,SB_WEB_BUILDER_SECTION_SETTING_14,Section\_Check hiển thị Section khi setting overflow = scroll,1,,"Check hiển thị Section khi setting overflow = scroll
+
+","Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+Shop: https://au-wsb-sections.onshopbase.com/  
+
+- Shop add theme website builder và đang ở Web front của theme này  
+
+- Template gồm có 1 section, 3 rows
+
+",1,1,0,0,50,38,,0,"Mở layer ở sidebar, click vào Section 1 của section A
+
+",,"- Hiển thị setting của Section  
+
+- Overflow có default data = visible
+
+",50
+,,,,,,,,,,,,,,,,"Click vào overflow
+
+",,"Hiển thị 3 options: visible, hidden, scroll
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn option = scroll
+
+",,"Hiển thị option đã chọn
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của Section> = tổng chiều cao của của các row nằm trong Section
+
+","Height của Section = 500px  
+
+Tổng height của row = 400px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check Section
+
+",,"Hiển thị tất cả content của blocks
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào Section
+
+",,"- Không hiển thị thanh scroll
+
+",50
+,,,,,,,,,,,,,,,,"Scroll Section
+
+",,"- Cho phép scroll hết chiều cao của Section
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của Section> = tổng chiều cao của của các row nằm trong Section
+
+","Height của Section = 500px  
+
+Tổng height của row = 400px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check Section
+
+",,"Hiển thị 1 phần content của block có chiều cao = chiều cao của Section = 500px,phần còn lại có chiều cao = 200px sẽ được ẩn đi
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào Section
+
+",,"- Hiển thị thanh scroll
+
+",50
+,,,,,,,,,,,,,,,,"Scroll Section
+
+",,"- Cho phép scroll hết chiều cao của Section  
+
+- Hiển thị content của row phần còn lại của Section
+
+",50
+82944,1412,SB_WEB_BUILDER_SECTION_SETTING_13,Section\_Check hiển thị Section khi setting overflow = hidden,1,,"Check hiển thị Section khi setting overflow = hidden
+
+","Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+Shop: https://au-wsb-sections.onshopbase.com/  
+
+- Shop add theme website builder và đang ở Web front của theme này  
+
+- Template gồm có 1 section, 3 rows
+
+",1,1,0,0,50,38,,0,"Mở layer ở sidebar, click vào Section 1 của section A
+
+",,"- Hiển thị setting của Section  
+
+- Overflow có default data = visible
+
+",50
+,,,,,,,,,,,,,,,,"Click vào overflow
+
+",,"Hiển thị 3 options: visible, hidden, scroll
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn option = hidden
+
+",,"Hiển thị option đã chọn
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của Section > = tổng chiều cao của của các row nằm trong Section
+
+","Height của Section = 500px  
+
+Tổng height của row = 400px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check Section
+
+",,"Hiển thị tất cả content của row, content không bị tràn ra ngoài Section
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của Section < tổng chiều cao của của các row nằm trong Section
+
+","Height của Section = 500px  
+
+Tổng height của row = 700px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check Section
+
+",,"Hiển thị 1 phần content của row có chiều cao = chiều cao của Section = 500px,phần còn lại có chiều cao = 200px sẽ được ẩn đi
+
+",50
+82943,1412,SB_WEB_BUILDER_SECTION_SETTING_12,Section\_Check hiển thị Section khi setting overflow = visible,1,,"Check hiển thị Section khi setting overflow = visible
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Template gồm có 1 section, 3 rows
+
+",1,1,0,0,50,38,,0,"Mở layer ở sidebar, click vào Section 1 của section A
+
+",,"- Hiển thị setting của Section  
+- Overflow có default data = visible
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của Section > tổng chiều cao của của các row nằm trong Section
+
+","Height của Section = 500px  
+Tổng height của row = 400px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check Section
+
+",,"Hiển thị tất cả content của row, content không bị tràn ra ngoài Section
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của Section < tổng chiều cao của của các block nằm trong Section
+
+","Height của Section = 500px  
+Tổng height của row = 700px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check Section
+
+",,"Hiển thị tất cả content của row, content bị tràn ra ngoài Section
+
+
+Đối với case template có duy nhất 1 section, phần content overflow sẽ bị cắt mất và ko hiển thị (tương tự như hide).
+
+",50
+82940,1412,SB_WEB_BUILDER_SECTION_SETTING_09,Section\_Check setting height của Section,1,,"Check setting height của Section = px
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Template có 3 section  
++ Mỗi section chứa 1 row được set auto, có 2 block: Heading và Paragraph nằm trong row
+
+",1,1,0,0,50,38,,0,"Ở sidebar, click vào section 1",,Hiển thị default height = Auto = 160px,50
+,,,,,,,,,,,,,,,,"Mở layer ở sidebar, click vào Section A
+
+",,"- Hiển thị setting của Section 1  
+- Height có thông số mặc định là auto
+
+",50
+,,,,,,,,,,,,,,,,"Click vào thông số của height
+
+",,"Hiển thị 3 options: px, %, auto
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn thông số của height = px
+
+",,"Hiển thị thông số của height = px
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của Section
+
+",Setting height của Section: 500px,"Hiển thị đúng kích thước đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check height của section 1
+
+",,"Height của Section được fix cứng, không thay đổi theo kích thước của màn
+
+",50
+,,,,,,,,,,,,,,,,"Click vào section 2, setting height của section = %
+
+","Setting height của Section: 30%
+
+",Hiển thị đúng giá trị đã input,50
+,,,,,,,,,,,,,,,,Check height của section 2,,"Height của Section = 30% height của màn hiện tại, kích thước của section thay đổi khi di chuyển qua các màn có kích thước khác nhau",50
+,,,,,,,,,,,,,,,,"Click vào section 3, setting height của section =auto",Setting height của Section: auto,Hiển thị đúng giá trị đã input,50
+,,,,,,,,,,,,,,,,Check height của section 3,,Height của section = height của các row nằm trong section,50
+82939,1412,SB_WEB_BUILDER_SECTION_SETTING_08,Row\_Check hiển thị row khi setting overflow = scroll,1,,"Check hiển thị row khi setting overflow = scroll
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Template gồm có 1 section, 2 row, mỗi row có 5 blocks
+
+",1,1,0,0,50,38,,0,"Mở layer ở sidebar, click vào row 1 của section A
+
+",,"- Hiển thị setting của row  
+- Overflow có default data = visible
+
+",50
+,,,,,,,,,,,,,,,,"Click vào overflow
+
+",,"Hiển thị 3 options: visible, hidden, scroll
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn option = scroll
+
+",,"Hiển thị option đã chọn
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của row 1> = tổng chiều cao của của các block nằm trong row
+
+","Height của row = 500px  
+Tổng height của block = 400px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check row 1
+
+",,"- Hiển thị tất cả content của blocks
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào row 1
+
+",,"Không hiển thị thanh scroll
+
+",50
+,,,,,,,,,,,,,,,,"Scroll row 1
+
+",,"- Cho phép scroll hết chiều cao của row
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của row> tổng chiều cao của của các block nằm trong row
+
+","Height của row = 500px  
+Tổng height của block = 400px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check row
+
+",,"Hiển thị 1 phần content của block có chiều cao = chiều cao của row = 500px,phần còn lại có chiều cao = 200px sẽ được hiển thị ngoài vùng row
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào row
+
+",,"- Hiển thị thanh scroll
+
+",50
+,,,,,,,,,,,,,,,,"Scroll row
+
+",,"- Cho phép scroll hết chiều cao của row  
+- Hiển thị content block phần còn lại của row
+
+",50
+82938,1412,SB_WEB_BUILDER_SECTION_SETTING_07,Row\_Check hiển thị row khi setting overflow = hidden,1,,"Check hiển thị row khi setting overflow = hidden
+
+","Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+Shop: https://au-wsb-sections.onshopbase.com/  
+
+- Shop add theme website builder và đang ở Web front của theme này  
+
+- Template gồm có 1 section, 2 row, mỗi row có 5 blocks
+
+",1,1,0,0,50,38,,0,"Mở layer ở sidebar, click vào row 1 của section A
+
+",,"- Hiển thị setting của row  
+
+- Overflow có default data = visible
+
+",50
+,,,,,,,,,,,,,,,,"Click vào overflow
+
+",,"Hiển thị 3 options: visible, hidden, scroll
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn option = hidden
+
+",,"Hiển thị option đã chọn
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của row 1>=  tổng chiều cao của của các block nằm trong row
+
+","Height của row = 500px  
+
+Tổng height của block = 400px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check row 1
+
+",,"Hiển thị tất cả content của blocks, content không bị tràn ra ngoài row
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của row < tổng chiều cao của của các block nằm trong row
+
+","Height của row = 500px  
+
+Tổng height của block = 700px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check row 2
+
+",,"Hiển thị 1 phần content của block có chiều cao = chiều cao của row = 500px,phần còn lại có chiều cap = 200px sẽ được ẩn đi
+
+",50
+82937,1412,SB_WEB_BUILDER_SECTION_SETTING_06,Row\_Check hiển thị row khi setting overflow = visible,1,,"Check hiển thị row khi setting overflow = visible
+
+","Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+Shop: https://au-wsb-sections.onshopbase.com/  
+
+- Shop add theme website builder và đang ở Web front của theme này  
+
+- Template gồm có 1 section, 2 row, mỗi row có 5 blocks
+
+",1,1,0,0,50,38,,0,"Mở layer ở sidebar, click vào row 1 của section A
+
+",,"- Hiển thị setting của row  
+
+- Overflow có default data = visible
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của row 1>= tổng chiều cao của của các block nằm trong row
+
+","Height của row = 500px  
+
+Tổng height của block = 400px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check row 1
+
+",,"Hiển thị tất cả content của blocks, content không bị tràn ra ngoài row
+
+",50
+,,,,,,,,,,,,,,,,"Setting height của row < tổng chiều cao của của các block nằm trong row
+
+","Height của row = 500px  
+
+Tổng height của block = 700px
+
+","Hiển thị data đã input
+
+",50
+,,,,,,,,,,,,,,,,"Check row 2
+
+",,"Hiển thị tất cả content của blocks, content bị tràn ra ngoài row
+
+",50
+82934,1412,SB_WEB_BUILDER_SECTION_SETTING_03,Row\_Check setting height của row,1,,"Check setting height của row
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Template có 1 section 1 được setting height = 600px và overflow = visible  
+gồm có 3  row: mỗi row gồm có 2 block: Heading và Paragraph  
++ Section 2 có fix height = 600 px, row 1 có height = 200px. row 2 có set height = fill
+
+",1,0,0,0,50,38,,0,"Ở sidebar, click vào row 1 của blank section
+
+",,"- Hiển thị setting của row 1  
+- Height có thông số mặc định là auto",50
+,,,,,,,,,,,,,,,,Click vào thông số của height,,"Hiển thị 3 options: px, %, auto, fill",50
+,,,,,,,,,,,,,,,,Click chọn thông số của height = px,,Hiển thị thông số của height = px,50
+,,,,,,,,,,,,,,,,Setting height của row 1 = px,Setting height của row: 200 px,Hiển thị đúng kích thước đã input,50
+,,,,,,,,,,,,,,,,Check height của row 1,,"Height của Row được fix cứng, không thay đổi theo kích thước của section",50
+,,,,,,,,,,,,,,,,Setting height của row 2 = %,Setting height của row: 30%,Hiển thị đúng giá trị đã input,50
+,,,,,,,,,,,,,,,,"Check height của row 2
+
+",,"Height của Row ăn theo height của section, kích thước sẽ thay đổi phụ thuộc vào kích thước của section",50
+,,,,,,,,,,,,,,,,Setting height của row 3 = Auto,,Hiển thị đúng giá trị đã input,50
+,,,,,,,,,,,,,,,,Check height của row 3,,Height của Row sẽ bằng tổng height của các block có position = auto,50
+,,,,,,,,,,,,,,,,Mở section 2,,"Hiển thị section 2 có:   
+- Row 2 fill phần height còn lại của section và có kích thước = 400px",50
+82680,1412,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_16,Column\_Check hiển thị Column khi resize height block con (layout = vertical),1,,"Check hiển thị Column khi resize height block con (layout = vertical)
+
+","- Shop: https://au-wsb-sections.onshopbase.com/    
+ Account: shopbase@beeketing.net    
+ Pass: Q(f!3Kx+6n;?Us%F    
+ - Shop add theme website builder và active theme này    
+ - Customize website builder active    
+ - Setting Override Website style = Off    
+ - Đã add section A gồm 1 row, 2 column    
+ - Mỗi column add 1 Column block    
+ - Layout: vertical, Align = Top https://prnt.sc/t2lmtY7sw\_B8  
+ - Column 1 đang chứa 2 block paragraph, icon - tổng block height = 300Px      
+https://prnt.sc/bNsCVAzvrYlt
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,50,30,,0,"Trên web front, check column height
+
+",,"Column height = tổng block height = 300Px  
+ Content của block button nằm gọn trong column
+
+",50
+,,,,,,,,,,,,,,,,"Trên sidebar, thay đổi height của button = 400Px
+
+",,"Column height thay đổi bằng 400Px    
+ Content của block button nằm gọn trong column
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị height column như preview
+
+",50
+82679,1412,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_15,Column\_Check hiển thị column khi resize width block con (layout = horizontal),1,,"Check hiển thị column khi resize width block con (layout = horizontal)
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column ở trạng thái default   
+- Layout: horizontal, Align = Left  
+- column 1 đang chứa 2 block heading=100Px, button=200 - tổng block width = 300Px  
+https://prnt.sc/bNsCVAzvrYlt
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,50,30,,0,"Trên web front, check column width",,"Column width = tổng block width = 300Px  
+Width của column ko thay đổi theo width của các block nằm bên trong nó",50
+,,,,,,,,,,,,,,,,"Trên sidebar, thay đổi width của button = 300Px
+
+",,"Width của column ko thay đổi theo width của các block nằm bên trong nó
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị width column như preview
+
+",50
+80491,1412,SB_WEB_BUILDER_SECTION_SETTING_166,Interaction\_Check UI/UX khi hover/select vào column,1,122,Check UI/UX khi hover/select vào column,"Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- section 1 chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/YmELpaltL0qGjr
+
+",1,1,0,0,50,38,,0,"Trên web front, hover vào row 1
+
+",,Hiển thị trạng thái hover của section(không phải của row do chưa trong luồng edit layout),50
+,,,,,,,,,,,,,,,,"Trên side bar, hover vào row 1",,"Web front: border row 1 dạng border xanh lá nét liền, hiển thị tên row  
+Side bar: highlight row 1; hiển thị visible button, drap/drop button  
+(không mở side bar và quick bar của section)
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, click row 1 area",,"Side bar: mở section setting(không phải của row do chưa trong luồng edit layout)  
+Web front: border section 1 dạng border nét liền, hiển thị tên section, hiển thị add section button trên/dưới; mở quick bar setting của section  
+http://joxi.ru/vAWgeKEF3JE7LA
+
+",50
+,,,,,,,,,,,,,,,,"Trên side bar, click back button",,"Side bar: tắt highlight section, mở layer con của section  
+Web front: tắt trạng thái active của section; tắt quick bar  
+http://joxi.ru/V2VqvL0FB9W1Gm
+
+",50
+,,,,,,,,,,,,,,,,"Trên side bar, click row 1",,"Web front:  
+- Row 1 tắt trạng thái select: border nét đứt, tắt quick bar  
+- Column chuyển trạng thái select: border nét liền, hiện quick bar của column  
+Side bar: mở setting của column  
+http://joxi.ru/Vm6p3xjiKDbdKA
+
+",50
+80278,1412,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_17,Column\_Check trường Align của block khi column layout = Vertical/Horizontal,1,,"Check trường Align của block khi column layout = Vertical/Horizontal
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column ở trạng thái default  
+- Layout: vertical  
+https://prnt.sc/bNsCVAzvrYlt
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,50,38,,0,"Lần lượt add blocks từ Insert panel vào column:  
+- Heading  
+- Bullet  
+- Paragraph  
+- Social bar  
+- Icon  
+- Image  
+- Video  
+- Button  
+- Divider  
+- Accordion  
+- Menu  
+- Countdown  
+- Collection  
+- Rating  
+- Checkout footer  
+- Collection list  
+- Quantity selector  
+- Product Search  
+- Price  
+- Cart Goal  
+- Checkout form
+
+",,"Trường Align bên side bar của các block dạng vertical https://prnt.sc/GPATK8nu8UIs
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Đổi sang horizontal layout
+
+",,"Trường Align bên side bar của các block dạng horizontal https://prnt.sc/bg7cyob6ZGJo
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+80275,1412,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_14,Column\_Check set column align & spacing trường hợp layout = horizontal,1,,"Check set column align & spacing trường hợp layout = horizontal
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column ở trạng thái default  
+- Layout: Vertical  
+- column 1 đang chứa 2 block paragraph, icon  
+https://prnt.sc/bNsCVAzvrYlt
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,50,30,,0,"Click vào trường Layout
+
+",,"Hiển thị default Vertical  
+https://prnt.sc/uO9ZVgjgp-kS
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Click vào mũi tên ngang ở trường Direction
+
+",,"Side bar: Layout popup tự động chuyển sang horizontal layout với các default:  
+- Direction: mũi tên ngang  
+- Align: 4 option hover vào có tooltip tương ứng: Left, Center, Right, Spacing distribute - default enable Left https://prnt.sc/ypbhQnnW3MyK  
+  
+
+
+
+Web front: các block trong column tự động sắp xếp theo thứ tự từ trái sang phải ứng với thứ tự trước đó ở layout Vertical
+
+",50
+,,,,,,,,,,,,,,,,"Click insert panel, kéo bulet block từ insert panel vào column 1
+
+",," 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Mở layout
+
+",,"Side bar: Layout popup hiển thị horizontal layout  
+https://prnt.sc/ypbhQnnW3MyK
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhập spacing là giá trị hợp lệ(số dương < 1120)
+
+","20Px
+
+","Web front: các block các nhau 20Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block nằm về bên trái column như preview
+
+",50
+,,,,,,,,,,,,,,,,"Click align = center
+
+",,"dịch chuyển các block ở trạng thái auto vào giữa width của column https://prnt.sc/aTHn932bni0Y
+
+",50
+,,,,,,,,,,,,,,,,"Nhập spacing không hợp lệ(số âm, kí tự đặc biệt, số > 1120)
+
+","-50
+
+","Tự động convert về giá trị 0Px, các block cách nhau 0Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block ở tgiữa width của column như preview
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, mở layout popup: Click align = Right
+
+",,"dịch chuyển các block ở trạng thái auto nằm về bên phải của column https://prnt.sc/sd3VDWQ6ZTKt
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhập spacing không hợp lệ(số âm, kí tự đặc biệt, số > 1120)
+
+","1500
+
+","Tự động convert về giá trị 1120Px, các block cách nhau 1120Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block nằm về bên phải column như preview
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, mở layout popup: Click align = Spacing distribute
+
+",,"- Spacing giữa các item sẽ được căn đều sao cho tất cả các block bên trong đều nằm trong height của column https://prnt.sc/kssOJnoPX5gG  
+- ẩn setting spacing ở bên ngoài dropdown layout
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block căn đều trái phải column như preview
+
+",50
+80274,1412,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_13,Column\_Check set column align & spacing trường hợp layout = vertical,1,,"Check set column align & spacing trường hợp layout = vertical
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column ở trạng thái default <http://joxi.ru/DrlLMoxtdvLQLr>   
+- Layout: Vertical  
+https://prnt.sc/bNsCVAzvrYlt
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,50,30,,0,"Click insert panel, kéo paragraph block từ insert panel vào column 1
+
+",,"Do default đang là layout Vertical, chỉ có thể kéo paragraph block vào vị trí auto - chính giữa hàng trên cùng của column  
+<http://joxi.ru/YmELpaltLwXqKr>   
+Không kéo được manual
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Click insert panel, kéo icon block từ insert panel vào column 1
+
+",,"chỉ kéo button block vào vị trí auto - chính giữa hàng tiếp theo của column  
+<http://joxi.ru/n2YG0apf0bK45r>   
+Không kéo được manual
+
+",50
+,,,,,,,,,,,,,,,,"Click vào trường Layout
+
+",,"Hiển thị popup có 3 trường với default:  
+- Direction: mũi tên hướng xuống  
+- Align: 4 option hover vào có tooltip tương ứng(Top, Center, Bottom, Spacing distribute) - default chọn Top  
+  
+https://prnt.sc/bbYHLt0mno8Z
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhập spacing là giá trị hợp lệ(số dương < 1120)
+
+","20Px
+
+","Web front: các block các nhau 20Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block nằm tren top của column như preview
+
+",50
+,,,,,,,,,,,,,,,,"Click align = Center
+
+",,"dịch chuyển các block ở trạng thái auto vào giữa height của column   
+https://prnt.sc/7ZmnbZFCedcT
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhập spacing không hợp lệ(số âm, kí tự đặc biệt, số > 1120)
+
+","-50
+
+","Tự động convert về giá trị 0Px, các block cách nhau 0Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block ở tgiữa height của column như preview
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, mở layout popup: Click align = Bottom
+
+",,"dịch chuyển các block ở trạng thái auto xuống bottom height của column http:  
+https://prnt.sc/swra2WsAMENJ
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhập spacing không hợp lệ(số âm, kí tự đặc biệt, số > 1120)
+
+","1500
+
+","Tự động convert về giá trị 64Px, các block cách nhau 64Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block ở xuống bottom của column như preview
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, mở layout popup: Click align = Spacing distribute
+
+",,"- Spacing giữa các item sẽ được căn đều sao cho tất cả các block bên trong đều nằm trong height của column https://prnt.sc/D2u5YYxqhqVz
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block căn đều tren dưới column như preview
+
+",50
+79761,1412,SB_WEB_BUILDER_SECTION_SETTING_165,Column\_Side bar\_Check set padding cho Column,1,122,"Column\_Side bar\_Check set padding cho Column
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-Columns.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có Column chứa Column/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area > click edit layout > click vào vùng column 1 trong row
+
+",,"Hiển thị quick bar setting ngay dưới column  
+Side bar: hiển thị side bar setting của column đủ các trường với default:  
+- Align: left  
+- Border: none  
+- Background: none  
+- padding: 0, 0, 0, 0  
+http://joxi.ru/p27zE9pHZoBXkm   
+Không có Button remove column
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị padding hợp lệ cho Column 1
+
+","50, 50, 50, 50
+
+","Web front: hiển thị Column có padding tương ứng 
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị padding > 200px cho Column 1
+
+","2000, 5000, 1000, 100
+
+","Side bar: tự động set các giá trị > 200 thành 200  
+Web front: hiển thị Column 1 có padding: 200,200,200,100
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị padding không hợp lệ cho Column 1(số âm, chữ cái, kí tự đặc biệt)
+
+","-10, abc, def
+
+","Side bar: tự động set các giá trị không hợp lệ thành 0   
+Web front: hiển thị Column 1 có padding: 0,0,0,0
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: hiển thị Column có padding tương ứng đã set giống trong preview
+
+",50
+79760,1412,SB_WEB_BUILDER_SECTION_SETTING_164,Column\_Side bar\_Check set background cho Column,1,,"Column\_Side bar\_Check set background cho Column
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa Column/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area > click edit layout > click vào vùng column 1 trong row
+
+",,"Hiển thị quick bar setting ngay dưới column  
+Side bar: hiển thị side bar setting của column đủ các trường với default:  
+- Align: left  
+- Border: none  
+- Background: none  
+- padding: 0, 0, 0, 0  
+http://joxi.ru/p27zE9pHZoBXkm   
+Không có Button remove column
+
+",50
+,,,,,,,,,,,,,,,,"Click vào background
+
+",,"- Hiển thị:  
++ Dải màu 1: mặc định chọn None  
++ Upload image: mặc định trống  
++ Tooltip: Image size must be under 10 MB.  
++ Size: cover  
++ Position: Center Center  
++ Repeat: off
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi màu button + opacity = 100%
+
+",,"Trên webfront, màu Column background được thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi opacity màu button
+
+","50%
+
+","Trên webfront, màu Column background được thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Upload image hợp lệ (png, jpg, jpeg, gif < 10 MB)
+
+",,"- Ảnh được chọn mặc định auto-fill toàn bộ Column + background color sẽ phủ lên ảnh Column  
+- Cạnh label Background hiển thị ảnh vừa upload
+
+",50
+,,,,,,,,,,,,,,,,"Upload image không hợp lệ (khác png, jpg, jpeg, gif, > 10 MB)
+
+",,"Upload ảnh không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh > click icon upload> chọn ảnh không hợp lệ
+
+",,"Upload ảnh không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click icon upload > chọn ảnh hợp lệ
+
+",,"Upload ảnh thành công. Trên webfront, Ảnh được chọn mặc định auto-fill toàn bộ Column + background color sẽ phủ lên ảnh Column
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon chọn ảnh > Chọn ảnh trong library
+
+",,"Upload ảnh thành công. Ảnh được chọn mặc định auto-fill toàn bộ Column + background color sẽ phủ lên ảnh Column
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh > click icon xóa
+
+",,"Xóa ảnh thành công. 
+
+",50
+,,,,,,,,,,,,,,,,"Click link choose from library > chọn ảnh
+
+",,"Show popup chọn ảnh trong library, upload ảnh thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Field Position (Default: Center center)  
+- Click Field: Position
+
+",,"Hiển thị đủ các giá trị:   
+- Left top  
+- Left center  
+- Left bottom  
+- Right top  
+- Right center  
+- Right bottom  
+- Center top  
+- Center center  
+- Center bottom
+
+",50
+,,,,,,,,,,,,,,,,"- Field Repeat: default: no-repeat  
+- Click Field: Repeat 
+
+",,"HIển thị đủ các giá trị:   
+- Repeat  
+- No-repeat
+
+",50
+,,,,,,,,,,,,,,,,"- Field: Size: default: Cover
+
+",,"Hiển thị đủ các giá trị:   
+- Cover  
+- Contain
+
+",50
+,,,,,,,,,,,,,,,,"Chọn   
+- Position: Left-center  
+- Repeat: No-repeat  
+- Cover: Contain
+
+",,"Back ground của Column apply đúng như setting
+
+",50
+79759,1412,SB_WEB_BUILDER_SECTION_SETTING_163,Column\_Side bar\_Check set border cho Column,1,,"Column\_Side bar\_Check set border cho Column
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa Column/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02 
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area > click edit layout > click vào vùng column 1 trong row
+
+",,"Hiển thị quick bar setting ngay dưới column  
+Side bar: hiển thị side bar setting của column đủ các trường với default:  
+- Align: left  
+- Border: none  
+- Background: none  
+- padding: 0, 0, 0, 0  
+http://joxi.ru/p27zE9pHZoBXkm   
+Không có Button remove column
+
+",50
+,,,,,,,,,,,,,,,,"Click trường border
+
+",,"Mở setting border popup, default thickness = none
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = S
+
+",,"Side bar: tự động mở color picker, defautl chọn màu số 4  
+Web front: Column có border size S = 1px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: Column có border size S = 1px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = M
+
+",,"Side bar: tự động mở color picker, defautl chọn màu số 4  
+Web front: Column có border size M = 6px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: Column có border size M = 6px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = L
+
+",,"Side bar: tự động mở color picker, defautl chọn màu số 4 http://joxi.ru/p27zE9pHZoBxZm  
+Web front: Column có border size L = 12px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: Column có border size L = 12px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = Custom
+
+",,"Hiển thị thêm thanh setting thickness, default đang ở giá trị trước đó (12px)
+
+",50
+,,,,,,,,,,,,,,,,"Nhập Thickness > 24px
+
+","100
+
+","Side bar: tự động reset về giá trị 24Px http://joxi.ru/BA0gb0qFqJWZo2  
+Web front: Column có border size 24px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: Column có border size L = 24px, màu 4
+
+",50
+79758,1412,SB_WEB_BUILDER_SECTION_SETTING_162,Column\_Side bar\_Check set Align cho column,1,,"Column\_Side bar\_Check set Align cho column
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-rows.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có row chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",0,0,0,0,50,38,,0,"Tại web front: click vào section 1 area > click edit layout > click vào vùng column 1 trong row
+
+",,"Hiển thị quick bar setting ngay dưới column  
+Side bar: hiển thị side bar setting của column đủ các trường với default:  
+- Align: left  
+- Border: none  
+- Background: none  
+- padding: 0, 0, 0, 0  
+http://joxi.ru/p27zE9pHZoBXkm   
+Không có Button remove column
+
+",50
+,,,,,,,,,,,,,,,,"Chọn align = center
+
+",,"Các block trong column 1 chuyển căn giữa column http://joxi.ru/52aoezWf04OJBr
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: Các block trong column 1 chuyển căn giữa column như preview
+
+",50
+,,,,,,,,,,,,,,,,"Chọn align = right
+
+",,"Các block trong column 1 dồn căn xuống cuối column http://joxi.ru/EA4Ebz0t0wW1Pr
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: Các block trong column 1 dồn căn xuống cuối column như preview
+
+",50
+79757,1412,SB_WEB_BUILDER_SECTION_SETTING_161,Row\_Side bar\_Check remove row trên side bar,1,,"Row\_Side bar\_Check remove row trên side bar
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-rows.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có row chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,30,,0,"Tại web front: click vào section 1 area > click edit layout
+
+",,"Hiển thị quick bar setting ngay dưới row  
+Side bar: hiển thị side bar setting của row đủ các trường với default:  
+- Border: none  
+- Background: none  
+- padding: 0, 0, 0, 0  
+- Margin: 0  
+http://joxi.ru/KAgQJoRCO4vykm  
+Button remove row
+
+",50
+,,,,,,,,,,,,,,,,"Click remove row button
+
+",,"Side bar: back về row list  
+Web front: không còn row 1 nữa
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: không còn row 1 nữa
+
+",50
+79756,1412,SB_WEB_BUILDER_SECTION_SETTING_160,Row\_Side bar\_Check set margin cho row,1,,"Row\_Side bar\_Check set margin cho row
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-rows.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có row chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area > click edit layout
+
+",,"Hiển thị quick bar setting ngay dưới row  
+Side bar: hiển thị side bar setting của row đủ các trường với default:  
+- Border: none  
+- Background: none  
+- padding: 0, 0, 0, 0  
+- Margin: 0  
+http://joxi.ru/KAgQJoRCO4vykm  
+Button remove row
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị margin hợp lệ cho row 1
+
+","50, 50, 50, 50
+
+","Web front: hiển thị row có margin tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị margin > 200px cho row 1
+
+","2000, 5000, 1000, 100
+
+","Side bar: tự động set các giá trị > 200 thành 200   
+Web front: hiển thị row 1 có margin: 200,200,200,100
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị margin không hợp lệ cho row 1(số âm, chữ cái, kí tự đặc biệt)
+
+","-10, abc, def
+
+","Side bar: tự động set các giá trị không hợp lệ thành 0   
+Web front: hiển thị row 1 có margin: 0,0,0,0
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: hiển thị row có margin tương ứng đã set giống trong preview
+
+",50
+79755,1412,SB_WEB_BUILDER_SECTION_SETTING_159,Row\_Side bar\_Check set padding cho row,1,,"Row\_Side bar\_Check set padding cho row
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-rows.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có row chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area > click edit layout
+
+",,"Hiển thị quick bar setting ngay dưới row  
+Side bar: hiển thị side bar setting của row đủ các trường với default:  
+- Border: none  
+- Background: none  
+- padding: 0, 0, 0, 0  
+- Margin: 0  
+http://joxi.ru/KAgQJoRCO4vykm  
+Button remove row
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị padding hợp lệ cho row 1
+
+","50, 50, 50, 50
+
+","Web front: hiển thị row có padding tương ứng 
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị padding > 200px cho row 1
+
+","2000, 5000, 1000, 100
+
+","Side bar: tự động set các giá trị > 200 thành 200  
+Web front: hiển thị row 1 có padding: 200,200,200,100
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị padding không hợp lệ cho row 1(số âm, chữ cái, kí tự đặc biệt)
+
+","-10, abc, def
+
+","Side bar: tự động set các giá trị không hợp lệ thành 0   
+Web front: hiển thị row 1 có padding: 0,0,0,0
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: hiển thị row có padding tương ứng đã set giống trong preview
+
+",50
+79754,1412,SB_WEB_BUILDER_SECTION_SETTING_158,Row\_Side bar\_Check set background cho row,1,,"Row\_Side bar\_Check set background cho row
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area > click edit layout
+
+",,"Hiển thị quick bar setting ngay dưới row  
+Side bar: hiển thị side bar setting của row đủ các trường với default:  
+- Border: none  
+- Background: none  
+- padding: 0, 0, 0, 0  
+- Margin: 0  
+http://joxi.ru/KAgQJoRCO4vykm  
+Button remove row
+
+",50
+,,,,,,,,,,,,,,,,"Click vào background
+
+",,"- Hiển thị:  
++ Dải màu 1: mặc định chọn None  
++ Upload image: mặc định trống  
++ Tooltip: Image size must be under 10 MB.  
++ Size: cover  
++ Position: Center Center  
++ Repeat: off
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi màu button + opacity = 100%
+
+",,"Trên webfront, màu row background được thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi opacity màu button
+
+","50%
+
+","Trên webfront, màu row background được thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Upload image hợp lệ (png, jpg, jpeg, gif < 10 MB)
+
+",,"- Ảnh được chọn mặc định auto-fill toàn bộ row + background color sẽ phủ lên ảnh row  
+- Cạnh label Background hiển thị ảnh vừa upload
+
+",50
+,,,,,,,,,,,,,,,,"Upload image không hợp lệ (khác png, jpg, jpeg, gif, > 10 MB)
+
+",,"Upload ảnh không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh > click icon upload> chọn ảnh không hợp lệ
+
+",,"Upload ảnh không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click icon upload > chọn ảnh hợp lệ
+
+",,"Upload ảnh thành công. Trên webfront, Ảnh được chọn mặc định auto-fill toàn bộ row + background color sẽ phủ lên ảnh row
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon chọn ảnh > Chọn ảnh trong library
+
+",,"Upload ảnh thành công. Ảnh được chọn mặc định auto-fill toàn bộ row + background color sẽ phủ lên ảnh row
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh > click icon xóa
+
+",,"Xóa ảnh thành công. 
+
+",50
+,,,,,,,,,,,,,,,,"Click link choose from library > chọn ảnh
+
+",,"Show popup chọn ảnh trong library, upload ảnh thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Field Position (Default: Center center)  
+- Click Field: Position
+
+",,"Hiển thị đủ các giá trị:   
+- Left top  
+- Left center  
+- Left bottom  
+- Right top  
+- Right center  
+- Right bottom  
+- Center top  
+- Center center  
+- Center bottom
+
+",50
+,,,,,,,,,,,,,,,,"- Field Repeat: default: no-repeat  
+- Click Field: Repeat 
+
+",,"HIển thị đủ các giá trị:   
+- Repeat  
+- No-repeat
+
+",50
+,,,,,,,,,,,,,,,,"- Field: Size: default: Cover
+
+",,"Hiển thị đủ các giá trị:   
+- Cover  
+- Contain
+
+",50
+,,,,,,,,,,,,,,,,"Chọn   
+- Position: Left-center  
+- Repeat: No-repeat  
+- Cover: Contain
+
+",,"Back ground của row apply đúng như setting
+
+",50
+79753,1412,SB_WEB_BUILDER_SECTION_SETTING_157,Row\_Side bar\_Check set border cho row,1,,"Row\_Side bar\_Check set border cho row
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area > click edit layout
+
+",,"Hiển thị quick bar setting ngay dưới row  
+Side bar: hiển thị side bar setting của row đủ các trường với default:  
+- Border: none  
+- Background: none  
+- padding: 0, 0, 0, 0  
+- Margin: 0  
+http://joxi.ru/KAgQJoRCO4vykm  
+Button remove row
+
+",50
+,,,,,,,,,,,,,,,,"Click trường border
+
+",,"Mở setting border popup, default thickness = none http://joxi.ru/Y2LnDY1tv9pv1r
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = S
+
+",,"Side bar: tự động mở color picker, defautl chọn màu số 4  
+Web front: row có border size S = 1px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: row có border size S = 1px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = M
+
+",,"Side bar: tự động mở color picker, defautl chọn màu số 4  
+Web front: row có border size M = 6px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: row có border size M = 6px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = L
+
+",,"Side bar: tự động mở color picker, defautl chọn màu số 4 http://joxi.ru/p27zE9pHZoBxZm  
+Web front: row có border size L = 12px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: row có border size L = 12px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = Custom
+
+",,"Hiển thị thêm thanh setting thickness, default đang ở giá trị trước đó (12px)
+
+",50
+,,,,,,,,,,,,,,,,"Nhập Thickness > 24px
+
+","100
+
+","Side bar: tự động reset về giá trị 24Px http://joxi.ru/BA0gb0qFqJWZo2  
+Web front: row có border size 24px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: row có border size L = 24px, màu 4
+
+",50
+79752,1412,SB_WEB_BUILDER_SECTION_SETTING_156,Section\_Side bar\_Check thay đổi content & icon của section,1,,"Check thay đổi content & icon của section
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,30,,0,"Tại web front: click vào section 1 area
+
+",,"Hiển thị quick bar setting ngay dưới section  
+Side bar: hiển thị side bar setting của section đủ các trường với default:  
+STYLE:  
+- Full width: off - web front hiển thị section width = 1024px  
+- Min height: 64px  
+- Border: none  
+- Background: none  
+- padding: 64, 0, 64, 0  
+- Margin: 0  
+http://joxi.ru/Y2LnDY1tv9lZlr   
+SETTINGS:  
+- Content: tên section  
+- Icon: Section icon  
+http://joxi.ru/l2Z0YRzcVw1JPr  
+Button remove section
+
+",50
+,,,,,,,,,,,,,,,,"Mở setting tab > nhập content
+
+","header section
+
+","Web front: hiển thị tên mới khi hover vào section  
+Side bar: hiển thị tên mới trên side bar  
+http://joxi.ru/D2P1yYNiWpKZkA
+
+",50
+,,,,,,,,,,,,,,,,"Mở setting tab > bỏ trống content
+
+",,"Web front: hiển thị tên ""Section"" khi hover vào section  
+Side bar: hiển thị tên ""Section"" trên side bar  
+http://joxi.ru/a2XMYZjip1bk3A
+
+",50
+,,,,,,,,,,,,,,,,"Click icon field > chọn icon mới
+
+","Accordion
+
+","Icon mới được fill vào trường Icon http://joxi.ru/Q2KOqYkug4jpP2
+
+",50
+,,,,,,,,,,,,,,,,"Click back button
+
+",,"Back về section list trên side bar, hiển thị tên và icon của section như đã chọn http://joxi.ru/gmvkVvMU0LXD82
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save, reload lại page
+
+",,"section list trên side bar, hiển thị tên và icon của section như đã chọn http://joxi.ru/gmvkVvMU0LXD82 
+
+",50
+79751,1412,SB_WEB_BUILDER_SECTION_SETTING_155,Section\_Check remove section trên side bar,1,,"Section\_Side bar\_Style\_Check remove section trên side bar
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,30,,0,"Tại web front: click vào section 1 area
+
+",,"Hiển thị quick bar setting ngay dưới section  
+Side bar: hiển thị side bar setting của section đủ các trường với default:  
+STYLE:  
+- Full width: off - web front hiển thị section width = 1024px  
+- Min height: 64px  
+- Border: none  
+- Background: none  
+- padding: 64, 0, 64, 0  
+- Margin: 0  
+http://joxi.ru/Y2LnDY1tv9lZlr   
+SETTINGS:  
+- Content: tên section  
+- Icon: Section icon  
+http://joxi.ru/l2Z0YRzcVw1JPr  
+Button remove section
+
+",50
+,,,,,,,,,,,,,,,,"Click remove section button
+
+",,"Side bar: back về section list  
+Web front: không còn section 1 nữa
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: không còn section 1 nữa
+
+",50
+79750,1412,SB_WEB_BUILDER_SECTION_SETTING_154,Section\_Side bar\_Style\_Check set margin cho section,1,,"Section\_Side bar\_Style\_Check set margin cho section
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area
+
+",,"Hiển thị quick bar setting ngay dưới section  
+Side bar: hiển thị side bar setting của section đủ các trường với default:  
+STYLE:  
+- Full width: off - web front hiển thị section width = 1024px  
+- Min height: 64px  
+- Border: none  
+- Background: none  
+- padding: 64, 0, 64, 0  
+- Margin: 0  
+http://joxi.ru/Y2LnDY1tv9lZlr   
+SETTINGS:  
+- Content: tên section  
+- Icon: Section icon  
+http://joxi.ru/l2Z0YRzcVw1JPr
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị margin hợp lệ cho section 1
+
+","50, 50, 50, 50
+
+","Web front: hiển thị section có margin tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị margin > 200px cho section 1
+
+","2000, 5000, 1000, 100
+
+","Side bar: tự động set các giá trị > 200 thành 200   
+Web front: hiển thị section 1 có margin: 200,200,200,100
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị margin không hợp lệ cho section 1(số âm, chữ cái, kí tự đặc biệt)
+
+","-10, abc, def
+
+","Side bar: tự động set các giá trị không hợp lệ thành 0   
+Web front: hiển thị section 1 có margin: 0,0,0,0
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: hiển thị section có margin tương ứng đã set giống trong preview
+
+",50
+79749,1412,SB_WEB_BUILDER_SECTION_SETTING_153,Section\_Side bar\_Style\_Check set padding cho section,1,,"Section\_Side bar\_Style\_Check set padding cho section
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area
+
+",,"Hiển thị quick bar setting ngay dưới section  
+Side bar: hiển thị side bar setting của section đủ các trường với default:  
+STYLE:  
+- Full width: off - web front hiển thị section width = 1024px  
+- Min height: 64px  
+- Border: none  
+- Background: none  
+- Padding: 64, 0, 64, 0  
+- Margin: 0  
+http://joxi.ru/Y2LnDY1tv9lZlr   
+SETTINGS:  
+- Content: tên section  
+- Icon: Section icon  
+http://joxi.ru/l2Z0YRzcVw1JPr
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị padding hợp lệ cho section 1
+
+","50, 50, 50, 50
+
+","Web front: hiển thị section có padding tương ứng http://joxi.ru/DmB6RLKC6wbv5m
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị padding > 200px cho section 1
+
+","2000, 5000, 1000, 100
+
+","Side bar: tự động set các giá trị > 200 thành 200 http://joxi.ru/KAxyMo0FwMkplr  
+Web front: hiển thị section 1 có padding: 200,200,200,100
+
+",50
+,,,,,,,,,,,,,,,,"Nhập các giá trị padding không hợp lệ cho section 1(số âm, chữ cái, kí tự đặc biệt)
+
+","-10, abc, def
+
+","Side bar: tự động set các giá trị không hợp lệ thành 0   
+Web front: hiển thị section 1 có padding: 0,0,0,0
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: hiển thị section có padding tương ứng đã set giống trong preview
+
+",50
+79748,1412,SB_WEB_BUILDER_SECTION_SETTING_152,Section\_Side bar\_Style\_Check set background cho section,1,,"Section\_Side bar\_Style\_Check set background cho section
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02  
+- Set height của block thuộc row 1 = 500Px  
+- Set height của block thuộc row 2 = 200Px http://joxi.ru/krDdklaHdEvMdr  
+- Set padding của section 1, row 1, row 2 = 0
+
+",1,1,0,0,50,38,,0,"Click vào background
+
+",,"- Hiển thị:  
++ Dải màu 1: mặc định chọn None  
++ Upload image: mặc định trống  
++ Tooltip: Image size must be under 10 MB.  
++ Size: cover  
++ Position: Center Center  
++ Repeat: off  
+http://joxi.ru/vAWgeKEFR1W6BA 
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi màu button + opacity = 100%
+
+",,"Trên webfront, màu section background được thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi opacity màu button
+
+","50%
+
+","Trên webfront, màu section background được thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Upload image hợp lệ (png, jpg, jpeg, gif < 10 MB)
+
+",,"- Ảnh được chọn mặc định auto-fill toàn bộ section + background color sẽ phủ lên ảnh section  
+- Cạnh label Background hiển thị ảnh vừa upload
+
+",50
+,,,,,,,,,,,,,,,,"Upload image không hợp lệ (khác png, jpg, jpeg, gif, > 10 MB)
+
+",,"Upload ảnh không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh > click icon upload> chọn ảnh không hợp lệ
+
+",,"Upload ảnh không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click icon upload > chọn ảnh hợp lệ
+
+",,"Upload ảnh thành công. Trên webfront, Ảnh được chọn mặc định auto-fill toàn bộ section + background color sẽ phủ lên ảnh section
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon chọn ảnh > Chọn ảnh trong library
+
+",,"Upload ảnh thành công. Ảnh được chọn mặc định auto-fill toàn bộ section + background color sẽ phủ lên ảnh section
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ảnh > click icon xóa
+
+",,"Xóa ảnh thành công. 
+
+",50
+,,,,,,,,,,,,,,,,"Click link choose from library > chọn ảnh
+
+",,"Show popup chọn ảnh trong library, upload ảnh thành công
+
+",50
+,,,,,,,,,,,,,,,,"- Field Position (Default: Center center)  
+- Click Field: Position
+
+",,"Hiển thị đủ các giá trị:   
+- Left top  
+- Left center  
+- Left bottom  
+- Right top  
+- Right center  
+- Right bottom  
+- Center top  
+- Center center  
+- Center bottom
+
+",50
+,,,,,,,,,,,,,,,,"- Field Repeat: default: no-repeat  
+- Click Field: Repeat 
+
+",,"HIển thị đủ các giá trị:   
+- Repeat  
+- No-repeat
+
+",50
+,,,,,,,,,,,,,,,,"- Field: Size: default: Cover
+
+",,"Hiển thị đủ các giá trị:   
+- Cover  
+- Contain
+
+",50
+,,,,,,,,,,,,,,,,"Chọn   
+- Position: Left-center  
+- Repeat: No-repeat  
+- Cover: Contain
+
+",,"Back ground của section apply đúng như setting
+
+",50
+79747,1412,SB_WEB_BUILDER_SECTION_SETTING_151,Section\_Side bar\_Style\_Check setting trường border,1,,"Section\_Side bar\_Style\_Check setting trường border
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02  
+- Set height của block thuộc row 1 = 500Px  
+- Set height của block thuộc row 2 = 200Px http://joxi.ru/krDdklaHdEvMdr  
+- Set padding của section 1, row 1, row 2 = 0
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area
+
+",,"Hiển thị quick bar setting ngay dưới section  
+Side bar: hiển thị side bar setting của section đủ các trường với default:  
+STYLE:  
+- Full width: off - web front hiển thị section width = 1024px  
+- Min height: 64px  
+- Border: none  
+- Background: none  
+- Padding: 64, 0, 64, 0  
+- Margin: 0  
+http://joxi.ru/Y2LnDY1tv9lZlr   
+SETTINGS:  
+- Content: tên section  
+- Icon: Section icon  
+http://joxi.ru/l2Z0YRzcVw1JPr
+
+",50
+,,,,,,,,,,,,,,,,"Click trường border
+
+",,"Mở setting border popup, default thickness = none http://joxi.ru/Y2LnDY1tv9pv1r
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = S
+
+",,"Side bar: tự động mở color picker, defautl chọn màu số 4  
+Web front: section có border size S = 1px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: section có border size S = 1px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = M
+
+",,"Side bar: tự động mở color picker, defautl chọn màu số 4  
+Web front: section có border size M = 6px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: section có border size M = 6px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = L
+
+",,"Side bar: tự động mở color picker, defautl chọn màu số 4 http://joxi.ru/p27zE9pHZoBxZm  
+Web front: section có border size L = 12px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: section có border size L = 12px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Thickness = Custom
+
+",,"Hiển thị thêm thanh setting thickness, default đang ở giá trị trước đó (12px)
+
+",50
+,,,,,,,,,,,,,,,,"Nhập Thickness > 24px
+
+","100
+
+","Side bar: tự động reset về giá trị 24Px http://joxi.ru/BA0gb0qFqJWZo2  
+Web front: section có border size 24px, màu 4
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: section có border size L = 24px, màu 4
+
+",50
+79746,1412,SB_WEB_BUILDER_SECTION_SETTING_150,Section\_Side bar\_Style\_Check hiển thị section height khi Section\_Side bar\_Style\_Check Min height với đơn vị %,1,,"Section\_Side bar\_Style\_Check hiển thị section height khi Section\_Side bar\_Style\_Check Min height với đơn vị %
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02  
+- Set height của block thuộc row 1 = 500Px  
+- Set height của block thuộc row 2 = 200Px http://joxi.ru/krDdklaHdEvMdr  
+- Set padding của section 1, row 1, row 2 = 0
+
+",0,0,0,0,50,38,,0,"Tại web front: click vào section 1 area
+
+",,"Hiển thị quick bar setting ngay dưới section  
+Side bar: hiển thị side bar setting của section đủ các trường với default:  
+STYLE:  
+- Full width: off - web front hiển thị section width = 1024px  
+- Min height: 64px  
+- Border: none  
+- Background: none  
+- Padding: 64, 0, 64, 0  
+- Margin: 0  
+http://joxi.ru/Y2LnDY1tv9lZlr   
+SETTINGS:  
+- Content: tên section  
+- Icon: Section icon  
+http://joxi.ru/l2Z0YRzcVw1JPr
+
+",50
+,,,,,,,,,,,,,,,,"Nhập min height của section 1 = 50%
+
+",,"Trên web front: secion 1 có height = 700Px
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: secion 1 có height = 700Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhập min height của section 1 = 200%
+
+",,"Trên web front: secion 1 có height = 200% height của view port
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: secion 1 có height = 200% height của view port
+
+",50
+,,,,,,,,,,,,,,,,"nhập giá trị Min height của section 1 > 500%
+
+","600%
+
+","Side bar: tự động set min height  về 500%  
+Web front: hiển thị height section = 500% view port
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: hiển thị height section = 500% view port
+
+",50
+79744,1412,SB_WEB_BUILDER_SECTION_SETTING_148,Section\_Side bar\_Style\_Check trường full width,1,,"Section\_Side bar\_Style\_Check trường full width
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area
+
+",,"Hiển thị quick bar setting ngay dưới section  
+Side bar: hiển thị side bar setting của section đủ các trường với default:  
+STYLE:  
+- Full width: off - web front hiển thị section width = 1120  
+- Min height: 64px  
+- Border: none  
+- Background: none  
+- Padding: 64, 0, 64, 0  
+- Margin: 0  
+http://joxi.ru/Y2LnDY1tv9lZlr   
+SETTINGS:  
+- Content: tên section  
+- Icon: Section icon  
+http://joxi.ru/l2Z0YRzcVw1JPr
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: section hiển thị default, width = 1120px
+
+",50
+,,,,,,,,,,,,,,,,"Tại side bar: click vào section 1 area > chọn full width = On
+
+",,"web front: section hiển thị width full view port
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: section hiển thị width full view port
+
+",50
+79743,1412,SB_WEB_BUILDER_SECTION_SETTING_147,Column\_Quick bar\_Check thay đổi layout column từ nhiều xuống ít cột,1,,"Column\_Quick bar\_Check thay đổi layout column từ nhiều xuống ít cột
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02  
+- Row 1 đang có column layout là 1/3, spacing = 16px
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area > click edit layout
+
+",,"Hiển thị quick bar setting ngay dưới row  
+Side bar: hiển thị side bar setting của row đủ các trường với default:  
+- Border: none  
+- Background: none  
+- padding: 0, 0, 0, 0  
+- Margin: 0  
+http://joxi.ru/KAgQJoRCO4vykm   
+Button remove row
+
+",50
+,,,,,,,,,,,,,,,,"Click column layout button trên row quick bar
+
+",,"Mở popup điều chỉnh bố cục các column như design http://joxi.ru/krDdklaHGp6bRr   
+- bố cục các column(có 6 bố cục), highlight bố cục hiện tại   
+- spacing: default là 16px
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn layout column khác nhỏ hơn
+
+","layout 1
+
+","- layout column popup: highlight layout 1  
+- Web front: Hiển thị row R1 với bố cục 1 column, nội dung bên trong dồn lại theo thứ tự: content của column 1 cũ đứng trên
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: Hiển thị row R1 với bố cục 1 column, nội dung bên trong dồn lại theo thứ tự: content của column 1 cũ đứng trên
+
+",50
+79742,1412,SB_WEB_BUILDER_SECTION_SETTING_146,Column\_Quick bar\_Check di chuyển vị trí các column tại quick bar setting trường hợp các column đang ở layout 1/3 hoặc 2/3,1,,"Column\_Quick bar\_Check di chuyển vị trí các column tại quick bar setting trường hợp các column đang ở layout 1/3 hoặc 2/3
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02  
+- Row 1 đang có column layout là 1/3, spacing = 16px
+
+",1,1,0,0,50,38,,0,"Tại web front: mở setting của row đầu tiên trong setcion 1
+
+",,"mở quick bar setting của row R1 đầu trên trong section đồng thời mở sidebar setting của row đó  
+Quick bar setting của row R1 hiển thị ngay dưới row, có các button như design: http://joxi.ru/DrlLMoxtKLEgvr  
+- Add row  
+- column layout  
+- Up button  
+- Down button  
+- Duplicate  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 column area của row 1
+
+",,"1. Mở quick bar setting của column 1 đồng thời mở sidebar setting của column đó  
+2. Quick bar setting của column 1 hiển thị ngay dưới column, có các button như design: http://joxi.ru/BA0gb0qF15z5Y2   
+- Left button  
+- Right button
+
+",50
+,,,,,,,,,,,,,,,,"Click button Right của column 1
+
+",,"Column 1 được đổi sang vị trí của 2, button right của 1 bị disable
+
+",50
+,,,,,,,,,,,,,,,,"Mở column layout của Row 1
+
+",,"Highlight layout 2/3; spacing = 20px
+
+",50
+,,,,,,,,,,,,,,,,"Chuyển sang màn mobile, Mở column layout của Row 1
+
+",,"Highlight layout 2/3; spacing = 20px
+
+",50
+79741,1412,SB_WEB_BUILDER_SECTION_SETTING_145,Column\_Quick bar\_Check di chuyển vị trí các column tại quick bar setting,1,,"Column\_Quick bar\_Check di chuyển vị trí các column tại quick bar setting
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: mở setting của row đầu tiên trong setcion 1
+
+",,"mở quick bar setting của row R1 đầu trên trong section đồng thời mở sidebar setting của row đó  
+Quick bar setting của row R1 hiển thị ngay dưới row, có các button như design: http://joxi.ru/DrlLMoxtKLEgvr  
+- Add row  
+- column layout  
+- Up button  
+- Down button  
+- Duplicate  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 column area của row 1
+
+",,"1. Mở quick bar setting của column 1 đồng thời mở sidebar setting của column đó  
+2. Quick bar setting của column 1 hiển thị ngay dưới column, có các button như design: http://joxi.ru/BA0gb0qF15z5Y2   
+- Left button  
+- Right button
+
+",50
+,,,,,,,,,,,,,,,,"Click button Right của column 1
+
+",,"Column 1 được đổi sang vị trí của 2, button right của 1 bị disable
+
+",50
+,,,,,,,,,,,,,,,,"Click button Left của column 1
+
+",,"Column 1 được đổi sang vị trí của 2, button left của 1 bị disable
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF hiển thị vị trí của các row như preview
+
+",50
+79740,1412,SB_WEB_BUILDER_SECTION_SETTING_144,Row\_Quick bar\_Check hiển thị row khi click delete button,1,,"Row\_Quick bar\_Check hiển thị row khi click delete button
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: mở setting của row đầu tiên trong setcion 1
+
+",,"mở quick bar setting của row R1 đầu trên trong section đồng thời mở sidebar setting của row đó  
+Quick bar setting của row R1 hiển thị ngay dưới row, có các button như design: http://joxi.ru/DrlLMoxtKLEgvr  
+- Add row  
+- column layout  
+- Up button  
+- Down button  
+- Duplicate  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click delete button trên quick bar
+
+",,"mở popup delete như design, gồm 2 button cancel và delete
+
+",50
+,,,,,,,,,,,,,,,,"Click cancel
+
+",,"Đóng popup, không có messeage nào cả
+
+",50
+,,,,,,,,,,,,,,,,"Click delete button trên quick bar
+
+",,"mở popup delete như design, gồm 2 button cancel và delete
+
+",50
+,,,,,,,,,,,,,,,,"click delete
+
+",,"đóng popup, row 1 không còn hiển thị trên web front và side bar nữa; row 2 được đẩy lên vị trí của 1
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF không hiển thị row 1 trong setcion 1 như preview
+
+",50
+79739,1412,SB_WEB_BUILDER_SECTION_SETTING_143,Row\_Quick bar\_Check hiển thị khi click duplicate button,1,,"Row\_Quick bar\_Check hiển thị khi click duplicate button
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: mở setting của row đầu tiên trong setcion 1
+
+",,"mở quick bar setting của row R1 đầu trên trong section đồng thời mở sidebar setting của row đó  
+Quick bar setting của row R1 hiển thị ngay dưới row, có các button như design: http://joxi.ru/DrlLMoxtKLEgvr  
+- Add row  
+- column layout  
+- Up button  
+- Down button  
+- Duplicate  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click duplicate button
+
+",,"Nhân bản row mới ngay dưới selected row bao gồm: Các thiết lập bố cục và toàn bộ nội dung Block của row
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF hiển thị row mới nằm kề row 1 trong setcion 1 như preview
+
+",50
+79738,1412,SB_WEB_BUILDER_SECTION_SETTING_142,Row\_Quick bar\_Check hiển thị row khi click up/down button,1,,"Row\_Quick bar\_Check hiển thị row khi click up/down button
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: mở setting của row đầu tiên trong setcion 1
+
+",,"mở quick bar setting của row R1 đầu trên trong section đồng thời mở sidebar setting của row đó  
+Quick bar setting của row R1 hiển thị ngay dưới row, có các button như design: http://joxi.ru/DrlLMoxtKLEgvr   
+- Add row  
+- column layout  
+- Up button  
+- Down button  
+- Duplicate  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click Down button
+
+",,"row 1 được đẩy xuống dưới row 2, disable down button
+
+",50
+,,,,,,,,,,,,,,,,"Tại web front: mở setting của row 1 trong setcion 1, click Up button trên quick bar
+
+",,"row 1 được đẩy lên trên row 2, disable up button
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF hiển thị row 1 nằm trên row 2 trong setcion 1 như preview
+
+",50
+79737,1412,SB_WEB_BUILDER_SECTION_SETTING_141,Row\_Quick bar\_Check column layout setting của row trên mobile,1,,"Row\_Quick bar\_Check column layout setting của row trên mobile
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",0,0,0,0,50,38,,0,"trên Web front mobile: Click column layout button trên row quick bar
+
+",,"Mở popup điều chỉnh bố cục các column như design http://joxi.ru/krDdklaHGp6bRr   
+- có duy nhất 1 bố cục hiện tại ứng với setting trên desktop  
+- spacing: default là 16px  
+Các column có 1 layout duy nhất, rộng bằng container và sắp xếp theo chiều dọc
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thay đổi giá trị spacing xuống 0px
+
+",,"Không còn khoảng cách giữa các column
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thay đổi giá trị spacing lên 32px
+
+",,"Khoảng cách giữa các column thay đổi theo, mỗi column cách nhau 32px
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF hiển thị row 1 có 3 column xếp theo chiều dọc, mỗi column cách nhau 32px
+
+",50
+79736,1412,SB_WEB_BUILDER_SECTION_SETTING_140,Row\_Quick bar\_Check column layout setting của row,1,,"Row\_Quick bar\_Check column layout setting của row
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section A area
+
+",,"Hiển thị quick bar setting ngay dưới section, có các button như design: http://joxi.ru/DrlLMoxtKLE1jr   
+- Edit layout  
+- Up  
+- Down  
+- Visible  
+- Duplicate  
+- Save as template  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click Edit layout trên section quick bar
+
+",,"mở quick bar setting của row R1 đầu trên trong section đồng thời mở sidebar setting của row đó
+
+",50
+,,,,,,,,,,,,,,,,"Click column layout button trên row quick bar
+
+",,"Mở popup điều chỉnh bố cục các column như design http://joxi.ru/krDdklaHGp6bRr   
+- bố cục các column(có 6 bố cục), highlight bố cục hiện tại   
+- spacing: default là 16px
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn layout column khác
+
+","layout 3
+
+","- layout column popup: highlight layout vừa chọn  
+- Web front: Hiển thị row R1 với bố cục column vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thay đổi giá trị spacing lên 20px
+
+",,"Khoảng cách giữa các column thay đổi theo, mỗi column cách nhau 32px
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF hiển thị row 1 có 3 column, mỗi column cách nhau 32px
+
+",50
+79735,1412,SB_WEB_BUILDER_SECTION_SETTING_139,Row\_Quick bar\_Check mở setting của row khi click Edit layout section,1,,"Row\_Quick bar\_Check mở setting của row khi click Edit layout section
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section A area
+
+",,"Hiển thị quick bar setting ngay dưới section, có các button như design: http://joxi.ru/DrlLMoxtKLE1jr  
+- Edit layout  
+- Up  
+- Down  
+- Visible  
+- Duplicate  
+- Save as template  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click Edit layout trên section quick bar
+
+",,"mở quick bar setting của row R1 đầu trên trong section đồng thời mở sidebar setting của row đó  
+Quick bar setting của row R1 hiển thị ngay dưới row, có các button như design: http://joxi.ru/DrlLMoxtKLEgvr   
+- Add row  
+- column layout  
+- Up button  
+- Down button  
+- Duplicate  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click add row button trên thanh quick bar
+
+",,"Nhân bản row mới ngay dưới selected row bao gồm: Các thiết lập bố cục và toàn bộ nội dung Block của row
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"Mở SF hiển thị 1 row liền kề, có cùng setting với row 1
+
+",50
+79734,1412,SB_WEB_BUILDER_SECTION_SETTING_138,Section\_Quick bar\_Check hiển thị section khi click delete button,1,,"Section\_Quick bar\_Check hiển thị section khi click delete button
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section A area
+
+",,"Hiển thị quick bar setting ngay dưới section, có các button như design: http://joxi.ru/l2Z0YRzcVwLdor  
+- Edit layout  
+- Up  
+- Down  
+- Visible  
+- Duplicate  
+- Save as template  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click delete button trên quick bar
+
+",,"section 1 không còn hiển thị trên web front và side bar nữa; section 3 được đẩy lên vị trí của 1
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"Mở SF không hiển thị section 1
+
+",50
+79733,1412,SB_WEB_BUILDER_SECTION_SETTING_137,Section\_Quick bar\_Check Save as template button,1,,"Section\_Quick bar\_Check Save as template button
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section A area
+
+",,"Hiển thị quick bar setting ngay dưới section, có các button như design: http://joxi.ru/l2Z0YRzcVwLdor  
+- Edit layout  
+- Up  
+- Down  
+- Visible  
+- Duplicate  
+- Save as template  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click Save as template button trên quick bar
+
+",,"mở popup Save this section to library như design http://joxi.ru/l2Z0YRzclg311r có header: Save section to library
+
+",50
+79732,1412,SB_WEB_BUILDER_SECTION_SETTING_136,Section\_Quick bar\_Check hiển thị khi click duplicate button,1,,"Section\_Quick bar\_Check hiển thị khi click duplicate button
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section A area
+
+",,"Hiển thị quick bar setting ngay dưới section, có các button như design: http://joxi.ru/l2Z0YRzcVwLdor  
+- Edit layout  
+- Up  
+- Down  
+- Visible  
+- Duplicate  
+- Save as template  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click duplicate button
+
+",,"Nhân bản section mới ngay dưới selected section bao gồm: Các thiết lập bố cục và toàn bộ nội dung Block của section
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"Mở SF hiển thị 1 section liền kề, có cùng setting với section 1
+
+",50
+79731,1412,SB_WEB_BUILDER_SECTION_SETTING_135,Section\_Quick bar\_Check hiển thị khi click visible button,1,,"Section\_Quick bar\_Check hiển thị khi click visible button
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02
+
+",1,1,0,0,50,38,,0,"Tại web front: section 1 đang default được visible, click vào section 1 area
+
+",,"Hiển thị quick bar setting ngay dưới section, có các button như design: http://joxi.ru/l2Z0YRzcVwLdor  
+- Edit layout  
+- Up  
+- Down  
+- Visible  
+- Duplicate  
+- Save as template  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"click visible button trên quick bar
+
+",,"trên web front, không hiển thị section 1 nữa
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"Mở SF không có section 1 nữa
+
+",50
+,,,,,,,,,,,,,,,,"Trong dashboard, ở side bar của section 1, click visible
+
+",,"trên web front, hiển thị section 1
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"Mở SF hiển thị section 1
+
+",50
+79730,1412,SB_WEB_BUILDER_SECTION_SETTING_134,Section\_Quick bar\_Check hiển thị section khi click up/down button,1,,"Section\_Quick bar\_Check hiển thị section khi click up/down button
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02  
+- Section 2 là section blank
+
+",1,1,0,0,50,38,,0,"Tại web front: click vào section 1 area
+
+",,"Hiển thị quick bar setting ngay dưới section, có các button như design: http://joxi.ru/l2Z0YRzcVwLdor  
+- Edit layout  
+- Up (bị disable do section 1 ở vị trí đầu tiên)  
+- Down  
+- Visible  
+- Duplicate  
+- Save as template  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click Down button
+
+",,"section 1 được đẩy xuống dưới section 2
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: Section 1 nằm ở vị trí t2
+
+",50
+,,,,,,,,,,,,,,,,"Tại web front: click vào section 3 area
+
+",,"Hiển thị quick bar setting ngay dưới section, có các button như design: http://joxi.ru/l2Z0YRzcVwLdor  
+- Edit layout  
+- Up   
+- Down (bị disable do section 3 ở vị trí cuối cùng)  
+- Visible  
+- Duplicate  
+- Save as template  
+- Delete
+
+",50
+,,,,,,,,,,,,,,,,"Click Up button
+
+",,"Section 3 được đẩy lên vị trí t2
+
+",50
+,,,,,,,,,,,,,,,,"nhấn save > nhấn preview button
+
+",,"SF: Section 3 nằm ở vị trí t2
+
+",50
+79729,1412,SB_WEB_BUILDER_SECTION_SETTING_133,Interaction\_Check UI/UX khi thao tác với blank section trên web front,1,,"Check UI/UX khi thao tác với blank section trên web front
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02  
+- Section 2 là section blank
+
+",1,1,0,0,50,38,,0,"Trên web front, check hiển thị blank secion 2
+
+",,"Section C hiển thị không có border, có text: This is a blank section như hình  
+http://joxi.ru/82308xGcwJ3QZA
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, hover vào vùng section 2
+
+",,"Hiển thị border nét liền, button add section trên/dưới, tên section  
+http://joxi.ru/52aoezWf04eQVr
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, hover vào vùng column của section 2
+
+",,"Default có 1 column, hiển thị Add block button http://joxi.ru/Q2KOqYkug4q6Y2
+
+",50
+,,,,,,,,,,,,,,,,"Click Add button
+
+",,"Mở insert panel
+
+",50
+79728,1412,SB_WEB_BUILDER_SECTION_SETTING_132,Interaction\_Check UI/UX khi hover/click vào breadcrumb của các element,1,,"Check UI/UX khi hover/click vào breadcrumb của các element
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02  
+- Section 1 có 2 row
+
+",1,1,0,0,50,38,,0,"Trên side bar, click vào column con của row 1
+
+",,"Web front:  
+Column chuyển trạng thái select: border nét liền, hiện quick bar của column  
+Side bar: mở setting của column  
+http://joxi.ru/Vm6p3xjiKDbdKA
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào breadcrumb của column
+
+",,"Hiển thị tên row 1 trên breadcrumb http://joxi.ru/E2pln17Cj9xya2
+
+",50
+,,,,,,,,,,,,,,,,"Click row 1 trên breadcrumb
+
+",,"Web front:  
+- Row 1 chuyển trạng thái select, border nét liền, mở quick bar setting  
+- Các row và column còn lại của section có border nét đứt  
+- Section có border nét đứt  
+Side bar: mở setting của row 1  
+http://joxi.ru/DmB6RLKC6wWQzm
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào breadcrumb của row 1
+
+",,"Hiển thị tên section 1 trên breadcrumb http://joxi.ru/xAePXDZUVp5qe2
+
+",50
+,,,,,,,,,,,,,,,,"Click section 1 trên breadcrumb
+
+",,"Side bar: mở section setting  
+Web front: border section 1 dạng border nét liền, hiển thị tên section, hiển thị add section button trên/dưới; mở quick bar setting của section  
+http://joxi.ru/vAWgeKEF3JE7LA
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, click container block
+
+",,"Web front:  
+- block container ở trạng thái select, border nét liền, tất cả những layer cha như section hoặc container không có trạng thái hiển thị  
+- mở quick bar của container block  
+Side bar:  
+- mở setting của block container  
+http://joxi.ru/xAePXDZUVp5eN2
+
+",50
+,,,,,,,,,,,,,,,,"Click vào button block nằm trong container 
+
+",,"Web front:   
+- hiển thị trạng thái select của button block  
+http://joxi.ru/YmELpaltL0qo0r
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào breadcrumb của button block
+
+",,"Hiển thị tên container trên breadcrumb http://joxi.ru/E2pln17Cj9x6a2
+
+",50
+,,,,,,,,,,,,,,,,"Click container trên breadcrumb
+
+",,"Web front:  
+- block container ở trạng thái select, border nét liền, tất cả những layer cha như section hoặc container không có trạng thái hiển thị  
+- mở quick bar của container block  
+Side bar:  
+- mở setting của block container  
+http://joxi.ru/xAePXDZUVp5eN2
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào breadcrumb của container block
+
+",,"Hiển thị tên section 1 trên breadcrumb http://joxi.ru/Y2LnDY1tv9qozr
+
+",50
+,,,,,,,,,,,,,,,,"Click section 1 trên breadcrumb
+
+",,"Side bar: mở section setting  
+Web front: border section 1 dạng border nét liền, hiển thị tên section, hiển thị add section button trên/dưới; mở quick bar setting của section  
+http://joxi.ru/vAWgeKEF3JE7LA
+
+",50
+79727,1412,SB_WEB_BUILDER_SECTION_SETTING_131,Interaction\_Check UI/UX của row/column trong luồng Edit layout,1,,"Check UI/UX của row/column trong luồng Edit layout
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/Q2KOqYkug4qG02  
+- Section 1 có 2 row
+
+",1,1,0,0,50,38,,0,"Trên side bar, click section 1
+
+",,"Side bar: mở section setting  
+Web front: border section 1 dạng border nét liền, hiển thị tên section, hiển thị add section button trên/dưới; mở quick bar setting của section  
+http://joxi.ru/gmvkVvMU0LnJ62
+
+",50
+,,,,,,,,,,,,,,,,"Click edit layout button
+
+",,"Web front:  
+- Row 1 ở trạng thái select, border nét liền, mở quick bar setting  
+- Các row và column còn lại của section có border nét đứt  
+- Section có border nét đứt  
+Side bar: mở setting của row 1  
+http://joxi.ru/DmB6RLKC6wWQzm
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào row 2
+
+",,"Web front:  
+- Row 1 giữ trạng thái select  
+- Row 2 chuyển trạng thái hover: border nét liền, hiện tên row  
+http://joxi.ru/Grq3BX8IbQxOW2   
+Side bar: mở setting của row 1
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào column con của row 1
+
+",,"Web front:  
+- Row 1 giữ trạng thái select  
+- Column chuyển trạng thái hover: border nét liền, hiện tên column  
+Side bar: mở setting của row 1  
+http://joxi.ru/Vrw1e8GigOkzZ2
+
+",50
+79726,1412,SB_WEB_BUILDER_SECTION_SETTING_130,Interaction\_Check UI/UX khi hover/select vào container,1,,"Check UI/UX khi hover/select vào container
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/YmELpaltL0qGjr  
+- Block container thuộc section 1
+
+",1,1,0,0,50,38,,0,"Trên web front, hover vào block container
+
+",,"Web front:   
+- border section 1 dạng border nét đứt, hiển thị tên section, hiển thị add section button trên/dưới  
+- border block container dạng border nét liền, hiển thị tên block  
+Side bar: highlight section 1, highlight block container ; hiển thị visible button, drap/drop button  
+(không mở side bar và quick bar của block)  
+http://joxi.ru/krDdklaHdEx5br
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, click chuột vào block container
+
+",,"Web front:  
+- block container ở trạng thái select, border nét liền, tất cả những layer cha như section hoặc container không có trạng thái hiển thị  
+- mở quick bar của container block  
+Side bar:  
+- mở setting của block container  
+http://joxi.ru/xAePXDZUVp5eN2
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, hover chuột vào element khác - hover vào block paragraph
+
+",,"Web front:  
+- hiển thị trạng thái hover của block paragraph: hiển thị tên & border nét liền  
+- giữ nguyên trạng thái select của block container  
+Side bar: vẫn hiển thị setting của paragraph block  
+http://joxi.ru/DrlLMoxtdvxQPr
+
+",50
+,,,,,,,,,,,,,,,,"Trên side bar, click back button
+
+",,"Side bar: tắt highlight section, mở layer con của section  
+Web front: tắt trạng thái active của block; tắt quick bar  
+http://joxi.ru/V2VqvL0FB9W1Gm
+
+",50
+79725,1412,SB_WEB_BUILDER_SECTION_SETTING_129,Interaction\_Check UI/UX khi hover/select vào block,1,,"Check UI/UX khi hover/select vào block
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/YmELpaltL0qGjr  
+- Block image thuộc section 1
+
+",1,1,0,0,50,38,,0,"Trên web front, hover vào block image
+
+",,"Web front:   
+- border section 1 dạng border nét đứt, hiển thị tên section, hiển thị add section button trên/dưới  
+- border block image dạng border nét liền, hiển thị tên block  
+Side bar: highlight section 1, highlight block image ; hiển thị visible button, drap/drop button  
+(không mở side bar và quick bar của block)  
+http://joxi.ru/12MXxYyi8M1Xdm
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, click chuột vào block image
+
+",,"Web front:  
+- block image ở trạng thái select, border nét liền, tất cả những layer cha như section hoặc container không có trạng thái hiển thị  
+- mở quick bar của image block  
+Side bar:  
+- mở setting của block image  
+http://joxi.ru/EA4Ebz0t0wMj9r
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, hover chuột vào element khác - hover vào block container
+
+",,"Web front:  
+- hiển thị trạng thái hover của block container: hiển thị tên & border nét liền  
+- giữ nguyên trạng thái select của block image  
+Side bar: vẫn hiển thị setting của image block  
+http://joxi.ru/Y2LnDY1tv9qbRr
+
+",50
+,,,,,,,,,,,,,,,,"Trên side bar, click back button
+
+",,"Side bar: tắt highlight section, mở layer con của section  
+Web front: tắt trạng thái active của block; tắt quick bar  
+http://joxi.ru/V2VqvL0FB9W1Gm
+
+",50
+,,,,,,,,,,,,,,,,"Trên side bar, hover vào block image của column 1",,"Block chuyển trạng thái hover: border nét liền, hiện tên block",50
+79724,1412,SB_WEB_BUILDER_SECTION_SETTING_128,Interaction\_Check UI/UX khi hover/select vào row,1,,"Check UI/UX khi hover/select vào row
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- section 1 chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/YmELpaltL0qGjr
+
+",1,1,0,0,50,38,,0,"Trên web front, hover vào row 1
+
+",,Hiển thị trạng thái hover của section(không phải của row do chưa trong luồng edit layout),50
+,,,,,,,,,,,,,,,,"Trên side bar, hover vào row 1
+
+",,"Web front: border row 1 dạng border xanh lá nét liền, hiển thị tên row  
+Side bar: highlight row 1; hiển thị visible button, drap/drop button  
+(không mở side bar và quick bar của section)
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, click row 1 area
+
+",,"Side bar: mở section setting(không phải của row do chưa trong luồng edit layout)  
+Web front: border section 1 dạng border nét liền, hiển thị tên section, hiển thị add section button trên/dưới; mở quick bar setting của section  
+http://joxi.ru/vAWgeKEF3JE7LA
+
+",50
+,,,,,,,,,,,,,,,,"Trên side bar, click back button
+
+",,"Side bar: tắt highlight section, mở layer con của section  
+Web front: tắt trạng thái active của section; tắt quick bar  
+http://joxi.ru/V2VqvL0FB9W1Gm
+
+",50
+,,,,,,,,,,,,,,,,"Trên side bar, click row 1",,"Web front:  
+- Row 1 ở trạng thái select, border nét liền, mở quick bar setting  
+- Các row và column còn lại của section có border nét đứt  
+- Section có border nét đứt  
+Side bar: mở setting của row 1  
+http://joxi.ru/DmB6RLKC6wWQzm
+
+",50
+79723,1412,SB_WEB_BUILDER_SECTION_SETTING_127,Interaction\_Check UI/UX khi hover/select vào section,1,,"Check UI/UX khi hover/select vào section
+
+","Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+Shop: https://au-wsb-sections.onshopbase.com/  
+- Shop add theme website builder và đang ở Web front của theme này  
+- Set data cho shop có section chứa row/column/container/block như hình dưới đây:  
+http://joxi.ru/YmELpaltL0qGjr
+
+",1,1,0,0,50,38,,0,"Trên web front, hover vào section 1
+
+",,"Web front: border section 1 dạng border nét liền, hiển thị tên section ở cạnh dưới boder, hiển thị add section button trên/dưới  
+Side bar: highlight section 1; hiển thị visible button, drap/drop button  
+(không mở side bar và quick bar của section)  
+http://joxi.ru/zANxBY7CwByJZm
+
+",50
+,,,,,,,,,,,,,,,,"Trên side bar, hover vào section 1
+
+",,"Web front: border section 1 dạng border nét liền, hiển thị tên section, hiển thị add section button trên/dưới  
+Side bar: highlight section 1; hiển thị visible button, drap/drop button  
+(không mở side bar và quick bar của section)  
+http://joxi.ru/vAWgeKEF3JEavA
+
+",50
+,,,,,,,,,,,,,,,,Expand section 1,,Mở section 1 với đủ các layer con: row/column/container/block,50
+,,,,,,,,,,,,,,,,"Trên side bar, hover vào row 1 của section 1",,"Row 1 chuyển trạng thái hover: border nét liền, hiện tên row",50
+,,,,,,,,,,,,,,,,"Trên side bar, hover vào column 1 của row 1",,"Column chuyển trạng thái hover: border nét liền, hiện tên column",50
+,,,,,,,,,,,,,,,,"Trên side bar, hover vào block 1 của column 1",,"Block chuyển trạng thái hover: border nét liền, hiện tên block",50
+,,,,,,,,,,,,,,,,"Trên web front, click section 1 area",,"Side bar: mở section setting  
+Web front: border section 1 dạng border nét liền, hiển thị tên section, hiển thị add section button trên/dưới; mở quick bar setting của section  
+http://joxi.ru/vAWgeKEF3JE7LA
+
+",50
+,,,,,,,,,,,,,,,,"Trên side bar, click back button",,"Side bar: tắt highlight section, mở layer con của section  
+Web front: tắt trạng thái active của section; tắt quick bar  
+http://joxi.ru/V2VqvL0FB9W1Gm
+
+",50
+,,,,,,,,,,,,,,,,"Trên side bar, click section 1",,"Side bar: mở section setting  
+Web front: border section 1 dạng border nét liền, hiển thị tên section, hiển thị add section button trên/dưới; mở quick bar setting của section  
+http://joxi.ru/vAWgeKEF3JE7LA
+
+",50

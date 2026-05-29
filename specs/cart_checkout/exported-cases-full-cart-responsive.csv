@@ -1,0 +1,306 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+94789,153,SB_SF_CART_07,[Mini Cart] verify hiển thị message khi setting when buyer click= show notification,1,187,"[Desktop] [Mini Cart] verify hiển thị message khi setting when buyer click= show notification
+
+","- Acc: front-qe-1@beeketing.net / Front@123  
+     + Dev: au-wb-cart  
+     + Prod-test: au-wb-cart-prodtest  
+     + Production: au-wb-cart  
+- Setting theme V3  
+- Customize theme v3   
+- Setting `Action` trong tab content khi click vào vào block cart : Open cart drawer  
+- Setting product trong website setting when buyer click Add to cart: Show notification
+
+",1,0,0,0,50,187,,0,"Desktop:     
+1. Go to sf product detail 
+
+","Product A
+
+","- Go to product A
+
+",50
+,,,,,,,,,,,,,,,,"2. scroll qua button add to cart để hiển thị sticky atc > click vào button atc ở sticky atc 
+
+",,"- Message `The product has been added to cart` hiển thị phía trên sticky https://monosnap.com/file/q9QYIm0EAkTpzUQRGzGCLD5pB5elsN
+
+",50
+,,,,,,,,,,,,,,,,"3. Scroll lên để hủy trạng thái sticky button `ADD TO CART`   
+> Click button `ADD TO CART`
+
+",,"- Message `The product has been added to cart` hiển thị ở bottom screen
+
+",50
+,,,,,,,,,,,,,,,,"mobile:     
+1. Go to sf product detail",Product A,- Go to product A,50
+,,,,,,,,,,,,,,,,2. scroll qua button add to cart để hiển thị sticky atc > click vào button atc ở sticky atc,,- Message `The product has been added to cart` hiển thị phía trên sticky(http://joxi.ru/gmvJp8vc09eKDm),50
+,,,,,,,,,,,,,,,,3. Scroll lên để hủy trạng thái sticky button `ADD TO CART`  > Click button `ADD TO CART`,,- Message `The product has been added to cart` hiển thị ở bottom screen (http://joxi.ru/VrwgEV8sgNo0Wr),50
+94788,153,SB_SF_CART_06,[mobile] [Mini Cart] Check hiển thị setting block Cart = open mini cart và setting when buyer click= Show notification,1,187,"[mobile] [Mini Cart] Check hiển thị setting block  Cart = open mini cart và setting when buyer click= Show notification
+
+","- Acc: front-qe-1@beeketing.net / Front@123  
+     + Dev: au-wb-cart  
+     + Prod-test: au-wb-cart-prodtest  
+     + Production: au-wb-cart  
+- settup phương thức thanh toán Paypal  
+- Setting theme V3  
+- Customize theme v3   
+- Setting `Action` trong tab content khi click vào vào block cart : Open cart drawer  
+- Setting product trong website setting when buyer click Add to cart: Show notification
+
+",1,0,0,0,50,187,,0,"Moblie:     
+1. Go to sf  `collection all`  > add to cart products
+
+","- product A, Product B, Product C
+
+","- Hiển thị toast ""The product has been added to cart"" 2s  
+- Hiển thị số lượng item được add trên block cart = 3  
+
+",50
+,,,,,,,,,,,,,,,,"2. Click on block cart 
+
+",,"- Hiển thị mini cart  
+- Hiển thị product A, Product B, Product C trong main content   
+- HIển thị nội dung giống wf (http://joxi.ru/gmvJp8vc09eadm)   
+   + Heading  
+   + Cart Goal  
+   + Cart Item  
+   + Cart Summary  
+   +  button `GO TO CART`   
+và button `CHECKOUT` cùng nằm trên 1 dòng và button `Pay with Paypal` hiển thị dưới 2 button trên 
+
+",50
+,,,,,,,,,,,,,,,,"3. Scroll mini cart lên đến item product cuối cùng 
+
+",,"- Hiển thị đầy đủ thông tin của item cuối cùng như wf (http://joxi.ru/n2YKgeas0qklRr)   
+   + tittle  
+   + price  
+   + quantity ,.....  
+- Heading và Cart Goal không sitcky
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+94787,153,SB_SF_CART_05,[Desktop] [Mini Cart] Check hiển thị setting block Cart = open mini cart và setting when buyer click= Show notification,1,187,"[Desktop] [Mini Cart] Check hiển thị setting block  Cart = open mini cart và setting when buyer click= Show notification
+
+","- Acc: front-qe-1@beeketing.net / Front@123  
+     + Dev: au-wb-cart  
+     + Prod-test: au-wb-cart-prodtest  
+     + Production: au-wb-cart  
+- settup phương thức thanh toán Paypal  
+- Setting theme V3  
+- Customize theme v3   
+- Setting `Action` trong tab content khi click vào vào block cart : Open cart drawer  
+- Setting product trong website setting when buyer click Add to cart: Show notification
+
+",1,0,0,0,50,187,,0,"Desktop:     
+1. Go to sf  `collection all`  > add to cart products
+
+","- product A, Product B, Product C
+
+","- Hiển thị toast ""The product has been added to cart""  2s   
+- Hiển thị số lượng item được add trên block cart = 3  
+
+",50
+,,,,,,,,,,,,,,,,"2. Click on block cart 
+
+",,"- Hiển thị mini cart  
+- Hiển thị product A, Product B, Product C trong main content   
+- HIển thị nội dung giống wf https://monosnap.com/file/KMRtRNUEoYKasBFqYg9bV5Y8JvfVBG  
+   + Heading  
+   + Cart Goal  
+   + Cart Item  
+   + Cart Summary  
+   +  button `GO TO CART`   
+và button `CHECKOUT` cùng nằm trên 1 dòng và button `Pay with Paypal` hiển thị dưới 2 button trên 
+
+",50
+,,,,,,,,,,,,,,,,"3. Scroll mini cart lên đến item product cuối cùng 
+
+",,"- Hiển thị đầy đủ thông tin của item cuối cùng như wf https://monosnap.com/file/KMRtRNUEoYKasBFqYg9bV5Y8JvfVBG  
+   + tittle  
+   + price  
+   + quantity ,.....  
+- Heading và Cart Goal không sitcky
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+94786,153,SB_SF_CART_04,[Desktop] [Mini Cart] Verify default setting mini cart,1,187,"[Desktop] [Mini Cart] Verify default setting mini cart  
+
+","- Acc: front-qe-1@beeketing.net / Front@123  
+     + Dev: au-wb-cart  
+     + Prod-test: au-wb-cart-prodtest  
+     + Production: au-wb-cart  
+- Setting theme V3  
+- Customize theme v3   
+- Setting `Action` trong tab content khi click vào vào block cart : Open mini cart   
+- Setting product trong website setting when buyer click Add to cart: Show notification
+
+",0,0,0,0,50,187,,0,"Tại wb: Click button `Cart`
+
+",,"- Hiển thị mini  cart thông số default:   
+   + Padding Top, Left, right, bottom =16px  
+   + Border radius: 8  
+   + Border = Color 5 (6%)  
+   + Shadow = Large  
+- HIển thị title: Your shopping cart  
+- Sample data: https://prnt.sc/y5lgojA1eUez
+
+",50
+,,,,,,,,,,,,,,,,"Go to sf  `collection all`  >. Click vào block cart
+
+",,"- Hiển thị mini cart :  
+   + Title: Your cart  
+   + mess: You uhave no item in your shopping cart.  
+- Thông số:   
+   + Width: 352px  
+   + Height: 100px
+
+",50
+,,,,,,,,,,,,,,,,"click button X để tắt mini cart > add to cart products > Click vào lại block cart
+
+","- product A, Product B, Product C
+
+","- Hiển thị nội dung giống wf (http://joxi.ru/zANEzdYTw413g2)  
+-  thông số:   
+   + Max height: 600px (Height của mini cart hug lượng item bên trong)  
+   + Fix width: 352px
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+94785,153,SB_SF_CART_03,[Desktop] [Cart drawer] verify hiển thị message khi setting when buyer click= show notification,1,187,"[Desktop] [Cart drawer] verify hiển thị message khi setting when buyer click= show notification
+
+","- Acc: front-qe-1@beeketing.net / Front@123  
+     + Dev: au-wb-cart  
+     + Prod-test: au-wb-cart-prodtest  
+     + Production: au-wb-cart  
+- Setting theme V3  
+- Customize theme v3   
+- Setting `Action` trong tab content khi click vào vào block cart : Open cart drawer  
+- Setting product trong website setting when buyer click Add to cart: Show notification
+
+",0,0,0,0,50,238,,0,"Desktop:     
+1. Go to sf product detail 
+
+","Product A
+
+","- Go to product A
+
+",50
+,,,,,,,,,,,,,,,,"2. scroll qua button add to cart để hiển thị sticky atc > click vào button atc ở sticky atc 
+
+",,"- Message `The product has been added to cart`   
+hiển thị phía trên sticky https://monosnap.com/file/q9QYIm0EAkTpzUQRGzGCLD5pB5elsN
+
+",50
+,,,,,,,,,,,,,,,,"3. Scroll lên để hủy trạng thái sticky button `ADD TO CART`   
+> Click button `ADD TO CART`
+
+",,"- Message `The product has been added to cart` hiển thị ở bottom screen
+
+",50
+,,,,,,,,,,,,,,,,"Moblie:     
+4. Go to sf product detail 
+
+","Product A
+
+","- Go to product A
+
+",50
+,,,,,,,,,,,,,,,,"5. Scroll xuống để sticky button `ADD TO CART`  >. Click button `ADD TO CART`
+
+",,"- Message `The product has been added to cart`   
+hiển thị phía trên sticky https://monosnap.com/file/q9QYIm0EAkTpzUQRGzGCLD5pB5elsN
+
+",50
+,,,,,,,,,,,,,,,,"6. Scroll lên để hủy trạng thái sticky button `ADD TO CART` > Click button `ADD TO CART`
+
+",,"- Message `The product has been added to cart`   
+hiển thị ở bottom screen https://monosnap.com/file/kQXSEZtQS2EnclTkWpl5GVclame3hW
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+94784,153,SB_SF_CART_02,[Mobile] [Cart drawer] Check hiển thị setting block Cart = open cart drawer và setting when buyer click= Show notification,1,187,"[Mobile][Cart drawer] Check hiển thị setting block  Cart = open cart drawer và setting when buyer click= Show notification
+
+","- Acc: front-qe-1@beeketing.net / Front@123  
+     + Dev: au-wb-cart  
+     + Prod-test: au-wb-cart-prodtest  
+     + Production: au-wb-cart  
+- settup phương thức thanh toán Paypal  
+- Setting theme V3  
+- Customize theme v3   
+- Setting `Action` trong tab content khi click vào vào block cart : Open cart drawer  
+- Setting product trong website setting when buyer click Add to cart: Show notification
+
+",0,0,0,0,50,238,,0,"Moblie:     
+1. Go to sf  `collection all`  > add to cart products
+
+","- product A, Product B, Product C
+
+","- Hiển thị toast ""The product has been added to cart"" 2s  
+- Hiển thị số lượng item được add trên block cart = 3  
+
+",50
+,,,,,,,,,,,,,,,,"2. Click on block cart 
+
+",,"- Hiển thị cart drawer  
+- Hiển thị product A, Product B, Product C trong main content   
+- HIển thị nội dung giống wf https://monosnap.com/file/RmffqidQlpQey1EVDL715XLgyej3S5   
+   + Heading  
+   + Cart Goal  
+   + Cart Item  
+   + Cart Summary  
+   +  button `GO TO CART` và button `CHECKOUT` cùng nằm trên 1 dòng và button `Pay with Paypal` hiển thị dưới 2 button trên 
+
+",50
+,,,,,,,,,,,,,,,,"3. Scroll cart draw lên đến item product cuối cùng 
+
+",,"- Hiển thị đầy đủ thông tin của item cuối cùng như wf https://monosnap.com/file/9nC3N56HE2HDDtc99NZ6Gu7wUGFbpc  
+   + tittle  
+   + price  
+   + quantity ,.....  
+- Heading và Cart Goal không sitcky
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+94783,153,SB_SF_CART_01,[Desktop] [Cart drawer] Check hiển thị setting block Cart = open cart drawer và setting when buyer click= Show notification,1,187,"[Desktop] [Cart drawer] Check hiển thị setting block  Cart = open cart drawer và setting when buyer click= Show notification
+
+","- Acc: front-qe-1@beeketing.net / Front@123  
+     + Dev: au-wb-cart  
+     + Prod-test: au-wb-cart-prodtest  
+     + Production: au-wb-cart  
+- settup phương thức thanh toán Paypal  
+- Setting theme V3  
+- Customize theme v3   
+- Setting `Action` trong tab content khi click vào vào block cart : Open cart drawer  
+- Setting product trong website setting when buyer click Add to cart: Show notification
+
+",1,0,0,0,50,238,,0,"Desktop:     
+1. Go to sf  `collection all` > add to cart products
+
+","- product A, Product B, Product C
+
+","- Hiển thị toast ""The product has been added to cart"" trong  2s   
+- Hiển thị số lượng item được add trên block cart = 3  
+
+",50
+,,,,,,,,,,,,,,,,"2. Click on block cart 
+
+",,"- Hiển thị cart drawer  
+- Hiển thị product A, Product B, Product C trong main content   
+- HIển thị nội dung giống wf https://monosnap.com/file/4f145eyOj858C4N3c0ScXLrnUCu9xi  
+   + Heading  
+   + Cart Goal  
+   + Cart Item  
+   + Cart Summary  
+   +  button `GO TO CART`   
+và button `CHECKOUT` cùng nằm trên 1 dòng và button `Pay with Paypal`   
+hiển thị dưới 2 button trên 
+
+",50
+,,,,,,,,,,,,,,,,"3. Scroll cart draw lên đến item product cuối cùng 
+
+",,"- Hiển thị đầy đủ thông tin của item cuối cùng như wf https://monosnap.com/file/4f145eyOj858C4N3c0ScXLrnUCu9xi  
+   + tittle  
+   + price  
+   + quantity ,.....  
+- Heading và Cart Goal không sitcky
+
+",50
+,,,,,,,,,,,,,,,,,,,50

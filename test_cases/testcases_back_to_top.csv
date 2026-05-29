@@ -1,0 +1,47 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify setting default Back to top button,,,Verify setting default Back to top button,Login to Web Builder dashboard.,,,,,,,,,"1. Navigate đến Website setting.
+2. Click vào setting Back to top button.",,"Hiển thị setting Back to top default với giá trị mặc định:
+- Enable button: Off
+- Type: Icon only
+- Background color: Color 4
+- Margin: 0, 24, 24, 0",
+,,,"Verify thay đổi setting (Type, Color, Margin)",,,"Verify thay đổi setting (Type, Color, Margin)","Login to Web Builder dashboard, bật Enable Back to top.",,,,,,,,,"1. Đổi Type sang 'Icon & label'.
+2. Đổi Background sang Color 2.
+3. Đổi Margin sang 0, 50, 50, 0.
+4. Save và kiểm tra Storefront.","Type: ""icon_label"", Margin: ""0, 50, 50, 0"", Color: ""Color 2""","Storefront hiển thị đúng setting:
+- Button có icon và label 'Top'.
+- Background đổi màu tương ứng Color 2.
+- Margin cách lề dưới 50px, phải 50px.",
+,,,Verify thay đổi text/icon color tự động theo brightness của background,,,Verify thay đổi text/icon color tự động theo brightness của background,"Login to Web Builder dashboard, bật Enable Back to top, chọn Type 'Icon & label'.",,,,,,,,,"1. Chỉnh màu background của button sang màu tối (vd: Black).
+2. Kiểm tra màu của icon và text.
+3. Chỉnh màu background sang màu sáng (vd: White).
+4. Kiểm tra màu của icon và text.","Dark BG: ""rgba(0,0,0,1)"", Light BG: ""rgba(255,255,255,1)""","Màu text và icon tự động điều chỉnh độ tương phản:
+- Background tối -> Text/Icon màu Trắng (#ffffff).
+- Background sáng -> Text/Icon màu Đen (#000000).",
+,,,Verify điều kiện hiển thị scroll (first screen threshold),,,Verify điều kiện hiển thị scroll (first screen threshold),Storefront đã bật Back to top button.,,,,,,,,,"1. Mở Storefront (Homepage).
+2. Không cuộn chuột, kiểm tra button.
+3. Cuộn chuột chậm, nhỏ hơn chiều cao màn hình (first screen).
+4. Cuộn chuột vượt qua chiều cao màn hình (hoặc > 300px).
+5. Click vào button Back to top.
+6. Khi trang cuộn mượt lên trên cùng, kiểm tra button.",,"- Ban đầu không hiển thị button.
+- Khi scroll < chiều cao màn hình: không hiển thị.
+- Khi scroll > chiều cao màn hình: button xuất hiện.
+- Click button: Trang cuộn mượt (smooth scroll) lên trên cùng.
+- Khi đến top: Button bị ẩn đi.",
+,,,Verify hiển thị button trên các trang khác nhau,,,Verify hiển thị button trên các trang khác nhau,Storefront đã bật Back to top button.,,,,,,,,,"1. Mở trang Home và scroll xuống.
+2. Mở trang Collections detail và scroll xuống.
+3. Mở trang Products detail và scroll xuống.
+4. Mở 1 custom page và scroll xuống.","URLs: ""/collections/test"", ""/products/product-a"", ""/pages/page-a""",Button Back to top hiển thị bình thường ở cuối màn hình sau khi scroll qua màn hình đầu tiên trên tất cả các trang.,
+,,,Verify layout và offset khi có Sticky Add To Cart,,,Verify layout và offset khi có Sticky Add To Cart,Bật Sticky Add To Cart trong setting Product.,,,,,,,,,"1. Mở trang Product detail trên Storefront.
+2. Cuộn chuột qua màn hình đầu tiên để hiện Sticky Add to Cart và Button Back to top.
+3. Kiểm tra vị trí của Button Back to top.",sticky_add_cart_enabled: true,Button Back to top hiển thị phía trên Sticky Add To Cart. Thuộc tính bottom offset tự động cộng thêm chiều cao thực tế của Sticky ATC (clientHeight).,
+,,,Verify hiển thị layout đè với App Popups (Social Proof),,,Verify hiển thị layout đè với App Popups (Social Proof),Bật popup Boost Convert Social Proof.,,,,,,,,,"1. Mở Storefront, cuộn xuống cuối trang để hiển thị Back to top button.
+2. Đợi popup Social proof hiển thị ở góc dưới.
+3. Kiểm tra z-index và layer.",App: Boost Convert,Back to top button đứng sau popup của app (Social Proof). Không che lấp nội dung chính của popup.,
+,,,Verify logic hiển thị đặc thù trong Web Builder Preview mode,,,Verify logic hiển thị đặc thù trong Web Builder Preview mode,Mở Web Builder dashboard.,,,,,,,,,"1. Bật Back to top button.
+2. Cuộn lên và xuống trong iframe preview.
+3. Bật Sticky Add To Cart. Kiểm tra offset của Back to top trong preview.
+4. Click Back to top button.",isPreview: true,"Trong Preview Mode:
+- Button luôn có class 'show' (không bị ẩn khi scroll lên top).
+- Offset cho Sticky ATC được fix cứng là 80px thay vì tính toán từ DOM height thực tế.
+- Click button sẽ cuộn phần tử '#wb-main' lên top.",

@@ -1,0 +1,2307 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+97958,1661,SB_NEWECOM_WS_PDV_23,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup đối với block Post purchase,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup đối với block Post purchase
+
+","""1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Shop có:  
+
+- Product 1: ko có variant, ko có custom option  
+
+- Product A: có variant, ko có custom option  
+
++ size: S, M,L  
+
++ color: red, blue, yellow  
+
++ material: plastic, ceramics  
+
+- Product B: có variant, có custom option là text field  
+
++ size: S, M, L  
+
+- Product C có variant, có custom option khác text field  
+
++ color: red, blue, yellow  
+
+3. Shop turn on App Upsell: tạo offer:  
+
+- Post-purchase:  
+
++ Target product: Product 1  
+
++ Recommend product: Product A, Product B, Product C  
+
+4. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination""
+
+",0,0,0,0,1,62,,0,"Checkout thành công Product 1
+
+",,"- Show offer Post-purchase với recommend product:  
+
++ Product A có option: S/red/plastic  
+
++ Product B: show option S, show text link Select custom option  
+
++ Product C: ko show option, show text link Select custom option
+
+",50
+,,,,,,,,,,,,,,,,"Ở Product A, click vào combination: S/red/plastic
+
+",,"Show popup chọn variants có UI, đang select vào:  
+
+https://drive.google.com/file/d/1dLIqbiZ6N3qMS6jU9oM4a6CZ2a9XrckV/view?usp=drivesdk  
+
+- Size: S  
+
+- Color: red  
+
+- Material: plastic
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option khác
+
+","Chọn option:  
+
+- Size: M  
+
+- Color: Blue  
+
+- Material: Plastic
+
+","Show option đã chọn: M/Blue/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Click Add to order
+
+",,"Show option đã chọn: M/Blue/Plastic ở product A
+
+",50
+,,,,,,,,,,,,,,,,"Ở Product B, click vào option S
+
+",,"Không show popup chọn variant, show droplist các option
+
+",50
+97957,1661,SB_NEWECOM_WS_PDV_22,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup trên Popup quickview,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup trên Popup quickview
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Shop có:  
+
+- Product 1  
+
+- Product A: có variant, ko có custom option  
+
++ size: S, M,L  
+
++ color: red, blue, yellow  
+
++ material: plastic, ceramics  
+
+- Product B: ko có variant, ko có custom option  
+
+- Product C: có variant, có custom option  
+
++ size: S, M,L  
+
++ color: red, blue, yellow  
+
++ material: plastic, ceramics  
+
+- Product D: ko có variant, có custom option  
+
+3. Shop turn on App Upsell:  
+
++ Offer Bundle: Product 1 + Product A + Product B + Product C + Product D  
+
+4. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",0,0,0,0,1,62,,0,"Mở product page của Product 1
+
+",,"- Show product page của Product 1
+
+",50
+,,,,,,,,,,,,,,,,"Ở block Bundle, click vào Product A
+
+",,"-Show Quickview popup  
+
+- Ở phần Bundle, show variant của product A theo dropdown list: pre-select: S/ red/plastic https://drive.google.com/file/d/1y4SNe6NnvBzFwA4H74hQskK2NEbcK7\_v/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Click vào dropdown list của product thuộc Bundle
+
+",,"- Show popup chọn variant https://drive.google.com/file/d/1Ss7HsKUKxEse4xEXJw0MyTw8s2bRnPMp/view?usp=drivesdk  
+
+- Select vào value:  
+
++ Size: S  
+
++ Color: red  
+
++ Material: Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option khác
+
+","Size: L  
+
+Color: Yellow  
+
+Material: Ceramics
+
+","Show đúng option đã chọn: L/Yellow/ Ceramics ở textbox
+
+",50
+,,,,,,,,,,,,,,,,"Ở block Bundle, click vào Product B
+
+",,"- Show Quickview popup  
+
+- Ko show variant của product B ở block Bundle
+
+",50
+,,,,,,,,,,,,,,,,"Ở block Bundle, click vào Product C
+
+",,"-Show Quickview popup  
+
+- Ở phần Bundle, show variant của product C theo dropdown list: pre-select: S/ red/plastic https://drive.google.com/file/d/1y4SNe6NnvBzFwA4H74hQskK2NEbcK7\_v/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Click vào dropdown list của product thuộc Bundle
+
+",,"- Ko show popup chọn variant
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Show popup chọn variant + fill custom option của product C
+
+",50
+,,,,,,,,,,,,,,,,"Ở block Bundle, click vào Product D
+
+",,"- Show Quickview popup  
+
+- Ko show variant của product D ở block Bundle
+
+",50
+97956,1661,SB_NEWECOM_WS_PDV_21,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup đối với product đối với block Bundle, Prepurchase có custom option",0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup đối với product đối với block Bundle, Prepurchase có custom option
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Shop có:  
+
+- Product 1: ko có variant, ko có custom option  
+
+- Product C: có variant, có custom option  
+
++ size: S, M,L  
+
++ color: red, blue, yellow  
+
++ material: plastic, ceramics  
+
+- Product D: ko có variant, có custom option  
+
+3. Shop turn on App Upsell: tạo offer:  
+
+- Prepurchase:  
+
++ Target product: Product 1  
+
++ Recommend product: Product A, Product B  
+
+- Bundle: Product 1 + Product A + Product B  
+
+4. Ở Product page đã add sẵn block Bundle  
+
+5. Setting CTA button: Continue shopping khi add Bundle, Prepurchase  
+
+5. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",1,0,0,0,1,62,,0,"Ngoài SF, mở Product 1
+
+",,"- Show product detail của product 1  
+
+- Ở block Bundle: show 3 product:  
+
++ This product: Product 1, ko show variant  
+
++ Product C có option: S/red/plastic  
+
++ Product D: ko show variant
+
+",50
+,,,,,,,,,,,,,,,,"Tại block Bundle, click vào option S/red
+
+",,"Ko show popup chọn variant, show dropdown list kết hợp các variant
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Show popup chọn variants + fill custom option
+
+",50
+,,,,,,,,,,,,,,,,"Click Add to cart Product 1
+
+",,"Show popup Prepurchase gồm có 2 product:   
+
+- Product C: Show dropdown list nằm dưới product C  
+
++ Size: S  
+
++ Color: red  
+
++ Material: plastic  
+
+- Product D
+
+",50
+,,,,,,,,,,,,,,,,"Click vào option S/red/plastic
+
+",,"Ko show popup chọn variant, show dropdown list kết hợp các variant
+
+",50
+,,,,,,,,,,,,,,,,"Click Add to cart Product D
+
+",,"Show popup chọn variants + fill custom option
+
+",50
+97955,1661,SB_NEWECOM_WS_PDV_20,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup đối với block Bundle, Prepurchase khi product ko có custom option",0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup đối với block Bundle, Prepurchase khi product ko có custom option
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Shop có:  
+
+- Product 1: ko có variant, ko có custom option  
+
+- Product A: có variant, ko có custom option  
+
++ size: S, M,L  
+
++ color: red, blue, yellow  
+
++ material: plastic, ceramics  
+
+- Product B: ko có variant, ko có custom option  
+
+3. Shop turn on App Upsell: tạo offer:  
+
+- Prepurchase:  
+
++ Target product: Product 1  
+
++ Recommend product: Product A, Product B  
+
+- Bundle: Product 1 + Product A + Product B  
+
+4. Ở Product page đã add sẵn block Bundle  
+
+5. Setting CTA button: Continue shopping khi add Bundle, Prepurchase  
+
+5. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",0,0,0,0,1,62,,0,"Ngoài SF, mở Product 1
+
+",,"- Show product detail của product 1  
+
+- Ở block Bundle: show 3 product:  
+
++ This product: Product 1, ko show variant  
+
++ Product A có option: S/red/plastic  
+
++ Product B: ko show variant
+
+",50
+,,,,,,,,,,,,,,,,"Tại block Bundle, click vào option S/red
+
+",,"Show popup chọn variants có UI, đang select vào:  
+
+https://drive.google.com/file/d/1dLIqbiZ6N3qMS6jU9oM4a6CZ2a9XrckV/view?usp=drivesdk  
+
+- Size: S  
+
+- Color: red  
+
+- Material: plastic
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option khác
+
+","Chọn option:  
+
+- Size: M  
+
+- Color: Blue  
+
+- Material: Plastic
+
+","Show option đã chọn: M/Blue/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Click Add all to cart
+
+",,"Show 3 product ở trong Cart với đúng variant đã chọn:  
+
++ Product 1  
+
++ Product A: M/Blue/Plastic  
+
++ Product B
+
+",50
+,,,,,,,,,,,,,,,,"Click Add to cart Product 1
+
+",,"Show popup Prepurchase gồm có 2 product:   
+
+- Product A: Show dropdown list nằm dưới product A  
+
++ Size: S  
+
++ Color: red  
+
++ Material: plastic  
+
+- Product B
+
+",50
+,,,,,,,,,,,,,,,,"Click vào option S/red/plastic
+
+",,"Show popup chọn variants có UI, đang select vào:  
+
+https://drive.google.com/file/d/1dLIqbiZ6N3qMS6jU9oM4a6CZ2a9XrckV/view?usp=drivesdk  
+
+- Size: S  
+
+- Color: red  
+
+- Material: plastic
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option khác
+
+","Chọn option:  
+
+- Size: M  
+
+- Color: Yellow  
+
+- Material: Ceramics
+
+","Show option đã chọn: M/Blue/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Click Add to cart Product A -> check Cart page
+
+",,"Show đúng option mới chọn: M/Yellow/Ceramics
+
+",50
+97954,1661,SB_NEWECOM_WS_PDV_19,Update variant picker\_ Product page\_Check UI Popup variant,0,,"Update variant picker\_ Product page\_Check UI Popup variant
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Shop có:  
+
+- Product A: có variant  
+
++ size: S, M,L  
+
++ color: red, blue, yellow  
+
++ material: plastic, ceramics  
+
+- Product B có rất nhiều variant:  
+
++ Size: S, M, L, XL, XXL  
+
++ Color: 20 màu  
+
++ Material: 10 option  
+
+3. Turn off toggle: Only show available variant combination  
+
+4. Turn off Hide selector when option has one value  
+
+5. Setting default variant = Auto choose the first variant  
+
+6. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, option layout = text only
+
+",0,0,0,0,1,62,,0,"Ở page Product detail, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart, check product A
+
+",,"1. Ở product A:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào combination của product A
+
+",,"- Show popup chọn Variant  
+
+- Show popup hug với variant khi số lượng variant ít, chưa vượt quá max-height: viewport-40px
+
+",50
+,,,,,,,,,,,,,,,,"- Scroll ở vùng overlay  
+
+- Click chọn data ở vùng overlay
+
+",,"Không cho phép scroll/ click
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào combination của product A
+
+",,"- Show popup chọn Variant  
+
+- Show popup hug với variant khi số lượng variant ít
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile:  
+
+- Chọn variant bất kì  
+
+- Không click Add to cart  
+
+- Click ra bên ngoài
+
+","Chọn variant:   
+
+- Size: M  
+
+- Color: Blue  
+
+- Material: ceramics
+
+","- Tắt popup, lưu lại thay đổi  
+
+- Ở Sticky Add to cart, show combination: M/ Blue/Ceramics
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào combination của product A
+
+",,"- Show popup chọn Variant đang select vào option:  
+
+- Size: M  
+
+- Color: Blue  
+
+- Material: ceramics
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile:  
+
+- Chọn variant bất kì  
+
+- Click icon close
+
+","Chọn variant:   
+
+- Size: M  
+
+- Color: Blue  
+
+- Material: plastic
+
+","- Tắt popup, lưu lại thay đổi  
+
+- Ở Sticky Add to cart, show combination: M/ Blue/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở page Product detail, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart, check product B
+
+",,"Ở product B  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination theo format: Size/ Color/ Material
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào combination của product B
+
+",,"- Show popup chọn Variant  
+
+- Show popup max-height: viewport -40px  
+
+- Sticky Add to cart khi content vượt quá max-height
+
+",50
+,,,,,,,,,,,,,,,,"Scroll popup chọn Variant
+
+",,"- Sticky Add to cart khi content vượt quá max-height  
+
+- Tiếp tục show variant còn lại của product
+
+",50
+97953,1661,SB_NEWECOM_WS_PDV_18,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup khi setting Styling style,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup khi setting Styling style 
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+2. Shop có:  
+- Product A: có variant  
++ size: S, M,L  
++ color: red, blue, yellow  
++ material: plastic, ceramics  
++ S-Yellow-ceramics bị sold out và ko cho phép mua hàng  
++ L-Blue-plastic bị sold out nhưng vẫn cho phép mua hàng  
++ M-Blue-ceramics bị xóa  
+- Product B không có variant  
+- Product M: chỉ có 1 variant  
+3. Turn off toggle: Only show available variant combination  
+4. Turn off Hide selector when option has one value  
+5. Setting default variant = Auto choose the first variant  
+6. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, option layout = text only
+
+",0,0,0,0,1,62,,0,"1.Thay đổi các field:  
+- Color: thay đổi mã màu c4  
+- Font:  
++ Font: thay đổi font của Paragraph  
++ Font size: thay đổi Paragraph 3  
+2. Ở webfront, page Product detail, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart, check product A
+
+","1. Color = mã màu c4 = #C79AC7  
+2. Font:  
+- Font: Paragraph = ABeeZee, style = Regular  
+- Font size: Paragraph 3 = 24
+
+","- Trên desktop: show stick Add to cart  
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+- Trên mobile, show sticky Add to cart:  
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click variant combination, check variant
+
+",,"Show popup chọn variant có:  
+- State chưa select variant: có màu bo viền variant = c4 = #C79AC7,   
+- State select variant: có background của variant = c4 = #C79AC7  
+- Font text = ABeeZee, ăn theo paragraph  
+- Font size = 24, ăn theo paragraph 3
+
+",50
+97952,1661,SB_NEWECOM_WS_PDV_17,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup theo field Shape và Label color,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup theo field Shape và Label color
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+2. Shop có:  
+- Product E: có nhiều variant option: style, size, color  
++ size: S, M,L  
++ color: Red, Black, Yellow, Grey, Blue  
++ material: plastic, ceramics  
+Trong đó Color gồm các màu map với bảng màu và group variant theo Color  
++ Mỗi variant được group theo Color được upload thumbnail  
+3. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",0,0,0,0,1,62,,0,"- Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, setting:   
++ Shape  
++ Label color  
+- Ở webfront, page Product detail, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart, check product E
+
+","1. Setting shape: Rectangle/ Rounded/ Pill  
+2. Setting Label color: chọn color picker = C4
+
+","Webfront:  
+1. Ở product E:  
+- Trên desktop: show stick Add to cart  
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+- Trên mobile, show sticky Add to cart:  
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, click vào variant combination ở product E
+
+",,"1. Product E:  
+Show popup chọn Variant gồm có:  
+- Field Size: có 3 value: S, M, L  
+- Field Color: có 5 value gồm 5 swatch color map với bảng màu  
+- Field Mateial: có 2 value: plastic, ceramics  
+-> Tất cả các variant value có:  
++ Show shape lần lượt theo setting là Rectangle/ Rounded/Pill  
++ Color của text option Variant có mã màu c4
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, Mở product page của Product E -> scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"1. Ở product E:  
+- Trên desktop: show stick Add to cart  
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+- Trên mobile, show sticky Add to cart:  
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào variant combination ở product E
+
+",,"1. Product E:  
+Show popup chọn Variant gồm có:  
+- Field Size: có 3 value  
+- Field Color: có 5 value  
+- Field Mateial: có 2 value  
+-> Tất cả các variant value có:  
++ Show shape lần lượt theo setting là Rectangle/ Rounded/Pill  
++ Color của text option Variant có mã màu c4
+
+",50
+97951,1661,SB_NEWECOM_WS_PDV_16,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup khi setting Show options in,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup khi setting Show options in
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Shop có:  
+
+- Product E: có nhiều variant option: size, color, material  
+
++ size: S, M,L  
+
++ color: Red, Black, Yellow, Grey, Blue, BlackBlue, BlackGray, TeaTea, LeopardGray  
+
++ material: plastic, ceramics  
+
+Trong đó Color gồm các màu map với bảng màu và group variant theo Color  
+
++ Mỗi variant được group theo Color được upload thumbnail  
+
++ Các variant được show như sau:  
+
+Size: width của tổng value ko vượt quá width của block: show đủ value trên 1 dòng  
+
+Color: width của tổng value vượt quá width của block: show đủ value trên 2 dòng  
+
+Material: width của tổng value ko vượt quá width của block: show đủ value trên 1 dòng  
+
+3. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination  
+
+4. Mở website setting, chọn Product, scroll xuống phần Product variant, chọn Default variant selection = Auto choose the first variant.  
+
+",0,0,0,0,1,62,,0,"- Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, setting:  
+
++ Option layout theo data: ở mỗi option layout đều bật slider  
+
++ Show options in = 1 row/ 2 rows/ 3 rows/ 4 rows/ 5 rows/ Show all
+
+","1. Option layout = Text only có turn on Enable slider  
+
+2. Option layout = Thumbnail only có set Enable slider khác None
+
+","Webfront:  
+
+Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, click vào variant combination ở product E
+
+",,"1. Product E:  
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: show 3 options  
+
+- Field Color: có 9 value: show 9 options  
+
+- Field Mateial: có 2 value: show 2 options  
+
+-> tất cả các variant đều ko show đúng với setting Show options in (do setting không work khi đã bật slider)
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, Mở product page của Product E -> scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào variant combination ở product E
+
+",,"1. Product E:  
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: show 3 options  
+
+- Field Color: có 9 value: show 9 options  
+
+- Field Mateial: có 2 value: show 2 options  
+
+-> tất cả các variant đều ko show đúng với setting Show options in (do setting không work khi đã bật slider)
+
+",50
+,,,,,,,,,,,,,,,,"- Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, setting:  
+
++ Option layout theo data: ở mỗi option layout đều tắt slider  
+
++ Show options in = Show all
+
+","1. Option layout = Text only có turn off Enable slider  
+
+2. Option layout = Thumbnail only có set Enable slider = None
+
+","Webfront:  
+
+Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, click vào variant combination ở product E
+
+",,"Product E:  
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: show all value của option  
+
+- Field Color: có 9 value: show all value của option  
+
+- Field Mateial: có 2 value: show all value của option
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, Mở product page của Product E -> scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào variant combination ở product E
+
+",,"Product E:  
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: show all value của option trên 1 dòng  
+
+- Field Color: có 9 value: show all value của option trên 2 dòng  
+
+- Field Mateial: có 2 value: show all value của option trên 1 dòng
+
+",50
+,,,,,,,,,,,,,,,,"- Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, setting:  
+
++ Option layout theo data: ở mỗi option layout đều tắt slider  
+
++ Show options in khác Show all
+
+","1. Option layout = Text only có turn off Enable slider  
+
+2. Option layout = Thumbnail only có set Enable slider = None  
+
+3. Set Show options in = 1 row
+
+","Webfront:  
+
+Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, click vào variant combination ở product E
+
+",,"Product E:   
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: show đủ value trên 1 dòng  
+
+- Field Color: có 9 value: hiển thị tối đa 1 dòng  
+
++ chỉ show số lượng value không vượt quá width của block, những value vượt quá width của block thì ẩn đi  
+
++ show textlink Show all ở option Color  
+
+- Field Mateial: có 2 value: show đủ value trên 1 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, Click text Show all
+
+",,"Variant option ở trạng thái expand, hiển thị hết các option. Hiển thị textlink Show less.
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, Click btn Show less ở cả wb và sf
+
+",,"Variant option quay về trạng thái collapse, các variant chỉ hiển thị tối đa 1 dòng.
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, Mở product page của Product E -> scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào variant combination ở product E
+
+",,"Product E:   
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: show đủ value trên 1 dòng  
+
+- Field Color: có 9 value: hiển thị tối đa 1 dòng  
+
++ chỉ show số lượng value không vượt quá width của block, những value vượt quá width của block thì ẩn đi  
+
++ show textlink Show all ở option Color  
+
+- Field Mateial: có 2 value: show đủ value trên 1 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, Click text Show all
+
+",,"Variant option ở trạng thái expand, hiển thị hết các option. Hiển thị textlink Show less.
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, Click btn Show less ở cả wb và sf
+
+",,"Variant option quay về trạng thái collapse, các variant chỉ hiển thị tối đa 1 dòng.
+
+",50
+97950,1661,SB_NEWECOM_WS_PDV_15,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup theo option layout = Thumbnail only,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup theo option layout  = Thumbnail only
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Shop có:  
+
+- Product E: có nhiều variant option: style, size, color  
+
++ size: S, M,L  
+
++ color: Red, Black, Yellow, Grey, Blue  
+
++ material: plastic, ceramics  
+
+Trong đó Color gồm các màu map với bảng màu và group variant theo Color  
+
++ Mỗi variant được group theo Color được upload thumbnail  
+
+- Product F: có nhiều variant option:   
+
++ size: S, M,L  
+
++ color: BlackBlue, BlackGray, TeaTea, LeopardGray  
+
++ material: plastic, ceramics   
+
+Trong đó Color gồm các màu không map với bảng màu và group variant theo Color  
+
++ Mỗi variant được group theo Color được upload thumbnail  
+
+3. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",1,0,0,0,1,62,,0,"- Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, setting theo layout:  
+
++ Chọn filed Option layout = Thumbnail only  
+
++ Turn off toggle Use actual color  
+
++ Image ratio = square  
+
++ Enable slider = None  
+
+- Ở webfront, page Product detail, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart, check product E/ product F
+
+",,"Webfront:  
+
+1. Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic  
+
+2. Ở product F:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, BlackBlue, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ BlackBlue/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, click vào variant combination ở product E/ Product F
+
+",,"1. Product E:  
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 5 value gồm 5 ảnh thumbnail  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+2. Product F:   
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 4  value gồm 4 ảnh thumbnail  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> tất cả ảnh thumbnail có hình vuông, có tỉ lệ 1:1, kích thước 64x64(px)
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, Mở product page của Product E/Product F -> scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"Webfront:  
+
+1. Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic  
+
+2. Ở product F:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, BlackBlue, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ BlackBlue/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào variant combination ở product E/ Product F
+
+",,"1. Product E:  
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 5 value gồm 5 ảnh thumbnail  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+2. Product F:   
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 4  value gồm 4 ảnh thumbnail  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> tất cả ảnh thumbnail có hình vuông, có tỉ lệ 1:1, kích thước 64x64(px)
+
+",50
+,,,,,,,,,,,,,,,,"- Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, setting theo layout:  
+
++ Turn on toggle Use actual color  
+
++ Image ratio = landscape  
+
++ Enable slider khác None (Enable slider = Image, Color, Text) -> Enable slider: chọn Image, bỏ chọn Color, Text  
+
++ Tắt toggle Slide arrow  
+
+- Ở webfront, page Product detail, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart, check product E/ product F
+
+",,"Webfront:  
+
+1. Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic  
+
+2. Ở product F:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, BlackBlue, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ BlackBlue/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, click vào variant combination ở product E/ Product F
+
+",,"1. Product E:  
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 5 value gồm 5 swatch color map với bảng màu  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> kích thước của mỗi color: 40x40px  
+
+- Không show số lượng value của option Size, Color, Material  
+
+- Show số lượng value ở   
+
+2. Product F:   
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 4  value gồm 4 ảnh thumbnail (vì ko map bảng màu nên ưu tiên show về thumbnail)  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> kích thước của mỗi thumbnail 64x48px  
+
+- Show số lượng value của option Color  
+
+- Ko show số lượng value của option Size, Material
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, Mở product page của Product E/Product F -> scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"Webfront:  
+
+1. Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic  
+
+2. Ở product F:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, BlackBlue, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ BlackBlue/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào variant combination ở product E/ Product F
+
+",,"1. Product E:  
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 5 value gồm 5 swatch color map với bảng màu  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> kích thước của mỗi color: 40x40px  
+
+- Không show số lượng value của option Size, Color, Material  
+
+- Show số lượng value ở   
+
+2. Product F:   
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 4  value gồm 4 ảnh thumbnail (vì ko map bảng màu nên ưu tiên show về thumbnail)  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> kích thước của mỗi thumbnail 64x48px  
+
+- Show số lượng value của option Color  
+
+- Ko show số lượng value của option Size, Material
+
+",50
+,,,,,,,,,,,,,,,,"- Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, setting theo layout:  
+
++ Chọn filed Option layout = Thumbnail only  
+
++ Turn on toggle Use actual color  
+
++ Image ratio = landscape  
+
++ Enable slider khác None (Enable slider = Image, Color, Text) -> Enable slider: chọn Color, Text, bỏ chọn Image  
+
++ Turn on toggle Slide arrow  
+
+- Ở webfront, page Product detail, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart, check product E/ product F
+
+",,"Webfront:  
+
+1. Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic  
+
+2. Ở product F:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, BlackBlue, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ BlackBlue/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, click vào variant combination ở product E/ Product F
+
+",,"1. Product E:  
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 5 value gồm 5 swatch color map với bảng màu  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> kích thước của mỗi color: 40x40px  
+
+- Show số lượng value của option Size, Color, Material  
+
+2. Product F:   
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 4  value gồm 4 ảnh thumbnail (vì ko map bảng màu nên ưu tiên show về thumbnail)  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> kích thước của mỗi thumbnail 64x48px  
+
+- Show số lượng value của option Size, Material  
+
+- Không show số lượng value của option Color (vì chứa image)  
+
+-> tất cả các option variant có field vượt quá width của block thì show slide arrow
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, Mở product page của Product E/Product F -> scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"Webfront:  
+
+1. Ở product E:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic  
+
+2. Ở product F:  
+
+- Trên desktop: show stick Add to cart  
+
++ show variant theo 3 ô dropdown list: S, BlackBlue, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ BlackBlue/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào variant combination ở product E/ Product F
+
+",,"1. Product E:  
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 5 value gồm 5 swatch color map với bảng màu  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> kích thước của mỗi color: 40x40px  
+
+- Show số lượng value của option Size, Color, Material  
+
+2. Product F:   
+
+Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 4  value gồm 4 ảnh thumbnail (vì ko map bảng màu nên ưu tiên show về thumbnail)  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> kích thước của mỗi thumbnail 64x48px  
+
+- Show số lượng value của option Size, Material  
+
+- Không show số lượng value của option Color (vì chứa image)  
+
+-> tất cả các option variant có field vượt quá width của block thì show slide arrow
+
+",50
+97949,1661,SB_NEWECOM_WS_PDV_14,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup theo option layout = Text only,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup theo option layout  = Text only
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Shop có:  
+
+- Product E: có nhiều variant option: style, size, color  
+
++ size: S, M,L  
+
++ color: Red, Black, Yellow, Grey, Blue  
+
++ material: plastic, ceramics  
+
+Trong đó Color gồm các màu map với bảng màu (Color: Red, Black, Yellow, Grey, Blue) và group variant theo Color  
+
+- Product F: có nhiều variant option:   
+
++ size: S, M,L  
+
++ color: BlackBlue, BlackGray, TeaTea, LeopardGray  
+
++ material: plastic, ceramics   
+
+Trong đó Color gồm các màu không map với bảng màu (Color: BlackBlue, BlackGray, TeaTea, LeopardGray) và group variant theo Color  
+
+3. Setting default variant = Auto choose the first variant  
+
+4. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",1,0,0,0,1,62,,0,"Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, setting theo layout:  
+
++ Chọn filed Option layout = Text only  
+
++ Turn off toggle Enable slider  
+
+- Ở webfront, page Product detail, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart, check product E
+
+",,"Ở webfront:  
+
+- Trên desktop: show stictk Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, click vào variant combination
+
+",,"Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 5 value: Red, Black, Yellow, Grey, Blue  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> tất cả các value hiển thị dưới dạng text:  
+
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, mở product page của Product E -> scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"- Trên desktop: Show sticky Add to cart: show variant theo 3 ô dropdown list cho phép chọn variant option: S, Red, Plastic  
+
+- Trên mobile: Show sticky Add to cart: show variant theo combination: S/red/plastic  
+
+- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Ở mobile, click vào variant combination
+
+",,"Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 5 value: Red, Black, Yellow, Grey, Blue  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+-> tất cả các value hiển thị dưới dạng text:  
+
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"- Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, setting theo layout:  
+
++ Chọn filed Option layout = Text only  
+
++ Turn on toggle Enable slider  
+
++ Turn off toggle Slider arrow  
+
+- Ở webfront, page Product detail, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart, check product E
+
+",,"Ở webfront:  
+
+- Trên desktop: show stictk Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, click vào variant combination
+
+",,"Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 options: S, M, L  
+
+- Field Color: có 5 options: Red, Black, Yellow, Grey, Blue (show 4 option đầu tiên vì vượt quá width của block)  
+
+- Field Mateial: có 2 options: plastic, ceramics  
+
+-> tất cả các value hiển thị dưới dạng text  
+
+- Không show slide arrow  
+
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, mở product page của Product E ->scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"- Trên desktop: Show sticky Add to cart: show variant theo 3 ô dropdown list cho phép chọn variant option: S, Red, Plastic  
+
+- Trên mobile: Show sticky Add to cart: show variant theo combination: S/red/plastic  
+
+- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Ở mobile, click vào variant combination
+
+",,"Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 options: S, M, L  
+
+- Field Color: có 5 options: Red, Black, Yellow, Grey, Blue (show 4 option đầu tiên vì vượt quá width của block)  
+
+- Field Mateial: có 2 options: plastic, ceramics  
+
+-> tất cả các value hiển thị dưới dạng text:  
+
+- Không show slide arrow  
+
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Ở mobile, vuốt ngang sang phải variant ở option Color
+
+",,"Chuyển sang value tiếp theo có chứa option còn lại
+
+",50
+,,,,,,,,,,,,,,,,"- Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination, setting theo layout:  
+
++ Chọn filed Option layout = Text only  
+
++ Turn on toggle Enable slider  
+
++ Turn on toggle Slider arrow  
+
+- Ở webfront, page Product detail, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart, check product E
+
+",,"Ở webfront:  
+
+- Trên desktop: show stictk Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở webfront, trên mobile, click vào variant combination
+
+",,"Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 options: S, M, L  
+
+- Field Color: có 5 options: Red, Black, Yellow, Grey, Blue (show 4 option đầu tiên vì vượt quá width của block)  
+
+- Field Mateial: có 2 options: plastic, ceramics  
+
+-> tất cả các value hiển thị dưới dạng text  
+
+- Show next slide arrow  
+
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Mở product page của Product F ->scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"Ở webfront:  
+
+- Trên desktop: show stictk Add to cart  
+
++ show variant theo 3 ô dropdown list: S, Red, Plastic  
+
+- Trên mobile, show sticky Add to cart:  
+
++ show variant theo combination: S/ Red/Plastic
+
+",50
+,,,,,,,,,,,,,,,,"Ở mobile, click vào option show variant
+
+",,"Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 options: S, M, L  
+
+- Field Color: có 5 options: Red, Black, Yellow, Grey, Blue (show 4 option đầu tiên vì vượt quá width của block)  
+
+- Field Mateial: có 2 options: plastic, ceramics  
+
+-> tất cả các value hiển thị dưới dạng text  
+
+- Show next slide arrow  
+
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Ở mobile, click arrow Next
+
+",,"- Chuyển sang value tiếp theo có chứa option còn lại  
+
+- Show arrow Previous
+
+",50
+,,,,,,,,,,,,,,,,"Ở mobile, slide sang previous variant ở option Color
+
+",,"Chuyển về value đằng trước
+
+",50
+97948,1661,SB_NEWECOM_WS_PDV_13,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup ở Sticky add to cart đối khi Exclude some options from auto section,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup ở Sticky add to cart đối khi Exclude some options from auto section 
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Shop có:  
+
+- Product C: có variant, có custom option có type = text field  
+
++ size: S, M,L  
+
++ color: red, blue, yellow  
+
++ material: plastic, ceramics  
+
++ S-Yellow-ceramics bị sold out và ko cho phép mua hàng  
+
++ L-Blue-plastic bị sold out nhưng vẫn cho phép mua hàng  
+
++ M-Blue-ceramics bị xóa  
+
+- Product D: có variant, có custom option có type khác text field (Type = Image)  
+
++ size: S, M,L  
+
++ color: red, blue, yellow  
+
++ material: plastic, ceramics  
+
+- Product D1: có personalize  
+
+3. Turn off toggle: Only show available variant combination  
+
+4. Setting default variant = Auto choose the first variant  
+
+5. Exclude some options from auto section: size  
+
+5. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",0,0,0,0,1,62,,0,"Mở product page của Product C -> scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"- Trên desktop: Show sticky Add to cart: show variant theo 3 ô dropdown list, pre-select:  
+
++ size  
+
++ Red  
+
++ Plastic  
+
+- Trên mobile: Show sticky Add to cart: show variant theo combination: size/red/plastic  
+
+- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào variant combination
+
+",,"Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L: ko select vào value nào  
+
+- Field Color: có 3 value: red, blue, yellow: select vào value = red  
+
+- Field Mateial: có 2 value: plastic, ceramics: select vào value = plastic  
+
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk
+
+",50
+97947,1661,SB_NEWECOM_WS_PDV_12,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup ở Sticky add to cart đối với product có size chart,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup ở Sticky add to cart đối với product có size chart
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Product G: có nhiều variant option: size, color, material  
+
++ size: S, M,L  
+
++ color: Red, Black, Yellow, Grey, Blue  
+
++ material: plastic, ceramics  
+
+Trong đó Color gồm các màu map với bảng màu (Color: Red, Black, Yellow, Grey, Blue) và group variant theo Color  
+
+- product có size chart  
+
+3. Setting default variant = Auto choose the first variant  
+
+4. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",0,0,0,0,1,62,,0,"Mở product page của Product A -> scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"- Trên desktop: Show sticky Add to cart: show variant theo 3 ô dropdown list, pre-select:  
+
++ S  
+
++ Red  
+
++ Plastic  
+
+- Trên mobile: Show sticky Add to cart: show variant theo combination: S/red/plastic  
+
+- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào variant combination
+
+",,"Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L; cạnh text field Size có show Size guide  
+
+- Field Color: có 5 value: Red, Black, Yellow, Grey, Blue  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào Size guide ở text field Size
+
+",,"- Show popup Size guide có z-index cao hơn popup chọn Variant
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, tắt popup Size chart
+
+",,"Show popup chọn variant
+
+",50
+97946,1661,SB_NEWECOM_WS_PDV_11,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup ở Sticky add to cart khi setting Default variant selection = Do not select any variant,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup ở Sticky add to cart  khi setting Default variant selection = Do not select any variant
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+2. Shop có:  
+- Product A: có variant  
++ color: Green, Blue, Yellow  
++Size: 4,6,8,10,5,1,2,3,9,11,12,13,20  
++ material: plastic, ceramics  
++ Product được group theo Color  
++ Variant Green/1/Plastic bị unavailable  
++ Variant Blue/8/Ceramics bị sold out, ko cho phép đặt hàng  
++ Variant Blue/5/Plastic bị sold out, vẫn cho phép đặt hàng  
+- Product B có nhiều variant, có custom option chứa text field  
+- Product C có nhiều variant, có custom option chứa image  
+3. Turn off toggle: Only show available variant combination  
+4. Turn off Hide selector when option has one value  
+5. Setting default variant = Auto choose the first variant  
+5. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",1,0,0,0,1,62,,0,"Trên mobile, mở product A
+
+",,"- Trên mobile: Show sticky Add to cart: show variant theo combination: Color/Size/Material, ko chọn sẵn variant  
+- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click combination chọn Variant
+
+",,"Show popup chọn Variant gồm có:  
+- Field Color: có 3 value: Green, Blue, Yellow  
+- Filed Size có 13 value  
+- Field Mateial: có 2 value: plastic, ceramics  
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, chọn variant available
+
+","Variant:  
++ Color: Yellow  
++ Size: 4  
++ Material: Plastic","- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click button Add to cart",,"- Chuyển sang Cart Page  
+- Show combination variant: Yellow/4/Plastic ở Cart page",50
+,,,,,,,,,,,,,,,,"Trên mobile, chọn variant bị sold out và ko cho phép mua hàng","Variant:  
++ Color: Blue  
++ Size: 8  
++ Material: Ceramics",- Disable button Add to cart,50
+,,,,,,,,,,,,,,,,"Trên mobile, chọn variant bị sold out nhưng vẫn cho phép mua hàng","Variant:   
++ Color: Blue  
++ Size: 5  
++ Material: Plastic",- Enable button Add to cart,50
+,,,,,,,,,,,,,,,,"Trên mobile, chọn variant bị unavailable","Variant: Green/1/Plastic  
++ Color: Green  
++ Size: 1  
++ Material: Plastic",- Disable button Add to cart,50
+,,,,,,,,,,,,,,,,"Trên mobile, mở product B",,"- Trên mobile: ở sticky Add to cart  
++ Show text fieldx  
++ Không show variant theo combination, show theo 3 dropdown list: color, size, material  
+- Enable button Add to cart",50
+,,,,,,,,,,,,,,,,"Trên mobile, mở product C",,"- Trên mobile, ở sticky Add to cart  
++ Show button Customize product",50
+97945,1661,SB_NEWECOM_WS_PDV_10,Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup ở Sticky add to cart khi setting Default variant selection = Auto choose the first variant,0,,"Update variant picker\_ Product page\_Verify hiển thị selector variant dạng popup ở Sticky add to cart khi setting Default variant selection = Auto choose the first variant
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+2. Shop có:  
+- Product A: có variant  
++ color: Green, Blue, Yellow  
++Size: 4,6,8,10,5,1,2,3,9,11,12,13,20  
++ material: plastic, ceramics  
++ Product được group theo Color  
++ Variant Green/1/Plastic bị unavailable  
++ Variant Blue/8/Ceramics bị sold out, ko cho phép đặt hàng  
++ Variant Blue/5/Plastic bị sold out, vẫn cho phép đặt hàng  
+- Product B có nhiều variant, có custom option chứa text field  
+- Product C có nhiều variant, có custom option chứa image  
+- Product D: có variant  
++ color: Green, Blue, Yellow  
++Size: 4,6,8,10,5,1,2,3,9,11,12,13,20  
++ material: plastic, ceramics  
++ Product được group theo Color  
+- product có size chart  
+3. Turn off toggle: Only show available variant combination  
+4. Turn off Hide selector when option has one value  
+5. Setting default variant = Auto choose the first variant  
+5. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",1,0,0,0,1,62,,0,"Trên mobile, mở product A",,"- Trên mobile: Show sticky Add to cart: show variant theo combination: Green/4/plastic  
+- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click combination chọn Variant
+
+",,"Show popup chọn Variant gồm có:  
+- Field Color: có 3 value: Green, Blue, Yellow  
+- Filed Size có 13 value  
+- Field Mateial: có 2 value: plastic, ceramics  
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk",50
+,,,,,,,,,,,,,,,,"Trên mobile, chọn variant available
+
+","Variant:  
++ Color: Yellow  
++ Size: 4  
++ Material: Plastic","- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click button Add to cart",,"- Chuyển sang Cart Page  
+- Show combination variant: Yellow/4/Plastic ở Cart page",50
+,,,,,,,,,,,,,,,,"Trên mobile, chọn variant bị sold out và ko cho phép mua hàng
+
+","Variant:  
++ Color: Blue  
++ Size: 8  
++ Material: Ceramics
+
+","- Disable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, chọn variant bị sold out nhưng vẫn cho phép mua hàng
+
+","Variant:   
++ Color: Blue  
++ Size: 5  
++ Material: Plastic
+
+","- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, chọn variant bị unavailable
+
+","Variant: Green/1/Plastic  
++ Color: Green  
++ Size: 1  
++ Material: Plastic
+
+","- Disable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, mở product B
+
+",,"- Trên mobile: ở sticky Add to cart  
++ Show text fieldx  
++ Không show variant theo combination, show theo 3 dropdown list: color, size, material  
+- Enable button Add to cart",50
+,,,,,,,,,,,,,,,,"Trên mobile, mở product C
+
+",,"- Trên mobile, ở sticky Add to cart  
++ Show button Customize product",50
+,,,,,,,,,,,,,,,,"Trên mobile, mở product D",,"- Trên mobile: Show sticky Add to cart: show variant theo combination: Green/4/plastic  
+- Enable button Add to cart",50
+,,,,,,,,,,,,,,,,"Trên mobile, click combination chọn Variant",,"Show popup chọn Variant gồm có:  
+- Field Color: có 3 value: Green, Blue, Yellow  
+- Filed Size có 13 value  
+- Field Mateial: có 2 value: plastic, ceramics  
+- Field Size có chứa Size guide  
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk",50
+,,,,,,,,,,,,,,,,Click vào Size guide,,Mở popup Size guide https://drive.google.com/file/d/1a2aMCXkbpZbPe44b7NUZv7XER2fcoYAv/view?usp=drivesdk,50
+,,,,,,,,,,,,,,,,Click icon close ở popup Size guide,,"- Đóng popup  
+- Show popup chọn variant picker",50
+97944,1661,SB_NEWECOM_WS_PDV_09,Update variant picker\_ Product page\_Check UI Product variant ở Website settings,0,,"Update variant picker\_ Product page\_Check UI Product variant ở Website settings 
+
+","1. Shop: update-variant-picker.myshopbase.net/ Acc: front-qe-1@beeketing.net/ Front@123  
+
+2. Shop có:  
+
+- Product A: có variant  
+
++ size: S, M,L  
+
++ color: red, blue, yellow  
+
++ material: plastic, ceramics  
+
++ S-Yellow-ceramics bị sold out và ko cho phép mua hàng  
+
++ L-Blue-plastic bị sold out nhưng vẫn cho phép mua hàng  
+
++ M-Blue-ceramics bị xóa  
+
+- Product B không có variant  
+
+- Product M: chỉ có 1 variant  
+
+3. Turn off toggle: Only show available variant combination  
+
+4. Turn off Hide selector when option has one value  
+
+4. Setting default variant = Auto choose the first variant  
+
+5. Truy cập Webbuilder -> Website settings -> Product variants: chọn Variants type = combination
+
+",1,0,0,0,1,62,,0,"Truy cập Webbuilder -> Website settings -> Product variants
+
+",,"Show các field của Product Variant:  
+
+- Default variant selection: dropdown list gồm 2 options:  
+
++ Auto choose the first variant  
+
++ Do not select any variant  
+
+- Variants type: dropdown list gồm có 2 options:  
+
++ Droplist  
+
++ Combination: được set default  
+
+- Exclude some options from auto section: textbox  
+
++ Hide selector when option has one value: toggle  
+
++ Only show available variant combination: toogle
+
+",50
+,,,,,,,,,,,,,,,,"Ở field Variants type = Droplist
+
+",,"Ở Layer panel: show variant type = Dropdown list, ko show thêm option https://drive.google.com/file/d/1GfHsDhAMIs\_hbNuT51Kru75iDUERtn6X/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Chọn page selector = Product Page, chọn Product A, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"- Trên desktop: Show sticky Add to cart: show variant theo 3 ô dropdown list, pre-select:  
+
++ S  
+
++ Red  
+
++ Plastic  
+
+- Trên mobile: Show sticky Add to cart: show variant theo 3 ô dropdown list, pre-select:  
+
++ S  
+
++ Red  
+
++ Plastic  
+
+- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào từng option Variant
+
+",," Show dropdown list cho phép chọn từng option
+
+",50
+,,,,,,,,,,,,,,,,"Ở field Variants type = Combination
+
+",,"Ở Layer panel:  
+
+- Show thêm các option: https://drive.google.com/file/d/1DfGomB1Dt4yZWDM-9MjNizci9eWyN9mE/view?usp=drivesdk  
+
++ Option layout: popup Option layout gồm có 2 layout: Text only và Thumbnail only https://drive.google.com/file/d/10QKPeLEXbt6jUSi1zNswWkA1ZrewbUTR/view?usp=drivesdk, default Thumbnail only  
+
++ Show options in: dropdown list gồm có các option: Show all/ 1 row/ 2 rows/ 3 rows/ 4 rows/ 5 rows https://drive.google.com/file/d/1JH4EIg-I66x9IJveWwHUPZtvYu0h\_Uod/view?usp=drivesdk, default 3 rows  
+
++ Shape: popup Shape gồm 3 option: Rectangle/ Rounded/ Pill, default Square https://drive.google.com/file/d/1kZTuDXhCQ8miyYjRMsh4tymnqPlHp6D5/view?usp=drivesdk  
+
++ Label color: color picker, default C5 https://drive.google.com/file/d/1e5k9jW3UnFnD5\_n\_dOh0\_jKJKu3dBpdH/view?usp=drivesdk
+
+",50
+,,,,,,,,,,,,,,,,"Chọn page selector = Product Page, chọn Product A, scroll qua button Add to cart/Buy now để xuất hiện sticky Add to cart
+
+",,"- Trên desktop: Show sticky Add to cart: show variant theo 3 ô dropdown list, pre-select:  
+
++ S  
+
++ Red  
+
++ Plastic  
+
+- Trên mobile: Show sticky Add to cart: show variant theo combination: S/red/plastic  
+
+- Enable button Add to cart
+
+",50
+,,,,,,,,,,,,,,,,"Trên mobile, click vào variant combination
+
+",,"Show popup chọn Variant gồm có:  
+
+- Field Size: có 3 value: S, M, L  
+
+- Field Color: có 3 value: red, blue, yellow  
+
+- Field Mateial: có 2 value: plastic, ceramics  
+
+https://drive.google.com/file/d/1l2Vd5MPlbCp9S\_hKQf37vIpdbtGyLlvA/view?usp=drivesdk
+
+",50
+97777,1661,SB_NEWECOM_WS_PDV_08,"Verify Default variant selection: ""Auto choose the first variant"" với product có custom option",0,10,"Verify Default variant selection: ""Auto choose the first variant"" với product có custom option
+
+","Env dev:  
+- Shop: test-variant-picker-phase2.myshopbase.net  
+- Acc: trangle+1@beeketing.net / 123456  
+- Online store/ Design/ Chọn customize theme đang publish  
+- Đã add các block Variant picker trong page product detail  
+- Trang product detail có block Widget upsell.
+
+",0,1,0,0,1,25,,0,"Trong wb, chọn Website setting > Product . Product variant, field Default variant selection chọn option ""Auto choose the first variant"" > Save
+
+",,Hiển thị alert success,1
+,,,,,,,,,,,,,,,,"Truy cập sf shop, đi đến trang all product > hover vào product > click btn Add to cart","1. Product có custom option không require: Product A, not require custom option  
+Size: S, M, L; Colors: Red, Black  
+    
+2. Product có custom option require: Product B require custom option","Hiển thị popup preselect variant, có custom option  
+- Defautl mỗi variant đều select option đầu tiên",2
+,,,,,,,,,,,,,,,,Không nhập custom opiont > click button add to card,"1. Product có custom option không require: Product A, not require custom option  
+Size: S, M, L; Colors: Red, Black  
+    
+2. Product có custom option require: Product B require custom option","1. Add product to cart thành công  
+  
+2. Hiển thị thông báo lỗi ở các custom option require",3
+,,,,,,,,,,,,,,,,"- Mở product detail của product custom option không require.  
+- Scroll đến block Widget upsell > hover vào product có custom option require > click btn Add to cart   
+- Không điền custom option > click btn Add to cart","- Product có custom option không require: Product A, not require custom option  
+  
+- Product select trong widget upsell: Product B require custom option",Hiển thị thông báo lỗi ở các custom option require,5
+,,,,,,,,,,,,,,,,"- Đóng popup, click vào product có custom option require để mở trang product detail  
+- Tại trang detail, không điền custom option > click btn Add to cart
+
+",Product B require custom option,"Hiển thị thông báo lỗi ở các custom option require
+
+",6
+,,,,,,,,,,,,,,,,Click btn Buy now,,Hiển thị thông báo lỗi ở các custom option require,7
+,,,,,,,,,,,,,,,,"Điền thông tin đầy đủ ở tất cả custom option > click btn Add to cart
+
+",,Add product to cart thành công,8
+,,,,,,,,,,,,,,,,"- Quay về trang product detail vừa add to cart, scroll đến block widget upsell, click chọn product custom option không require  
+- Tại trang product detail product mới select, click btn Add to cart","select product: Product có custom option không require: Product A, not require custom option",Add product to cart thành công,9
+,,,,,,,,,,,,,,,,"Trong WB, Website setting > Product > Product variant > Input giá trị cho ""Exclude some option from auto section"".  
+- Turn on toggle: 
+Only show available variant combination và 
+Hide selector when option has one value
+
+  
+- Click btn Save",Size,"- Insert exclude option thành công, hiển thị các option dưới dạng tag    
+- Bỏ qua variant Size, auto select variant đầu tiên của option Colors (White): <http://joxi.ru/DmBWKP7S66L6b2>",50
+,,,,,,,,,,,,,,,,"Trên SF, mở trang product","Product có 3 variant: Style, Color, Size trong đó:   
+- Style: Ladie, UX  
+- Color: Red, Black,  
+- Size: S, M,  
+  
++ các variant sau hết hàng hoặc bị xóa: ""Ladie / Red / S"", ""Ladie / Red / M""  
+  
+-> Product C","Mở trang product detail, block variant picker đã select:   
+- variant Style: hiển thị các option: Ladie, UX, selected optio Ladie.  
+- variant Size: hiển thị các option: S,M, không select option nào  
+- không hiện variant Color",50
+,,,,,,,,,,,,,,,,Click btn Add to cart,,"Hiển thị thông báo lỗi ở dưới variant Size Please choose Size.  
+- Hiển thị thông báo lỗi ở các custom option",50
+,,,,,,,,,,,,,,,,"Click option ""UX"" ở variant Style",,"Hiển thị thêm variant Color gồm các option: Red, Black, default select 1 option",50
+,,,,,,,,,,,,,,,,Click btn Add to cart,,"Hiển thị thông báo lỗi ở dưới variant Size Please choose Size.  
+- Hiển thị thông báo lỗi ở các custom option",50
+97776,1661,SB_NEWECOM_WS_PDV_07,"Verify Default variant selection: ""do not select any variant"" với product có custom option",0,10,"Verify Default variant selection: ""do not select any variant"" với product có custom option
+
+","Env dev:  
+- Shop: test-variant-picker-phase2.myshopbase.net  
+- Acc: trangle+1@beeketing.net / 123456  
+  
+Env prodtest:  
+- Shop: <https://onb-india-domestic-prodtest.onshopbase.com>  
+- Acc: [trangle@beeketing.net](mailto:trangle@beeketing.net) / trang14021998  
+  
+Env prod:  
+- Shop: test-variant-picker-prod.onshopbase.com  
+- Acc: [trangle@beeketing.net](mailto:trangle@beeketing.net) / trang14021998  
+  
+- Online store/ Design/ Chọn customize theme đang publish  
+- Đã add các block Variant picker trong page product detail  
+- Trang product detail có block Widget upsell.
+
+",0,1,0,0,1,25,,0,"Trong wb, chọn Website setting > Product . Product variant, field Default variant selection chọn option ""Do not select any variant"" > Save
+
+",,Hiển thị alert success,1
+,,,,,,,,,,,,,,,,"Truy cập sf shop, đi đến trang all product > hover vào product > click btn Add to cart","1. Product có custom option không require: Product A, not require custom option  
+Size: S, M, L; Colors: Red, Black  
+    
+2. Product có custom option require: Product B require custom option","Hiển thị popup preselect variant, có custom option",2
+,,,,,,,,,,,,,,,,"Không nhập custom opiont, không select variant > click button add to card","1. Product có custom option không require: Product A, not require custom option  
+Size: S, M, L; Colors: Red, Black  
+    
+2. Product có custom option require: Product B require custom option","1. Hiển thị thông báo lỗi ở dưới các variant: Please choose {variant label}  
+- Không hiển thị thông báo lỗi ở các custom option  
+  
+2. Hiển thị thông báo lỗi ở dưới các variant: Please choose {variant label}  
+- Hiển thị thông báo lỗi ở các custom option require",3
+,,,,,,,,,,,,,,,,Select variant option > click btn Add to cart,"1. Product có custom option không require: Product A, not require custom option  
+Size: S, M, L; Colors: Red, Black  
+    
+2. Product có custom option require: Product B require custom option","1. Add to cart thành công, mở cart draw hoặc cart page  
+  
+2.  Hiển thị thông báo lỗi ở các custom option require",4
+,,,,,,,,,,,,,,,,"- Mở product detail của product custom option không require.  
+- Scroll đến block Widget upsell > hover vào product có custom option require > click btn Add to cart   
+- Chỉ select variant, không điền custom option > click btn Add to cart","- Product có custom option không require: Product A, not require custom option  
+  
+- Product select trong widget upsell: Product B require custom option",Hiển thị thông báo lỗi ở các custom option require,5
+,,,,,,,,,,,,,,,,"- Đóng popup, click vào product có custom option require để mở trang product detail  
+- Tại trang detail, select variant, không điền custom option > click btn Add to cart
+
+",Product B require custom option,"Hiển thị thông báo lỗi ở các custom option require
+
+",6
+,,,,,,,,,,,,,,,,Click btn Buy now,,Hiển thị thông báo lỗi ở các custom option require,7
+,,,,,,,,,,,,,,,,"Điền thông tin đầy đủ ở tất cả custom option > click btn Add to cart
+
+",,Add product to cart thành công,8
+,,,,,,,,,,,,,,,,"- Quay về trang product detail vừa add to cart, scroll đến block widget upsell, click chọn product custom option không require  
+- Tại trang product detail product mới select, click btn Add to cart","select product: Product có custom option không require: Product A, not require custom option","Hiển thị thông báo lỗi ở dưới các variant: Please choose {variant label}  
+- Không hiển thị thông báo lỗi ở các custom option",9
+,,,,,,,,,,,,,,,,"Select variant option, không nhập custom option > click btn Add to cart",,"Add to cart thành công, mở cart draw hoặc cart page",10
+85283,1661,SB_NEWECOM_WS_PDV_01,Verify Default variant selection,1,268,"Verify Default variant selection
+
+","- Shop: ocg-hoa-shop.myshopbase.net    
+- Acc: hoanguyen7@beeketing.net / Ocg@123456    
+- Online store/ Design/ Chọn customize theme Casual Clothing    
+- Đã add các block Variant picker và variant picker trong popup select variant
+
+",1,1,0,0,1,168,,0,"Chọn option ""Do not select any variant""
+
+","1. Product: Multiple variant product    
+Size: S, M; Colors: White, Red    
+2. Product có 1 variant
+
+","1. Product không tự động select variant nào    
+2. Auto select variant đầu tiên
+
+",50
+,,,,,,,,,,,,,,,,Mở product url variant id bị lỗi,/products/product-handle?variant=1,Product vẫn hiển thị block variant picker Auto select variant đầu tiên,50
+,,,,,,,,,,,,,,,,"1. Mở product từ homepage / feature collection  
+2. Click btn Add to cart",,"1. Hiển thị đủ variant và Product không tự động select variant nào    
+2. Hiển thị message ở variant size: Please choose Size",51
+,,,,,,,,,,,,,,,,"Chọn option ""Auto choose the first variant""
+
+","1. Product: Multiple variant product    
+Size: S, M; Colors: White, Red    
+2. Product có 1 variant
+
+","- Auto select variant đầu tiên của option (S, White)    
+<http://joxi.ru/KAxG0LgIww5K92> 
+
+",52
+,,,,,,,,,,,,,,,,Mở product url variant id bị lỗi,/products/product-handle?variant=1,Product vẫn hiển thị block variant picker Auto select variant đầu tiên,53
+,,,,,,,,,,,,,,,,Mở product từ homepage / feature collection,,"- Auto select variant đầu tiên của option (S, White)    
+<http://joxi.ru/KAxG0LgIww5K92>",54
+,,,,,,,,,,,,,,,,"
+Input giá trị cho ""Exclude some option from auto section""
+","
+exclude\_options size
+","Product vẫn hiển thị block variant picker select variant White , không select variant Size",55
+85284,1661,SB_NEWECOM_WS_PDV_02,Verify button Hide selector when option has one value,1,268,"Verify Hide selector when option has one value
+
+","- Shop: ocg-hoa-shop.myshopbase.net    
+- Acc: hoanguyen7@beeketing.net / Ocg@123456    
+- Online store/ Design/ Chọn customize theme Casual Clothing    
+- Đã add các block Variant picker và variant picker trong popup select variant
+
+",1,1,0,0,2,168,,0,"Turn on toggle Hide selector when option has one value
+
+","Product: ""Multiple variant product""    
+Product: ""One variant product""
+
+","- Turn on toggle thành công    
+- Product có 1 variant: không hiển thị variant option    
+- Product có multiple variant: hiển thị đầy đủ variant option
+
+",50
+,,,,,,,,,,,,,,,,"Turn off toggle Hide selector when option has one value
+
+","Product: ""Multiple variant product""    
+Product: ""One variant product""
+
+","- Turn off toggle thành công    
+- Product có 1 variant: hiển thị 1 variant option    
+- Product có multiple variant: hiển thị đầy đủ variant option
+
+",50
+85285,1661,SB_NEWECOM_WS_PDV_03,"Verify button ""Only show available variant combination""",1,268,"Verify button ""Only show available variant combination"" 
+
+","- Shop: ocg-hoa-shop.myshopbase.net    
+
+- Acc: hoanguyen7@beeketing.net / Ocg@123456    
+
+- Online store/ Design/ Chọn customize theme Casual Clothing    
+
+- Đã add các block Variant picker và variant picker trong popup select variant
+
+",1,1,0,0,3,168,,0,"Turn off toggle Only show available variant combination
+
+","1. Product: ""Multiple variant product""    
+
+2. Product POD: ""T-shirt""  ""Mug""    
+
++ T-shirt: red, blue - S,M,L,XL    
+
++ ""Mug"": Black,white - 10oz,15oz
+
+","- Turn off toggle thành công    
+
+- Đối với sản phẩm thường: Vẫn hiển thị đầy đủ các variant kể cả các variant đã sold out    
+
+- Đối với sản phẩm POD: hiển thị  ""T-shirt""  ""Mug""    
+
++ click T-shirt hiên thị các variant  - Black, white, red, blue - 10oz,15oz,S,M,L,XL    
+
++ click ""Mug"" hiên thị các variant   - Black, white, red, blue - 10oz,15oz,S,M,L,XL
+
+",50
+,,,,,,,,,,,,,,,,"Turn on toggle Only show available variant combination
+
+","1. Product thường có variant đã sold out    
+
+2. Product POD: ""T-shirt""  ""Mug""    
+
++ T-shirt: red, blue - S,M,L,XL    
+
++ ""Mug"": Black,white - 10oz,15oz
+
+","- Turn on toggle thành công    
+
+- Đối với sản phẩm thường: Chỉ hiển thị các variant chưa sold out    
+
+- Đối với sản phẩm POD: hiển thị  ""T-shirt""  ""Mug"" với các variant của riêng product đó:    
+
++ click T-shirt hiên thị các variant  - red, blue - S,M,L,XL    
+
++ click ""Mug"" hiên thị các variant   - Black,white - 10oz,15oz
+
+",50
+85286,1661,SB_NEWECOM_WS_PDV_04,Verify chỉnh sửa các setting trong product variant hiển thị trên mobile,1,268,"Verify chỉnh sửa các setting trong product variant hiển thị trên mobile
+
+","- Shop: ocg-hoa-shop.myshopbase.net    
+- Acc: hoanguyen7@beeketing.net / Ocg@123456    
+- Online store/ Design/ Chọn customize theme Casual Clothing    
+- Đã add các block Variant picker và variant picker trong popup select variant
+
+",1,1,0,0,4,168,,0,"Chọn option ""Verify Default variant selection""
+
+","1. Product: Multiple variant product    
+Size: S, M; Colors: White, Red    
+2. Product có 1 variant
+
+","1. Product không tự dộng select variant nào    
+2. Auto select variant đầu tiên
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option ""Auto choose the first variant""
+
+","1. Product: Multiple variant product    
+Size: S, M; Colors: White, Red    
+2. Product có 1 variant
+
+","- Auto select variant đầu tiên của option (S, White)    
+http://joxi.ru/KAxG0LgIww5K92
+
+",50
+,,,,,,,,,,,,,,,,"Input giá trị cho ""Exclude some option from auto section""
+
+","Size
+
+","- Insert exclude option thành công, hiển thị các option dưới dạng tag    
+- Bỏ qua variant Size, auto select variant đầu tiên của option Colors (White): http://joxi.ru/DmBWKP7S66L6b2
+
+",50
+,,,,,,,,,,,,,,,,"Turn on toggle Hide selector when option has one value
+
+","Product: ""Multiple variant product""    
+Product: ""One variant product""
+
+","- Turn on toggle thành công    
+- Product có 1 variant: không hiển thị variant option    
+- Product có multiple variant: hiển thị đầy đủ variant option
+
+",50
+,,,,,,,,,,,,,,,,"Turn off toggle Hide selector when option has one value
+
+","Product: ""Multiple variant product""    
+Product: ""One variant product""
+
+","- Turn off toggle thành công    
+- Product có 1 variant: hiển thị 1 variant option    
+- Product có multiple variant: hiển thị đầy đủ variant option
+
+",50
+,,,,,,,,,,,,,,,,"Turn off toggle Only show available variant combination
+
+","1. Product: ""Multiple variant product""    
+2. Product POD: ""T-shirt""  ""Mug""    
++ T-shirt: red, blue - S,M,L,XL    
++ ""Mug"": Black,white - 10oz,15oz
+
+","- Turn off toggle thành công    
+- Đối với sản phẩm thường: Vẫn hiển thị đầy đủ các variant kể cả các variant đã sold out    
+- Đối với sản phẩm POD: hiển thị  ""T-shirt""  ""Mug""    
++ click T-shirt hiên thị các variant  - Black, white, red, blue - 10oz,15oz,S,M,L,XL    
++ click ""Mug"" hiên thị các variant   - Black, white, red, blue - 10oz,15oz,S,M,L,XL
+
+",50
+,,,,,,,,,,,,,,,,"Turn on toggle Only show available variant combination
+
+","1. Product thường có variant đã sold out    
+2. Product POD: ""T-shirt""  ""Mug""    
++ T-shirt: red, blue - S,M,L,XL    
++ ""Mug"": Black,white - 10oz,15oz
+
+","- Turn on toggle thành công    
+- Đối với sản phẩm thường: Chỉ hiển thị các variant chưa sold out    
+- Đối với sản phẩm POD: hiển thị  ""T-shirt""  ""Mug"" với các variant của riêng product đó:    
++ click T-shirt hiên thị các variant  - red, blue - S,M,L,XL    
++ click ""Mug"" hiên thị các variant   - Black,white - 10oz,15oz
+
+",50
+85287,1661,SB_NEWECOM_WS_PDV_05,"Verify button ""Enable Stick Add to cart"" trên shop ecom",1,268,"Verify button ""Enable Stick Add to cart"" trên shop ecom
+
+","- Shop: ocg-hoa-shop.myshopbase.net    
+- Acc: hoanguyen7@beeketing.net / Ocg@123456    
+- Online store/ Design/ Chọn customize theme Casual Clothing    
+- Đã add các block Variant picker và btn Add to cart
+
+",1,1,0,0,5,168,,0,"Turn on toggle ""Enable Stick Add to cart""
+
+",,"- Turn on toggle thành công    
+-  ""Stick Add to cart"" hiển thị khi scroll qua btn có action ATC đầu tiên và tất cả các btn có action ATC out viewport.
+
+",50
+,,,,,,,,,,,,,,,,"Turn off toggle ""Enable Stick Add to cart""
+
+",,"- Turn off toggle thành công    
+-  Không hiển thị ""Stick Add to cart"" 
+
+",50
+85448,1661,SB_NEWECOM_WS_PDV_06,Verify hiển thị các tooltips,1,,"Verify hiển thị các tooltips
+
+","- Shop: ocg-hoa-shop.myshopbase.net    
+- Acc: hoanguyen7@beeketing.net / Ocg@123456    
+- Online store/ Design/ Chọn customize theme Casual Clothing    
+- Đã add các block featured collection, product list, upsell widget 
+
+",1,1,0,0,6,168,,0,"Từ Website setting > Click ""Product"" trên menu
+
+",,"Hiển thi đúng tooltip giống design:         
+- Default variant selection:  http://joxi.ru/RmzpjZvCVVgqKA     
+- Hide selector when option has one value: http://joxi.ru/EA470oah008LB2      
+- Only show available variant combination.Learn more. : http://joxi.ru/DmBWKP7S66n9M2    
+- Enable Stick Add to cart. Learn more. : http://joxi.ru/Q2KJkQjCggenVm    
+- Exclude some options from auto section: http://joxi.ru/MAjYnqRIYY9zG2, http://joxi.ru/RmzpjZvCVVgpKA 
+
+",50

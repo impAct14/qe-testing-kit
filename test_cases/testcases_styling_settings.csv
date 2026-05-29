@@ -1,0 +1,48 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check hiển thị mặc định của Page Styles khi chưa bật Override,,,Check hiển thị mặc định của Page Styles khi chưa bật Override,"- Đã active một theme bất kỳ
+- Đang ở màn hình Web Builder > Style Settings",,,,,,,,,"- Chọn tab Page Styles
+- Check trạng thái mặc định của toggle và các option",Toggle: OFF,"- Toggle 'Override Site Styles' hiển thị trạng thái OFF
+- Các option: Colors, Fonts, Buttons, Scroll effects đều bị disable (mờ đi)
+- Hiển thị đoạn text giải thích và link 'See more'",
+,,,Check bật Override Site Styles lần đầu tiên,,,Check bật Override Site Styles lần đầu tiên,"- Đang ở tab Page Styles
+- Override Site Styles đang OFF",,,,,,,,,"- Switch toggle Override sang ON
+- Check hiển thị các option bên dưới",Toggle: ON,"- Các option Colors, Fonts, Buttons, Scroll effects chuyển sang trạng thái Enable
+- Dữ liệu (màu, font, button) mặc định được copy từ Website Styles sang",
+,,,Check thay đổi dữ liệu khi đã bật Override,,,Check thay đổi dữ liệu khi đã bật Override,"- Override Site Styles đang ON
+- Đã thay đổi màu/font khác với Website Style",,,,,,,,,"- Vào Colors thay đổi Palette màu khác
+- Ra ngoài Webfront check hiển thị",Palette: Set 2,"- Dữ liệu tại Page Styles thay đổi thành công
+- Ngoài Webfront hiển thị theo style riêng của page
+- Website Styles không bị ảnh hưởng (vẫn giữ Palette cũ)",
+,,,Check tắt Override Site Styles sau khi đã chỉnh sửa,,,Check tắt Override Site Styles sau khi đã chỉnh sửa,"- Override Site Styles đang ON
+- Đã thay đổi màu/font khác với Website Style",,,,,,,,,"- Switch toggle Override sang OFF
+- Check hiển thị Webfront",Toggle: OFF,"- Các option bị disable lại
+- Webfront tự động quay về hiển thị theo Website Style
+- Dữ liệu đã chỉnh sửa trong Page Styles vẫn được lưu (nếu bật lại ON sẽ thấy lại dữ liệu đó)",
+,,,Check thay đổi mã HEX và Opacity cho từng slot màu,,,Check thay đổi mã HEX và Opacity cho từng slot màu,- Đang ở màn hình Color Settings,,,,,,,,,"- Chọn 1 slot màu bất kỳ
+- Nhập mã HEX và kéo thanh Opacity","- HEX: #FF0000
+- Opacity: 50%","- Màu của slot thay đổi tương ứng
+- Webfront cập nhật màu ngay lập tức với độ trong suốt 50%",
+,,,Check tính năng Save to Library cho bộ màu,,,Check tính năng Save to Library cho bộ màu,- Đã chỉnh sửa một bộ màu mới,,,,,,,,,"- Click 'Save to library'
+- Nhập tên Color name và chọn/tạo Library","- Color Name: 'My Brand Colors'
+- Library: 'Personal'","- Lưu thành công, hiển thị message thông báo
+- Bộ màu mới xuất hiện trong danh sách Library ở phía trên",
+,,,Check thay đổi Font Heading và Paragraph cho toàn trang,,,Check thay đổi Font Heading và Paragraph cho toàn trang,- Đang ở màn hình Font Settings,,,,,,,,,"- Thay đổi Font Heading 1 và Paragraph 1
+- Chỉnh sửa size qua slider","- Heading 1: Alexandria (64px)
+- Paragraph 1: Inter (16px)","- Webfront cập nhật đúng font family và font size cho các thành phần tương ứng
+- Preview hiển thị thay đổi mượt mà không bị nhảy layout",
+,,,Check Search font trong Google Fonts library,,,Check Search font trong Google Fonts library,- Đang ở màn hình chọn Font,,,,,,,,,"- Click X để clear font cũ
+- Nhập tên font vào ô Search",- Search: 'Roboto',"- Hiển thị danh sách kết quả phù hợp từ Google Fonts
+- Nếu search text không tồn tại hiển thị 'No search results'",
+,,,Check tùy chỉnh Shape và Size cho Primary Button,,,Check tùy chỉnh Shape và Size cho Primary Button,- Đang ở màn hình Button Settings > Tab Primary,,,,,,,,,"- Thay đổi Shape (Square/Semi/Rounded)
+- Thay đổi Size (Small/Medium/Large)","- Shape: Rounded
+- Size: Large (56px)","- Nút Primary ngoài Webfront bo tròn góc hoàn toàn
+- Chiều cao nút hiển thị đúng 56px",
+,,,Check Upload background image cho Button,,,Check Upload background image cho Button,- Đang ở màn hình Button Settings > Background,,,,,,,,,"- Click upload ảnh hoặc chọn từ Library
+- Hover vào ảnh để check các icon điều hướng",- Image: < 10MB (JPG/PNG),"- Ảnh upload thành công và hiển thị làm nền cho button
+- Khi hover hiển thị đủ icon: Upload, Library, Delete",
+,,,Check bật hiệu ứng cuộn trang (Scroll Effects),,,Check bật hiệu ứng cuộn trang (Scroll Effects),- Đang ở màn hình Scroll effects,,,,,,,,,"- Bật hiệu ứng và chọn một kiểu bất kỳ
+- Scroll trang ngoài Webfront",- Effect: Fade In,"- Hiệu ứng được áp dụng thành công
+- Khi scroll các section sẽ mờ dần hiện ra (fade in) mượt mà",
+,,,Check thay đổi Website Styles ảnh hưởng đến các Page chưa Override,,,Check thay đổi Website Styles ảnh hưởng đến các Page chưa Override,"- Website Styles đang có màu A
+- Page A đang OFF Override site styles",,,,,,,,,"- Vào Website Styles đổi sang màu B
+- Check hiển thị Page A",Màu B,Page A tự động cập nhật sang màu B theo Website Styles,

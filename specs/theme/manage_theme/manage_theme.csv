@@ -1,0 +1,196 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+94839,97,SB_OLS_THE_17,Check copy đủ collection/product template khi copy theme v2,1,,"Check copy đủ collection/product template khi copy theme v2  
+
+","Shop: copytheme.onshopbase.com  
+
+Shop đang publish theme v2: Inside ABC  
+
+Shop đã tạo > 55 collection/product template
+
+",0,0,0,0,1,188,,0,"- Dashboard > Online Store > Themes   
+
+- Click Action bên cạnh theme Inside ABC  
+
+- CLick Duplicate
+
+",,"Tạo 1 theme mới có tên: Copy of Inside ABC 
+
+",50
+,,,,,,,,,,,,,,,,"- Click Customize Theme: Copy of Inside ABC   
+
+- Click chọn page Collection/Product 
+
+",,"Hiển thị đủ 55 template collection/product giống như của theme Inside ABC 
+
+",50
+2766,97,SB_OLS_THE_01,Manage theme\_Check chức năng Preview theme,1,,Check chức năng Preview theme,"- Open Online store> Themes  
+- Theme đang publish khác base với theme preview",1,0,0,0,1,30,,0,"Chọn theme inside, Click button ""Action"" > ""Preview""
+
+",,"-Mở preview theme đã chọn trong tab mới   
+-Theme hiển thị đúng, theme không bị lỗi Css
+
+",50
+,,,,,,,,,,,,,,,,"Chọn theme Roller, Click button ""Action"" > ""Preview""",,"-Mở preview theme đã chọn trong tab mới   
+-Theme hiển thị đúng, theme không bị lỗi Css",50
+2767,97,SB_OLS_THE_02,Manage theme\_Check chức năng Publish theme,1,,Check chức năng Publish theme,Open Online store> Themes,1,0,0,0,2,30,,0,"Chọn theme, Click button ""Action"" > Publish
+
+","1. Theme v2 ở shop shopbase  
+2. Theme v3 ở shop SB, PB, PLB  
+3. Theme v2 ở shop pb, PLB","Hiển thị popup confirm publish theme
+
+",50
+,,,,,,,,,,,,,,,,"Click button ""Save""
+
+",,"1, 2 Theme đã chọn được publish thành công -SF hiển thị đúng theme đã publish, không bị lỗi css  
+3. Báo 'Cannot publish template', publish theme không thành công, theme này hiện k còn support nữa
+
+",50
+2768,97,SB_OLS_THE_03,Manage theme\_Check chức năng Rename theme,1,,Check chức năng Rename theme,Open Online store> Themes,1,0,0,0,3,30,,0,"Chọn theme, Click button ""Action"" > Rename
+
+",,"Hiển thị popup rename theme
+
+",50
+,,,,,,,,,,,,,,,,"Edit theme name > Click button ""Save""
+
+",,"-Update theme name thành công - theme vừa update hiển thị đầu tiên trong theme list
+
+",50
+2769,97,SB_OLS_THE_04,Manage theme\_Check chức năng Duplicate theme,1,,Check chức năng Duplicate theme,Open Online store> Themes,1,0,0,0,4,30,,0,"Chọn theme, Click button ""Action"" > Duplicate
+
+",,"-Duplicate theme thành công -Hiển thị theme được copy ở vị trí đầu tiên trong theme list
+
+",50
+,,,,,,,,,,,,,,,,Preview theme vừa duplicate ngoài SF,,Theme không bị lỗi CSS,50
+2770,97,SB_OLS_THE_05,Manage theme\_Check chức năng Remove theme,1,,Check chức năng Remove theme,Open Online store> Themes,1,0,0,0,5,30,,0,"Chọn theme, Click button ""Action"" > Remove
+
+",,"Hiển thị popup confirm remove theme
+
+",50
+,,,,,,,,,,,,,,,,"Click button ""Remove""
+
+",,"-Xóa thành công theme đã chọn -Không hiển thị theme đã remove trong theme list
+
+",50
+2771,97,SB_OLS_THE_06,Manage theme\_Check chức năng copy theme trường hợp khác user,1,,Check chức năng copy theme trường hợp khác user,Open Online store> Themes,1,0,0,0,6,30,,0,"Click button ""Copy theme""
+
+",,"Hiển thị popup copy theme
+
+",50
+,,,,,,,,,,,,,,,,"Nhập theme id của user khác
+
+",,"Báo lỗi, không thể cop theme
+
+",50
+42960,97,SB_OLS_THE_10,Manage theme\_Check chức năng Tạo theme Inside thành công,1,,Check chức năng Tạo theme Inside thành công,,1,0,0,0,10,188,,0,"Open Online store> Design
+
+",,,50
+,,,,,,,,,,,,,,,,"Click button explore more templates>Themes
+
+",,,50
+,,,,,,,,,,,,,,,,"Chọn theme = Inside
+
+",,,50
+,,,,,,,,,,,,,,,,"Click button Add Inside
+
+",,"Tạo theme thành công
+
+",50
+,,,,,,,,,,,,,,,,"Preview theme ngoài SF
+
+",,"Không lỗi css
+
+",50
+42961,97,SB_OLS_THE_11,Manage theme\_Check chức năng Tạo theme Roller thành công,1,,Check chức năng Tạo theme Roller thành công,,1,0,0,0,11,188,,0,"Open Online store> Themes
+
+",,,50
+,,,,,,,,,,,,,,,,"Click button explore more templates>Themes
+
+",,,50
+,,,,,,,,,,,,,,,,"Chọn theme = Roller
+
+",,,50
+,,,,,,,,,,,,,,,,"Click button Add Roller
+
+",,"Tạo theme thành công
+
+",50
+,,,,,,,,,,,,,,,,"Preview theme ngoài SF
+
+",,"Không lỗi css
+
+",50
+42963,97,SB_OLS_THE_13,Manage theme\_Check chức năng Copy theme từ shop cùng shop type,1,,Check chức năng Copy theme từ shop cùng shop type,- shop shopbase 1 và shopbase 2 thuộc cùng user,1,0,0,0,13,30,,0,"Vào shop shopbase 2, Copy theme từ shop shopbase 1
+
+",,"-Copy thành công -Hiển thị theme vừa copy trên đầu theme list
+
+",50
+,,,,,,,,,,,,,,,,"Check data theme vừa tạo
+
+",,"-Data theme vừa được cop sẽ đúng như theme gốc
+
+",50
+49593,97,SB_OLS_THE_16,Manage theme\_Check Tạo theme inside v2 plusbase,1,,Check Tạo theme inside v2 plusbase,,1,0,0,0,50,188,,0,"Tạo theme inside v2
+
+",,"Tạo theme thành công. vơi sdudnsg data header, footer shopbase
+
+",50
+,,,,,,,,,,,,,,,,"Preview
+
+",,"Hiển thị đúng theme ngoài SF, theme không bị lỗi CSS
+
+",50
+,,,,,,,,,,,,,,,,"Publish theme
+
+",,"Hiển thị đúng theme ngoài SF, theme không bị lỗi CSS
+
+",50
+49592,97,SB_OLS_THE_15,Manage theme\_Check Tạo theme inside v2 printbase,1,,Check Tạo theme inside v2 printbase,,1,0,0,0,50,188,,0,"Tạo theme inside v2
+
+",,"Tạo theme thành công. vơi sdudnsg data header, footer shopbase
+
+",50
+,,,,,,,,,,,,,,,,"Preview
+
+",,"Hiển thị đúng theme ngoài SF, theme không bị lỗi CSS
+
+",50
+,,,,,,,,,,,,,,,,"Publish theme
+
+",,"Hiển thị đúng theme ngoài SF, theme không bị lỗi CSS
+
+",50
+35363,97,SB_OLS_THE_9,Manage theme\_Check tạo và publish theme mới cho shop ShopBase,1,39,Check chức năng tạo và publish theme mới cho shop ShopBase,,1,0,0,,50,188,,0,Tạo theme inside mới,,"- Tạo theme inside mới thành công  
+- Theme mới có đủ các section trong theme editor. Header và Footer đúng data của ShopBase",50
+,,,,,,,,,,,,,,,,Publish theme inside vừa tạo,,"- Publish thành công  
+- Ngoài SF hiển thị đúng theme vừa publish. SF không bị lỗi Css",50
+,,,,,,,,,,,,,,,,Toạ theme Bassy mới,,"- Tạo theme bassy mới thành công  
+- Theme mới có đủ các section trong theme editor. Header và Footer đúng data của ShopBase",50
+,,,,,,,,,,,,,,,,Publish theme bassy vừa tạo,,"- Publish thành công  
+- Ngoài SF hiển thị đúng theme vừa publish. SF không bị lỗi Css",50
+,,,,,,,,,,,,,,,,Tạo theme roller mới,,"- Tạo theme roller mới thành công  
+- Theme mới có đủ các section trong theme editor. Header và Footer đúng data của ShopBase",50
+,,,,,,,,,,,,,,,,Publish theme roller,,"- Publish thành công  
+- Ngoài SF hiển thị đúng theme vừa publish. SF không bị lỗi Css",50
+2773,97,SB_OLS_THE_8,Manage theme\_Check chức năng copy theme từ shop printbase sang shop shopbase cùng user,1,,Check chức năng copy theme từ shop printbase sang shop shopbase cùng user,shop shopbase và printbase thuộc cùng user,1,0,0,0,50,188,,0,"Vào shop shopbase, Copy theme từ shop printbase
+
+",,"-Copy thành công -Hiển thị theme vừa cop trên đầu theme list
+
+",50
+,,,,,,,,,,,,,,,,"Check data theme vừa tạo
+
+",,"-Data theme vừa được cop sẽ đúng như theme gốc -Header section của theme vừa được cop sẽ có đủ 3 layout Inline/Rich/minimal -Footer section của theme vừa được cop sẽ hiển thị đúng section footer defaul của Shopbase
+
+",50
+2772,97,SB_OLS_THE_7,Manage theme\_Check chức năng copy theme từ shop shopbase sang shop printbase cùng user,1,,Check chức năng copy theme từ shop shopbase sang shop printbase cùng user,shop shopbase và printbase thuộc cùng user,1,0,0,0,50,188,,0,"Vào shop printbase, Copy theme từ shop shopbase
+
+",,"-Copy thành công   
+-Hiển thị theme vừa cop trên đầu theme list
+
+",50
+,,,,,,,,,,,,,,,,"Check data theme vừa tạo
+
+",,"-Data theme vừa được cop sẽ đúng như theme gốc  
+-Header section của theme vừa được cop sẽ chỉ có 2 layout Inline/Rich   
+-Footer section của theme vừa được cop sẽ hiển thị đúng section footer defaul của printbase
+
+",50

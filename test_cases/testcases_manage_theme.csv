@@ -1,0 +1,32 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check giới hạn số lượng theme tối đa (20 themes),,,Check giới hạn số lượng theme tối đa (20 themes),Shop đã có 20 themes (1 Live + 19 Saved),,,,,,,,,Vào Online Store > Themes.,N/A,Hệ thống hiển thị cảnh báo: 'Template limit reached. You have reached the maximum of 20 templates. Remove unused templates to add more.',
+,,,,,,,,,,,,,,,,Click 'Add theme' hoặc 'Duplicate' một theme bất kỳ.,,Không thể tạo thêm theme mới.,
+,,,Check menu Actions của Current template (Live Theme),,,Check menu Actions của Current template (Live Theme),Đã có 1 Live Theme,,,,,,,,,"Tại khu vực 'Current template', click dropdown 'Actions'.",N/A,"Chỉ hiển thị các tùy chọn: Edit language, Rename, Mark as Private/Public, Save as template.",
+,,,,,,,,,,,,,,,,Quan sát các tùy chọn.,,"KHÔNG có tùy chọn Remove, Duplicate, Publish.",
+,,,Check layout nút bấm và menu `...` của Theme chưa publish,,,Check layout nút bấm và menu `...` của Theme chưa publish,Đã có ít nhất 1 theme đang lưu trong danh sách,,,,,,,,,Quan sát các nút bấm bên ngoài của 1 theme đang lưu (Unpublished).,N/A,Bên ngoài hiển thị 2 nút độc lập: 'Publish' và 'Customize'.,
+,,,,,,,,,,,,,,,,Click vào icon ba chấm `...` để mở menu mở rộng.,,"Menu `...` hiển thị đúng 6 tùy chọn: Preview, Edit language, Rename, Mark as Public/Private, Remove, Save as template (KHÔNG có Duplicate).",
+,,,,,,,,,,,,,,,,Chọn 'Remove' và xác nhận xóa.,,"Xóa thành công, theme biến mất khỏi danh sách.",
+,,,Check đổi tên theme (Rename),,,Check đổi tên theme (Rename),Đang ở màn hình Themes,,,,,,,,,Chọn 'Rename' 1 theme bất kỳ.,Theme Name: chuỗi 255 ký tự,Tên theme được cập nhật thành công.,
+,,,,,,,,,,,,,,,,"Nhập tên dài 255 ký tự (có chứa khoảng trắng, số).",,Hiển thị đúng tên mới trên danh sách theme.,
+,,,,,,,,,,,,,,,,Nhấn Save.,,,
+,,,Check nút Add legacy (Theme V2) và Publish giới hạn version trên các nền tảng,,,Check nút Add legacy (Theme V2) và Publish giới hạn version trên các nền tảng,Có sẵn 1 Theme v2 để test publish,,,,,,,,,Quan sát cột trái 'More templates' trên shop ShopBase.,N/A,ShopBase: Hiển thị nút 'Add legacy templates' cho phép tạo Theme V2.,
+,,,,,,,,,,,,,,,,Quan sát tương tự trên shop PrintBase hoặc PlusBase.,,PrintBase/PlusBase: Nút 'Add legacy templates' BỊ ẨN hoàn toàn.,
+,,,,,,,,,,,,,,,,Thử Publish 1 theme v2 trên PrintBase/PlusBase (nếu có được thông qua copy).,,Nếu cố Publish Theme V2 trên PrintBase/PlusBase: Báo lỗi 'Cannot publish template' (do không support).,
+,,,Check mặc định Privacy khi tạo theme mới,,,Check mặc định Privacy khi tạo theme mới,N/A,,,,,,,,,"1. Thêm 1 theme mới (VD: Inside).
+2. Mở dropdown 'Actions'.",N/A,"1. Mặc định tùy chọn hiện là 'Mark as Public', chứng tỏ theme đang ở trạng thái 'Private'.",
+,,,Check Copy Theme ID (Private) khác Owner,,,Check Copy Theme ID (Private) khác Owner,Có Theme ID dạng Private của Store A,,,,,,,,,"1. Login bằng tài khoản Store B (KHÔNG có quyền truy cập Store A).
+2. Click 'Copy a theme' và dán Theme ID của Store A.
+3. Xác nhận.",Private Theme ID,"1. Hệ thống báo lỗi, không cho phép copy theme vì không có quyền truy cập.",
+,,,Check Copy Theme ID (Public) khác Owner,,,Check Copy Theme ID (Public) khác Owner,Có Theme ID dạng Public của Store A,,,,,,,,,Login bằng tài khoản Store B (KHÔNG có quyền truy cập Store A).,Public Theme ID,"Copy thành công, theme xuất hiện đầu danh sách của Store B.",
+,,,,,,,,,,,,,,,,Click 'Copy a theme' và dán Theme ID của Store A.,,"Toàn bộ cấu hình (settings), layout và danh sách templates của theme trên Store B giống hệt 100% so với theme gốc ở Store A.",
+,,,,,,,,,,,,,,,,Xác nhận.,,,
+,,,Check Copy Theme chứa dữ liệu lớn (>55 templates),,,Check Copy Theme chứa dữ liệu lớn (>55 templates),Store A có theme chứa >55 collection/product templates,,,,,,,,,Copy Theme ID từ Store A sang Store B (cùng Owner).,Theme ID > 55 templates,"Copy thành công, thời gian xử lý hợp lý.",
+,,,,,,,,,,,,,,,,Mở Customize Theme trên Store B và kiểm tra danh sách page template.,,Store B nhận đầy đủ >55 templates y hệt Store A.,
+,,,Chặn Copy Premium Theme ID khác Owner (dù là Public),,,Chặn Copy Premium Theme ID khác Owner (dù là Public),Premium Theme A (đã mark Public) của Store A,,,,,,,,,"1. Tại Store B (chưa mua Premium Theme), dán Theme ID Public của Store A.
+2. Xác nhận.",Premium Theme ID Public,"1. Chặn copy, báo lỗi do Store B không có shop_id nằm trong signature của Premium theme này.",
+,,,Chặn Share Library chứa Premium Web/Page templates,,,Chặn Share Library chứa Premium Web/Page templates,Store A có lưu Web/Page template từ Premium Theme,,,,,,,,,"1. Store A share Library link cho Store B.
+2. Store B click link mở Library.",Library Link,1. Library bên Store B ẨN HOÀN TOÀN các Web template và Page template dạng Premium. (Chỉ hiện section/block bình thường).,
+,,,Copy Theme: PrintBase -> ShopBase,,,Copy Theme: PrintBase -> ShopBase,ShopBase và PrintBase cùng User,,,,,,,,,Copy Theme ID từ PrintBase sang ShopBase.,PrintBase Theme ID,Header section tự động có ĐỦ 3 layout: Inline/Rich/Minimal.,
+,,,,,,,,,,,,,,,,Mở Customize theme vừa copy trên ShopBase.,,Footer section chuyển về section footer default của ShopBase.,
+,,,Copy Theme: ShopBase -> PrintBase,,,Copy Theme: ShopBase -> PrintBase,ShopBase và PrintBase cùng User,,,,,,,,,Copy Theme ID từ ShopBase sang PrintBase.,ShopBase Theme ID,Header section BỊ GIẢM CÒN 2 layout: Inline/Rich.,
+,,,,,,,,,,,,,,,,Mở Customize theme vừa copy trên PrintBase.,,Footer section chuyển về section footer default của PrintBase.,

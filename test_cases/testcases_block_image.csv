@@ -1,0 +1,60 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check upload ảnh hợp lệ,,,Check upload ảnh hợp lệ,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,Click block image > Chọn tab content,File: image.jpg (<10MB),Upload progress bar hiển thị,
+,,,,,,,,,,,,,,,,"Hover vào vị trí ảnh, chọn 'Upload'",,Ảnh được update trên Webfront preview và sidebar,
+,,,,,,,,,,,,,,,,"Chọn file ảnh hợp lệ <= 10MB (png, jpg, jpeg)",,Ảnh được lưu vào gallery,
+,,,Check upload ảnh vượt quá dung lượng (10MB),,,Check upload ảnh vượt quá dung lượng (10MB),"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Click block image > Chọn tab content
+2. Hover vào vị trí ảnh, chọn 'Upload'
+3. Chọn file ảnh > 10MB",File: large_image.jpg (>10MB),"- Hiển thị error message báo lỗi vượt quá dung lượng 10MB
+- Không cho phép upload ảnh",
+,,,Check render lazy load ở ngoài SF,,,Check render lazy load ở ngoài SF,"Customize web builder, block image đã được upload ảnh, setting lazy load = true",,,,,,,,,"1. Save và ra ngoài SF
+2. Inspect DOM của block image
+3. Kiểm tra attribute của thẻ img",,Thẻ img sử dụng 'data-src' và 'data-srcset' thay vì 'src' và 'srcset',
+,,,Check hiển thị setting khi ratio = Original,,,Check hiển thị setting khi ratio = Original,"Customize web builder, website builder có add sẵn 1 block image (đã có ảnh)",,,,,,,,,"1. Click block image > Chọn tab Design
+2. Chọn ratio = Original",Ratio: Original,"- Trên sidebar:
++ Setting height bị disable
++ Ẩn setting Object fit
++ Ẩn setting Image position",
+,,,Check thay đổi data ratio khi resize block image trên preview,,,Check thay đổi data ratio khi resize block image trên preview,"Customize web builder, website builder có add sẵn 1 block image (đã có ảnh)",,,,,,,,,"1. Click block image
+2. Trên preview, kéo resize block ảnh theo chiều dọc (thay đổi height)",,"- Trên sidebar:
++ Ratio tự động chuyển sang thành Custom
++ Show height với giá trị px tương ứng
++ Show setting Object fit và Image position",
+,,,Check ẩn setting Radius & Border khi Shape != Rectangle,,,Check ẩn setting Radius & Border khi Shape != Rectangle,"Customize web builder, website builder có add sẵn 1 block image (đã có ảnh)",,,,,,,,,"1. Click block image > Chọn tab Design
+2. Change Shape sang shape khác Rectangle (VD: Circle)",Shape: Circle,- Trên sidebar: Ẩn 2 setting Radius và Border,
+,,,Check hiển thị ảnh với Object Fit = Fit và Image Position,,,Check hiển thị ảnh với Object Fit = Fit và Image Position,"Customize web builder, website builder có add sẵn 1 block image (đã có ảnh)",,,,,,,,,"1. Click block image > Chọn tab Design
+2. Setting Ratio = Square
+3. Setting Object fit = Fit
+4. Setting Image position = right-bottom",,"- Trên preview:
++ Viền block ảnh có width = height
++ Ảnh giữ nguyên tỉ lệ gốc, fit vừa vào trong block
++ Ảnh nằm ở góc dưới cùng bên phải của block",
+,,,Check state của link 'Open a pop-up' khi popup đã bị xoá,,,Check state của link 'Open a pop-up' khi popup đã bị xoá,"Customize web builder, block image đã được setting link Open a pop-up",,,,,,,,,"1. Xoá popup đang được link tới
+2. Click lại vào block image > Kiểm tra setting Link",,"- Popup đã bị xoá không còn trong dropdown options
+- Setting link tự động reset về trạng thái mặc định",
+,,,Check validate input khi Link = Open a link,,,Check validate input khi Link = Open a link,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Click block image > Chọn tab content
+2. Setting Link = Open a link
+3. Nhập URL invalid (VD: abcxyz) vào input",URL: abcxyz,- Hiển thị validation message báo link không hợp lệ,
+,,,Check validate input của Alt Text,,,Check validate input của Alt Text,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Click block image > Chọn tab content
+2. Nhập Alt text > 100 ký tự",Alt text: >100 characters,- Không cho phép nhập quá 100 ký tự,
+,,,Check setting Open in new tab,,,Check setting Open in new tab,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Chọn Link = Open a link
+2. Nhập URL hợp lệ
+3. Bật switcher 'Open in new tab'
+4. Save và check ngoài SF",URL: https://google.com,"Click vào ảnh ngoài SF, link được mở ở tab mới",
+,,,Check setting Align ảnh,,,Check setting Align ảnh,"Customize web builder, website builder có add sẵn 1 block image, Width < 100%",,,,,,,,,"1. Chọn tab Design
+2. Lần lượt click vào các option Align: Left, Center, Right",,"Block image thay đổi vị trí tương ứng sang Trái, Giữa, Phải so với container",
+,,,Check setting Width = Fill,,,Check setting Width = Fill,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Chọn tab Design
+2. Change Width unit sang 'fill'",,Block image chiếm toàn bộ chiều rộng của column chứa nó,
+,,,Check setting Background màu sắc,,,Check setting Background màu sắc,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Chọn tab Design
+2. Chọn background color bất kỳ",,Background phía sau ảnh hiển thị đúng màu đã chọn,
+,,,Check setting Shadow cho block,,,Check setting Shadow cho block,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Chọn tab Design
+2. Chọn 1 kiểu Shadow trong list bất kỳ",,Block image hiển thị hiệu ứng đổ bóng chuẩn xác,
+,,,Check setting Opacity,,,Check setting Opacity,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Chọn tab Design
+2. Kéo slider Opacity về mức 50",,Độ hiển thị của ảnh giảm xuống (mờ đi 50%),
+,,,Check tính năng Duplicate trên Quick bar,,,Check tính năng Duplicate trên Quick bar,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Click vào block image trên preview
+2. Click icon Duplicate trên Quick bar",,Tạo thêm 1 block image mới ngay bên dưới với cùng các settings,
+,,,Check tính năng Change image nhanh trên Quick bar,,,Check tính năng Change image nhanh trên Quick bar,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Click vào block image trên preview
+2. Click icon Change image trên Quick bar
+3. Chọn 1 ảnh mới từ gallery",,Ảnh của block được thay đổi sang ảnh mới ngay lập tức,
+,,,Check tính năng Hide/Show block trên Quick bar,,,Check tính năng Hide/Show block trên Quick bar,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,"1. Click icon Hide (hình mắt) trên Quick bar
+2. Kiểm tra preview và layers list",,Block image bị ẩn khỏi preview nhưng vẫn tồn tại trong danh sách layer,
+,,,Check tính năng Delete block trên Quick bar,,,Check tính năng Delete block trên Quick bar,"Customize web builder, website builder có add sẵn 1 block image",,,,,,,,,1. Click icon Delete (hình thùng rác) trên Quick bar,,Block image bị xoá hoàn toàn khỏi section,

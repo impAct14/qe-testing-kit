@@ -1,0 +1,8 @@
+# Auth state cache — contains session tokens, never commit
+.cache/
+
+# Runtime logs (action-logs, aggregates, evidence captures) — local-only, AI reads from disk
+logs/
+
+.playwright*
+docs/archive

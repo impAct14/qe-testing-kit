@@ -1,0 +1,2728 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+88300,1551,SB_OLS_BL_BLG_ECOM_37,[Post list] Verify setting tag của post list mobile,0,,"[Post list] Verify setting tag của post list mobile
+
+","Shop: au-blog      
+Acc:       
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<      
+ shop tồn tại product: đầy đủ data blogs, blog posta, tag  
+có tag test 1, test 2 , test 3, và 1 tag tên rất dài   
+ Đi đến màn Online store > Click Design > Add theme : Criadora    
+Đi đến màn Customzie theme > Đi đến Page Blog    > chọn block post list  
+https://prnt.sc/erVJzva5zFBW
+
+",1,0,0,0,0,168,,0,"Mở tab content > Tag = off > Click button Save  
+
+","1.Tại màn Preview WB  
+2. Tại post list SF 
+
+","ko hiển thị tag
+
+",50
+,,,,,,,,,,,,,,,,"Mở tab content > Tag = on > Click button Save  
+
+","1.Tại màn Preview WB  
+2. Tại post list SF 
+
+","- Check hiển thị tại màn Preview , post card hiển thị tag https://prnt.sc/MZa4yLQiODGe   
+- Check hiện thị số lượng tag của từng blog post
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn tag:  test 1
+
+","1.Tại màn Preview WB  
+2. Tại post list SF 
+
+","Chỉ hiển thị các blog posts có tag test 1
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn tag:  test 2
+
+","1.Tại màn Preview WB  
+2. Tại post list SF 
+
+","Chỉ hiển thị các blog posts có tag test 2
+
+",50
+,,,,,,,,,,,,,,,,"Ra ngoài DB, blog post 1 tag > add thêm tag > save 
+
+","1.Tại màn Preview WB  
+2. Tại post list SF 
+
+","blog post 1 tag hiển thị đủ tag sau khi đã add thêm
+
+",50
+88299,1551,SB_OLS_BL_BLG_ECOM_36,[Post list] Verify setting tag của post list desktop,0,,"[Post list] Verify setting tag của post list desktop
+
+","Shop: au-blog      
+Acc:       
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F      
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<      
+ shop tồn tại product: đầy đủ data blogs, blog posta, tag  
+có tag test 1, test 2 , test 3 và 1 tag tên rất dài   
+ Đi đến màn Online store > Click Design > Add theme : Criadora    
+Đi đến màn Customzie theme > Đi đến Page Blog    > chọn block post list  
+https://prnt.sc/erVJzva5zFBW
+
+",1,0,0,0,0,168,,0,"Mở tab content > Tag = off > Click button Save  
+
+","1.Tại màn Preview WB  
+2. Tại post list SF 
+
+","ko hiển thị tag
+
+",50
+,,,,,,,,,,,,,,,,"Mở tab content > Tag = on > Click button Save  
+
+","1.Tại màn Preview WB  
+2. Tại post list SF 
+
+","- Check hiển thị tại màn Preview , post card hiển thị tag https://prnt.sc/MZa4yLQiODGe   
+- Check hiện thị số lượng tag của từng blog post 
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn tag:  test 1
+
+","1.Tại màn Preview WB  
+2. Tại post list SF 
+
+","Chỉ hiển thị các blog posts có tag test 1
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn tag:  test 2
+
+","1.Tại màn Preview WB  
+2. Tại post list SF 
+
+","Chỉ hiển thị các blog posts có tag test 2
+
+",50
+,,,,,,,,,,,,,,,,"Ra ngoài DB, blog post 1 tag > add thêm tag > save 
+
+","1.Tại màn Preview WB  
+2. Tại post list SF 
+
+","blog post 1 tag hiển thị đủ tag sau khi đã add thêm
+
+",50
+97169,1551,SB_OLS_BL_BLG_ECOM_41,Post list\\\_Verify giao diện layout Carousel ở block [Post list] (Featured Blog Post) cũ,1,,"Post list\\_Check block Post list trên desktop với setting layout = Slide
+
+","1. Shop:   
+
+ - Production: au-blog-comment (shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F)   
+
+ - Production test: au-blog-comment-prodtest.onshopbase.com  
+
+ - Dev: au-blog-comment.myshopbase.net  
+
+- Blog News có 4 bài Post  
+
+2. Trong WB, ở trang Home có sẵn 2 block [Post list], đều chọn data source là blog News, đều có layout = Carousel trong đó:  
+
+- Block [Featured Blog Post] 1 có toggle Arrows = On, Turn on Slide nav  
+
+- Block [Featured Blog Post] 2 có toggle Arrows = Off, Turn off Slide nav
+
+",1,0,0,0,1,307,,0,"Tại web builder, click vào block Post list 1 và 2 (Featured Blog post 1 và 2) trên webfront
+
+",,"- Sidebar: Show popup Layout với giao diện như design: https://prnt.sc/jAWOkoP\_mXp5 Trong đó:  
+
++ 3 field Arrow, Slide nav, Loop được sắp xếp theo thứ tự như ảnh design  
+
++ Block [Featured Blog Post] 1: Arrows = On edge, turn on Slide nav  
+
++ Block [Featured Blog Post] 2: Arrows = None, turn off Slide nav  
+
+- Trên webfront, hiển thị như setting
+
+",50
+,,,,,,,,,,,,,,,,"Edit data các field Arrows, Slide nav, Loop:  
+
+- Block [Featured Blog Post] 1:   
+
+   + Arrows: Inside  
+
+   + Slide nav: Off  
+
+   +Loop: Off  
+
+- Block [Featured Blog Post] 2:  
+
+   + Arrows: Bottom  
+
+   + Slide nav: On  
+
+   + Loop: On
+
+",,"Ở webfront, block [Post list] 1, 2  hiển thị như setting
+
+",50
+,,,,,,,,,,,,,,,,"Click Save -> open ngoài SF
+
+",,"Ngoài SF, Block hiển thị như trong WB
+
+",50
+97170,1551,SB_OLS_BL_BLG_ECOM_42,Post list \\\_ Verify giao diện layout Carousel ở các block [Post list] mới,1,,"Post list \\_ Verify giao diện layout Carousel ở các block [Post list] mới
+
+","1. Shop:   
+
+ - Production: au-blog-comment (shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F)   
+
+ - Production test: au-blog-comment-prodtest.onshopbase.com  
+
+ - Dev: au-blog-comment.myshopbase.net  
+
+- Blog News có 4 bài post  
+
+2. Đang ở web builder của publish theme 
+
+",1,0,0,0,4,307,,0,"Tại WB, kéo block [Post list] vào trang Home
+
+",,"Trên web front, hiển thị block Featured Blog Post với giao diện như ảnh: https://prnt.sc/A3eEz\_itkdjq
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab [Content], chọn data source = Blog News -> Click tab [Design] -> Chọn Layout = Slide
+
+",,"- Sidebar: Show popup Layout với giao diện như design: https://prnt.sc/30LKmYEKr1MK Trong đó:  
+
++ 3 field Arrow, Slide nav, Loop được sắp xếp theo thứ tự như ảnh design  
+
++ Arrows = On edge  
+
++ Turn on: Slide nav  
+
++ Turn on: Loop  
+
+- Trên webfront, hiển thị như setting
+
+",50
+97171,1551,SB_OLS_BL_BLG_ECOM_43,"Post list \\\_ Verify hiển thị Arrows, Slide nav, Loop ở các block khi số item được chọn > Post per slide, turn on slide nav, turn on loop",1,,"Post list \\_ Verify hiển thị Arrows, Slide nav, Loop ở các block  khi số item được chọn > Post per slide, turn on slide nav, turn on loop
+
+","1. Shop:   
+
+ - Production: au-blog-comment (shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F)   
+
+ - Production test: au-blog-comment-prodtest.onshopbase.com  
+
+ - Dev: au-blog-comment.myshopbase.net  
+
+- Blog News có 4 bài post  
+
+3. Ở WB, kéo sẵn block [Post list] đã chọn sẵn data source = Blog News ở trang Home với setting block: Layout = Carousel, Post per slide = 3, turn on: Slide nav, turn on Loop 
+
+",1,0,0,0,6,307,,0,"Tại Webfront, click block [Post list] -> Tại Sidebar, click tab [Design] -> Click field Arrows
+
+",,"field Arrows hiển thị 5 value: None, Inside, On edge, Outside, Bottom
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon None
+
+",,"Hiển thị tooltip là None
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn None
+
+",,"- Ở sidebar, Hiển thị đúng trạng thái select icon None  
+
+- Ở Webfont, không hiển thị nút Arrows, Loop  
+
+   Hiển thị nút Slide nav đúng vị trí
+
+",50
+,,,,,,,,,,,,,,,,"Click Save -> open ngoài SF
+
+",,"Ngoài SF, không hiển thị nút Arrows, Loop  
+
+Hiển thị nút Slide nav đúng vị trí giống như WB
+
+",50
+,,,,,,,,,,,,,,,,"Back lại Dashboard, Click Arrows -> Hover vào icon Inside/On edge/ Outside/ Bottom (viết gộp để sử dụng vòng lặp ở đây và các step phía dưới)
+
+",,"Hiển thị tooltip là Inside/ On edge/ Outside/ Bottom
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Inside/ On edge/ Outside/ Bottom
+
+",,"- Ở sidebar, Hiển thị đúng trạng thái select icon  
+
+Box Arrow hiển thị đúng tên + icon đã chọn  
+
+- Ở webfront, hiển thị đúng vị trí nút Arrows, Slide nav, Loop như settings  
+
+Link design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/YheKKb9uh4eDPdHAT2PSKk/%5B-WB-%5D-Blocks?type=design&node-id=64860-28574&mode=design&t=oYwF8ICkmVlo2Y1N-0
+
+",50
+,,,,,,,,,,,,,,,,"Click nút Save
+
+",,"Ngoài SF, hiển thị đúng vị trí nút Arrows, Slide nav, Loop như trong Webfont
+
+",50
+86851,1551,SB_OLS_BL_BLG_ECOM_35,"[Post list]Check data source ""Blog all"" của section",0,,"[Post list]Check data source ""Blog all"" của section
+
+","Shop: au-blog    
+Acc:     
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+- Đi đến màn Blog > Add blog: Blog automation    
+- Tạo blog post cho blog gồm:    
+[    
+{    
++ Title : ""Falling behind""    
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.  
+  
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.  
+  
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.  
+  
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""    
++ image: data/shopbase/BD\_1.png    
+},    
+{  
+
+
++ Title : ""Avoid false proxies""    
++ Content: ""
+
+
+They’re toxic, wasteful and a tempting trap.  
+  
+It’s one of the most important topics in my new book.  
+  
+(And here’s a new podcast on it).  
+  
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.  
+  
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.  
+  
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.  
+  
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.  
+  
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.  
+  
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.  
+  
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.  
+  
+""  
++ image: data/shopbase/BD\_2.png  
+    
+},     
+{    
++ ""Title: Volition and placebos""    
++ Content :   
+
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?  
+  
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?  
+  
+Can luxury goods, spiritual practices or a change in the weather change our situation?  
+  
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?  
+  
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.  
+  
+And yet, every time we look closely, the opposite appears to be true.  
+  
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.  
+  
+“It’s all in your head.” Where else would it be?    
++ image : data/shopbase/BD\_3.png  
+    
+},    
+{    
++ Title : Productive assets and useful flows    
++ content:   
+
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.  
+  
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.  
+  
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.  
+  
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:  
+  
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?  
+  
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?  
+  
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.  
++ Image : data/shopbase/BD\_4.png    
+}    
+    
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+- Đi đến màn Customzie theme  
+- Đến Blog Page, đã add section chứa 1 blog Post list
+
+",1,0,0,0,10,10,,0,"Click chọn data source của section chứa blog Post list là Blog
+
+",,"Hiển thị list option bao gồm: Blog all + list blog có trong store  
+Ex: https://imgur.com/8EEpO56
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn option ""Blog all""
+
+",,"Block Post list không thay đổi data, vẫn hiển thị danh sách các blog post trong Blog đang preview
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến page khác Blog Page, add blank section có data source là ""Blog""
+
+","page: Home
+
+","Hiển thị list option bao gồm: Blog all + list blog có trong store  
+Ex: https://imgur.com/8EEpO56
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn option là ""Blog all"", add block Post list vào section 
+
+",,"Block Post list hiển thị danh sách tất cả các blog post trong store, tối đa 8 blog post
+
+",50
+85791,1699,SB_SC_LPC_BP_09,[Post list]Check hiển thị block Post list tại màn Blog,0,,"Post list block là một block có thể được thêm vào trong section của các page. Chức năng sẽ cho phép hiển thị list các items trong từng page
+
+","Shop: au-blog    
+
+Acc:     
+
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+
+- Đi đến màn Blog > Add blog: Blog automation    
+
+- Tạo blog post cho blog gồm:    
+
+[    
+
+{    
+
++ Title : ""Falling behind""    
+
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.  
+
+  
+
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.  
+
+  
+
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.  
+
+  
+
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""    
+
++ image: data/shopbase/BD\_1.png    
+
+},    
+
+{  
+
+
++ Title : ""Avoid false proxies""    
+
++ Content: ""
+
+
+They’re toxic, wasteful and a tempting trap.  
+
+  
+
+It’s one of the most important topics in my new book.  
+
+  
+
+(And here’s a new podcast on it).  
+
+  
+
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.  
+
+  
+
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.  
+
+  
+
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.  
+
+  
+
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.  
+
+  
+
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.  
+
+  
+
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.  
+
+  
+
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.  
+
+  
+
+""  
+
++ image: data/shopbase/BD\_2.png  
+
+    
+
+},     
+
+{    
+
++ ""Title: Volition and placebos""    
+
++ Content :   
+
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?  
+
+  
+
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?  
+
+  
+
+Can luxury goods, spiritual practices or a change in the weather change our situation?  
+
+  
+
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?  
+
+  
+
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.  
+
+  
+
+And yet, every time we look closely, the opposite appears to be true.  
+
+  
+
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.  
+
+  
+
+“It’s all in your head.” Where else would it be?    
+
++ image : data/shopbase/BD\_3.png  
+
+    
+
+},    
+
+{    
+
++ Title : Productive assets and useful flows    
+
++ content:   
+
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.  
+
+  
+
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.  
+
+  
+
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.  
+
+  
+
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:  
+
+  
+
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?  
+
+  
+
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?  
+
+  
+
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.  
+
++ Image : data/shopbase/BD\_4.png    
+
+}    
+
+    
+
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+
+- Đi đến màn Customzie theme
+
+",1,0,0,0,10,42,,0,"  - Đi đến Page Blog     
+
+   - Check hiển thị block Post list
+
+",,"- Preview hiển thị default là Blog được tạo mới nhất: Blog automation    
+
+- Hiển thị đúng Blog post của Blog automation    
+
+- Post cart hiển thị thông tin gồm:    
+
++ Imgae    
+
++ title    
+
++ Pusblished time    
+
++ Experpt    
+
++ Author name
+
+",50
+,,,,,,,,,,,,,,,,"- Click vào block Post list    
+
+- Check hiển thị setting của block Post list
+
+",,"Hiển thị 2 tab gồm: Content và Design    
+
+- Content gồm:    
+
++ Featured image    
+
++ Pusblished time    
+
++ Experpt    
+
++ Author name    
+
+- Design gồm:    
+
++ Post Card    
+
++ Common
+
+",50
+80094,1551,SB_OLS_BL_BLG_ECOM_10,[Post list]Check hiển thị block Post list tại màn Blog,1,,"Post list block là một block có thể được thêm vào trong section của các page. Chức năng sẽ cho phép hiển thị list các items trong từng page
+
+","Shop: au-blog  
+Acc:   
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Blog > Add blog: Blog automation  
+- Tạo blog post cho blog gồm:  
+[  
+{  
++ Title : ""Falling behind""  
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.
+ 
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.
+ 
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.
+ 
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""  
++ image: data/shopbase/BD\_1.png  
+},  
+{  
+
++ Title : ""Avoid false proxies""  
++ Content: ""
+
+
+
+They’re toxic, wasteful and a tempting trap.
+ 
+It’s one of the most important topics in my new book.
+ 
+(And here’s a new podcast on it).
+ 
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.
+ 
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.
+ 
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.
+ 
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.
+ 
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.
+ 
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.
+ 
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.
+ 
+""
++ image: data/shopbase/BD\_2.png
+  
+},   
+{  
++ ""Title: Volition and placebos""  
++ Content :   
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?
+ 
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?
+ 
+Can luxury goods, spiritual practices or a change in the weather change our situation?
+ 
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?
+ 
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.
+ 
+And yet, every time we look closely, the opposite appears to be true.
+ 
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.
+ 
+“It’s all in your head.” Where else would it be?  
++ image : data/shopbase/BD\_3.png
+  
+},  
+{  
++ Title : Productive assets and useful flows  
++ content:   
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.
+ 
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.
+ 
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.
+ 
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:
+ 
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?
+ 
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?
+ 
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.
++ Image : data/shopbase/BD\_4.png  
+}  
+  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme  
+  
+- Design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/vKKz4a3nHRhMhRTNv4DT2E/Website-Builder?type=design&node-id=1536-101830&mode=design&t=VGfDdPrQnwvjpeTn-0> ",1,0,0,0,10,10,,0,"   - Đi đến Page Blog   
+   - Check hiển thị block Post list
+
+",,"- Preview hiển thị default là Blog được tạo mới nhất: Blog automation  
+( TH blog có ít hơn 3 blog post thì width của post card = 256px)  
+- Hiển thị đúng Blog post của Blog automation  
+- Post cart hiển thị thông tin gồm:  
++ Imgae  
++ title  
++ Pusblished time  
++ Experpt  
++ Author name  
++ Tags  
+  
+- các element trong item đó sẽ xếp theo hàng dọc. Spacing như design <https://prnt.sc/OvzaajDRKxEt>  (<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/vKKz4a3nHRhMhRTNv4DT2E/Website-Builder?type=design&node-id=1536-101830&mode=design&t=VGfDdPrQnwvjpeTn-0> )
+
+
+- Feature image: 
++ Vertical: tỉ lệ ảnh 4:3
+- Published time = Color 5, 60%
+- Title = Paragraph 2, Color 5
+- Excerpt =  Paragraph 3. Color 5, 80%
+- Read more lable = Color 5, 80%. 
+- Hover = 100%
+- Author name = Color 5  
+- Published time, Author sẽ fix font giống trong design,   
+- Tags: hiển thị tối đa 2 tag , tag dài sẽ truncate, hiển thị tối đa 1 dòng   
+<https://www.figma.com/file/XfMIrjHfp7ymkjqHvcFQSg/Update-block-post-list?type=design&node-id=20999-417962&mode=design&t=sQhmubM9nZueF7Pr-4>   
+**Note: Ảnh của bài post là ảnh origin**
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"- Click vào block Post list  
+- Check hiển thị setting Content  của block Post list
+
+",,"- Content gồm:  
++ Featured image  
++ Tags  
++ Pusblished time  
++ Experpt  
++ Author name  
++ Tags
+
+",50
+,,,,,,,,,,,,,,,,- Check hiển thị setting Design  của block Post list,,"- Post card gồm thông tin:   
++ Text align: căn trái  
++ Radius: 0  
++ Page load: Infinite load ( gồm Paging , Infinite load)  
++ K hiển thị field : Layout, Posts per page   
+- Với blog k có post nào thì hiển thị default là 8  
+- Với blog có post, hiển thị default = 12 post  
+<https://www.figma.com/file/XfMIrjHfp7ymkjqHvcFQSg/Update-block-post-list?type=design&node-id=20999-417962&mode=design&t=sQhmubM9nZueF7Pr-4>",50
+,,,,,,,,,,,,,,,,View blog ngoài SF,,"- Hiển thị đúng Blog post của Blog automation  
+- Post cart hiển thị thông tin gồm:  
++ Imgae  
++ title  
++ Pusblished time  
++ Experpt  
++ Author name  
++ Tags  
+  
+- các element trong item đó sẽ xếp theo hàng dọc. Spacing như design <https://prnt.sc/OvzaajDRKxEt> 
+
+
+- Feature image: 
++ Vertical: tỉ lệ ảnh 4:3
+- Published time = Color 5, 60%
+- Title = Paragraph 2, Color 5
+- Excerpt =  Paragraph 3. Color 5, 80%
+- Read more lable = Color 5, 80%. 
+- Hover = 100%
+- Author name = Color 5  
+- Published time, Author sẽ fix font giống trong design,   
+- Tags: hiển thị tối đa 2 tag , tag dài sẽ truncate, hiển thị tối đa 1 dòng  
+<https://www.figma.com/file/XfMIrjHfp7ymkjqHvcFQSg/Update-block-post-list?type=design&node-id=20999-417962&mode=design&t=sQhmubM9nZueF7Pr-4> ",50
+85792,1699,SB_SC_LPC_BP_10,[Post list] Kiểm tra hiển thị post list khi Blog không có post nào,0,,"Post list block là một block có thể được thêm vào trong section của các page. Chức năng sẽ cho phép hiển thị list các items trong từng page
+
+","Shop: au-blog    
+
+Acc:    
+
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+
+- Đi đến màn Blog > Add blog    
+
++ Blog no post: blog k có post nào    
+
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+
+- Đi đến màn Customzie theme
+
+",1,0,0,0,11,42,,0,"- Đi đến Page Blog > Click block Post list    
+
+- Tại thanh search Preview > chọn Blog 1 post    
+
+- Check hiển thị post list
+
+",,"Hiển thị post list với các data sample:    
+
++ Post title    
+
++ A summary of your blog post    
+
++ MAR 03 2023 . By: Author name    
+
+<https://www.screencast.com/t/wRJWU18Tw6k> 
+
+
+- Hiển thị Placeholder trên web-builder.  
+
+- Hiển thị message: ""Coming soon! Exciting blog posts await."" trên storefront 
+
+",50
+,,,,,,,,,,,,,,,,"- View blog hiển thị ngoài SF
+
+",,"Không hiển thị list post data sample
+
+",50
+80095,1551,SB_OLS_BL_BLG_ECOM_11,[Post list] Kiểm tra hiển thị post list khi Blog không có post nào,1,,"Post list block là một block có thể được thêm vào trong section của các page. Chức năng sẽ cho phép hiển thị list các items trong từng page
+
+","Shop: au-blog  
+Acc:  
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Blog > Add blog  
++ Blog no post: blog k có post nào  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme
+
+",1,0,0,0,11,10,,0,"- Đi đến Page Blog > Click block Post list  
+- Tại thanh search Preview > chọn Blog no post  
+- Check hiển thị post list
+
+",,"Hiển thị block post list với empty state:   
+Default: https://imgur.com/8Qp6JqL  
+Selected/hover: https://imgur.com/Gx1X4sn
+
+",50
+,,,,,,,,,,,,,,,,- View blog hiển thị ngoài SF,,Hiện thị trạng thái No post yet https://imgur.com/XRxAG5S,50
+85793,1699,SB_SC_LPC_BP_11,[Post list] Kiểm tra trường hợp resize frame của Post list khi được kéo vào trong website builder,0,,"Post list block là một block có thể được thêm vào trong section của các page. Chức năng sẽ cho phép hiển thị list các items trong từng page
+
+","Shop: au-blog    
+
+Acc:    
+
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+
+- Đi đến màn Blog > Add blog    
+
++ Blog 1 post : có 1 post    
+
++ Bllog 2 post : có 2 post    
+
++ Bllog 3 post: có 3 post    
+
++ Blog 4 post: 4 post    
+
++ Blog 6 post: có 6 post    
+
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+
+- Đi đến màn Customzie theme
+
+",1,0,0,0,12,42,,0,"- Đi đến Page Blog > Click block Post list    
+
+- Tại thanh search Preview > chọn Blog 1 post    
+
+- Setting value    
+
+   + Layout: Grid    
+
+   + Direction: Vertical    
+
+- click button Save    
+
+- Check hiển thị Post list tại màn preview
+
+",,"khi có 1-2 bài viết thì post card sẽ hiển thị bằng min width: 256px    
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=38008-342774&t=zbrVlVxiNQLHRMsg-4>
+
+",50
+,,,,,,,,,,,,,,,,"- View blog ngoài SF
+
+",,"khi có 1-2 bài viết thì post card sẽ hiển thị bằng min width: 256px    
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=38008-342774&t=zbrVlVxiNQLHRMsg-4>
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến Page Blog > Click block Post list    
+
+- Tại thanh search Preview > chọn Blog 3 post    
+
+- Setting value    
+
+   + Layout: Grid    
+
+   + Direction: Vertical    
+
+- click button Save    
+
+- Check hiển thị Post list tại màn preview
+
+",,"khi có nhiều hơn 2 post thì các post card sẽ fill đủ page    
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=38008-343328&t=zbrVlVxiNQLHRMsg-4>
+
+",50
+,,,,,,,,,,,,,,,,"- View blog ngoài SF
+
+",,"khi có nhiều hơn 2 post thì các post card sẽ fill đủ page    
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=38008-343328&t=zbrVlVxiNQLHRMsg-4>
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến Page Blog > Click block Post list    
+
+- Tại thanh search Preview > chọn Blog 6 post    
+
+- Setting value    
+
+   + Layout: Grid    
+
+   + Direction: Vertical    
+
+- Kéo thả blog theo chiều ngang
+
+",,"Post cart sẽ size theo đúng kích thước được resize    
+
++ Min card = 256px     
+
++ Card item sẽ hiển thị thêm số lượng trên 1 row khi width container > (min product card + spacing)     
+
++ Products card items auto full width     
+
++ Height = Auto    
+
+- Hiển thị đúng thông tin của post cart, k bị clip    
+
+- Start clipping khi resize chạm đến min-card    
+
+-> Clip content đến 40px.    
+
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=21343-429363&t=zbrVlVxiNQLHRMsg-4>
+
+",50
+,,,,,,,,,,,,,,,,"- View blog ngoài SF
+
+",,"Hiển thị đúng kích thược như đã resize ở trong Wb
+
+",50
+,,,,,,,,,,,,,,,,"- Tại Wb, clik icon Switch preview moblile
+
+",,"Hiển thị các post cart trên 1 hàng dọc
+
+",50
+80096,1551,SB_OLS_BL_BLG_ECOM_12,[Post list] Kiểm tra trường hợp resize frame của Post list,1,,"Post list block là một block có thể được thêm vào trong section của các page. Chức năng sẽ cho phép hiển thị list các items trong từng page
+
+","Shop: au-blog  
+Acc:  
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Blog > Add blog  
++ Blog 1 post : có 1 post  
++ Bllog 2 post : có 2 post  
++ Bllog 3 post: có 3 post  
++ Blog 4 post: 4 post  
++ Blog 6 post: có 6 post  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme
+
+",1,0,0,0,12,10,,0,"- Đi đến Page Blog > Click block Post list  
+- Tại thanh search Preview > chọn Blog 1 post  
+- click button Save  
+- Check hiển thị Post list tại màn preview"," 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)","khi có 1-2 bài viết thì post card sẽ hiển thị bằng min width: 256px  
+https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/%5B-WB-%5D-Blocks?type=design&node-id=64365-240955&mode=design&t=iZRl1yu59Wuh3nDo-0  
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,- View blog ngoài SF,,"khi có 1-2 bài viết thì post card sẽ hiển thị bằng min width: 256px  
+https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/%5B-WB-%5D-Blocks?type=design&node-id=64365-240955&mode=design&t=iZRl1yu59Wuh3nDo-0  
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"- Đi đến Page Blog > Click block Post list  
+- Tại thanh search Preview > chọn Blog 3 post  
+- click button Save  
+- Check hiển thị Post list tại màn preview",,"khi có nhiều hơn 2 post thì các post card sẽ fill đủ page  
+https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/%5B-WB-%5D-Blocks?type=design&node-id=64365-240955&mode=design&t=iZRl1yu59Wuh3nDo-0  
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,- View blog ngoài SF,,"khi có nhiều hơn 2 post thì các post card sẽ fill đủ page  
+https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/%5B-WB-%5D-Blocks?type=design&node-id=64365-240955&mode=design&t=iZRl1yu59Wuh3nDo-0  
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"- Đi đến Page Blog > Click block Post list  
+- Tại thanh search Preview > chọn Blog 6 post  
+- Kéo thả blog theo chiều ngang",,"Post cart sẽ size theo đúng kích thước được resize  
++ Min card = 256px   
++ Card item sẽ hiển thị thêm số lượng trên 1 row khi width container > (min product card + spacing)   
++ Products card items auto full width   
++ Height = Auto  
+- Hiển thị đúng thông tin của post cart, k bị clip  
+- Start clipping khi resize chạm đến min-card  
+-> Clip content đến 40px.  
+https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/%5B-WB-%5D-Blocks?type=design&node-id=64365-240955&mode=design&t=iZRl1yu59Wuh3nDo-0  
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,- View blog ngoài SF,,Hiển thị đúng kích thược như đã resize ở trong Wb,50
+,,,,,,,,,,,,,,,,Check resize block với posts per row/slide manual (Step này chưa update code),Posts per row/slide 2-6,"Khi resize < min width block (=min width card + spacings) sẽ clip content, Ảnh rõ nét",50
+97172,1551,SB_OLS_BL_BLG_ECOM_44,"Post list \\\_ Verify hiển thị Arrows, Slide nav, Loop ở các block khi số item được chọn > max Post per slide, turn off side nav, turn off loop",1,,"Verify hiển thị Arrows, Slide nav, Loop ở các block  khi số item được chọn > max Post per slide, turn off side nav, turn off loop
+
+","1. Shop:   
+
+ - Production: au-blog-comment (shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F)   
+
+ - Production test: au-blog-comment-prodtest.onshopbase.com  
+
+ - Dev: au-blog-comment.myshopbase.net  
+
+ 2. Data shop:   
+
+Blog Test có 7 bài post  
+
+3. Ở WB, kéo sẵn block [Post list] đã chọn sẵn data source = Blog Test ở trang Home với setting block: Layout = Carousel, Post per slide = 6, turn off: Slide nav, turn off Loop 
+
+",1,0,0,0,13,307,,0,"Tại Webfront, click block [Post list] -> Tại Sidebar, click tab [Design] -> Click field Arrows
+
+",,"field Arrows hiển thị 5 value: None, Inside, On edge, Outside, Bottom
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn None/ Inside/ On edge/ Outside/ Bottom
+
+",,"- Ở sidebar, Hiển thị đúng trạng thái select icon  
+
+Box Arrow hiển thị đúng tên + icon đã chọn  
+
+- Ở webfront, hiển thị đúng vị trí nút Arrows, không hiển thị Side nav,và Loop như design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/YheKKb9uh4eDPdHAT2PSKk/%5B-WB-%5D-Blocks?type=design&node-id=64860-28574&mode=design&t=oYwF8ICkmVlo2Y1N-0
+
+",50
+,,,,,,,,,,,,,,,,"Click nút Save
+
+",,"Ngoài SF, hiển thị đúng vị trí nút Arrows, không hiển thị Slide nav, Loop như trong Webfont
+
+",50
+97173,1551,SB_OLS_BL_BLG_ECOM_45,"Post list\\\_ Verify hiển thị Arrows, Slide nav, Loop ở các block khi số item được chọn <= min Post per slide, turn on side nav, turn on loop",1,,"Verify hiển thị Arrows, Slide nav, Loop ở các block  khi số item được chọn <= min Post per slide, turn on side nav, turn on loop
+
+","1. Shop:   
+
+ - Production: au-blog-comment (shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F)   
+
+ - Production test: au-blog-comment-prodtest.onshopbase.com  
+
+ - Dev: au-blog-comment.myshopbase.net  
+
+ 2. Data shop:   
+
+- Blog Test 2: có 2 bài post  
+
+3. Ở WB, kéo sẵn block [Post list] đã chọn sẵn data source = Blog Test ở trang Home với setting block: Layout = Carousel, Post per slide = 2, turn on: Slide nav, turn on Loop 
+
+",1,0,0,0,16,307,,0,"Tại Webfront, click block [Post list] -> Tại Sidebar, click tab [Design] -> Click field Arrows
+
+",,"field Arrows hiển thị 5 value: None, Inside, On edge, Outside, Bottom
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn None/ Inside/ On edge/ Outside/ Bottom
+
+",,"- Ở sidebar, Hiển thị đúng trạng thái select icon  
+
+Box Arrow hiển thị đúng tên + icon đã chọn  
+
+- Ở webfront, Webfont, Không hiển thị Arrows, Slide nav, Loop
+
+",50
+,,,,,,,,,,,,,,,,"Click nút Save
+
+",,"Ngoài SF, không hiển thị Slide nav, Loop, Arrows như trong Webfont
+
+",50
+97174,1551,SB_OLS_BL_BLG_ECOM_46,"Post list\\\_Verify hiển thị Arrows, Slide nav, Loop trên mobile",1,,"Post list\\_Verify hiển thị Arrows, Slide nav, Loop trên mobile
+
+","1. Shop:   
+
+ - Production: au-blog-comment (shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F)   
+
+ - Production test: au-blog-comment-prodtest.onshopbase.com  
+
+ - Dev: au-blog-comment.myshopbase.net  
+
+ 2. Data shop:   
+
+Blog News có 7 bài post  
+
+3. Ở WB, kéo sẵn block [Post list] đã chọn sẵn data source = News ở trang Home với setting block: Layout = Carousel, Post per slide = 6, turn on: Slide nav, turn on Loop 
+
+",1,0,0,0,19,307,,0,"Tại Webfront, click block [Post list] -> Tại Sidebar, click tab [Design] -> Click field Arrows
+
+",,"field Arrows hiển thị 5 value: None, Inside, On edge, Outside, Bottom
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn None/ Inside/ On edge/ Outside/ Bottom
+
+",,"- Ở sidebar, Hiển thị đúng trạng thái select icon  
+
+Box Arrow hiển thị đúng tên + icon đã chọn  
+
+- Ở webfront, Webfont, Không hiển thị Arrows, Slide nav, Loop
+
+",50
+,,,,,,,,,,,,,,,,"Click nút Save
+
+",,"Ngoài SF trên mobile, hiển thị Slide nav, Loop, Arrows như trong Webfont
+
+",50
+85802,1699,SB_SC_LPC_BP_20,[Post list] Kiểm tra khi setting Context của block Post List,0,,"Blog title là một variable được thêm vào Heading block. Chức năng để gọi ra các value tương ứng
+
+","Shop: au-blog    
+Acc:     
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+- Đi đến màn Blog > Add blog: Blog automation    
+- Tạo blog post cho blog gồm:    
+[    
+{    
++ Title : ""Falling behind""    
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.  
+  
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.  
+  
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.  
+  
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""    
++ image: data/shopbase/BD\_1.png    
+},    
+{  
+
+
++ Title : ""Avoid false proxies""    
++ Content: ""
+
+
+They’re toxic, wasteful and a tempting trap.  
+  
+It’s one of the most important topics in my new book.  
+  
+(And here’s a new podcast on it).  
+  
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.  
+  
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.  
+  
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.  
+  
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.  
+  
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.  
+  
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.  
+  
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.  
+  
+""  
++ image: data/shopbase/BD\_2.png  
+    
+},     
+{    
++ ""Title: Volition and placebos""    
++ Content :   
+
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?  
+  
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?  
+  
+Can luxury goods, spiritual practices or a change in the weather change our situation?  
+  
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?  
+  
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.  
+  
+And yet, every time we look closely, the opposite appears to be true.  
+  
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.  
+  
+“It’s all in your head.” Where else would it be?    
++ image : data/shopbase/BD\_3.png  
+    
+},    
+{    
++ Title : Productive assets and useful flows    
++ content:   
+
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.  
+  
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.  
+  
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.  
+  
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:  
+  
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?  
+  
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?  
+  
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.  
++ Image : data/shopbase/BD\_4.png    
+}    
+    
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+- Đi đến màn Customzie theme
+
+",1,0,0,0,22,42,,0,"  - Đi đến Page Blog     
+   - Click vào block Post list    
+- Click tab Context, setting value:    
++  Featured image = off    
++ Pusblished time = off    
++ Experpt = off    
++ Author name = off    
++ Tag = off    
+- Click button Save    
+- Check hiển thị tại màn Preview
+
+",,"Post cart chỉ hiển thị Title của blog post
+
+",50
+,,,,,,,,,,,,,,,,"View Blog ngoài SF
+
+",,"Post cart chỉ hiển thị Title của blog post
+
+",50
+,,,,,,,,,,,,,,,,"Tại Wb, click icon switch preview mobile
+
+",,"Post cart chỉ hiển thị Title của blog post hiển thị trên 1 hàng
+
+",50
+80106,1551,SB_OLS_BL_BLG_ECOM_22,[Post list] Kiểm tra khi setting Content của block Post List,1,,"Blog title là một variable được thêm vào Heading block. Chức năng để gọi ra các value tương ứng
+
+","Shop: au-blog  
+Acc:   
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Blog > Add blog: Blog automation  
+- Tạo blog post cho blog gồm:  
+[  
+{  
++ Title : ""Falling behind""  
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.
+ 
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.
+ 
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.
+ 
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""  
++ image: data/shopbase/BD\_1.png  
+},  
+{  
+
++ Title : ""Avoid false proxies""  
++ Content: ""
+
+
+
+They’re toxic, wasteful and a tempting trap.
+ 
+It’s one of the most important topics in my new book.
+ 
+(And here’s a new podcast on it).
+ 
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.
+ 
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.
+ 
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.
+ 
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.
+ 
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.
+ 
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.
+ 
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.
+ 
+""
++ image: data/shopbase/BD\_2.png
+  
+},   
+{  
++ ""Title: Volition and placebos""  
++ Content :   
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?
+ 
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?
+ 
+Can luxury goods, spiritual practices or a change in the weather change our situation?
+ 
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?
+ 
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.
+ 
+And yet, every time we look closely, the opposite appears to be true.
+ 
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.
+ 
+“It’s all in your head.” Where else would it be?  
++ image : data/shopbase/BD\_3.png
+  
+},  
+{  
++ Title : Productive assets and useful flows  
++ content:   
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.
+ 
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.
+ 
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.
+ 
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:
+ 
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?
+ 
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?
+ 
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.
++ Image : data/shopbase/BD\_4.png  
+}  
+  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme  
+  
+- Design: <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/vKKz4a3nHRhMhRTNv4DT2E/Website-Builder?type=design&node-id=53279-214289&mode=design&t=TOKiKqgCiohxARXB-0> ",1,0,0,0,22,10,,0,"Đi đến Page Blog >Click vào block Post list > Click tab Content, setting value: > Click button Save  
+1. Check hiển thị tại màn Preview  
+2. View Blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile
+
+","+ Featured image = off  
++ Tags = off  
++ Pusblished time = off  
++ Experpt = off  
++ Author name = off","1. Post card chỉ hiển thị Title của blog post  
+2. Post card  chỉ hiển thị Title của blog post  
+3. Post card  chỉ hiển thị Title của blog post hiển thị trên 1 hàng
+
+",50
+,,,,,,,,,,,,,,,,"setting value: > Click button Save  
+1. Check hiển thị tại màn Preview  
+2. View Blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile
+
+
+ 
+
+","+ Featured image = on  
++ Tags = on  
++ Pusblished time = on  
++ Experpt = off  
++ Author name = on","1. Post card hiển thị như design https://prnt.sc/Yzoa\_2xAK9k1  
+2. Post card  hiển thị như design https://prnt.sc/Yzoa\_2xAK9k1  
+3. Post card  hiển thị như design <https://prnt.sc/Yzoa_2xAK9k1> , blog post hiển thị trên 1 hàng
+
+",50
+,,,,,,,,,,,,,,,,"blog post trong blog không có Experpt
+
+
+1. Check hiển thị tại màn Preview  
+2. View Blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile
+
+","+ Featured image = on  
++ Tags = on  
++ Pusblished time = on  
++ Experpt = on  
++ Author name = on","1. Post card hiển thị như design https://prnt.sc/Yzoa\_2xAK9k1  
+2. Post card  hiển thị như design https://prnt.sc/Yzoa\_2xAK9k1  
+3. Post card  hiển thị như design <https://prnt.sc/Yzoa_2xAK9k1> , blog post hiển thị trên 1 hàng
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến Page Blog >Click vào block Post list > Click tab Content, setting value: > Click button Save  
+1. Check hiển thị tại màn Preview  
+2. View Blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile","+ Featured image = on  
++ Tags = on  
++ Pusblished time = on  
++ Experpt = on    
++ Author name = off","1. Post card hiển thị như design https://prnt.sc/LAbOto8mr6la  
+2. Post card  hiển thị như design https://prnt.sc/LAbOto8mr6la  
+3. Post card  hiển thị như design https://prnt.sc/LAbOto8mr6la , blog post hiển thị trên 1 hàng",50
+,,,,,,,,,,,,,,,,"Đi đến Page Blog >Click vào block Post list > Click tab Content, setting value: > Click button Save  
+1. Check hiển thị tại màn Preview  
+2. View Blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile","+ Featured image = on  
++ Tags = on  
++ Pusblished time = off  
++ Experpt = on  
++ Author name = on","1. Post card hiển thị như design https://prnt.sc/t8He2j0BXQwG  
+2. Post card  hiển thị như design https://prnt.sc/t8He2j0BXQwG  
+3. Post card  hiển thị như design https://prnt.sc/t8He2j0BXQwG , blog post hiển thị trên 1 hàng",50
+,,,,,,,,,,,,,,,,"Đi đến Page Blog >Click vào block Post list > Click tab Content, setting value: > Click button Save  
+1. Check hiển thị tại màn Preview  
+2. View Blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile","+ Featured image = off  
++ Tags = on  
++ Pusblished time = on  
++ Experpt = on  
++ Author name = on","1. Post card hiển thị như design https://prnt.sc/Gp50Ouo5ByjM  
+2. Post card  hiển thị như design https://prnt.sc/Gp50Ouo5ByjM  
+3. Post card  hiển thị như design https://prnt.sc/Gp50Ouo5ByjM , blog post hiển thị trên 1 hàng",50
+,,,,,,,,,,,,,,,,"Đi đến Page Blog >Click vào block Post list > Click tab Content, setting value: > Click button Save  
+1. Check hiển thị tại màn Preview  
+2. View Blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile","+ Featured image = on  
++ Tags = off   
++ Pusblished time = on  
++ Experpt = on  
++ Author name = on","1. Post card hiển thị như design https://prnt.sc/Cj9cvt0EHnfB  
+2. Post card  hiển thị như design https://prnt.sc/Cj9cvt0EHnfB  
+3. Post card  hiển thị như design https://prnt.sc/Gp50Ouo5ByjMhttps://prnt.sc/Cj9cvt0EHnfBblog post hiển thị trên 1 hàng",50
+,,,,,,,,,,,,,,,,"blog post trong blog không có   
+Tags
+
+
+1. Check hiển thị tại màn Preview  
+2. View Blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile
+
+","+ Featured image = on  
++ Tags = on  
++ Pusblished time = on  
++ Experpt = on  
++ Author name = on","1. Post card hiển thị như design https://prnt.sc/Cj9cvt0EHnfB  
+2. Post card  hiển thị như design https://prnt.sc/Cj9cvt0EHnfB  
+3. Post card  hiển thị như design https://prnt.sc/Gp50Ouo5ByjMhttps://prnt.sc/Cj9cvt0EHnfBblog post hiển thị trên 1 hàng",50
+85803,1699,SB_SC_LPC_BP_21,[Post list] Kiểm tra khi kéo thả block Post list vào page khác Blog page,0,,"Post list block là một block có thể được thêm vào trong section của các page. Chức năng sẽ cho phép hiển thị list các items trong từng page
+
+","Shop: au-blog    
+
+Acc:     
+
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+
+- Đi đến màn Online store > Blog post> Tạo:    
+
++ Blog có 30 post: Blog 1    
+
++ Blog có 5 post: Blog 2    
+
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+
+- Đi đến màn Customzie theme
+
+",1,0,0,0,23,42,,0,"- Tại màn Home > Add thêm section    
+
+- Kéo thả block Post list vào section
+
+",,"- Default hiển thị là Data sample    
+
+- Data source = None    
+
+<https://www.screencast.com/t/P8dgvsdr> 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại tab content của section > Click chọn Data source = Blog 1    
+
+- Click button Save    
+
+- Check hiển thị tại màn preview
+
+",,"- Hiển thị đúng post của Blog 1    
+
+- Default đang hiển thị theo Layout = Grid, Content Position = Vertical     
+
+<https://www.screencast.com/t/6kI2IS75BXCh> 
+
+",50
+,,,,,,,,,,,,,,,,"View màn Home page ngoài SF
+
+",,"- Hiển thị block Post list với đúng thông tin post đã tạo    
+
+- Default đang hiển thị theo Layout = Grid, Content Position = Vertical 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn Wb, Tại tab content của section > Click chọn Data source = Blog 2    
+
+- Click button Save    
+
+- Check hiển thị tại màn preview
+
+",,"- Hiển thị đúng post của Blog 2    
+
+- Default đang hiển thị theo Layout = Grid, Content Position = Vertical 
+
+",50
+,,,,,,,,,,,,,,,,"View màn Home page ngoài SF
+
+",,"- Hiển thị block Post list với đúng thông tin post đã tạo    
+
+- Default đang hiển thị theo Layout = Grid, Content Position = Vertical 
+
+",50
+80107,1551,SB_OLS_BL_BLG_ECOM_23,[Post list] Kiểm tra khi kéo thả block Post list vào page khác Blog page,1,,"Post list block là một block có thể được thêm vào trong section của các page. Chức năng sẽ cho phép hiển thị list các items trong từng page
+
+","Shop: au-blog  
+Acc:   
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Online store > Blog post> Tạo:  
++ Blog có 30 post: Blog 1  
++ Blog có 5 post: Blog 2  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme
+
+",1,0,0,0,23,10,,0,"- Tại màn Home > Add thêm section  
+- Kéo thả block Post list vào section  
+- Click button Save  
+- Check hiển thị tại màn preview  
+-View SF
+
+",,"- Hiển thị trạng thái Missing data:  
++ Default: <https://imgur.com/3u5ODkU>  
++ Selected/hover: <https://imgur.com/VM3AONm>  
+- Data source = None  
+-SF: https://imgur.com/35KBQYt
+
+",39
+,,,,,,,,,,,,,,,,"- Tại tab content của section > Click chọn Data source = Blog 1
+
+",,"- Hiển thị đúng post của Blog 1  
+- Post cart hiển thị thông tin gồm:  
++ Imgae  
++ title  
++ Pusblished time  
++ Experpt  
++ Author name  
+  
+- các element trong item đó sẽ xếp theo hàng dọc.
+
+
+- Feature image: 
++ Vertical: tỉ lệ ảnh 4:3
+- Published time = Color 5, 60%
+- Title = Paragraph 2, Color 5
+- Excerpt =  Paragraph 3. Color 5, 80%
+- Read more lable = Color 5, 80%. 
+- Hover = 100%
+- Author name = Color 5  
+- Published time, Author sẽ fix font giống trong design, 
+  
+<https://www.figma.com/file/XfMIrjHfp7ymkjqHvcFQSg/Update-block-post-list?type=design&node-id=20999-417930&t=bgXyDyduXnw9rlee-4> 
+
+",41
+,,,,,,,,,,,,,,,,"click tab Design, check hiển thị",,"- Default đang hiển thị theo  
++ Layout = Grid,   
++ Content Position = Vertical   
++ Posts to show: có data Slider range 2 -> 8 post, default là: 4  
++ Không hiển thị fiel : Page load  
+<https://www.figma.com/file/XfMIrjHfp7ymkjqHvcFQSg/Update-block-post-list?type=design&node-id=20999-417930&t=bgXyDyduXnw9rlee-4>",43
+,,,,,,,,,,,,,,,,"click tab Content, check hiển thị",,"- Content gồm:  
++ Featured image  
++ Pusblished time  
++ Experpt  
++ Author name  
+- Design gồm:  
++ Post Card  
++ Common",44
+,,,,,,,,,,,,,,,,"View màn Home page ngoài SF
+
+",,"- Hiển thị block Post list với đúng thông tin post đã tạo  
+- Default đang hiển thị theo Layout = Grid, Content Position = Vertical   
+- Chỉ hiển thị 4 post
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn WB, setting Design value:  
++ Layout = Grid,   
++ Content Position = Vertical   
++ Posts to show: 2  
+- Click button Save  
+- Check hiển thị tại màn preview
+
+",,"- Hiển thị block Post list với đúng thông tin post đã tạo  
+- các element trong item đó sẽ xếp theo hàng dọc.  
+- Hiển thị 2 blog post trên block",50
+,,,,,,,,,,,,,,,,View màn Home page ngoài SF,,"- Hiển thị block Post list với đúng thông tin post đã tạo  
+- các element trong item đó sẽ xếp theo hàng dọc.  
+- Hiển thị 2 blog post trên block",50
+,,,,,,,,,,,,,,,,"- Tại màn WB, setting Design value:  
++ Layout = Grid,   
++ Content Position = Horizontal  
++ Posts to show: 8  
+- Click button Save  
+- Check hiển thị tại màn preview",,"- Hiển thị block Post list với đúng thông tin post đã tạo  
+- các element trong item đó sẽ xếp theo hàng ngang.  
+- Hiển thị 8 blog post trên block",50
+,,,,,,,,,,,,,,,,View màn Home page ngoài SF,,"- Hiển thị block Post list với đúng thông tin post đã tạo  
+- các element trong item đó sẽ xếp theo hàng ngang.  
+- Hiển thị 8 blog post trên block",50
+85804,1699,SB_SC_LPC_BP_22,[Post list]Kiểm tra hiển thị khi setting Design cho block Post list,0,,"Post list block là một block có thể được thêm vào trong section của các page. Chức năng sẽ cho phép hiển thị list các items trong từng page
+
+","Shop: au-blog    
+
+Acc:     
+
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
+
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+
+- Đi đến màn Blog > Add blog: Blog automation    
+
+- Tạo blog post cho blog gồm:    
+
+[    
+
+{    
+
++ Title : ""Falling behind""    
+
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.  
+
+  
+
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.  
+
+  
+
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.  
+
+  
+
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""    
+
++ image: data/shopbase/BD\_1.png    
+
+},    
+
+{  
+
+
++ Title : ""Avoid false proxies""    
+
++ Content: ""
+
+
+They’re toxic, wasteful and a tempting trap.  
+
+  
+
+It’s one of the most important topics in my new book.  
+
+  
+
+(And here’s a new podcast on it).  
+
+  
+
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.  
+
+  
+
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.  
+
+  
+
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.  
+
+  
+
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.  
+
+  
+
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.  
+
+  
+
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.  
+
+  
+
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.  
+
+  
+
+""  
+
++ image: data/shopbase/BD\_2.png  
+
+    
+
+},     
+
+{    
+
++ ""Title: Volition and placebos""    
+
++ Content :   
+
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?  
+
+  
+
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?  
+
+  
+
+Can luxury goods, spiritual practices or a change in the weather change our situation?  
+
+  
+
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?  
+
+  
+
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.  
+
+  
+
+And yet, every time we look closely, the opposite appears to be true.  
+
+  
+
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.  
+
+  
+
+“It’s all in your head.” Where else would it be?    
+
++ image : data/shopbase/BD\_3.png  
+
+    
+
+},    
+
+{    
+
++ Title : Productive assets and useful flows    
+
++ content:   
+
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.  
+
+  
+
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.  
+
+  
+
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.  
+
+  
+
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:  
+
+  
+
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?  
+
+  
+
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?  
+
+  
+
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.  
+
++ Image : data/shopbase/BD\_4.png    
+
+}    
+
+    
+
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+
+- Đi đến màn Customzie theme
+
+",1,0,0,0,24,42,,0,"Đi đến màn Blog    
+
+Click vào block post list    
+
+Tại tab Design, setting value:    
+
++ Layout = Grid    
+
++ Content Position = Vertical     
+
++  Text align = Right    
+
++ Radius = 24    
+
+- Click button Save    
+
+- Check hiển thị tại màn Preview
+
+",,"Hiển thị thông tin như đã setting, post cart hiển thị theo hàng dọc, text trong cart hiển thị căn phải, làm tròn góc Feature image = 24
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"Hiển thị đúng thông tin như đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Đi đến màn Blog    
+
+Click vào block post list    
+
+Tại tab Design, setting value:    
+
++ Layout = Carousel    
+
++ Content Position = Vertical     
+
++  Text align = Right    
+
++ Radius = 24    
+
+- Click button Save    
+
+- Check hiển thị tại màn Preview
+
+",,"Hiển thị thông tin như đã setting, post cart hiển thị theo hàng ngang, text trong cart hiển thị căn phải, làm tròn góc Feature image = 24
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"Hiển thị đúng thông tin như đã setting
+
+",50
+80108,1551,SB_OLS_BL_BLG_ECOM_24,[Post list]Kiểm tra hiển thị khi setting Design cho block Post list,1,,"Post list block là một block có thể được thêm vào trong section của các page. Chức năng sẽ cho phép hiển thị list các items trong từng page
+
+","Shop: au-blog  
+Acc:   
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Blog > Add blog: Blog automation  
+- Tạo blog post cho blog gồm:  
+[  
+{  
++ Title : ""Falling behind""  
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.
+ 
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.
+ 
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.
+ 
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""  
++ image: data/shopbase/BD\_1.png  
+},  
+{  
+
++ Title : ""Avoid false proxies""  
++ Content: ""
+
+
+
+They’re toxic, wasteful and a tempting trap.
+ 
+It’s one of the most important topics in my new book.
+ 
+(And here’s a new podcast on it).
+ 
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.
+ 
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.
+ 
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.
+ 
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.
+ 
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.
+ 
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.
+ 
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.
+ 
+""
++ image: data/shopbase/BD\_2.png
+  
+},   
+{  
++ ""Title: Volition and placebos""  
++ Content :   
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?
+ 
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?
+ 
+Can luxury goods, spiritual practices or a change in the weather change our situation?
+ 
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?
+ 
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.
+ 
+And yet, every time we look closely, the opposite appears to be true.
+ 
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.
+ 
+“It’s all in your head.” Where else would it be?  
++ image : data/shopbase/BD\_3.png
+  
+},  
+{  
++ Title : Productive assets and useful flows  
++ content:   
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.
+ 
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.
+ 
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.
+ 
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:
+ 
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?
+ 
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?
+ 
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.
++ Image : data/shopbase/BD\_4.png  
+}  
+  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme",1,0,0,0,24,10,,0,"Đi đến màn Blog  
+Click vào block post list  
+Tại tab Design, setting value:  
++  Text align = Right  
++ Radius = 24  
+- Click button Save  
+1. Check hiển thị tại màn Preview  
+2. View blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile
+
+",,"Hiển thị thông tin như đã setting, post cart hiển thị theo hàng dọc, text trong cart hiển thị căn phải, làm tròn góc Feature image = 24
+
+
+như design https://prnt.sc/vSxn3r3266-B
+
+",50
+,,,,,,,,,,,,,,,,"  
+Tại tab Design, setting value:  
++  Text align = align  
+- Click button Save  
+1. Check hiển thị tại màn Preview  
+2. View blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile",,"như design <https://prnt.sc/vSxn3r3266-B> (<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/vKKz4a3nHRhMhRTNv4DT2E/Website-Builder?type=design&node-id=1536-101830&mode=design&t=PyiW8VyfIN13PTEF-0>)
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Design, setting value:  
++  Text align = left  
+- Click button Save  
+1. Check hiển thị tại màn Preview  
+2. View blog ngoài SF  
+3. Tại Wb, click icon switch preview mobile",,như design <https://prnt.sc/vSxn3r3266-B>  ([https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/vKKz4a3nHRhMhRTNv4DT2E/Website-Builder?type=design&node-id=1536-101830&mode=design&t=PyiW8VyfIN13PTEF-0)](https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/vKKz4a3nHRhMhRTNv4DT2E/Website-Builder?type=design&node-id=1536-101830&mode=design&t=PyiW8VyfIN13PTEF-0_),50
+88988,1551,SB_OLS_BL_BLG_ECOM_39,[Post list]Check settings layout của block ở tab Design Mobile,0,,,"Shop: au-blog  
+Acc:  
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Online store > Blog post> Tạo:  
++ Blog có 30 post: Blog 1  
++ Blog có 5 post: Blog 2  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme
+
+",1,0,0,0,50,168,,0,"Click vào dropdown Layout ở tab Design của block Post list
+
+",,"Hiển thị popover layout với default settings:  
+- Layout Grid selected  
+- Spacing: 8  
+- Webfront hiển thị về layout 1 cột  
+- Ẩn option Post per row ở Web builder
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn layout Carousel
+
+",,"- Layout Carousel selected  
+- Spacing: 8  
+- Show slide Nav: on  
+- Show Arrows: on  
+- Webfront hiển thị về layout 1 cột  
+- Ẩn option Post per slide ở Web builder
+
+",50
+88987,1551,SB_OLS_BL_BLG_ECOM_38,[Post list]Check settings layout của block ở tab Design Desktop,0,,,"Shop: au-blog  
+Acc:  
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Online store > Blog post> Tạo:  
++ Blog có 30 post: Blog 1  
++ Blog có 5 post: Blog 2  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme
+
+",1,0,0,0,50,168,,0,"Click vào dropdown Layout ở tab Design của block Featured Blog Post (Post list trong insert panel)
+
+",,"Hiển thị popover layout với default settings:  
+- Layout Grid selected  
+- Content position: Bottom  
+- Post per row: 4  
+- Spacing: 8
+
+",50
+,,,,,,,,,,,,,,,,"Click drop down Post per row 
+
+",,"Hiển thị option range 2-6 & Auto
+
+",50
+,,,,,,,,,,,,,,,,"Hover option Auto
+
+",,"Khi hover Auto hiển thị tooltip ""Switch to auto might lower your webfront pagespeed"".
+
+",50
+,,,,,,,,,,,,,,,,"Edit Post per row
+
+","a. Trong range 2-6  
+b. Auto
+
+","a. Block post list hiển thị đúng số post đc set, scale ratio theo width block
+
+
+* Width của các post sẽ cố định và có giá trị bằng: (Width của block - spacings) / số lượng post user chọn.
+
+
+	+ Min width của item: Khi content bottom = 150px, content right = 300px
+
+
+  
+b. Block post list hiển thị số post theo width block
+
+
+* Width của các post sẽ có giá trị bằng: (Width của block - spacings) / số lượng post được tính bởi cơ chế auto.
+
+
+	+ Min width của item: Khi content bottom = 256px, content right = 352 px
+",50
+,,,,,,,,,,,,,,,,"Save check preview + SF
+
+",,"Hiển thị đúng giống wb
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Content position = Right
+
+",,"Post per row default tự chuyển về 2
+
+",50
+,,,,,,,,,,,,,,,,"Click drop down Post per row 
+
+",,"Hiển thị option range 2-3 & Auto
+
+",50
+,,,,,,,,,,,,,,,,"Hover option Auto
+
+",,"Khi hover Auto hiển thị tooltip ""Switch to auto might lower your webfront pagespeed"".
+
+",50
+,,,,,,,,,,,,,,,,"Edit Post per row
+
+","a. Trong range 2-3  
+b. Auto
+
+","a. Block post list hiển thị đúng số post đc set, scale ratio theo width block  
+b. Block post list hiển thị số post theo width block
+
+",50
+,,,,,,,,,,,,,,,,"Save check preview + SF
+
+",,"Hiển thị đúng giống wb
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn layout Carousel
+
+",,"- Hiển thị Content position: Bottom  
+- Post per slide 4  
+- Spacing: 8  
+- Show slide nav: On  
+- Show arrows: On
+
+",50
+,,,,,,,,,,,,,,,,"Lặp lại step 2-9 với layout Carousel
+
+",,,50
+85858,1551,SB_OLS_BL_BLG_ECOM_34,[Post list] Kiểm tra khi setting Page load = Paging,0,,,"Shop: au-blog  
+Acc:  
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Online store > Blog post> Tạo Blog có 30 post  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme",1,0,0,,50,10,,0,"- Đi đến Page Blog   
+- Check hiển thị block Post list  
+- Setting value:  
++ Page load = Paging  
+- Click button Save  
+- Check hiển thị tại màn preview",,"Hiển thị 12 post cart  
+Hiển thị phân trang ở cuối block  
+Hiển thị đúng số lượng phân trang đủ với sluong blog",50
+,,,,,,,,,,,,,,,,"Trong Wb, click phân trang",,"Hiển thị 12 post tiếp theo  
+Nếu TH paging cuối cùng có ít hơn 3 post card thì width của post card = 256px",50
+,,,,,,,,,,,,,,,,View blog ngoài SF,,"Hiển thị 12 post cart  
+Hiển thị phân trang ở cuối block",50
+,,,,,,,,,,,,,,,,"ngoài SF, click vào phân trang",,"Hiển thị 12 post tiếp theo  
+Nếu TH paging cuối cùng có ít hơn 3 post card thì width của post card = 256px",50
+85820,1551,SB_OLS_BL_BLG_ECOM_33,[Post list] Kiểm tra khi navigate về trang Blog page khi click vào action `View more` tại block Post list vào page khác Blog page,0,,,"Shop: au-blog  
+Acc:   
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Online store > Blog post> Tạo:  
++ Blog có 30 post: Blog 1  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme",0,0,0,,50,10,,0,"- Tại màn Home > Add thêm section  
+- Kéo thả block Post list vào section  
+- Kéo thả block Button vào section  
+- Tại tab content của section > Click chọn Data source = Blog 1  
+- Click vào block Button, setting Content cho button gồm:  
++ Label: View more  
++ Action: Go to page  
++ Page: Blog 1  
+- Click button Save  
+- Check hiển thị tại màn preview",,"Hiển thị button View more cùng section với block Post list  
+- Hiển thị default là 4 post card của blog",50
+,,,,,,,,,,,,,,,,View màn Home page ngoài SF,,"Hiển thị button View more cùng section với block Post list  
+- Hiển thị default là 4 post card của blog",50
+,,,,,,,,,,,,,,,,"- Tại Wb, tại màn Home,  Setting value cho Post list  
+   + Layout: Grid  
+   + Direction: Vertical  
+   + Posts to show = 8  
+- click button Save  
+- View màn Home page ngoài SF  
+- click button  `View more`",,"- Navigate về trang Blog 1 detail  
+- Hiển thị đúng số lượng blog post của Blog 1  
+- Các post cart hiện thị theo dạng Grip hàng dọc  
+- Hiển thị 12 post cart đầu tiên, scroll xuống 80% thì hiển thị tiếp 12 post cart tiếp theo",50
+,,,,,,,,,,,,,,,,"- Tại Wb, tại màn Home,  Setting value cho Post list  
+- Setting value  
+   + Layout: Carousel  
+   + Direction: Horizontal  
+   +  Posts to show  = 8  
+- click button Save  
+- View màn Home page ngoài SF  
+- click button  `View more`",,"- Navigate về trang Blog 1 detail  
+- Hiển thị đúng số lượng blog post của Blog 1  
+- Các post cart hiện thị theo dạng Grip hàng dọc  
+- Hiển thị 12 post cart đầu tiên, scroll xuống 80% thì hiển thị tiếp 12 post cart tiếp theo",50
+85819,1551,SB_OLS_BL_BLG_ECOM_32,[Post list] Kiểm tra khi kéo thả block Post list vào page khác Blog page có Lyout = Carousel,0,,,"Shop: au-blog  
+Acc:   
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Online store > Blog post> Tạo:  
++ Blog có 30 post: Blog 1  
++ Blog có 5 post: Blog 2  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme",1,0,0,,50,10,,0,"- Tại màn Home > Add thêm section  
+- Kéo thả block Post list vào section  
+- Tại tab content của section > Click chọn Data source = Blog 1  
+- Tại tab setting Design value của block:  
++ Layout = Carousel,   
++ Content Position = Vertical   
++ Posts to show: 2  
+- Click button Save  
+- Check hiển thị tại màn preview",,"Hển thị các post dạng slide 1 hàng ngang, có các button mũi tên trái phải để xem các post  
++ Các phần tử trong card được hiển thị theo dạng hàng dọc  
++ K hiển Slide Navigate, Arrows  
+<https://www.figma.com/file/XfMIrjHfp7ymkjqHvcFQSg/Update-block-post-list?type=design&node-id=20999-417930&t=JttpRpEcDQYdgwoe-4>",48
+,,,,,,,,,,,,,,,,"Click tab Design, kiểm tra hiển thị",,"- Hiển thị đúng post của Blog 1  
+- Default đang hiển thị theo  
++ Layout = Carousel,   
++ Content Position = Vertical   
++ Posts to show: có data Slider range 2 -> 8 post, default là:   
++ Không hiển thị fiel : Page load  
++ Posts to show hiển thị như trong design  
+<https://www.figma.com/file/XfMIrjHfp7ymkjqHvcFQSg/Update-block-post-list?type=design&node-id=20999-417930&t=JttpRpEcDQYdgwoe-4>",49
+,,,,,,,,,,,,,,,,View màn Home page ngoài SF,,"Hển thị các post dạng slide 1 hàng ngang  
++ Các phần tử trong card được hiển thị theo dạng hàng dọc  
++ K hiển Slide Navigate, Arrows",50
+,,,,,,,,,,,,,,,,"- Tại màn WB, setting Design value:  
++ Layout = Carousel,   
++ Content Position = Horizontal  
++ Posts to show: 8  
+- Click button Save  
+- Check hiển thị tại màn preview",,"Hển thị các post dạng slide 1 hàng ngang, có các button mũi tên trái phải để xem các post  
++ Các phần tử trong card được hiển thị theo dạng hàng ngang  
++ Hiển thị Slide Navigate, Arrows khi Blog có > 4 blog",50
+,,,,,,,,,,,,,,,,View màn Home page ngoài SF,,"Hển thị các post dạng slide 1 hàng ngang  
++ Các phần tử trong card được hiển thị theo dạng hàng ngang  
++ hiển thị Slide Navigate, Arrows",50
+85811,1699,SB_SC_LPC_BP_29,[Post List]Kiểm tra hiển thị Post list khi setting Layout = Carourel,0,,,"Shop: au-blog    
+Acc:     
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+- Đi đến màn Blog > Add blog: Blog automation    
+- Tạo blog post cho blog gồm:    
+[    
+{    
++ Title : ""Falling behind""    
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.  
+  
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.  
+  
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.  
+  
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""    
++ image: data/shopbase/BD\_1.png    
+},    
+{  
+
+
++ Title : ""Avoid false proxies""    
++ Content: ""
+
+
+They’re toxic, wasteful and a tempting trap.  
+  
+It’s one of the most important topics in my new book.  
+  
+(And here’s a new podcast on it).  
+  
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.  
+  
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.  
+  
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.  
+  
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.  
+  
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.  
+  
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.  
+  
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.  
+  
+""  
++ image: data/shopbase/BD\_2.png  
+    
+},     
+{    
++ ""Title: Volition and placebos""    
++ Content :   
+
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?  
+  
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?  
+  
+Can luxury goods, spiritual practices or a change in the weather change our situation?  
+  
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?  
+  
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.  
+  
+And yet, every time we look closely, the opposite appears to be true.  
+  
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.  
+  
+“It’s all in your head.” Where else would it be?    
++ image : data/shopbase/BD\_3.png  
+    
+},    
+{    
++ Title : Productive assets and useful flows    
++ content:   
+
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.  
+  
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.  
+  
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.  
+  
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:  
+  
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?  
+  
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?  
+  
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.  
++ Image : data/shopbase/BD\_4.png    
+}    
+    
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+- Đi đến màn Customzie theme
+
+",1,0,0,0,50,,,0,"- Đi đến Page Blog > Click block Post list    
+- Setting value:    
++ Layout = Carourel    
++ Spacing = 24    
++ Content Position : Vertical    
+- Click button Save    
+- Check hiển thị Post list tại màn preview
+
+","Value:    
+   - Carousel    
+   - Spacing: 20    
+   - Direction: Vertical    
+   - Slide nav: toggle on    
+   - Arrow: toggle on
+
+","Hển thị các post dạng slide 1 hàng ngang, có các button mũi tên trái phải để xem các post    
++ Khoảng cách các post  cart = 24    
++ Các phần tử trong card được hiển thị theo dạng hàng dọc    
++ Hiển thị Slide Navigate, Arrows khi Blog có > 4 blog    
+<https://www.screencast.com/t/24VwVd8Re7GY>
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"Hển thị các post dạng slide 1 hàng ngang, có các button mũi tên trái phải để xem các post    
++ Khoảng cách các post  cart = 24    
++ Các phần tử trong card được hiển thị theo dạng hàng dọc    
++ Hiển thị Slide Navigate, Arrows khi Blog có > 4 blog    
+<https://www.screencast.com/t/24VwVd8Re7GY>
+
+",50
+,,,,,,,,,,,,,,,,"- Tại Wb, Click Layout    
+- Setup value    
+- Check hiển thị Post list tại màn preview
+
+","Value:    
+   - Carousel    
+   - Spacing: 20    
+   - Direction: Horizontal    
+   - Slide nav: toggle off    
+   - Arrow: toggle off
+
+","Hển thị các post dạng slide 1 hàng ngang, có các button mũi tên trái phải để xem các post    
++ Khoảng cách các post  cart = 24    
++ Các phần tử trong card được hiển thị theo dạng hàng dọc    
++ Không hiển thị Slide Navigate, Arrows khi Blog có > 4 blog    
+<https://www.screencast.com/t/d4HfHethj>
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"Hển thị các post dạng slide 1 hàng ngang, có các button mũi tên trái phải để xem các post    
++ Khoảng cách các post  cart = 24    
++ Các phần tử trong card được hiển thị theo dạng hàng dọc    
++ Không hiển thị Slide Navigate, Arrows khi Blog có > 4 blog    
+<https://www.screencast.com/t/d4HfHethj>
+
+",50
+,,,,,,,,,,,,,,,,"- Tại Wb, Click Layout    
+- Setting value:    
++ Layout = Carourel    
++ Spacing = 24    
++ Content Position : Horizontal     
+- Click button Save    
+- Check hiển thị Post list tại màn preview
+
+",,"Hển thị các post dạng slide 1 hàng ngang, có các button mũi tên trái phải để xem các post    
++ Khoảng cách các post  cart = 24    
++ Các phần tử trong card được hiển thị theo dạng hàng ngang    
+<https://www.screencast.com/t/Oqe9z2emG>
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"Hển thị các post dạng slide 1 hàng ngang, có các button mũi tên trái phải để xem các post    
++ Khoảng cách các post  cart = 24    
++ Các phần tử trong card được hiển thị theo dạng hàng ngang
+
+",50
+85810,1699,SB_SC_LPC_BP_28,[Post List]Kiểm tra hiển thị Post list khi setting Layout = Grid,0,,,"Shop: au-blog    
+Acc:     
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+- Đi đến màn Blog > Add blog: Blog automation    
+- Tạo blog post cho blog gồm:    
+[    
+{    
++ Title : ""Falling behind""    
++ Content: ""
+
+
+We’re not in races very often. Usually, what we’re doing is more like a walkathon, or perhaps, a hike.  
+  
+And yet, we’ve been pushed to believe that the only performance that matters is a scarcity-based victory.  
+  
+They close the parkway near my house on Sundays. As people pedal along, you can see the ripple of anxiety that spreads when a fast biker ends up passing everyone else.  
+  
+The route is a loop. No one is getting anywhere you’re not getting. They’re just leaving this place faster.""    
++ image: data/shopbase/BD\_1.png    
+},    
+{  
+
+
++ Title : ""Avoid false proxies""    
++ Content: ""
+
+
+They’re toxic, wasteful and a tempting trap.  
+  
+It’s one of the most important topics in my new book.  
+  
+(And here’s a new podcast on it).  
+  
+We need proxies. You’re not allowed to read the book before you buy it or taste the ketchup before you leave the store. We rely on labels and cultural cues to give us a hint about what to expect. We do judge a book (and a condiment) by its cover, all the time.  
+  
+And hiring and managing people is far more important and risky than buying ketchup. So we look for proxies that may give us a clue as to how someone will ultimately contribute to our project.  
+  
+False proxies include: Height, race, gender, attractiveness, charisma in meetings, famous college, etc.  
+  
+It’s easy to imagine that we don’t fall prey to these irrelevant signals, but a quick look at the height of elected officials makes it clear that we do–we keep picking the tall ones.  
+  
+When building the Oakland A’s into a championship contender, Billy Beane discovered that every other team was using these sorts of proxies to scout who would be worth drafting. By finding an actual proxy, a useful one, he was able to assemble a skilled team on a budget.  
+  
+Just because someone interviews well, is friendly, or looks like you doesn’t mean that they can do the work that needs to be done.  
+  
+Now that we can measure so many things, we might as well put that to use. Attitude and skill are useful proxies, while the easy-to-measure stuff is simply an expensive and hurtful distraction.  
+  
+""  
++ image: data/shopbase/BD\_2.png  
+    
+},     
+{    
++ ""Title: Volition and placebos""    
++ Content :   
+
+
+If a placebo heals your illness, does that mean it was all in your head in the first place? That you weren’t really sick, or didn’t really want to get better?  
+  
+If expensive wine tastes better to you, but you can’t tell wine apart in a double-blind taste test, does that mean it doesn’t really taste better to you, or that you have shallow tastes?  
+  
+Can luxury goods, spiritual practices or a change in the weather change our situation?  
+  
+Knee surgery works for some people, and those people, apparently, had an actual injury and the surgery fixed it. And yet, sham knee surgery (in which the patient is sedated, cut and stitched, but no internal changes occur) is just as effective as ‘actual’ knee surgery for certain physical ailments. Does that mean that those ailments weren’t real, or that the patient was not trying hard enough to get well?  
+  
+Along the way, we’ve persuaded ourselves and others that our brains don’t matter so much, and that the stories in our lives are not nearly as important as the molecules.  
+  
+And yet, every time we look closely, the opposite appears to be true.  
+  
+Stories are a balm. And our brains are powerful, though not always (or even often) under our conscious control.  
+  
+“It’s all in your head.” Where else would it be?    
++ image : data/shopbase/BD\_3.png  
+    
+},    
+{    
++ Title : Productive assets and useful flows    
++ content:   
+
+
+Assets are ownable. They are devices, skills, connections or properties that allow us to amplify our effort and do our work with more impact.  
+  
+A drill press is an asset, so is your law degree. The permission you have to talk with your customers, the benefit of the doubt you get from your patients and the freedom to expand into a new territory are all assets. A movie studio owns volcano.com, decades after the movie was made. It’s an asset, a wasting one.  
+  
+The projects we do create flows. We put in time or effort or cash, and something comes back. When the effort and resources we put in are rewarded with at least as much return as we expected, the flow is positive. It was worth the effort.  
+  
+The next steps in figuring out our strategy (whether you’re a freelancer, a spiritual leader or a CEO) are:  
+  
+Make a list of the assets. Put them in order of value to you and value to others. Are there some assets you’re hoarding that are going to waste? Some that might be worth selling or walking away from? Are there assets that will respond well to an investment of money, effort or learning?  
+  
+Get really smart about the flows. Are you defending sunk costs, sticking with projects simply because that’s easier than leaving them behind? Which flows could be improved with focus and effort?  
+  
+Hard choices today often lead to good outcomes later, and while today is real, we spend almost all of our lives living in later.  
++ Image : data/shopbase/BD\_4.png    
+}    
+    
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+- Đi đến màn Customzie theme
+
+",1,0,0,0,50,,,0,"- Đi đến Page Blog > Click block Post list    
+- Setting value:    
++ Layout = Grid    
++ Spacing = 20    
++ Content Position : Vertical    
+- Click button Save    
+- Check hiển thị Post list tại màn preview
+
+",,"- Kiểm tra trên web builder blog post list giống với design <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=1536-101830&t=pcWkMh5CoNafw2RP-0>     
+    
+- Khoảng cách giữa các post là 20px     
+- các element trong item đó sẽ xếp theo hàng dọc.  
+- Feature image:   
++ Vertical: tỉ lệ ảnh 4:3  
++ Horizontal: Kích thước của ảnh sẽ phụ thuộc vào phần content post card  
+- Tag: theo logic color của block tag  
+- Published time = Color 5, 60%  
+- Title = Paragraph 2, Color 5  
+- Excerpt =  Paragraph 3. Color 5, 80%  
+- Read more lable = Color 5, 80%.   
+- Hover = 100%  
+- Author name = Color 5    
+- Published time, Author sẽ fix font giống trong design,   
+<https://www.screencast.com/t/a9boOTdzMiu>
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"- Khoảng cách giữa các post là 20px     
+- các element trong item đó sẽ xếp theo hàng dọc.  
+- Feature image:   
++ Vertical: tỉ lệ ảnh 4:3  
++ Horizontal: Kích thước của ảnh sẽ phụ thuộc vào phần content post card  
+- Tag: theo logic color của block tag  
+- Published time = Color 5, 60%  
+- Title = Paragraph 2, Color 5  
+- Excerpt =  Paragraph 3. Color 5, 80%  
+- Read more lable = Color 5, 80%.   
+- Hover = 100%  
+- Author name = Color 5    
+- Published time, Author sẽ fix font giống trong design, 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại Wb, Click Layout    
+- Setting value:    
++ Layout = Grid    
++ Spacing = 20  
++ Content Position : Horizontal     
+- Click button Save    
+- Check hiển thị Post list tại màn preview
+
+",,"- Kiểm tra trên web builder blog post list giống với design  <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=1536-101830&t=pcWkMh5CoNafw2RP-0>     
+- Khoảng cách giữa các post là 2px    
+- các element trong item đó sẽ xếp theo hàng ngang  
+
+
+- Feature image:   
++ Vertical: tỉ lệ ảnh 4:3  
++ Horizontal: Kích thước của ảnh sẽ phụ thuộc vào phần content post card  
+- Tag: theo logic color của block tag  
+- Published time = Color 5, 60%  
+- Title = Paragraph 2, Color 5  
+- Excerpt =  Paragraph 3. Color 5, 80%  
+- Read more lable = Color 5, 80%.   
+- Hover = 100%  
+- Author name = Color 5    
+- Published time, Author sẽ fix font giống trong design, 
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"- Kiểm tra trên web builder blog post list giống với design  <https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=1536-101830&t=pcWkMh5CoNafw2RP-0>     
+- Khoảng cách giữa các post là 20px    
+- các element trong item đó sẽ xếp theo hàng ngang  
+
+
+- Feature image:   
++ Vertical: tỉ lệ ảnh 4:3  
++ Horizontal: Kích thước của ảnh sẽ phụ thuộc vào phần content post card  
+- Tag: theo logic color của block tag  
+- Published time = Color 5, 60%  
+- Title = Paragraph 2, Color 5  
+- Excerpt =  Paragraph 3. Color 5, 80%  
+- Read more lable = Color 5, 80%.   
+- Hover = 100%  
+- Author name = Color 5    
+- Published time, Author sẽ fix font giống trong design, 
+
+",50
+85809,1699,SB_SC_LPC_BP_27,[Post list] Kiểm tra khi setting Page load,0,,,"Shop: au-blog    
+Acc:    
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+- Đi đến màn Online store > Blog post> Tạo Blog có 30 post    
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+- Đi đến màn Customzie theme
+
+",1,0,0,0,50,,,0,"- Đi đến Page Blog     
+- Check hiển thị block Post list    
+- Setting value:    
++ Layout = Grid    
++ Page load = Infinite load    
++ Posts per load = 4    
+- Click button Save    
+- Check hiển thị tại màn preview
+
+",,"Hiển thị 4 post cart     
+Khi scroll đến 90% view port sẽ hiển thị 4 card tiếp theo     
+Hiển thị tối đa 30 cart của blog
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"Hiển thị 4 post cart     
+Khi scroll đến 90% view port sẽ hiển thị 4 card tiếp theo     
+Hiển thị tối đa 30 cart của blog
+
+",50
+,,,,,,,,,,,,,,,,"- Đi đến Page Blog     
+- Check hiển thị block Post list    
+- Setting value:    
++ Layout = Grid    
++ Page load = Paging    
++ Posts per page = 12    
+- Click button Save    
+- Check hiển thị tại màn preview
+
+",,"- Hiển thị 12 post cart trong 1 page    
+- Hiển thị phân trang
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"- Hiển thị 12 post cart trong 1 page    
+- Hiển thị phân trang
+
+",50
+,,,,,,,,,,,,,,,,"Click vào phân trang để sang page 2
+
+",,"Hiển thị 12 post tiếp theo
+
+",50
+85808,1699,SB_SC_LPC_BP_26,[Post List]Kiểm tra hiển thị Posts to show khi setting Layout = Carourel,0,,,"Shop: au-blog    
+Acc:     
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F    
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+- Đi đến màn Online store > Blog post> Tạo Blog có 30 post    
+- Đi đến màn Online store > Click Design > Add theme : Criadora    
+- Đi đến màn Customzie theme
+
+",1,0,0,0,50,,,0,"- Đi đến Page Blog     
+- Check hiển thị block Post list    
+- Setting value:    
++ Layout = Carousel    
++ Posts to show = 4    
+- Check hiển thị tại màn preview
+
+",,"Hiển thị 4 post cart trên blog    
+- Không hiển thị Slide Nav và Arrows
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"Hiển thị 4 post cart trên blog    
+- Không hiển thị Slide Nav và Arrows
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn WB    
+- Setting value:    
++ Layout = Carousel    
++ Posts to show = 12    
+- Check hiển thị tại màn preview
+
+",,"Hiển thị 4 post cart trên blog    
+- Hiển thị Slide Nav và Arrows
+
+",50
+,,,,,,,,,,,,,,,,"Click vào slide nav phải
+
+",,"Hiển thị tiếp 4 post tiếp theo
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn WB    
+- Setting value:    
++ Layout = Carousel    
++ Posts to show = All    
+- Check hiển thị tại màn preview
+
+",,"Hiển thị 4 post cart trên blog    
+- Hiển thị Slide Nav và Arrows    
+- Hiển thị tối đa 5 dot, Nhiều item hơn thì sẽ slide dot     
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=21312-422201&t=zbrVlVxiNQLHRMsg-4>
+
+",50
+,,,,,,,,,,,,,,,,"View blog ngoài SF
+
+",,"Hiển thị 4 post cart trên blog    
+- Hiển thị Slide Nav và Arrows    
+- Hiển thị tối đa 5 dot, Nhiều item hơn thì sẽ slide dot     
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=21312-422201&t=zbrVlVxiNQLHRMsg-4>
+
+",50
+,,,,,,,,,,,,,,,,"- Tại màn WB, click icon switch preview mobile 
+
+",,"Hiển thị 1 post trong 1 page     
+- Hiển thị Slide Nav và Arrows    
+<https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=21412-426161&t=zbrVlVxiNQLHRMsg-4> 
+
+",50
+85660,1551,SB_OLS_BL_BLG_ECOM_28,[Post list] Kiểm tra khi setting Page load = Infinite load,0,,,"Shop: au-blog  
+Acc:  
++ prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
++ dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<  
+- Đi đến màn Online store > Blog post> Tạo Blog có 30 post  
+- Đi đến màn Online store > Click Design > Add theme : Criadora  
+- Đi đến màn Customzie theme",1,0,0,,50,10,,0,"- Đi đến Page Blog   
+- Check hiển thị block Post list  
+- Setting value:  
++ Page load = Infinite load  
+- Click button Save  
+- Check hiển thị tại màn preview",,Hiển thị 12 post card,50
+,,,,,,,,,,,,,,,,View blog ngoài SF,,"Hiển thị 12 post card  
+Khi scroll đến 90% view port sẽ hiển thị 12 post card tiếp theo   
+Hiển thị tối đa 30 cart của blog",50
+,,,,,,,,,,,,,,,,"
+```
+Trong web builder
+```
+
+
+```
+, scroll xuống dưới 90%
+```
+",,"Khi scroll đến 90% view port sẽ hiển thị 12 card tiếp theo  
+Hiển thị hết tất cả post cart của blog",50
+,,,,,,,,,,,,,,,,View blog ngoài SF,,Hiển thị 12 post cart,50
+,,,,,,,,,,,,,,,,"Tại SF, scroll xuống dưới 90%",,"Khi scroll đến 90% view port sẽ hiển thị 12 card tiếp theo  
+Hiển thị hết tất cả post cart của blog",50

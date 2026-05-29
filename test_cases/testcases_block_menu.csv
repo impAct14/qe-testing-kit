@@ -1,0 +1,59 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra việc chèn block Menu và các giá trị mặc định,,,Kiểm tra việc chèn block Menu và các giá trị mặc định,Đã mở Web Builder và có 1 blank section,,,,,,,,,"Click Insert ( + ), và tìm kiếm block Menu",,Block Menu được chèn vào trang thành công.,
+,,,,,,,,,,,,,,,,"Nhấn giữ block, sau đó kéo vào trang và thả ra",,"Tab Content: Danh sách Items trống hoặc có data mẫu, hiện link 'Click here to import'.",
+,,,,,,,,,,,,,,,,Kiểm tra các setting mặc định ở tab Content.,,"Tab Design: Layout Text Horizontal, Text size S, Spacing 24, Sub-menu Padding 32.",
+,,,,,,,,,,,,,,,,Kiểm tra các setting mặc định ở tab Design.,,,
+,,,Verify chi tiết thuộc tính Edit của Menu Item Level 1 (Top Level),,,Verify chi tiết thuộc tính Edit của Menu Item Level 1 (Top Level),Đã add block Menu vào trang,,,,,,,,,"Tại tab Content, click vào một item Level 1 để mở popup chỉnh sửa.",,Trường 'Type' tại Level 1 cho phép chọn kiểu hiển thị sub-menu (Dropdown/Mega).,
+,,,,,,,,,,,,,,,,Kiểm tra trường 'Type' (đặc thù Level 1): Thử chuyển đổi giữa 'Dropdown' và 'Mega menu'.,,"Các thay đổi về Label, Action, Badge được cập nhật đúng.",
+,,,,,,,,,,,,,,,,"Kiểm tra các trường khác:
+   - Label: Thay đổi text nhãn.
+   - Show icon: Bật/Tắt icon.
+   - Action: Chọn các loại action (Go to page, Open link, v.v.).
+   - Page/URL: Chọn trang hoặc nhập link tương ứng.
+   - Open in new tab: Bật/Tắt.
+   - Badge: Chọn màu sắc badge.",,"Nếu chọn Mega menu, sub-menu sẽ hiển thị dạng full-width ngoài Storefront.",
+,,,,,,,,,,,,,,,,Click Lưu và kiểm tra hiển thị trên Webfront.,,,
+,,,Verify chi tiết thuộc tính Edit của Sub-item Level 2,,,Verify chi tiết thuộc tính Edit của Sub-item Level 2,Đã có Item Level 1,,,,,,,,,Click icon '+' cạnh Level 1 để thêm Sub-item (Level 2).,,Trường 'Item type' tại Level 2 cho phép chọn nguồn dữ liệu (khác với Level 1).,
+,,,,,,,,,,,,,,,,Click vào Sub-item Level 2 để mở popup chỉnh sửa.,,Sub-item hiển thị thụt lề so với Level 1 trong sidebar.,
+,,,,,,,,,,,,,,,,"Kiểm tra trường 'Item type' (đặc thù Level 2 & 3): Chọn lần lượt Text link, Product, Image, Collection.",,"Ngoài SF, sub-item hiển thị đúng trong menu xổ xuống của Level 1.",
+,,,,,,,,,,,,,,,,"Kiểm tra các trường khác:
+   - Label: Thay đổi text nhãn.
+   - Show icon: Bật/Tắt icon.
+   - Action: Chọn các loại action (Open a link, Go to page, v.v.).
+   - Target URL/Page: Nhập link hoặc chọn đích đến.
+   - Open in new tab: Bật/Tắt.
+   - Badge: Chọn màu sắc badge.",,,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị trên Webfront.,,,
+,,,Verify quản lý Sub-sub-item Level 3 và Giới hạn 3 Level,,,Verify quản lý Sub-sub-item Level 3 và Giới hạn 3 Level,Đã có Sub-item Level 2,,,,,,,,,Click icon '+' cạnh Level 2 để thêm Sub-sub-item (Level 3).,,"Level 3 có các trường setting (Item type, Action, v.v.) giống hệt Level 2.",
+,,,,,,,,,,,,,,,,Mở popup edit của Level 3 và kiểm tra các trường (Verify giống hệt Level 2).,,Tại Level 3: KHÔNG có icon '+' để thêm level con (Chặn ở tầng thứ 3).,
+,,,,,,,,,,,,,,,,Kiểm tra xem Level 3 có icon '+' để thêm item con không.,,Thao tác Edit và Delete hoạt động ổn định.,
+,,,,,,,,,,,,,,,,Thử thực hiện Edit và Delete Level 3.,,,
+,,,Verify tính năng Import Menu từ Navigation hệ thống,,,Verify tính năng Import Menu từ Navigation hệ thống,"Đã thêm block Menu, Shop đã có menu trong Navigation",,,,,,,,,"Tại tab Content, click vào link ""Click here to import"".",,Popup hiển thị đúng danh sách menu.,
+,,,,,,,,,,,,,,,,Chọn 1 menu trong dropdown và click Import.,,"Import thành công, dữ liệu được ánh xạ đúng vào cấu trúc 3 level.",
+,,,,,,,,,,,,,,,,Kiểm tra cấu trúc 3 level sau khi import.,,,
+,,,Verify hiển thị Sub-menu và Data source Enrichment,,,Verify hiển thị Sub-menu và Data source Enrichment,Menu có sub-items gắn link tới Collection/Product,,,,,,,,,"Ngoài SF (Desktop), hover vào menu item có sub-items.",,Sub-menu hiển thị ngay khi hover.,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị ảnh Thumbnail nếu sub-item là Collection hoặc Product.,,Hiển thị đầy đủ ảnh thumbnail cho các items là product/collection.,
+,,,Kiểm tra các giá trị thiết lập mặc định (Default Design),,,Kiểm tra các giá trị thiết lập mặc định (Default Design),Đã thêm block Menu vào trang,,,,,,,,,Kiểm tra các thiết lập mặc định tại tab Design > Block Menu.,,"Block Menu: Layout (Text, horizontal), Text size (S), Text style (Regular), Spacing (24), Align (Center), Opacity (100), Padding/Margin (0,0,0,0).",
+,,,,,,,,,,,,,,,,Kiểm tra các thiết lập mặc định tại tab Design > Sub Menu.,,"Sub Menu: Shadow (Soft), Padding (32,32,32,32), Margin (0,0,0,0).",
+,,,Verify thiết lập Layout Text (Direction & Spacing),,,Verify thiết lập Layout Text (Direction & Spacing),Đã thêm block Menu,,,,,,,,,Đổi Direction từ Horizontal sang Vertical.,,Menu chuyển đổi mượt mà giữa hàng ngang và hàng dọc.,
+,,,,,,,,,,,,,,,,Thay đổi giá trị Spacing giữa các items.,,Khoảng cách giữa các items cập nhật đúng theo giá trị slider.,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị trên Preview và SF.,,,
+,,,"Verify các thiết lập Text (Size, Style, Color, Align)",,,"Verify các thiết lập Text (Size, Style, Color, Align)",Đã thêm block Menu,,,,,,,,,"Thay đổi Text size (S, M, L).",,Kích thước và kiểu chữ cập nhật chính xác.,
+,,,,,,,,,,,,,,,,"Thay đổi Text style (Regular, Medium, Bold, v.v.).",,Màu sắc và căn lề item thay đổi theo thiết lập.,
+,,,,,,,,,,,,,,,,"Thay đổi Color và Align (Left, Center, Right).",,,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị.,,,
+,,,Verify thiết lập Layout Hamburger (Desktop & Tablet),,,Verify thiết lập Layout Hamburger (Desktop & Tablet),Đã thêm block Menu,,,,,,,,,Đổi Layout Type sang Hamburger.,,Icon Hamburger hiển thị đúng loại và kích thước.,
+,,,,,,,,,,,,,,,,"Thay đổi Icon (Hamburger, Fries, Strawberry) và Icon size.",,"Khi click: Icon chuyển thành dấu 'X', menu xổ xuống dạng Dropdown.",
+,,,,,,,,,,,,,,,,Click vào icon Hamburger trên Preview để mở menu.,,Kích thước block giữ cố định 40x40px.,
+,,,Verify thiết lập Hamburger trên Mobile (Popover UI),,,Verify thiết lập Hamburger trên Mobile (Popover UI),"Đã thêm block Menu, view Mobile",,,,,,,,,Click mở Hamburger menu.,,Menu hiển thị popover chiếm toàn bộ màn hình.,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị dạng Popover tràn màn hình.,,Body của trang bị lock scroll (overflow-hidden).,
+,,,,,,,,,,,,,,,,Thử cuộn trang (Scroll) khi đang mở menu.,,Đóng menu: Body trở lại bình thường.,
+,,,"Verify thiết lập giao diện Sub Menu (Background, Border, Shadow, Radius)",,,"Verify thiết lập giao diện Sub Menu (Background, Border, Shadow, Radius)",Menu có sub-items,,,,,,,,,"Thiết lập Sub Menu: Background color, Border (Style/Color), Radius, Shadow (Soft/Hard).",,Toàn bộ popup/dropdown sub-menu áp dụng đúng style đã chọn.,
+,,,,,,,,,,,,,,,,Thay đổi Padding của Sub Menu.,,Padding 32px (default) hiển thị khoảng cách an toàn cho các item bên trong.,
+,,,,,,,,,,,,,,,,Hover/Click mở sub-menu ngoài SF để kiểm tra.,,Shadow và Radius bo góc hiển thị chính xác.,
+,,,Verify Interaction states (Hover & Press),,,Verify Interaction states (Hover & Press),Đã có block Menu ngoài SF,,,,,,,,,Hover vào một menu item.,,"Hover: Opacity chuyển 70% -> 100%, xuất hiện Stroke inline 1px (với bản Horizontal).",
+,,,,,,,,,,,,,,,,Press (nhấn giữ) vào một menu item.,,Press: Hiển thị vùng clickzone có màu = icon color với opacity 5%.,
+,,,,,,,,,,,,,,,,Kiểm tra hiệu ứng hiển thị.,,"Kích thước clickzone: height 40px, width theo box của item.",
+,,,Verify tương tác với Quick Bar,,,Verify tương tác với Quick Bar,Đang chọn block Menu,,,,,,,,,"Kiểm tra các nút: Manage menu, Up/Down, Duplicate, Hide, Settings, Delete.",,Nút 'Manage menu' điều hướng đúng về tab Content.,
+,,,,,,,,,,,,,,,,Click 'Manage menu' và kiểm tra tab sidebar.,,Các nút di chuyển và nhân bản hoạt động ổn định.,
+,,,,,,,,,,,,,,,,"Chuyển layout thành Humburgur, mở Hamburger menu và kiểm tra Quick Bar.",,Quick Bar tự động ẩn khi Hamburger menu đang mở.,

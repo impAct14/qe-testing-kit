@@ -1,0 +1,57 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra data mặc định khi add block divider,,,Kiểm tra data mặc định khi add block divider,Đã đăng nhập Website Builder. Đã mở trang bất kỳ.,,,,,,,,,"1. Click Add ( + ) trong blank section, tìm kiếm ""Divider""
+2. Kéo thả Block Divider vào khoảng trống giữa các section khác, không đè lên nhau 
+3. Kiểm tra các setting mặc định ở tab Design bên trái
+4. Kiểm tra hiển thị trên Preview
+5. Save và kiểm tra ngoài SF",,"Tab Design:
+- Width: 50%
+- Height: 2px (không có trường auto)
+- Background: Màu [5]
+- Opacity: 100%
+- Radius: 0px
+- Shadow: none
+- Padding: 0 0 0 0
+- Margin: Top 30px, Bottom 30px
+Preview & SF:
+- Hiển thị dải phân cách căn giữa column, chiếm 1/2 chiều rộng column, độ dày 2px, màu background tương ứng màu [5].",
+,,,"Verify thay đổi Width, Height và Align của block Divider",,,"Verify thay đổi Width, Height và Align của block Divider",Đã thêm Block Divider vào section.,,,,,,,,,"1. Tại tab Design, thay đổi Width (VD: 100%).
+2. Thay đổi Height (VD: 10px).
+3. Thay đổi Align (Left, Center, Right).
+4. Nhấn Save và verify hiển thị ngoài Storefront.","Width: 100%, Height: 10px, Align: Right","- 1. Chiều rộng block thay đổi thành 100% column trên SF.
+- 2. Độ dày của dải phân cách thành 10px.
+- 3. Vị trí block thay đổi căn lề tương ứng.
+- 4. SF hiển thị đồng bộ.",
+,,,Verify thay đổi Background và Opacity,,,Verify thay đổi Background và Opacity,Đã thêm Block Divider vào section.,,,,,,,,,"1. Tại tab Design, đổi Background color.
+2. Kéo thanh trượt Opacity.
+3. Nhấn Save và verify hiển thị ngoài Storefront.","Background: #6B5C5CA6, Opacity: 81%",- 1. Màu nền và độ mờ của dải phân cách thay đổi chính xác trên SF.,
+,,,Verify thay đổi Radius và Shadow,,,Verify thay đổi Radius và Shadow,Đã thêm Block Divider vào section.,,,,,,,,,"1. Tại tab Design, chỉnh Radius (VD: 10px).
+2. Chọn Shadow (VD: Light).
+3. Nhấn Save và verify hiển thị ngoài Storefront.","Radius: 10px, Shadow: Light",- 1. Góc bo tròn và đổ bóng của dải phân cách hiển thị đúng trên SF.,
+,,,"Verify thay đổi khoảng cách (Margin, Padding)",,,"Verify thay đổi khoảng cách (Margin, Padding)",Đã thêm Block Divider vào section.,,,,,,,,,"1. Tại tab Design, thay đổi Padding (VD: 5 5 5 5).
+2. Thay đổi Margin (VD: 10 10 10 10).
+3. Nhấn Save và verify hiển thị ngoài Storefront.","Padding: 5px, Margin: 10px",- 1. Khoảng cách Padding và Margin cập nhật đúng trên SF.,
+,,,Kiểm tra hiển thị mặc định và tính năng Responsive trên Mobile,,,Kiểm tra hiển thị mặc định và tính năng Responsive trên Mobile,Đã thêm Block Divider vào section với setting Desktop mặc định.,,,,,,,,,"1. Chuyển sang Mobile view trên Preview.
+2. Kiểm tra các setting mặc định trên tab Design.
+3. Thay đổi setting Margin, Padding và Width cho riêng thiết bị Mobile.
+4. Chuyển lại Desktop view kiểm tra.
+5. Save và kiểm tra ngoài SF trên thiết bị mobile.","Mobile settings: Width 80%, Margin 10 0 10 0","- 1 & 2. Tất cả thuộc tính kế thừa giữ nguyên như Desktop, NGOẠI TRỪ Margin tự động chuyển thành '0,0,0,0'.
+- 3. Preview Mobile hiển thị đúng width 80% và margin mới.
+- 4. Preview Desktop vẫn giữ nguyên setting cũ của Desktop, không bị ảnh hưởng.
+- 5. SF Mobile hiển thị đúng như cài đặt trên Mobile view.",
+,,,Kiểm tra hiển thị với các giá trị biên (Boundary Values),,,Kiểm tra hiển thị với các giá trị biên (Boundary Values),Đã thêm Block Divider vào section.,,,,,,,,,"1. Click vào block divider
+2. Nhập các giá trị đặc biệt cho Height, Width, Opacity
+3. Nhấn Save và verify hiển thị ngoài Storefront.","Height: 0px
+Width: 1%
+Opacity: 0%","Preview & Storefront:
+- Khi Height 0px hoặc Opacity 0%: Không nhìn thấy divider trên màn hình, cấu trúc DOM vẫn tồn tại block.
+- Khi Width 1%: Hiển thị như một dấu chấm.
+- Không bị vỡ layout hoặc báo lỗi crash trang ngoài SF.",
+,,,"Verify các tính năng trên Quick Bar (Move, Duplicate, Hide, Save as template, Delete)",,,"Verify các tính năng trên Quick Bar (Move, Duplicate, Hide, Save as template, Delete)",Đã thêm Block Divider vào section.,,,,,,,,,"1. Click icon Move Up / Move Down.
+2. Click icon Duplicate.
+3. Click icon Hide.
+4. Click icon Save as template.
+5. Click icon Delete.",N/A,"- 1. Block di chuyển lên/xoay vị trí tương ứng.
+- 2. Block được nhân bản ngay bên dưới, giữ nguyên setting.
+- 3. Block hiển thị trạng thái ẩn trên Web Builder và không hiển thị trên SF.
+- 4. Hiển thị popup lưu template t""Save block as template"" với 2 nút Save và Cancel
+- 5. Block divider biến mất khỏi giao diện, các block bên dưới tự động đẩy lên.",

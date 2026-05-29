@@ -1,0 +1,40 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check default setting của Icon block khi add mới,,,Check default setting của Icon block khi add mới,"- Customize website builder active
+- Đã add section A gồm 1 row, 1 column",,,,,,,,,"Từ Insert Panel, kéo thả Icon block vào webfront",,Webfront hiển thị Icon block,
+,,,,,,,,,,,,,,,,Click vào Icon block,,"Các setting default:
+- Icon: check (done)
+- Action: Select
+- Size/Width: 24px, Height: Auto
+- Background/Border/Shadow: none
+- Padding/Margin/Radius/Z-Index: 0",
+,,,,,,,,,,,,,,,,Kiểm tra các giá trị default ở tab Setting và Style,,,
+,,,Check search và thay đổi icon từ thư viện,,,Check search và thay đổi icon từ thư viện,- Block đang ở trạng thái default,,,,,,,,,Click trường Icon ở tab Setting,"Keyword: ""shopping_cart""",Hiển thị list icon Google Material liên quan,
+,,,,,,,,,,,,,,,,Nhập keyword vào thanh search,,Hiển thị tooltip có tên của icon,
+,,,,,,,,,,,,,,,,Hover vào 1 icon bất kỳ trong list kết quả,,Webfront cập nhật hiển thị ngay icon vừa chọn,
+,,,,,,,,,,,,,,,,Click chọn icon đó,,,
+,,,Check resize width Icon block qua thao tác kéo thả và nhập input,,,Check resize width Icon block qua thao tác kéo thả và nhập input,- Block đang ở trạng thái default,,,,,,,,,"Trên webfront, thu hẹp size chiều ngang của Icon block nhỏ hơn 12px","Width input: ""64px""",Không thể thu hẹp kích thước nhỏ hơn giới hạn Min = 12px,
+,,,,,,,,,,,,,,,,Kéo rộng size chiều ngang,,"Chiều ngang của icon thay đổi tương ứng, chiều cao tự động scale theo (giữ nguyên ratio 1:1)",
+,,,,,,,,,,,,,,,,Thay đổi giá trị width ở side bar thành 64px,,Ngoài SF: hiển thị icon size thay đổi giống với webfront,
+,,,,,,,,,,,,,,,,Nhấn save > click preview button,,,
+,,,Check thay đổi Icon color và active state,,,Check thay đổi Icon color và active state,- Block đang ở trạng thái default,,,,,,,,,Thay đổi Icon color ở tab Style (chọn màu đỏ),"Color: ""rgba(255, 0, 0, 1)""",Màu icon cập nhật thành công ngoài webfront,
+,,,,,,,,,,,,,,,,Hover/Click vào icon ngoài webfront,,Thuộc tính --icon-active-color được hệ thống tự động sinh ra dựa trên màu đã chọn với alpha 0.05,
+,,,,,,,,,,,,,,,,Inspect DOM để check CSS variable,,,
+,,,Check setting action = Select,,,Check setting action = Select,- Block đang ở trạng thái default,,,,,,,,,"Ở tab Setting, chọn Action = Select","Action: ""Select""",Ẩn trường Target,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị các trường liên quan Target,,Ngoài SF: Không có action gì xảy ra khi click vào icon,
+,,,,,,,,,,,,,,,,Nhấn save > click preview button. Click vào icon ngoài SF,,,
+,,,Check setting action = Go to a section,,,Check setting action = Go to a section,- Sale page có nhiều section (bao gồm cả Section A đang bị hide),,,,,,,,,"Ở tab Setting, chọn Action = Go to a section","Target: ""Section A""",Dropdown list hiển thị đầy đủ các section (kể cả section bị hide),
+,,,,,,,,,,,,,,,,Click dropdown Section và chọn Section A,,Ngoài SF: Tự động scroll tới vị trí của Section A được chọn,
+,,,,,,,,,,,,,,,,Nhấn save > click preview button. Click vào icon ngoài SF,,,
+,,,"Check setting action = Open a link (Full URL, New tab = ON)",,,"Check setting action = Open a link (Full URL, New tab = ON)",- Block đang ở trạng thái default,,,,,,,,,"Ở tab Setting, chọn Action = Open a link","URL: ""https://www.google.com""",Mở link trên 1 tab mới của browser,
+,,,,,,,,,,,,,,,,Nhập URL là full path,,URL điều hướng đúng tới link đã nhập (https://www.google.com),
+,,,,,,,,,,,,,,,,Bật toggle New tab = ON,,,
+,,,,,,,,,,,,,,,,Nhấn save > click preview button. Click vào icon ngoài SF,,,
+,,,"Check setting action = Open a link (Relative path, New tab = OFF)",,,"Check setting action = Open a link (Relative path, New tab = OFF)",- Block đang ở trạng thái default,,,,,,,,,"Ở tab Setting, chọn Action = Open a link","URL: ""/collections/all""","Không mở tab mới, loading ngay ở tab hiện tại",
+,,,,,,,,,,,,,,,,Nhập URL là relative path,,Điều hướng đúng tới domain/collections/all,
+,,,,,,,,,,,,,,,,Tắt toggle New tab = OFF,,,
+,,,,,,,,,,,,,,,,Nhấn save > click preview button. Click vào icon ngoài SF,,,
+,,,Check setting action = Open a link (Empty URL),,,Check setting action = Open a link (Empty URL),- Block đang ở trạng thái default,,,,,,,,,"1. Ở tab Setting, chọn Action = Open a link
+2. Để trống trường Target URL
+3. Nhấn save > click preview button. Click vào icon ngoài SF","URL: """" (Trống)",1. Ngoài SF: Không có action gì xảy ra khi click,
+,,,Check mở setting tab khi click Change icon trên quick bar,,,Check mở setting tab khi click Change icon trên quick bar,- Block đang ở trạng thái default,,,,,,,,,"1. Trên webfront, click vào Icon block
+2. Click Change icon trên thanh quick bar",,Side bar tự động mở setting tab và focus vào action chọn icon,

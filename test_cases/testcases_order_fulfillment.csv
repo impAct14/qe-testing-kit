@@ -1,0 +1,64 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra phân luồng đơn hàng và cập nhật khi Edit Order,,,Kiểm tra phân luồng đơn hàng và cập nhật khi Edit Order,"Merchant có các đơn hàng Paid nhưng khác nhau về tình trạng địa chỉ, map variant.",,,,,,,,,"1. Vào Fulfillment PlusHub.
+2. Kiểm tra việc phân bổ vào các tab To fulfill, Need mapping, Cannot fulfill.
+3. Ở tab Cannot fulfill, Edit lại địa chỉ cho hợp lệ.
+4. Thực hiện Edit Order (giảm quantity hoặc đổi variant).",,"- Đơn đủ đk vào tab To fulfill. Thiếu map vào Need mapping. Sai địa chỉ vào Cannot fulfill.
+- Sau khi Edit address hợp lệ -> Nhảy về To fulfill.
+- Sau khi Edit Order -> Số lượng cần fulfill, shipping fee, basecost được tính toán lại chính xác trên màn hình.",
+,,,Checkout Fulfill thành công cho đơn hàng ĐỦ TỒN (In stock),,,Checkout Fulfill thành công cho đơn hàng ĐỦ TỒN (In stock),"Đơn hàng Paid, nằm ở tab To fulfill. Sản phẩm Đủ tồn kho. Account đủ Balance.",,,,,,,,,"1. Chọn đơn hàng tại tab To fulfill.
+2. Click Fulfill selected orders.
+3. Tại popup Make a payment, kiểm tra số tiền -> Click Pay now/Complete order.
+4. Mở Odoo kiểm tra DO OUT.",Product data: [Product thường / Product clone từ store khác],"- Popup payment hiển thị số line item In stock. Chỉ thu tiền Shipping fee.
+- Balance bị trừ đúng số tiền.
+- Đơn chuyển sang Processing. Sinh Invoice (Paid/Pending).
+- Odoo tạo DO OUT trạng thái Ready.",
+,,,Checkout Fulfill thành công cho đơn hàng THIẾU TỒN / INCOMING (Out of stock),,,Checkout Fulfill thành công cho đơn hàng THIẾU TỒN / INCOMING (Out of stock),"Đơn hàng Paid, nằm ở To fulfill. Sản phẩm Thiếu tồn hoặc Incoming.",,,,,,,,,"1. Chọn đơn hàng -> Click Fulfill selected orders.
+2. Chọn checkbox Auto purchase enough item to fulfill -> Click Pay now.
+3. Mở Odoo kiểm tra PO và DO OUT.
+4. Tại Odoo, thực hiện Done DO-IN cho PO đó.",,"- Popup payment hiển thị số tiền Shipping fee + Product cost của hàng thiếu.
+- Đơn chuyển sang Awaiting stock.
+- Balance bị trừ tổng tiền.
+- Odoo tạo PO và DO OUT trạng thái Waiting.
+- Sau khi Done DO-IN (nhập kho) -> Đơn nhảy sang Processing, DO OUT sang Ready.",
+,,,Fulfill một phần và toàn bộ đơn hàng có Combo Items,,,Fulfill một phần và toàn bộ đơn hàng có Combo Items,Đơn hàng chứa Combo Item (VD: Set 2 áo + 1 quần). Có sẵn tồn kho.,,,,,,,,,"1. Mở màn hình Fulfill order, mở rộng order để xem các line items của combo.
+2. Tick chọn chỉ 1 item (VD: 1 áo) -> Fulfill.
+3. Quay lại Odoo kiểm tra DO OUT.
+4. Thực hiện Fulfill nốt các item còn lại của combo.",Combo Item hợp lệ,"- Khi Fulfill 1 phần -> Trạng thái chia thành Unfulfilled item và Processing item. Odoo tạo DO OUT riêng cho item đó.
+- Fulfill toàn bộ -> Odoo tạo đủ DO OUT. Đơn chuyển hẳn sang Processing.",
+,,,Cancel Fulfillment từ trạng thái Awaiting stock / Processing,,,Cancel Fulfillment từ trạng thái Awaiting stock / Processing,Có order đang ở tab Awaiting stock hoặc Processing.,,,,,,,,,"1. Vào tab Awaiting stock / Processing -> Chọn Order.
+2. Click Cancel fulfillment.
+3. Kiểm tra Balance và Inventory.",,"- Order chuyển về trạng thái Unfulfilled (tab To fulfill).
+- Shipping fee (và product cost nếu đã tạo PO) được cộng lại vào Balance (sinh invoice Refund).
+- Inventory được update trả lại.",
+,,,Xử lý đơn ở tab Need to review (Ali purchase lỗi),,,Xử lý đơn ở tab Need to review (Ali purchase lỗi),Hệ thống tự động Auto purchase Ali thất bại do Link die hoặc Hết hàng.,,,,,,,,,"1. Kiểm tra đơn hàng tại tab Need to review.
+2. Đọc Alert error code.
+3. Thực hiện Change mapping -> Map sang link Alternative (sản phẩm thay thế của Seller).
+4. Click Save.",,"- Cột Error hiển thị rõ lỗi (Variant is out of stock / Product deleted...).
+- Sau khi map thành công sang alternative link -> Tự động gửi lại SO cho sản phẩm mới. Đơn thoát khỏi Need to review.",
+,,,AliExpress tự động tách đơn và thu thêm Surcharge,,,AliExpress tự động tách đơn và thu thêm Surcharge,"Order đã được fulfill qua AliExpress, chờ Ali xử lý.",,,,,,,,,"1. Đợi bên AliExpress xử lý tách đơn do kiện hàng quá lớn.
+2. AliExpress thu thêm phụ phí (Surcharge).
+3. Kiểm tra Order detail trên Dashboard PlusHub.
+4. Kiểm tra Analytics.",,"- Order detail hiển thị nhiều Ali Order IDs (các đơn bị tách) dạng link text.
+- Order detail báo phần AliExpress surcharges thu thêm.
+- Total Profit tại Analytics TỰ ĐỘNG trừ đi khoản Surcharge này (Analytics = A - Surcharge).",
+,,,Bulk Fulfill Multi-store và Multi-owner,,,Bulk Fulfill Multi-store và Multi-owner,Có nhiều đơn hàng Paid từ nhiều Store khác nhau (chung Owner hoặc khác Owner nhưng cùng Staff).,,,,,,,,,"1. Tại màn hình Fulfillment, chọn nhiều đơn hàng từ các Store khác nhau.
+2. Click Fulfill selected orders.
+3. Kiểm tra popup Review và thực hiện Payment.",Data: [Store A,"- Popup Review hiển thị tổng hợp số đơn theo từng Store.
+- Hiển thị tổng số line items In-stock và Out-of-stock của tất cả đơn.
+- Sau khi Pay thành công, toàn bộ đơn chuyển trạng thái tương ứng trên từng store.",
+,,,Hệ thống tự động tách Fulfillment theo Package Rule (Max Quantity),,,Hệ thống tự động tách Fulfillment theo Package Rule (Max Quantity),Sản phẩm A được cấu hình Package Rule trên Odoo: Max Quantity = 2.,,,,,,,,,"1. Tạo đơn hàng với sản phẩm A, số lượng = 5.
+2. Thực hiện Fulfill đơn hàng này.
+3. Kiểm tra Order Detail và Odoo DO-OUT.",Package Rule: Max Qty = 2,"- Hệ thống tự động tách thành 3 Fulfillment: 2 kiện (mỗi kiện 2 sp) và 1 kiện (1 sp).
+- Odoo tạo ra 3 DO-OUT tương ứng với số lượng kiện đã tách.
+- Mỗi fulfillment có tracking number riêng sau khi ship.",
+,,,Verify Variant Mapping sau khi Unarchive Variant,,,Verify Variant Mapping sau khi Unarchive Variant,Đơn hàng có variant đã bị Archive trước đó (Cannot fulfill).,,,,,,,,,"1. Tại Odoo, thực hiện Unarchive variant.
+2. Quay lại Dashboard PlusHub > Tab Cannot fulfill.
+3. Kiểm tra trạng thái đơn hàng.",,"- Hệ thống tự động nhận diện variant đã active lại.
+- Đơn hàng tự động nhảy từ tab Cannot fulfill về tab To fulfill.",
+,,,Fulfill sản phẩm Catalog được CLONE từ store khác,,,Fulfill sản phẩm Catalog được CLONE từ store khác,Sản phẩm được Clone từ Store A sang Store B. Đã có đơn hàng tại Store B.,,,,,,,,,"1. Thực hiện Fulfill đơn hàng tại Store B.
+2. Kiểm tra việc mapping SO trên Odoo.",,"- Hệ thống mapping đúng SO của Store B (không bị lẫn lộn với store gốc A).
+- Thông tin giá vốn (Basecost) và phí xử lý lấy đúng theo cấu hình của Store B.",
+,,,Done một phần DO-OUT (Partial Shipment),,,Done một phần DO-OUT (Partial Shipment),Đơn hàng có quantity > 1. Đã fulfill thành công.,,,,,,,,,"1. Tại Odoo > Delivery Orders > Chọn DO-OUT.
+2. Thực hiện Validate (Done) chỉ một phần số lượng (VD: Done 3/5).
+3. Quay lại Dashboard kiểm tra trạng thái đơn.",Quantity = 5; Done = 3,"- Dashboard hiển thị trạng thái Partially Fulfilled.
+- Hiển thị đúng số lượng đã fulfill và số lượng còn lại.",

@@ -1,0 +1,126 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check Create thành công automatic discount free shipping và handle Overlap,,,Check Create thành công automatic discount free shipping và handle Overlap,"1. Thông tin shop & account test:
+- Prod: shopbase2@beeketing.net / raMse).7L/b4;k#@
+- Prod test: shop: au-discount-sbase-prodtest / account: shopbase2@beeketing.net / raMse).7L/b4;k#@
+- Dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<
+2. Navigate Discounts > Automatic
+3. Shop chưa có automatic discount nào",,,,,,,,,"1. Click 'Create automatic discount' > Nhập thông tin discount 1
+2. Click 'Save changes'
+3. Back lại màn hình list > Click 'Create' > Nhập thông tin discount 2 (cùng thời gian)
+4. Click 'Save changes'
+5. Tại popup alert, chọn 'Cancel'
+6. Click 'Save changes' => Chọn 'No' => Click 'Save'
+7. Click 'Save changes' => Chọn 'Yes' => Click 'Save'","Discount 1: au-freeshipping1, $10, Free shipping
+Discount 2: au-freeshipping2, $20, Free shipping","- Bước 2: Hiển thị success message, chuyển sang màn detail, Status = Active
+- Bước 4: Hiển thị overlap popup
+- Bước 5 & 6: Không tạo, giữ nguyên màn hình
+- Bước 7: Tạo discount 2 thành công, discount 1 chuyển về expired",
+,,,Tạo thành công Percentage discount (Status: Active),,,Tạo thành công Percentage discount (Status: Active),Shop chưa có automatic discount nào,,,,,,,,,"1. Click 'Create automatic discount'
+2. Nhập Title
+3. Chọn Type = 'Percentage', nhập Value = 10%
+4. Đặt Start date = Thời điểm hiện tại hoặc quá khứ
+5. Click 'Save changes'",Percentage: 10%,"- Popup success message: 'Automatic discount was created successfully'
+- Redirect sang màn Edit
+- Status = Active",
+,,,Tạo thành công Fixed amount discount (Status: Scheduled),,,Tạo thành công Fixed amount discount (Status: Scheduled),Shop chưa có automatic discount nào,,,,,,,,,"1. Click 'Create automatic discount'
+2. Nhập Title
+3. Chọn Type = 'Fixed amount', nhập Value = 5
+4. Đặt Start date = Tương lai (Ngày mai)
+5. Click 'Save changes'","Fixed amount: 5, Start: Tomorrow","- Popup success message
+- Redirect sang màn Edit
+- Status = Scheduled",
+,,,Tạo thành công Buy X get Y discount,,,Tạo thành công Buy X get Y discount,Shop chưa có automatic discount nào,,,,,,,,,"1. Click 'Create automatic discount'
+2. Chọn Type = 'Buy X get Y'
+3. Nhập số lượng Buy, chọn Item Buy
+4. Nhập số lượng Get, chọn Item Get
+5. Click 'Save changes'","Buy 2 Item A, Get 1 Item B","- Popup success message
+- Redirect sang màn Edit
+- Data lưu chính xác",
+,,,Tạo discount mới với Start date KHÔNG overlap với các discount hiện tại,,,Tạo discount mới với Start date KHÔNG overlap với các discount hiện tại,Đã có Discount A (End date: Ngày mai),,,,,,,,,"1. Click 'Create automatic discount'
+2. Tạo Discount B với Start date = Ngày kia (sau End date của A)
+3. Click 'Save changes'",Discount B Start > Discount A End,"- Lưu thành công KHÔNG CÓ popup cảnh báo Overlap
+- Cả Discount A và B đều tồn tại (A Active, B Scheduled)",
+,,,Overlap Popup (Dưới 10 active): Chọn 'Yes' -> Update End time discount cũ theo Start time discount mới,,,Overlap Popup (Dưới 10 active): Chọn 'Yes' -> Update End time discount cũ theo Start time discount mới,"Đang có 1 discount A (Start: Hôm qua, chưa có End date)",,,,,,,,,"1. Tạo discount B
+2. Set Start date của B = Tương lai (VD: Ngày mai) HOẶC Hiện tại (Now)
+3. Click 'Save changes'
+4. Tại popup overlap, chọn 'Yes'","- Data 1: Start time B = Tương lai
+- Data 2: Start time B = Hiện tại","- B được tạo thành công với Status tương ứng.
+- TH Start time B = Tương lai: End time của A được update thành Start time của B.
+- TH Start time B = Hiện tại: End time của A được update thành Hiện tại (Right now), A chuyển sang Expired.",
+,,,Overlap Popup (Dưới 10 active): Chọn 'No' hoặc 'Cancel',,,Overlap Popup (Dưới 10 active): Chọn 'No' hoặc 'Cancel',Đang có 1 discount A,,,,,,,,,"1. Tạo discount B overlap với A
+2. Click 'Save changes'
+3. Tại popup overlap, chọn 'No' hoặc 'Cancel'",None,"- Popup đóng lại
+- B KHÔNG được lưu
+- End time của A giữ nguyên",
+,,,Max 10 Overlap Popup: Chọn 'Yes' -> Update End time discount SỚM NHẤT theo Start time discount mới,,,Max 10 Overlap Popup: Chọn 'Yes' -> Update End time discount SỚM NHẤT theo Start time discount mới,Đang có đúng 10 discounts overlap nhau,,,,,,,,,"1. Tạo discount thứ 11
+2. Set Start date của 11 = Tương lai HOẶC Hiện tại
+3. Click 'Save changes'
+4. Tại popup max 10, chọn 'Yes'","- Data 1: Start time = Tương lai
+- Data 2: Start time = Hiện tại","- Popup max 10 cảnh báo hiển thị
+- Discount 11 tạo thành công
+- TH Start time 11 = Tương lai: End time của discount SỚM NHẤT (trong 10 cái cũ) được update bằng Start time của discount 11.
+- TH Start time 11 = Hiện tại: End time của discount SỚM NHẤT (trong 10 cái cũ) được update bằng Hiện tại (Expired).",
+,,,Max 10 Overlap Popup: Chọn 'No' hoặc 'Cancel',,,Max 10 Overlap Popup: Chọn 'No' hoặc 'Cancel',Đang có đúng 10 discounts overlap nhau,,,,,,,,,"1. Tạo discount thứ 11 overlap
+2. Click 'Save changes'
+3. Tại popup max 10, chọn 'No' hoặc 'Cancel'",None,"- Popup đóng lại
+- Discount thứ 11 KHÔNG được lưu
+- 10 discount cũ giữ nguyên End time",
+,,,Edit Active dates của discount KHÔNG gây overlap,,,Edit Active dates của discount KHÔNG gây overlap,Có Discount A và Discount B không overlap,,,,,,,,,"1. Vào Edit Discount A
+2. Đổi Start/End date sao cho vẫn không cắt vào khoảng thời gian của B
+3. Click 'Save'",None,- Update thành công KHÔNG hiển thị popup overlap,
+,,,Edit Active dates của discount gây overlap,,,Edit Active dates của discount gây overlap,Có Discount A và Discount B không overlap,,,,,,,,,"1. Vào Edit Discount A
+2. Đổi Start/End date sao cho cắt vào khoảng thời gian của B
+3. Click 'Save'",None,"- Hiển thị popup cảnh báo overlap
+- Các luồng Yes/No xử lý tương tự khi Create",
+,,,Validation End date phải lớn hơn Start date,,,Validation End date phải lớn hơn Start date,User đang ở màn hình Create automatic discount,,,,,,,,,"1. Chọn Start date = Ngày mai
+2. Chọn End date = Ngày hôm nay
+3. Click 'Save'",Start > End,"- Báo lỗi validation tại field End date (VD: End date must be after start date)
+- Không lưu",
+,,,Validation bỏ trống các trường Required,,,Validation bỏ trống các trường Required,User đang ở màn hình Create automatic discount,,,,,,,,,"1. Bỏ trống trường Title, Discount value
+2. Click 'Save'",None,"- Báo lỗi validation tại các trường: 'This field is required'
+- Không lưu",
+,,,Warn user of unsaved changes (Leave page popup) - Chọn Stay,,,Warn user of unsaved changes (Leave page popup) - Chọn Stay,User đang ở màn hình Create automatic discount,,,,,,,,,"1. Nhập text vào trường Title
+2. Click vào 1 menu khác ở sidebar (hoặc nút Back của browser)
+3. Tại popup, chọn 'Stay on page' hoặc 'Cancel'",Title: 'Test',"- Popup Warn unsaved changes xuất hiện
+- Popup đóng lại, người dùng vẫn ở lại trang Create, data giữ nguyên",
+,,,Warn user of unsaved changes (Leave page popup) - Chọn Leave,,,Warn user of unsaved changes (Leave page popup) - Chọn Leave,User đang ở màn hình Create automatic discount,,,,,,,,,"1. Nhập text vào trường Title
+2. Click vào 1 menu khác ở sidebar
+3. Tại popup, chọn 'Leave page'",Title: 'Test',"- Chuyển hướng sang trang được chọn
+- Data đã nhập bị discard (hủy bỏ)",
+,,,Kiểm tra hiển thị message fail popup box khi hệ thống lỗi,,,Kiểm tra hiển thị message fail popup box khi hệ thống lỗi,User đang ở màn hình Create automatic discount,,,,,,,,,"1. Nhập đầy đủ data hợp lệ
+2. Sử dụng DevTools hoặc Proxy tool (Charles/Fiddler) để mock API tạo discount trả về lỗi (VD: HTTP 500)
+3. Click 'Save'",None,"- Hiển thị popup box message lỗi hệ thống (VD: Failed to create automatic discount)
+- Vẫn ở lại trang Create",
+,,,Verify apply Automatic Discount (Percentage) tại Checkout cho order có nhiều item,,,Verify apply Automatic Discount (Percentage) tại Checkout cho order có nhiều item,"Đã tạo Automatic discount Percentage (VD: 10% cho entire order) đang Active.
+Trong Storefront có Product A ($50) và Product B ($20).",,,,,,,,,"1. Vào Storefront
+2. Add Product A và Product B vào cart
+3. Tiến hành Checkout
+4. Kiểm tra thông tin tại Order Summary","Product A: $50
+Product B: $20","- Automatic discount tự động được apply
+- Discount được chia theo từng line, tính toán và verify chính xác cho mỗi line: Product A giảm $5 (10%), Product B giảm $2 (10%)
+- Subtotal và Total order được tính đúng",
+,,,Verify apply Automatic Discount (Fixed amount) tại Checkout cho order có nhiều item,,,Verify apply Automatic Discount (Fixed amount) tại Checkout cho order có nhiều item,"Đã tạo Automatic discount Fixed amount (VD: giảm $7 cho entire order) đang Active.
+Storefront có Product A ($50) và Product B ($20).",,,,,,,,,"1. Vào Storefront
+2. Add Product A và Product B vào cart
+3. Tiến hành Checkout
+4. Kiểm tra thông tin tại Order Summary","Fixed amount: $7
+Product A: $50
+Product B: $20","- Automatic discount tự động được apply
+- Discount Fixed amount được chia tỉ lệ (prorated) theo từng line:
+  + Product A giảm: $7 * (50/70) = $5
+  + Product B giảm: $7 * (20/70) = $2
+- Subtotal và Total order được tính đúng",
+,,,Verify apply Automatic Discount (Free shipping) với Minimum purchase amount,,,Verify apply Automatic Discount (Free shipping) với Minimum purchase amount,"Đã tạo Automatic discount Free shipping với điều kiện Minimum purchase amount = $50.
+Storefront có Product D ($30).",,,,,,,,,"1. Vào Storefront, add Product D (Qty: 1) vào cart (Subtotal = $30)
+2. Đi tới Checkout, nhập thông tin shipping
+3. Quay lại Cart, tăng Qty của Product D lên 2 (Subtotal = $60)
+4. Đi tới Checkout",Min purchase: $50,"- Bước 2: KHÔNG apply Free shipping (do < $50), hiển thị shipping fee bình thường.
+- Bước 4: Automatic discount Free shipping tự động được apply
+- Dòng Shipping fee hiển thị 'Free'
+- Total order tính đúng",
+,,,Verify apply Automatic Discount (Buy X get Y) tại Checkout,,,Verify apply Automatic Discount (Buy X get Y) tại Checkout,Đã tạo Automatic discount Buy 1 Product X Get 1 Product Y (Free) đang Active.,,,,,,,,,"1. Vào Storefront
+2. Add đúng 1 Product X và 1 Product Y vào cart
+3. Đi tới Checkout
+4. Kiểm tra thông tin tại Order Summary","Buy 1 X, Get 1 Y","- Automatic discount Buy X get Y tự động được apply
+- Giá của Product Y = $0 (Free)
+- Total order chỉ bao gồm giá của Product X",

@@ -1,0 +1,750 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+82678,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_5.1,Container\\_Check hiển thị container khi resize height block con (layout = vertical),1,,"Check hiển thị container khi resize height block con (layout = vertical)
+
+","- Shop: https://au-wsb-sections.onshopbase.com/    
+ Account: shopbase@beeketing.net    
+ Pass: Q(f!3Kx+6n;?Us%F    
+ - Shop add theme website builder và active theme này    
+ - Customize website builder active    
+ - Setting Override Website style = Off    
+ - Đã add section A gồm 1 row, 2 column    
+ - Mỗi column add 1 container block    
+ - Layout: vertical, Align = Top    
+ - Container 1 đang chứa 2 block paragraph, icon - tổng block height = 300Px    
+ - Container ở trạng thái default height = 250px    
+https://prnt.sc/bNsCVAzvrYlt
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,50,30,,0,"Trên web front, kéo dài block icon lên = 250Px
+
+",,"Tổng block height = 350Px > container    
+ Content của block icon tràn khỏi container
+
+",50
+,,,,,,,,,,,,,,,,"Check block icon trên sidebar
+
+",,"Block icon vẫn thuộc container, thuộc section A
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị height container như preview
+
+",50
+82677,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_4.1,Container\\_Check hiển thị container khi resize width block con (layout = horizontal),1,,"Check hiển thị container khi resize width block con (layout = horizontal)
+
+","- Shop: https://au-wsb-sections.onshopbase.com/    
+ Account: shopbase@beeketing.net    
+ Pass: Q(f!3Kx+6n;?Us%F    
+ - Shop add theme website builder và active theme này    
+ - Customize website builder active    
+ - Setting Override Website style = Off    
+ - Đã add section A gồm 1 row, 2 column    
+ - Mỗi column add 1 container block    
+ - Layout: horizontal, Align = Left    
+ - Container 1 đang chứa 2 block heading, button - tổng block width = 300Px    
+ - Container ở trạng thái default width = 100%   
+https://prnt.sc/5Tcf0qER35pI
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,50,30,,0,"Trên web front, thay đổi width của container = 750Px
+
+",,"Tổng block width = 350Px < container    
+ Content của block nằm gọn trong container
+
+",50
+,,,,,,,,,,,,,,,,"Trên sidebar, thay đổi width của button = 300Px
+
+",,"Tổng block width > container    
+ Content của block button tràn khỏi container, container width không đổi vẫn bằng 750Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị height container như preview
+
+",50
+80273,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_12,Container\_Check remove container block trên side bar,1,,"Check remove container block trên side bar
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block  
+- Container 1 add 2 block: paragraph & icon  
+<http://joxi.ru/zANxBY7CwBEQBm>  
+  
+https://prnt.sc/SqUi3iB83hSp
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,50,187,,0,"Click vào container block
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị container block vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị container block vừa xóa
+
+",50
+80272,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_11,Container\_Check duplicate container block,1,,"Check duplicate container block
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block  
+- Container 1 add 2 block: paragraph & icon  
+https://prnt.sc/5Tcf0qER35pI  
+  
+  
+
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,1,0,0,50,187,,0,"Click vào container block
+
+",,"Hiển thị quick bar setting của container block
+
+",50
+,,,,,,,,,,,,,,,,"Click duplicate block
+
+",,"Web front hiển thị container block mới giống các setting và nằm ngay dưới block vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"SF hiển thị 2 container block giống nhau, nằm sát nhau
+
+",50
+80271,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_10,Container\_Check remove container block trên Quick bar setting,1,,"Check remove container block trên Quick bar setting
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block  
+- Container 1 add 2 block: paragraph & icon  
+<http://joxi.ru/zANxBY7CwBEQBm>  
+  
+[Screenshot by Lightshot (prnt.sc)](https://prnt.sc/mNi472GpOyyX)
+
+",1,1,0,0,50,187,,0,"trên web front, click vào container block
+
+",,"Mở thanh quick bar và tự động mở side bar, default là style tab
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị container block vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị container block vừa xóa
+
+",50
+80270,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_09,Container\_Check resize width Container block,1,,"Check resize width Container block
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block  
+- Container 1 add 2 block: paragraph & icon  
+<http://joxi.ru/zANxBY7CwBEQBm>  
+  
+https://prnt.sc/5Tcf0qER35pI
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/img/audio.png)
+Ảnh chụp màn hình của Lightshot (prnt.sc)
+
+
+",0,0,0,0,50,187,,0,"Click vào Container block
+
+",,"Hiển thị có 8 điểm ở 8 cạnh của block
+
+",50
+,,,,,,,,,,,,,,,,"trên web front, Kéo dài size chiều ngag của Container block đến cạnh của side bar
+
+",,"- Không kéo được size của Container quá column chứa nó: Max width = width collumn  
+- Chiều ngang của của Container tăng theo thao tác  
+- Width bên side bar cũng thay đổi theo
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, thu hẹp size chiều ngang của Container block hết cỡ 
+
+",,"- Không kéo được size của Container nhỏ hơn 20px: Min width = 20Px  
+- Chiều ngang của của Container thay đổi theo thao tác  
+- Width bên side bar cũng thay đổi theo = 20px http://joxi.ru/MAjWeonFY43dqr
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Container size thay đổi giống với web front 
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, thay đổi giá trị width ở side bar
+
+","20%
+
+","Container size thay đổi tương ứng = 20% column width, ratio giữ nguyên http://joxi.ru/Q2KOqYkug9Kaj2 
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Container size thay đổi giống với web front http://joxi.ru/YmELpaltLZQvbr 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Container block
+
+",,"Hiển thị có 8 điểm ở 8 cạnh của block
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, thu hẹp size chiều dọc của Container block hết cỡ 
+
+",,"- Không kéo được size của Container nhỏ hơn 20px: Min height = 20Px  
+- Chiều dọc của của Container thay đổi theo thao tác  
+- height bên side bar cũng thay đổi theo = 20px http://joxi.ru/a2XMYZjip1xRkA
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Container size thay đổi giống với web front 
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, thay đổi giá trị height ở side bar
+
+","20%
+
+","Container size thay đổi tương ứng = 20% column height, ratio giữ nguyên http://joxi.ru/E2pln17Cj9dRl2
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Container size thay đổi giống với web front
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Container block
+
+",,"Hiển thị có 8 điểm ở 8 cạnh của block
+
+",50
+,,,,,,,,,,,,,,,,"trên web front, Kéo dài size chiều ngag của Container block đến cạnh của side bar
+
+",,"- Không kéo được size của Container quá column chứa nó: Max width = width column  
+- size của của Container tăng theo thao tác, ratio giữ nguyên  
+- Width, height bên side bar cũng thay đổi theo
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, thu hẹp size theo 4 góc của Container block hết cỡ 
+
+",,"- Không kéo được size của Container nhỏ hơn 20px: Min height = 20Px  
+- size của của Container tăng theo thao tác, ratio giữ nguyên  
+- Width, height bên side bar cũng thay đổi theo
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Container size thay đổi giống với web front
+
+",50
+80269,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_08,Container\_Check trường clip content,1,,"Check trường clip content
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block  
+- Container 1 add 1 block: Heading: nội dung của heading block tràn khỏi container  
+<http://joxi.ru/YmELpaltL0nJJr>  
+  
+Update: [Screenshot by Lightshot (prnt.sc)](https://prnt.sc/mNi472GpOyyX)
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,0,0,0,50,187,,0,"Click Container trên web front 
+
+",,"Side bar: Clipping content = ON  
+Web front: Các nội dung nằm ngoài Containter (ngoài đường biên của Block) sẽ bị ẩn
+
+",1
+,,,,,,,,,,,,,,,,"Đổi clipping content = OFF -> Click heading block tren web front
+
+",,"Side bar: setting của heading block  
+Web front: hiển thị trạng thái select của heading, content của heading hiển thị đầy đủ  
+http://joxi.ru/Vm6p3xjiKDBvZA
+
+",50
+,,,,,,,,,,,,,,,,"Click khỏi vùng container
+
+",,"Web front: content của heading hiển thị đầy đủ http://joxi.ru/Vrw1e8GigOBjW2
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn preview
+
+",,"SF: content của heading hiển thị đầy đủ
+
+",50
+,,,,,,,,,,,,,,,,"Click Container trên web front
+
+",,"Side bar: Clipping content = OFF  
+Web front: hiển thị trạng thái select của container, content của heading hiển thị đầy đủ  
+http://joxi.ru/12MXxYyi8M3knm
+
+",50
+,,,,,,,,,,,,,,,,"Đổi clipping content = ON
+
+",,"Side bar: Clipping content = ON  
+Web front: hiển thị trạng thái select của container, content của heading hiển thị đầy đủ  
+http://joxi.ru/DmB6RLKC6wXW5m 
+
+",50
+,,,,,,,,,,,,,,,,"Click heading block tren web front
+
+",,"Side bar: setting của heading block  
+Web front: hiển thị trạng thái select của heading, content của heading hiển thị đầy đủ  
+http://joxi.ru/DmB6RLKC6wXW5m
+
+",50
+,,,,,,,,,,,,,,,,"Click khỏi vùng container
+
+",,"Web front: content của heading hiển thị bị cắt những đoạn nằm ngoài container http://joxi.ru/LmGZpeOiZeypYr 
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn preview
+
+",,"SF: content của heading hiển thị bị cắt những đoạn nằm ngoài container 
+
+",50
+80268,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_07,Container\_Check di chuyển vị trí container,1,,"Check di chuyển vị trí container
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block  
+- Container 1 add 2 block: paragraph & icon  
+<http://joxi.ru/zANxBY7CwBEQBm>  
+Ảnh settings container: https://prnt.sc/5Tcf0qER35pI
+
+",1,0,0,0,50,30,,0,"Kéo vị trí container 1(đang thuộc section 1) sang section 2
+
+",,"Trong preview: Các block con được move theo sang section 2, không thay đổi vị trí trong container
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Container 1 và các block con được move theo sang section 2, không thay đổi vị trí trong container giống trong preview
+
+",50
+80267,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_06,Container\_Check trường Align của block khi container layout = Vertical/Horizontal,1,,"Check trường Align của block khi container layout = Vertical/Horizontal
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block   
+- Layout: vertica  
+<http://joxi.ru/L21MJzgiDRodQ2>  
+  
+  
+[Screenshot by Lightshot (prnt.sc)](https://prnt.sc/mNi472GpOyyX)
+
+",1,0,0,0,50,30,,0,"Lần lượt add blocks từ Insert panel vào container:  
+- Heading  
+- Bullet  
+- Paragraph  
+- Social bar  
+- Icon  
+- Image  
+- Video  
+- Button  
+- Divider  
+- Menu  
+- Countdown  
+- Collection  
+- Rating  
+- Checkout footer  
+- Collection list  
+- Quantity selector  
+- Product Search  
+- Price  
+- Cart Goal  
+- Checkout form
+
+",,"Trường Align bên side bar của các block dạng vertical <http://joxi.ru/zANxBY7CwvWnem> Top, center, bottom, space distribute
+
+",50
+,,,,,,,,,,,,,,,,"Đổi sang horizontal layout
+
+",,"Trường Align bên side bar của các block dạng horizontal <http://joxi.ru/ZrJ3jYxIkwGxkm> Left, center, right, space distribute
+
+",50
+80266,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_05,Container\_Check hiển thị container khi set height & layout = vertical,1,,"Check hiển thị container khi set height & layout = vertical
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block   
+- Layout: vertical, Align = Top  
+- Container 1 đang chứa 2 block paragraph, icon - tổng block height = 300Px  
+- Column height = 500Px  
+<http://joxi.ru/L21MJzgiDRodQ2>  
+  
+  
+https://prnt.sc/5Tcf0qER35pI
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/img/audio.png)
+Ảnh chụp màn hình của Lightshot (prnt.sc)
+
+
+",1,0,0,0,50,30,,0,"Side bar: Nhập container height = 150Px
+
+",,"- container block tự động thu lại = 150Px  
+- Các block không đổi height, content tràn khỏi container
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị height container như preview
+
+",50
+,,,,,,,,,,,,,,,,"Chọn container height = Auto
+
+",,"container block tự động thu lại = 300Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị height container như preview
+
+",50
+80265,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_04,Container\_Check hiển thị container khi set width & layout = horizontal,1,,"Check hiển thị container khi set width & layout = horizontal
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block   
+- Layout: horizontal, Align = Left  
+- Container 1 đang chứa 2 block paragraph = 200Px, icon = 100Px - tổng block width = 300Px  
+- Column width = 500Px  
+<http://joxi.ru/L21MJzgiDRodQ2>  
+  
+https://prnt.sc/5Tcf0qER35pI
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,0,0,0,50,30,,0,Side bar: Nhập container width = 200Px,,"- container block tự động thu lại = 200Px  
+- Các block không đổi width, content tràn khỏi container
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị width container như preview
+
+",50
+,,,,,,,,,,,,,,,,Chọn container width = Auto,,"container block tự động thu lại = 300Px  
+http://joxi.ru/12MXxYyi8lEkym
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị width container như preview
+
+",50
+80264,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_03,Container\_Check set container align & spacing trường hợp layout = horizontal,1,,"Check set container align & spacing trường hợp layout = horizontal
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block ở trạng thái default   
+- Layout: Vertical  
+- Container 1 đang chứa 2 block paragraph, icon  
+<http://joxi.ru/L21MJzgiDRodQ2>  
+  
+https://prnt.sc/5Tcf0qER35pI
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/img/audio.png)
+Ảnh chụp màn hình của Lightshot (prnt.sc)
+
+
+",1,0,0,0,50,30,,0,"Click vào trường Layout
+
+",,"Hiển thị default Vertical  
+http://joxi.ru/xAePXDZUVRyKk2
+
+",50
+,,,,,,,,,,,,,,,,"Click vào mũi tên ngang ở trường Direction
+
+",,"Side bar: Layout popup tự động chuyển sang Horizontal layout với các default:  
+- Direction: mũi tên ngang  
+- Align: 4 option hover vào có tooltip tương ứng: Left, Center, Right, Spacing distribute - default enable Left  
+- Spacing = 0Px  
+http://joxi.ru/4AkdEoXHVo4zbr
+
+
+Web front: các block trong container tự động sắp xếp theo thứ tự từ trái sang phải ứng với thứ tự trước đó ở layout Vertical
+
+",50
+,,,,,,,,,,,,,,,,"Click insert panel, kéo bulet block từ insert panel vào container 1
+
+",,"Do đang là layout Horizontal, chỉ có thể kéo paragraph block - vị trí tiếp theo bên phải, cùng hàng với 2 block có sẵn  
+http://joxi.ru/DmB6RLKC6Joexm  
+Không kéo được manual
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Mở layout
+
+",,"Side bar: Layout popup hiển thị horizontal layout
+
+",50
+,,,,,,,,,,,,,,,,"Nhập spacing là giá trị hợp lệ(số dương < 1120Px)
+
+","20Px
+
+","Web front: các block các nhau 20Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block nằm về bên trái container như preview
+
+",50
+,,,,,,,,,,,,,,,,"Click align = center
+
+",,"dịch chuyển các block vào giữa width của container <http://joxi.ru/J2bvXVdUM0adv2> 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhập spacing không hợp lệ(số âm, kí tự đặc biệt, số > 1120)
+
+","-50
+
+","Tự động convert về giá trị 0Px, các block cách nhau 0Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block ở tgiữa width của container như preview
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, mở layout popup: Click align = Right
+
+",,"dịch chuyển các block  nằm về bên phải của container http://joxi.ru/J2bvXVdUM0adv2
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhập spacing không hợp lệ(số âm, kí tự đặc biệt, số > 1120)
+
+","1500
+
+","Tự động convert về giá trị 64Px, các block cách nhau 64Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block nằm về bên phải container như preview
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, mở layout popup: Click align = Spacing distribute
+
+",,"- Spacing giữa các item sẽ được căn đều sao cho tất cả các block bên trong đều nằm trong height của container <http://joxi.ru/BA0gb0qFqMjyX2>   
+- ẩn setting spacing
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block căn đều trái phải container như preview
+
+",50
+80263,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_02,Container\_Check set container align & spacing trường hợp layout = vertical,1,,"Check set container align & spacing trường hợp layout = vertical
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column  
+- Mỗi column add 1 container block ở trạng thái default http://joxi.ru/DrlLMoxtdvLQLr  
+- Layout: Vertical  
+Ảnh https://prnt.sc/tdbeXdW0f41M
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",1,0,0,0,50,30,,0,"Click insert panel, kéo paragraph block từ insert panel vào container 1
+
+",,"Do default đang là layout Vertical, chỉ có thể kéo paragraph block  - chính giữa hàng trên cùng của container  
+http://joxi.ru/YmELpaltLwXqKr  
+Không kéo được manual
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Click insert panel, kéo icon block từ insert panel vào container 1
+
+",,"chỉ kéo button block vào vị trí  - chính giữa hàng tiếp theo của container  
+http://joxi.ru/n2YG0apf0bK45r  
+Không kéo được manual
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Click vào trường Layout
+
+",,"Hiển thị popup có 3 trường với default:  
+- Direction: mũi tên hướng xuống  
+- Align: 4 option hover vào có tooltip tương ứng(Top, Center, Bottom, Spacing distribute) - default chọn Top  
+- Spacing: default = 0Px  
+https://prnt.sc/coJ-YkZzZ\_vp
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhập spacing là giá trị hợp lệ(số dương < 64)
+
+","20Px
+
+","Web front: các block các nhau 20Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block nằm tren top của container như preview
+
+",50
+,,,,,,,,,,,,,,,,"Click align = Center
+
+",,"dịch chuyển các block  vào giữa height của container http://joxi.ru/Y2LnDY1tv7NXkr
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhập spacing không hợp lệ(số âm, kí tự đặc biệt, số > 64)
+
+","-50
+
+","Tự động convert về giá trị 0Px, các block cách nhau 0Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block ở tgiữa height của container như preview
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, mở layout popup: Click align = Bottom
+
+",,"dịch chuyển các block  xuống bottom height của container http://joxi.ru/gmvkVvMU0qgjk2
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhập spacing không hợp lệ(số âm, kí tự đặc biệt, số > 64)
+
+","1500
+
+","Tự động convert về giá trị 64Px, các block cách nhau 64Px
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block ở xuống bottom của container như preview
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, mở layout popup: Click align = Spacing distribute
+
+",,"- Spacing giữa các item sẽ được căn đều sao cho tất cả các block bên trong đều nằm trong height của container http://joxi.ru/gmvkVvMU0qggk2  
+- ẩn setting spacing
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị các block căn đều tren dưới container như preview
+
+",50
+80262,1556,SB_WEB_BUILDER_LB_CONTAINER_BLOCK_01,Container\_Check data default khi add Container block,1,,"Check data default khi add Container block
+
+","- Shop: <https://au-wsb-sections.onshopbase.com/>  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 2 column <http://joxi.ru/DrlLMoxtdvLQLr>  
+  
+[Screenshot by Lightshot (prnt.sc)](https://prnt.sc/mNi472GpOyyX)
+
+",1,0,0,0,50,30,,0,"Tại column, click Add block
+
+",,"Hiển thị drawer Insert block có Container block <https://prnt.sc/DptqDHo6d0W1> (default là chọn layout Vertical)
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Container block
+
+",,"- Hiển thị block Container ở vị trí vừa add block + hiển thị setting block bên sidebar  
+- Bên Design:   
+Layout: Vertical  
+Clipping Content: ON  
+Align: Center  
+Width = 100%  
+Height = Auto  
+Background = Màu [1]  
+Border = none  
+Opacity = 100%  
+Radius = 0px  
+Shadow = none  
+Padding: top/bottom = 32px   
+Margin = 0
+
+
+- Bên Web front:  
++ Hiển thị mặc định Container (chưa đủ trường)
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Container button với data default 
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50

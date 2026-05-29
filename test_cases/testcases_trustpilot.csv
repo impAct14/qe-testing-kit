@@ -1,0 +1,41 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify kéo thả block [Trustpilot] ở các page,,,Verify kéo thả block [Trustpilot] ở các page,"Login dashboard shop, Open website builder",,,,,,,,,"1. Choose page
+2. Open Insert panel, dnd block [Trustpilot]
+3. Điền data hợp lệ vào field Domain
+4. Click Save -> Open SF","Domain = ""shopbase.com""","Kéo thả thành công, SF hiển thị block giống dashboard",
+,,,Verify default data của block [Trustpilot],,,Verify default data của block [Trustpilot],"Login dashboard shop, Open website builder",,,,,,,,,"1. Dnd block vào preview
+2. Click Save -> Open SF
+3. Back lại WB, nhập domain tồn tại plan Free
+4. Click Save -> Open SF
+5. Click Trustpilot ngoài SF","Domain = ""chuc-newecom.onshopbase.com""","Không nhập domain -> không hiển thị ở SF. Nhập domain -> show default type Micro review count, redirect đúng link khi click",
+,,,Verify block [Trustpilot] có domain plan Free,,,Verify block [Trustpilot] có domain plan Free,"Login dashboard shop, Open website builder",,,,,,,,,"1. Nhập domain plan Free, shop chưa có review
+2. Check type options
+3. Nhập domain plan Free, shop có review
+4. Check type options","Domain = ""shop-multi-sb-2023.onshopbase.com""
+Domain = ""chuc-newecom.onshopbase.com""","Hiển thị 2 options: Review Collector, Micro review count. Default type: Micro review count. Ngoài SF hiển thị đúng",
+,,,Verify block [Trustpilot] có domain plan Standard,,,Verify block [Trustpilot] có domain plan Standard,"Login dashboard shop, Open website builder",,,,,,,,,"1. Nhập domain plan Standard
+2. Check dropdown Type
+3. Hover các types
+4. Chọn lần lượt các type
+5. Save -> Open SF","Domain = ""www.dugood.org""",Hiển thị 6 options. Preview và SF hiển thị content tương ứng type đã chọn. Click block -> Open new tab trustpilot,
+,,,Verify không show block [Trustpilot] với domain không hợp lệ,,,Verify không show block [Trustpilot] với domain không hợp lệ,"Login dashboard shop, Open website builder",,,,,,,,,"1. Nhập domain không tồn tại
+2. Nhập domain sai định dạng
+3. Save -> Open SF","Domain = ""ahihi.com""
+Domain = ""vw.trendie.c""","Sidebar show message ""No Trustpilot account was found"" hoặc ""Invalid domain"". Preview hiển thị placeholder, SF không show block",
+,,,Verify show block [Trustpilot] khi thay đổi data styling + resize block,,,Verify show block [Trustpilot] khi thay đổi data styling + resize block,"Login dashboard shop, Open website builder",,,,,,,,,"1. Resize ngang dọc
+2. Thay đổi style (Align, Width, Background, Border...)
+3. Nhập width quá lớn","Width = ""50%"", Radius = 13...","Block scale đúng kích thước, áp dụng style hợp lý. Text tự động ẩn nếu thiếu diện tích hiển thị (kế thừa logic trustpilot)",
+,,,Check quickbar settings ở block [Trustpilot],,,Check quickbar settings ở block [Trustpilot],"Login dashboard shop, Open website builder",,,,,,,,,"1. Click preview block
+2. Thao tác move up/down, duplicate, hide/show, save as template
+3. Xóa block",,"Thực hiện các thao tác thành công, ngoài SF update tương ứng",
+,,,Verify logic locale data-locale injection tự động theo ngôn ngữ shop,,,Verify logic locale data-locale injection tự động theo ngôn ngữ shop,Shop có setup multiple languages/locales,,,,,,,,,"1. Dnd block Trustpilot, nhập domain hợp lệ
+2. Thay đổi locale của shop storefront
+3. Inspect DOM block Trustpilot ngoài SF","Locale = ""fr-FR""","Thuộc tính data-locale được cập nhật tự động (VD: data-locale=""fr-FR""). Nếu không có locale, default là ""en-US""",
+,,,Verify behavior khi seller rớt plan (Standard -> Free),,,Verify behavior khi seller rớt plan (Standard -> Free),Shop đã config block Trustpilot với type của Standard (ví dụ Micro Combo),,,,,,,,,"1. Chuyển plan Trustpilot của domain về Free
+2. Reload Web Builder
+3. View storefront",,"Trên WB: Sidebar tự động ẩn type cũ, đổi về type default của Free (Micro review count). SF hiển thị widget mặc định Trustpilot plan Free.",
+,,,Verify hiển thị loading state trong thời gian validate domain API,,,Verify hiển thị loading state trong thời gian validate domain API,"Login dashboard shop, Open website builder",,,,,,,,,"1. Nhập domain vào ô nhập liệu
+2. Nhấn Enter để trigger validate
+3. Quan sát UI Sidebar và Preview",,"Trong thời gian validate, hiển thị trạng thái loading rõ ràng trên UI (đúng theo Requirement).",
+,,,Verify rendering khi script trustpilot bị block do network/Adblock,,,Verify rendering khi script trustpilot bị block do network/Adblock,Trình duyệt cài Adblock hoặc block request tới widget.trustpilot.com,,,,,,,,,"1. Mở SF có block Trustpilot
+2. Quan sát hiển thị block",,"SF không vỡ layout, fallback an toàn (có thể không hiển thị block hoặc hiển thị khoảng trống). Không có JS error loop trên console",

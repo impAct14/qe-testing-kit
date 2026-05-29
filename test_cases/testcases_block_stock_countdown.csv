@@ -1,0 +1,42 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check dữ liệu mặc định và gán Data Source cho block Stock Countdown,,,Check dữ liệu mặc định và gán Data Source cho block Stock Countdown,"1. App Conversion Optimizer đã bật.
+2. Trang Product có sản phẩm hợp lệ.",,,,,,,,,"Click vào icon ""+"" (Insert panel) để tìm kiếm block ""Stock Countdown"".",Sản phẩm cụ thể,Block hiển thị đúng tồn kho của Sản phẩm A theo mode đã chọn ngoài Storefront.,
+,,,,,,,,,,,,,,,,Thực hiện kéo block vào vị trí mong muốn trên Preview (Canvas).,,"Default Content: Mode = Actual, Message = ""{stock_number} items left in stock"".",
+,,,,,,,,,,,,,,,,"Tại tab Content, chọn Data source là một Sản phẩm cụ thể (VD: Sản phẩm A).",,"Default Design: Icon = Fire, Bar Position = Below, Bar Color = Red, Align = Left.",
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,,
+,,,Check hiển thị Stock Countdown theo chế độ Actual,,,Check hiển thị Stock Countdown theo chế độ Actual,1. Sản phẩm A có 15 items tồn kho.,,,,,,,,,"Tại tab Content, set Stock Number = Actual.",Actual Stock = 15,Text hiển thị đúng số 15 (VD: 15 items left in stock) ngoài Storefront.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,Thanh progress bar hiển thị tỷ lệ tương ứng với tồn kho thực tế.,
+,,,Check hiển thị Stock Countdown theo chế độ Random,,,Check hiển thị Stock Countdown theo chế độ Random,N/A,,,,,,,,,"Tại tab Content, set Stock Number = Random.","Min=5, Max=10",Số lượng hiển thị ngẫu nhiên trong khoảng từ 5 đến 10 ngoài Storefront.,
+,,,,,,,,,,,,,,,,"Nhập Min = 5, Max = 10.",,Mỗi lần refresh page có thể thay đổi số.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,,
+,,,Check ẩn block khi sản phẩm hết hàng (Out of stock),,,Check ẩn block khi sản phẩm hết hàng (Out of stock),1. Sản phẩm B có tồn kho = 0.,,,,,,,,,"1. Set Stock Number = Actual.
+2. Nhấn Save và verify hiển thị ngoài Storefront.",Stock = 0,1. Block ẩn hoàn toàn ngoài Storefront.,
+,,,Check thông báo lỗi khi nhập giá trị Min/Max không hợp lệ,,,Check thông báo lỗi khi nhập giá trị Min/Max không hợp lệ,N/A,,,,,,,,,"1. Tại tab Content, nhập Min = 20, Max = 10.",Min > Max,"1. Hệ thống hiển thị message lỗi màu đỏ: ""Min number can't be larger than Max number"".",
+,,,Check tùy chỉnh Message,,,Check tùy chỉnh Message,N/A,,,,,,,,,"1. Thay đổi text trong ô Message.
+2. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,1. Nội dung text trên block cập nhật chính xác ngoài Storefront theo nội dung đã nhập.,
+,,,Check hiển thị Progress Bar Position (Above/Below/Hidden),,,Check hiển thị Progress Bar Position (Above/Below/Hidden),N/A,,,,,,,,,"Tại tab Design, set Bar Position = Above.",N/A,Above/Below: Thanh bar hiển thị tương ứng trên hoặc dưới text ngoài Storefront.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,"Hidden: Thanh bar bị ẩn hoàn toàn ngoài Storefront, chỉ còn icon và text.",
+,,,,,,,,,,,,,,,,Lần lượt check với Below và Hidden.,,,
+,,,Check thay đổi Icon và Color,,,Check thay đổi Icon và Color,N/A,,,,,,,,,"Tại tab Design, đổi Icon sang ""None"" hoặc các icon khác.",N/A,Icon thay đổi hoặc ẩn đi ngoài Storefront.,
+,,,,,,,,,,,,,,,,Thay đổi Color trong bảng màu.,,"Màu sắc mới được áp dụng đồng bộ ngoài SF cho: Icon, Số lượng (stock number) và Thanh Progress Bar.",
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,,
+,,,Check căn lề Content (Align),,,Check căn lề Content (Align),N/A,,,,,,,,,"1. Tại tab Design, click các icon Align = Left/Center/Right.
+2. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,1. Toàn bộ nội dung (Icon + Text + Bar) căn lề đúng theo cấu hình ngoài Storefront.,
+,,,Check các thuộc tính Common Style,,,Check các thuộc tính Common Style,N/A,,,,,,,,,"1. Thay đổi Background, Border, Opacity, Radius, Shadow.
+2. Chỉnh Padding, Margin.
+3. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,1. Block hiển thị đúng theo các thông số style đã cấu hình ngoài Storefront.,
+,,,Check tính năng Mobile Override,,,Check tính năng Mobile Override,N/A,,,,,,,,,Chuyển sang Mobile view.,N/A,Mobile hiển thị Center.,
+,,,,,,,,,,,,,,,,Thay đổi Align = Center (khác với Desktop).,,Desktop vẫn giữ nguyên Align ban đầu (Kế thừa và ghi đè thành công).,
+,,,,,,,,,,,,,,,,Kiểm tra lại bên Desktop.,,,
+,,,Check các thao tác trên Quick Bar,,,Check các thao tác trên Quick Bar,N/A,,,,,,,,,Click vào block Stock Countdown trên Canvas để hiện Quick Bar.,N/A,Edit text: Sidebar tự động focus vào ô Message ở tab Content.,
+,,,,,,,,,,,,,,,,"Click chọn icon ""Edit text"".",,Hide: Block ẩn khỏi Canvas (vẫn tồn tại ở Layer panel).,
+,,,,,,,,,,,,,,,,Click chọn icon con mắt (Hide).,,Save as template: Hiển thị popup với đầy đủ các field.,
+,,,,,,,,,,,,,,,,"Click chọn icon ""Save as template"".",,Sau khi nhấn Save: Popup đóng và hiển thị Toast message thành công ở phía dưới màn hình.,
+,,,,,,,,,,,,,,,,"Tại popup ""Save block as template"":
+   - Nhập tên vào ô ""Template name"".
+   - Chọn hoặc nhập Library mới.
+   - Nhập Tags (optional).
+   - Tick chọn Store type bất kì.
+   - Click button ""Save"".",,Duplicate: Tạo ra block mới giống hệt.,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị Toast message.,,,
+,,,,,,,,,,,,,,,,Thực hiện Duplicate và Delete block bản sao.,,,

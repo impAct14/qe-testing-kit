@@ -1,0 +1,33 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Tính toán Profit: Tax Include + Fixed Discount + No PPC,,,Tính toán Profit: Tax Include + Fixed Discount + No PPC,Merchant PlusBase. Cấu hình Payment fee 3% và Processing fee 4%.,,,,,,,,,"1. Vào storefront checkout đơn hàng.
+2. Dashboard > Order Detail > Profit dropdown.","Selling Price: 100, Qty: 1, Basecost: 40, Ship Buyer: 10, Ship Cost: 8, Tax Rate: 10%, Discount: 10$ Fixed","Profit = Revenue - Basecost - Ship cost - Handling fee.
+- Tax được tính gộp trong Selling price.
+- Discount Fixed trừ đúng số tiền.",
+,,,Tính toán Profit: Tax Include + Percentage Discount + No PPC,,,Tính toán Profit: Tax Include + Percentage Discount + No PPC,Merchant PlusBase. Cấu hình Payment fee 3% và Processing fee 4%.,,,,,,,,,"1. Vào storefront checkout đơn hàng.
+2. Dashboard > Order Detail > Profit dropdown.","Selling Price: 100, Qty: 1, Basecost: 40, Ship Buyer: 10, Ship Cost: 8, Tax Rate: 10%, Discount: 20%","- Discount % tính trên Selling Price.
+- Profit khớp công thức.",
+,,,Tính toán Profit: Tax Include + Freeship + No PPC,,,Tính toán Profit: Tax Include + Freeship + No PPC,Merchant PlusBase. Cấu hình Payment fee 3% và Processing fee 4%.,,,,,,,,,"1. Vào storefront checkout đơn hàng.
+2. Dashboard > Order Detail > Profit dropdown.","Selling Price: 100, Qty: 1, Basecost: 40, Ship Buyer: 0, Ship Cost: 8, Tax Rate: 10%, Discount: Freeship","- Revenue không bao gồm Shipping Buyer.
+- Profit khớp công thức.",
+,,,Tính toán Profit: Tax Include + Buy X Get Y + No PPC,,,Tính toán Profit: Tax Include + Buy X Get Y + No PPC,Merchant PlusBase. Cấu hình Payment fee 3% và Processing fee 4%.,,,,,,,,,"1. Vào storefront checkout đơn hàng.
+2. Dashboard > Order Detail > Profit dropdown.","Selling Price: 100, Qty: 2, Basecost: 40, Ship Buyer: 10, Ship Cost: 16, Tax Rate: 10%, Discount: Buy 1 Get 1",- Discount Buy X Get Y trừ đúng giá trị sản phẩm tặng/giảm.,
+,,,Tính toán Profit: Tax Exclude + Fixed Discount + No PPC,,,Tính toán Profit: Tax Exclude + Fixed Discount + No PPC,Merchant PlusBase. Cấu hình Payment fee 3% và Processing fee 4%.,,,,,,,,,"1. Vào storefront checkout đơn hàng.
+2. Dashboard > Order Detail > Profit dropdown.","Selling Price: 100, Qty: 1, Basecost: 40, Ship Buyer: 10, Ship Cost: 8, Tax Rate: 10%, Discount: 10$ Fixed","- Tax tính riêng bên ngoài Selling price.
+- Profit khớp công thức.",
+,,,Tính toán Profit: Tax Exclude + Percentage Discount + No PPC,,,Tính toán Profit: Tax Exclude + Percentage Discount + No PPC,Merchant PlusBase. Cấu hình Payment fee 3% và Processing fee 4%.,,,,,,,,,"1. Vào storefront checkout đơn hàng.
+2. Dashboard > Order Detail > Profit dropdown.","Selling Price: 100, Qty: 1, Basecost: 40, Ship Buyer: 10, Ship Cost: 8, Tax Rate: 10%, Discount: 20%",- Tax Exclude không tính vào Revenue của Merchant.,
+,,,Tính toán Profit: Có sản phẩm Upsell PPC,,,Tính toán Profit: Có sản phẩm Upsell PPC,Merchant PlusBase. Cấu hình Payment fee 3% và Processing fee 4%.,,,,,,,,,"1. Vào storefront checkout đơn hàng + Add sản phẩm PPC.
+2. Dashboard > Order Detail > Profit dropdown.","Sản phẩm chính: 100, PPC Item: 50, Basecost: 40+20",- Profit của line PPC được tính dồn chính xác vào Gross Profit đơn hàng.,
+,,,Áp dụng Minimum Processing Fee khi Gross Profit bị âm,,,Áp dụng Minimum Processing Fee khi Gross Profit bị âm,Account đã được config Minimum Processing Fee trên Hive (VD: 0.5$).,,,,,,,,,"1. Tạo đơn hàng có Gross Profit âm (giá bán cực thấp).
+2. Kiểm tra Profit dropdown.","Selling Price: 45, Basecost: 40, Ship Cost: 8 -> Gross Profit âm",- Hệ thống tự động thay thế phí xử lý âm bằng Minimum Processing Fee (0.5$).,
+,,,Áp dụng Basecost cho sản phẩm Flash Sales,,,Áp dụng Basecost cho sản phẩm Flash Sales,Sản phẩm đang chạy chương trình Flash Sales (được PlusBase trợ giá gốc).,,,,,,,,,"1. Khách hàng checkout mua sản phẩm Flash Sales.
+2. Mở Order Detail > Profit dropdown.","Flash Sale Price: 30, Original Basecost: 40",- Basecost lấy theo giá Discounted Price của Flash Sales thay vì Basecost gốc.,
+,,,Recalculate Profit khi Partial Refund / Cancel,,,Recalculate Profit khi Partial Refund / Cancel,Có 1 đơn hàng đã ghi nhận Profit (có >= 3 items).,,,,,,,,,"1. Chọn Refund 1 item trong đơn hàng.
+2. Kiểm tra lại mục Profit sau khi Refund.","Order 3 items, Refund 1 item","- Hệ thống tính toán lại: New Profit = Original Profit - Refunded.
+- Hoàn trả Merchant đúng Basecost + Ship cost của item đó.",
+,,,Đồng bộ Balance Invoice và Analytics,,,Đồng bộ Balance Invoice và Analytics,Tài khoản Merchant bình thường.,,,,,,,,,"1. Khách place order -> Kiểm tra Balance & Analytics.
+2. Cancel order đó -> Kiểm tra lại.",,"- Balance ghi nhận transaction `Plusbase order collecting`.
+- Analytics đồng bộ chính xác số tiền Profit.",
+,,,Ràng buộc hiển thị Profit cho đơn hàng AliExpress Custom,,,Ràng buộc hiển thị Profit cho đơn hàng AliExpress Custom,Import request AliExpress. Chưa được Sourcing team báo giá (No quotation).,,,,,,,,,"1. Checkout sản phẩm AliExpress Custom chưa có báo giá.
+2. Vào Order Detail > Profit.",,"- Màn hình hiển thị message: `Profit is not calculated yet`.
+- Profit không được tính vào Analytics.",

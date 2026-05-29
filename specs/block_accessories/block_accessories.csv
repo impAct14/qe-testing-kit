@@ -1,0 +1,1604 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+82455,1591,SB_WEB_BUILDER_LBA_BACS_01,Accessories\\_Check default data khi add block Accessories,0,,"Check default data khi add block Accessories
+
+","1. Store's information:    
+- Shop: https://au-ne-accessories.onshopbase.com/
+
+
+- Account: shopbase@beeketing.net    
+- Pass: Q(f!3Kx+6n;?Us%F    
+2. Store có product 1, product 2, product 3, product 4, product 5    
+3. Create offer Accsessories trong app upsell.    
+Nhập:    
+- Choose Target products = Specific products; Select product = Product 1    
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+- Status = active    
+4. Shop active theme Criadora    
+- Customize theme Criadora    
+- Theme có 2 section gồm có 1 row, 1 column    
++ Section 1 setting turn on page's data    
++ Section 2 setting turn off page's data và có data source = product 1    
++ Section 3 có data source = product 3
+
+",1,0,0,0,1,45,,0,"Tại section 2, click add block
+
+",,"Hiển thị list block ở Insert Panel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Accessories
+
+",,"Hiển thị block Accessories ở section
+
+",50
+,,,,,,,,,,,,,,,,"Check default data của block Accessories
+
+",,"*Tab style:     
+- Content align: Left    
+- Shape: Rectangle    
+- Align: Center    
+- Width: 100%     
+- Background: none    
+- Border: None    
+- Opacity:     
+- Radius:      
+- Shadow: None    
+- Padding:    
+- Margin:* Tab setting:    
+- Tự động import product theo setting section là turn on/ off page's data    
+- Heading: on    
+- Button action: Continue shopping    
+\* Fixed style:     
+- Background: Color 5 (4%)    
+- Heading = H4, Color 5    
+- Product message = P3, Color 5    
+- Price = P3 Bold, Color 4    
+- Button = Secondary     
+- Divider = #000 (6%)    
+    
+-HELPTEXT:  
+
+
+To create an accessory offer, go to Accessories in Boot Upsell app
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save và click button Preview
+
+",,"Hiển thị block Accessories với default data
+
+",50
+,,,,,,,,,,,,,,,,"Back lại màn Customize webfront, click Accessories ở helptext
+
+",,"Open a new tab dẫn đến phần setting Accessories ở Boost Upsell app
+
+",50
+,,,,,,,,,,,,,,,,"Đổi data source section 2 thành không phải Product
+
+",,"Hiển thị block Accessories với missing data    
+- default: <https://imgur.com/lD4cwkk>    
+- selected/hover: <https://imgur.com/OsMjvSI>
+
+",50
+,,,,,,,,,,,,,,,,"view ngoài SF
+
+",,"Không hiển thị
+
+",50
+,,,,,,,,,,,,,,,,"Tại section 3, add block Accessories 
+
+",,"Hiển thị block Accessories với empty data:    
+- default: https://imgur.com/0KaH7Gu    
+- selected/hover: https://imgur.com/c69KHCN
+
+",50
+,,,,,,,,,,,,,,,,"view ngoài SF
+
+",,"Không hiển thị
+
+",50
+82456,1591,SB_WEB_BUILDER_LBA_BACS_02,Accessories\\_Check setting data ở tab style của block Accessories,0,,"Check setting data ở tab style của block Accessories
+
+","1. Store's information:    
+
+- Shop: https://au-ne-accessories.onshopbase.com/
+
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5    
+
+3. Create offer Accsessories trong app upsell.    
+
+Nhập:    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1
+
+",1,0,0,0,2,45,,0,"Tại section 2, click add block
+
+",,"Hiển thị list block ở Insert Panel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Accessories
+
+",,"Hiển thị block Accessories ở section
+
+",50
+,,,,,,,,,,,,,,,,"Setting data cho block Accessories tại tab style và tab setting
+
+","*Tab style:    
+
+- Content align: Right    
+
+- Shape: Rounded    
+
+- Align: Center    
+
+- Width: 500px    
+
+- Background: color 4    
+
+- Border: none    
+
+- Opacity: 80    
+
+- Radius: 10    
+
+- Shadow: soft    
+
+- Padding: 10,20,10,10    
+
+- Margin: 20,20,20,20* Tab setting:    
+
+- Data source    
+
+- Heading: off    
+
+- Button action: Continue shopping 
+
+","Sidebar & WF: Hiển thị block Accessories với data:    
+
+- Content align: Right    
+
+- Shape: Rounded     
+
+- Align: Center    
+
+- Width: 500px    
+
+- Background: color 4    
+
+- Border: none    
+
+- Opacity: 80    
+
+- Radius: 10    
+
+- Shadow: soft    
+
+- Padding: 10,20,10,10    
+
+- Margin: 20,20,20,20
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save & Click button Preview
+
+",,"Tại section 2, hiển thị block Accessories với data:    
+
+- Content align: Right    
+
+- Shape: Rounded    
+
+- Align: Center    
+
+- Width: 500px    
+
+- Background: color 4    
+
+- Border: none    
+
+- Opacity: 80    
+
+- Radius: 10    
+
+- Shadow: soft    
+
+- Padding: 10,20,10,10    
+
+- Margin: 20,20,20,20
+
+",50
+82457,1591,SB_WEB_BUILDER_LBA_BACS_03,Accessories\\_Check hiển thị heading và content của block Accessories khi setting content align và Heading,0,,"Check hiển thị heading và content của block Accessories khi setting content align và Heading
+
+","1. Store's information:    
+
+- Shop: https://au-ne-accessories.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.     
+
+Nhập:     
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals     
+
+- Status = active    
+
+5. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1
+
+",1,0,0,0,3,45,,0,"Tại section 2, click add block
+
+",,"Hiển thị list block ở Insert Panel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Accessories
+
+",,"Hiển thị block Accessories ở section
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Setting, turn on Heading
+
+",,"Webfront: Hiển thị Offer's name của block Accessories: Suggested Accessories
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Style, set Content align = Left
+
+",,"Hiển thị block Accessories có Offer's name, text link View more products căn trái block, button Next/Back nằm bên phải của Offer's name <http://joxi.ru/xAeonyZuVb8Yqmc> 
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Style, set Content align = Center
+
+",,"Hiển thị block Accessories có Offer's name, text link View more products căn giữa block, Offer's name nằm giữa button Next/Back http://joxi.ru/DmBYQgKu6gkw7r
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Style, set Content align = Right
+
+",,"Hiển thị block Accessories có Offer's name, text link View more products căn phải block, button Next/Back nằm bên trái Offer's name http://joxi.ru/8AnlJa1cKo9z7m
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save và click button Preview
+
+",,"SF: Hiển thị offer's name của block và content align đã setting
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Setting, turn off Heading
+
+",,"Webfront: Không hiển thị Offer's name
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Style, set Content align = Left
+
+",,"Hiển thị block Accessories có text link View more products và button Next/Back căn trái block http://joxi.ru/5md9O1KTJaQ3R2
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Style, set Content align = Center
+
+",,"Hiển thị block Accessories có text link View more products và button Next/Back căn giữa block http://joxi.ru/KAxkvp0HwvG1v2
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Style, set Content align = Right
+
+",,"Hiển thị block Accessories có text link View more products và button Next/Back căn phải block http://joxi.ru/KAxkvp0HwvG1v2
+
+",50
+82458,1591,SB_WEB_BUILDER_LBA_BACS_04,Accessories\\_Check hiển thị shape của block Accessories khi setting shape,0,,"Check hiển thị shape của block Accessories khi setting shape
+
+","1. Store's information:    
+
+- Shop: https://au-ne-accessories.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = active    
+
+5. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1
+
+",1,0,0,0,4,45,,0,"Tại section 2, click add block
+
+",,"Hiển thị list block ở Insert Panel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Accessories
+
+",,"Hiển thị block Accessories ở section
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Style, setting shape = Rectangle
+
+",,"Webfront: Hiển thị block Accessories có:    
+
+- Option radius = 0    
+
+- Image radius = 0    
+
+- Button radius = 0    
+
+http://joxi.ru/l2Zq5KzfVRyRam
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save và click button Preview
+
+",,"Hiển thị block Accessories có:    
+
+- Option radius = 0    
+
+- Image radius = 0    
+
+- Button radius = 0    
+
+http://joxi.ru/l2Zq5KzfVRyRam
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Style, setting shape =Rounded
+
+",,"Webfront: Hiển thị block Accessories có:    
+
+- Option radius = 12    
+
+- Image radius = 8    
+
+- Button radius = 6    
+
+http://joxi.ru/eAOOXE8TG6K6nA
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save và click button Preview
+
+",,"Hiển thị block Accessories có:    
+
+- Option radius = 12    
+
+- Image radius = 8    
+
+- Button radius = 6    
+
+http://joxi.ru/eAOOXE8TG6K6nA
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Style, setting shape =Pill
+
+",,"Webfront: Hiển thị block Accessories có:    
+
+- Option radius = 43    
+
+- Image radius = 36    
+
+- Button radius = 16    
+
+http://joxi.ru/Dr8YXazuDJLJ9m
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save và click button Preview
+
+",,"Hiển thị block Accessories có:    
+
+- Option radius = 43    
+
+- Image radius = 36    
+
+- Button radius = 16    
+
+http://joxi.ru/Dr8YXazuDJLJ9m
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Style, setting shape =Pill và width của block < 260px
+
+","Width = 200px
+
+","Webfront: Hiển thị block Accessories có:    
+
+- Option radius = 24    
+
+- Image radius = 36    
+
+- Button radius = 16    
+
+http://joxi.ru/Grqabl8tbRlRer
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save và click button Preview
+
+",,"Hiển thị block Accessories có:    
+
+- Option radius = 24    
+
+- Image radius = 36    
+
+- Button radius = 16    
+
+http://joxi.ru/Grqabl8tbRlRer
+
+",50
+82459,1591,SB_WEB_BUILDER_LBA_BACS_05,Accessories\\_Check điều hướng khi click button Add product thuộc block Accessories,0,,"Check điều hướng khi click button Add product thuộc block Accessories
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = active    
+
+5. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1
+
+",1,0,0,0,5,45,,0,"Tại section 2, click add block
+
+",,"Hiển thị list block ở Insert Panel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Accessories
+
+",,"Hiển thị block Accessories ở section
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Setting, click Button Action
+
+",,"Hiển thị 3 dropdown list gồm có 3 options:    
+
+- Continue Shopping (default option)    
+
+- Go to Cart page    
+
+- Go to Checkout page
+
+",50
+,,,,,,,,,,,,,,,,"- Setting Button Action = Continue Shopping    
+
+- Click Button Save
+
+",,"Sidebar: hiển thị Button action = Continue Shopping
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add của recommend product trên webfront
+
+",,"Ko action được với button Add trên webfront
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, tại block Accessories với Offer 1, add Product 2
+
+",,"- Button Add chuyển sang Added    
+
+- Vẫn ở page hiện tại, không điều hướng đến page khác
+
+",50
+,,,,,,,,,,,,,,,,"- Setting Button Action = Go to Cart page    
+
+- Click Button Save
+
+",,"Sidebar: hiển thị Button action = Go to Cart page
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add của recommend product trên webfront
+
+",,"Ko action được với button Add trên webfront
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, tại block Accessories với Offer 1, add Product 2
+
+",,"- Button Add chuyển sang Added    
+
+- Điều hướng đến Cart page
+
+",50
+,,,,,,,,,,,,,,,,"- Setting Button Action = Go to Checkout page    
+
+- Click Button Save
+
+",,"Sidebar: hiển thị Button action = Go to Checkout page
+
+",50
+,,,,,,,,,,,,,,,,"Click button Add của recommend product trên webfront
+
+",,"Ko action được với button Add trên webfront
+
+",50
+,,,,,,,,,,,,,,,,"Ngoài SF, tại block Accessories với Offer 1, add Product 2
+
+",,"- Button Add chuyển sang Added    
+
+- Điều hướng đến Cart page
+
+",50
+82460,1591,SB_WEB_BUILDER_LBA_BACS_06,Accessories\\_Check hiển thị block Accessories khi thực hiện resize block trên màn webfront,0,,"Check hiển thị block Accessories khi thực hiện resize block trên màn webfront
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = active    
+
+5. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1
+
+",1,0,0,0,6,45,,0,"Tại section 2, click add block
+
+",,"Hiển thị list block ở Insert Panel
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Accessories
+
+",,"Hiển thị block Accessories ở section với recommend products đi theo data source
+
+",50
+,,,,,,,,,,,,,,,,"Resize block theo chiều dọc hoặc resize block ở góc
+
+",,"Không cho phép resize theo chiều dọc và góc
+
+",50
+,,,,,,,,,,,,,,,,"Resize block theo chiều ngang có width < 180px
+
+","170px
+
+","Sidebar: width của block = 170px    
+
+Webfront: Block Accessories scroll ngang content
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save and click button Preview after click button Add product 2
+
+",,"Hiển thị Block Accessories bi clip content có image, product name, button Add tràn ra bên ngoài width của block
+
+
+Chuyển button có text = Add sang Added
+
+",50
+,,,,,,,,,,,,,,,,"Resize block theo chiều ngang có width từ 180px đến 260px
+
+","230px
+
+","Sidebar: width của block = 230px    
+
+Webfront: Block Accessories có:    
+
+- Image inline với Product name     
+
+- Button có text = Add nằm bên dưới Image và Product name    
+
+http://joxi.ru/LmGWLgOHZgONNm
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save and click button Preview after click button Add product 2
+
+",,"Hiển thị  Block Accessories có:    
+
+- Image inline với Product name     
+
+- Button có text = Add nằm bên dưới Image và Product name    
+
+<http://joxi.ru/LmGWLgOHZgONNm>    
+
+    
+
+Chuyển button có text = Add sang Added
+
+",50
+,,,,,,,,,,,,,,,,"Resize block theo chiều ngang có width từ 261px đến 399px
+
+","350px
+
+","Sidebar: width của block = 350px    
+
+Webfront: Block Accessories có:    
+
+- Image inline với Product name và button    
+
+- Button có icon (+)    
+
+http://joxi.ru/J2bzRxdHMgneD2
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save and click button Preview after click button Add product 2
+
+",,"Hiển thị  Block Accessories có:    
+
+- Image inline với Product name và button    
+
+- Button có icon (+)    
+
+<http://joxi.ru/J2bzRxdHMgneD2>    
+
+  
+
+
+Chuyển button có icon = (+) sang (v)
+
+",50
+,,,,,,,,,,,,,,,,"Resize block theo chiều ngang có width >=400px
+
+","430px
+
+","Sidebar: width của block = 430px    
+
+Webfront: Block Accessories có:    
+
+- Image inline với Product name và button    
+
+- Button có text = Add
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save and click button Preview after click button Add product 2
+
+",,"Hiển thị  Block Accessories có:    
+
+- Image inline với Product name và button    
+
+- Button có text = Add
+
+
+Chuyển button có text = Add sang Added
+
+",50
+82462,1591,SB_WEB_BUILDER_LBA_BACS_08,Accessories\\_Check duplicate block Accessories,0,,"Check duplicate block Accessories
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = active    
+
+5. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1    
+
++ Đã add block Accessories vào section 2
+
+",1,0,0,0,8,45,,0,"Click block Accessories
+
+",,"Hiển thị Quickbar settings
+
+",50
+,,,,,,,,,,,,,,,,"Chọn duplicate
+
+",,"Web front hiển thị block Accessories mới giống các setting và nằm ngay dưới block vừa chọn 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save và click button Preview
+
+",,"SF hiển thị 2 Accessories block giống nhau, nằm sát nhau
+
+",50
+82463,1591,SB_WEB_BUILDER_LBA_BACS_09,Accessories\\_Check remove block Accessories trên quickbar,0,,"Check remove block Accessories trên quickbar
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = active    
+
+5. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1    
+
++ Đã add block Accessories vào section 2
+
+",1,0,0,0,9,45,,0,"Click block Accessories
+
+",,"Hiển thị Quickbar settings
+
+",50
+,,,,,,,,,,,,,,,,"Chọn remove
+
+",,"Web front: không hiển thị block Accessories tại section 2
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save và click button Preview
+
+",,"không hiển thị block Accessories tại section 2
+
+",50
+82464,1591,SB_WEB_BUILDER_LBA_BACS_10,Accessories\\_Check remove block Accessories trên sidebar,0,,"Check remove block Accessories trên sidebar
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = active    
+
+5. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1    
+
++ Đã add block Accessories vào section 2
+
+",1,0,0,0,10,45,,0,"Click block Accessories
+
+",,"Hiển thị setting của block Accessories bên sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click button Remove bên Sidebar
+
+",,"Web front: không hiển thị block Accessories tại section 2
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save và click button Preview
+
+",,"không hiển thị block Accessories tại section 2
+
+",50
+82465,1591,SB_WEB_BUILDER_LBA_BACS_11,Accessories\\_Check show recommend products của block Accessories,0,,"Check show recommend products của block Accessories
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals có 3 product, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = active    
+
+5. Create offer Accsessories 3 trong app upsell.    
+
+Nhập:    
+
+- Offer's name:Offer test    
+
+- Choose Target products = Specific products; Select product = Product 15    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = active    
+
+6. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column, đã add block Accessories ở mỗi section    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1    
+
++ Section 3 setting turn off page's data và có data source = product 15
+
+",1,0,0,0,11,45,,0,"Tại section 1
+
+",,"Chờ PM confirm là placeholder hay block
+
+",50
+,,,,,,,,,,,,,,,,"Tại section 2, check hiển thị recommend của block Accessories
+
+",,"Block Accessories ở section 2 gồm có     
+
++ Offer's message: Suggested Accessories    
+
++ Recommend products: Product 2,  product 3, product 4    
+
++ Text link View more products
+
+",50
+,,,,,,,,,,,,,,,,"Click button View more products
+
+",,"- Hiển thị full products của recommend products    
+
+- Text link: View less products
+
+",50
+,,,,,,,,,,,,,,,,"Click button View less products
+
+",,"- Hiển thị 3 recommend products: Product 2,  product 3, product 4    
+
+- Hiển thị text link: View more products
+
+",50
+,,,,,,,,,,,,,,,,"Tại section 3, check hiển thị recommend của block Accessories
+
+",,"Block Accessories ở section 2 gồm có     
+
++ Offer's message: Offer test    
+
++ Recommend products: Product thuộc New Arrivals    
+
++ Không hiển thị Text link View more products
+
+",50
+82466,1591,SB_WEB_BUILDER_LBA_BACS_12,Accessories\\_Check active offer,0,,"Check active offer
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals có 3 product, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = active    
+
+5. Create offer Accsessories 3 trong app upsell.    
+
+Nhập:    
+
+- Offer's name:Offer test    
+
+- Choose Target products = Specific products; Select product = Product 15    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = active    
+
+6. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column, đã add block Accessories ở mỗi section    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1    
+
++ Section 3 setting turn off page's data và có data source = product 15
+
+",1,0,0,0,12,45,,0,"Tại section 3, check target product có 1 offer
+
+","Product 15 có 1 offer
+
+","Block Accessories ở section 3 hiển thị 1 offer    
+
+- Không hiển thị button Next/Back    
+
+- Offer's message:Offer test    
+
+- Recommend products: product thuộc collection New Arrivals
+
+",50
+,,,,,,,,,,,,,,,,"Tại section 2, check target product có > 1 offer
+
+","Product 1 có 2 offer
+
+","Block Accessories ở section 2 hiển thị offer:    
+
+- Mặc định show offer được update gần nhất lên trước    
+
+- Offer's message: Best deal for you    
+
+- Recommend products: product thuộc New Arrivals    
+
+- Không hiển thị textlink: View more products    
+
+- Hiển thị button Next/Back    
+
+- Disable button Back, enable button Next
+
+",50
+82467,1591,SB_WEB_BUILDER_LBA_BACS_13,Accessories\\_Check inactive offer,0,,"Check inactive offer
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals có 3 product, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = deactive    
+
+5. Create offer Accsessories 3 trong app upsell.    
+
+Nhập:    
+
+- Offer's name:Offer test    
+
+- Choose Target products = Specific products; Select product = Product 15    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Status = inactive    
+
+6. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column, đã add block Accessories ở mỗi section    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1    
+
++ Section 3 setting turn off page's data và có data source = product 15
+
+",1,0,0,0,13,45,,0,"Tại section 3, check target product có 1 offer
+
+","Product 15 có 1 offer
+
+","Không hiển thị block Accessories tại section 3 vì offer có status = inactive
+
+",50
+,,,,,,,,,,,,,,,,"Tại section 2, check target product có > 1 offer
+
+","Product 1 có 2 offer
+
+","Block Accessories ở section 2 hiển thị 1 offer có status = active, không hiển thị offer có status = inactive    
+
+- Offer's message: Suggested Accessories    
+
+- Recommend products: Product 2, product 3, Product 4    
+
+- Hiển thị textlink: View more products    
+
+- Không hiển thị button Next/Back
+
+",50
+82468,1591,SB_WEB_BUILDER_LBA_BACS_14,Accessories\\_Check hiển thị offer có chứa product bị out of stock,0,,"Check hiển thị offer có chứa product bị out of stock
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals có 3 product, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 15    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Product 5 bị out of stock    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 15    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Collection New Arrivals có all products bị out of stock    
+
+- Status = active    
+
+5. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column, đã add block Accessories ở mỗi section    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1    
+
++ Section 3 setting turn off page's data và có data source = product 15
+
+",1,0,0,0,14,45,,0,"Tại section 3, check offer có 1 số product bị out of stock
+
+","Product 5 bị out of stock
+
+","- Hiển thị offer 1 của block Accessories    
+
++ Không hiển thị product 5    
+
++ Recommend product: product 2, product 3, product 4
+
+",50
+,,,,,,,,,,,,,,,,"Tại section 3, check offer có tất cả product bị out of stock
+
+",,"Không hiển thị offer 2 của product 15
+
+",50
+82469,1591,SB_WEB_BUILDER_LBA_BACS_15,Accessories\\_Check hiển thị offer có chứa product bị xóa,0,,"Check hiển thị offer có chứa product bị xóa
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals có 3 product, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 15    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Product 5 bị xóa    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 15    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Collection New Arrivals có all products bị xóa    
+
+- Status = active    
+
+5. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column, đã add block Accessories ở mỗi section    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1    
+
++ Section 3 setting turn off page's data và có data source = product 15
+
+",1,0,0,0,15,45,,0,"Tại section 3, check offer có 1 số product bị xóa
+
+","Product 5 bị xóa
+
+","- Hiển thị offer 1 của block Accessories    
+
++ Không hiển thị product 5    
+
++ Recommend product: product 2, product 3, product 4    
+
+- Không hiển thị offer 2 của block Accessories
+
+",50
+,,,,,,,,,,,,,,,,"Tại section 3, check offer có tất cả product bị xóa
+
+",,"Không hiển thị offer 2 của product 15
+
+",50
+82470,1591,SB_WEB_BUILDER_LBA_BACS_16,Accessories\\_Check hiển thị offer có chứa product bị unlisting,0,,"Check hiển thị offer có chứa product bị xóa
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5, collection New Arrivals có 3 product, product ko có > 1 variant, ko có custom option    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 15    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Product 5 bị unlisting    
+
+- Status = active    
+
+4. Create offer Accsessories 2 trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Best deal for you    
+
+- Choose Target products = Specific products; Select product = Product 15    
+
+- Choose Recommend products = Specific collections; Select collections = New Arrivals    
+
+- Collection New Arrivals có all products bị unlisting    
+
+- Status = active    
+
+5. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column, đã add block Accessories ở mỗi section    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1    
+
++ Section 3 setting turn off page's data và có data source = product 15
+
+",1,0,0,0,16,45,,0,"Tại section 3, check offer có 1 số product bị unlisting
+
+","Product 5 bị unlisting
+
+","- Hiển thị offer 1 của block Accessories    
+
++ Vẫn hiển thị product 5    
+
++ Recommend product: product 2, product 3, product 4    
+
+- Hiển thị offer 2 của block Accessories    
+
++ Có thanh navigation
+
+",50
+82473,1591,SB_WEB_BUILDER_LBA_BACS_19,Accessories\\_Check hiển thị block Accessories khi turn off App Upsell,0,,"Check hiển thị block Accessories khi turn off App Upsell
+
+","1. Store's information:    
+
+- Shop: https://au-wsb-sections.onshopbase.com/    
+
+- Account: shopbase@beeketing.net    
+
+- Pass: Q(f!3Kx+6n;?Us%F    
+
+2. Store có product 1, product 2, product 3, product 4, product 5    
+
+3. Create offer Accsessories 1  trong app upsell.    
+
+Nhập:    
+
+- Offer's name: Suggested Accessories    
+
+- Choose Target products = Specific products; Select product = Product 1    
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5    
+
+- Status = active    
+
+4. Shop active theme Criadora    
+
+- Customize theme Criadora    
+
+- Theme có 2 section gồm có 1 row, 1 column    
+
++ Section 1 setting turn on page's data    
+
++ Section 2 setting turn off page's data và có data source = product 1
+
+",1,0,0,0,19,45,,0,"Tại section 2, click add block
+
+",,"Không hiển thị list block ở Insert Panel
+
+",50
+82474,1591,SB_WEB_BUILDER_LBA_BACS_20,Accessories\\_Check hiển thị style của block Accessories khi thay đổi website style,0,,"Check hiển thị style của block Accessories khi thay đổi website style
+
+","1. Store's information:  
+
+
+- Shop: https://au-wsb-sections.onshopbase.com/  
+
+
+- Account: shopbase@beeketing.net  
+
+
+- Pass: Q(f!3Kx+6n;?Us%F  
+
+
+2. Store có product 1, product 2, product 3, product 4, product 5  
+
+
+3. Create offer Accsessories 1  trong app upsell.  
+
+
+Nhập:  
+
+
+- Offer's name: Suggested Accessories  
+
+
+- Choose Target products = Specific products; Select product = Product 1  
+
+
+- Choose Recommend products = Specific products; Select product = Product 2,  product 3, product 4, product 5  
+
+
+- Status = active  
+
+
+4. Shop active theme Criadora  
+
+
+- Customize theme Criadora  
+
+
+- Theme có 2 section gồm có 1 row, 1 column  
+
+
++ Section 1 setting turn on page's data  
+
+
++ Section 2 setting turn off page's data và có data source = product 1  
+
+
+5. Đã add block Accessories vào section 2  
+
+
+6. Website style: setting Page turn on Overide site style
+
+",1,0,0,0,20,45,,0,"Tại Website style, setting font và color cho page
+
+","- Setting Color library = A Fresh Platter  
+
+
+- Setting Font library: Prata & Ubanist  
+
+
+- Setting Button: secondary:  
+
+
++ Font: Paragraph 2  
+
+
++ Text color: Color 4  
+
+
++ Shape: Rounded  
+
+
++ Size: Medium   
+
+
++ Background: color 3  
+
+
++ Border: thickness = S
+
+","Ở webfront, block Accessories hiển thị style ăn theo website stye:  
+
+
++ Heading: H4, color 5 trong bộ font, color đã chọn  
+
+
++ Product name: P3, clor 5 trong bộ font, color đã chọn  
+
+
++ Price: P3 Bold, Color 4 trong bộ font, color đã chọn  
+
+
++ Button: bộ setting button ăn theo bộ setting của secondary button đã set  
+
+
++ Divider: giữ nguyên màu #000(6%) đã set default
+
+",50
+,,,,,,,,,,,,,,,,"Click button preview & click button Save
+
+",,"Ngoài SF, block Accessories hiển thị style ăn theo website stye:  
+
+
++ Heading: H4, color 5 trong bộ font, color đã chọn  
+
+
++ Product name: P3, clor 5 trong bộ font, color đã chọn  
+
+
++ Price: P3 Bold, Color 4 trong bộ font, color đã chọn  
+
+
++ Button: bộ setting button ăn theo bộ setting của secondary button đã set  
+
+
++ Divider: giữ nguyên màu #000(6%) đã set default
+
+",50

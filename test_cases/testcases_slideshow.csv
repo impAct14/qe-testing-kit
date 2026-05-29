@@ -1,0 +1,58 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify default block Slideshow rendering,,,Verify default block Slideshow rendering,Blank section is available,,,,,,,,,"1. Drag and drop block Slideshow to blank section
+2. Observe default state in Design tab
+3. Observe default state in Content tab",,Layout: Full; Slide Nav: ON; Arrows: ON; Loop: ON; Autoplay: OFF. Có 3 slide mặc định.,
+,,,Verify Carousel Controls (Slide Nav & Arrows),,,Verify Carousel Controls (Slide Nav & Arrows),Block Slideshow added,,,,,,,,,"1. Go to Design tab -> Layout section
+2. Toggle OFF 'Slide Nav' -> Preview
+3. Toggle OFF 'Arrows' -> Preview
+4. Toggle ON both -> Preview",Slide Nav: OFF; Arrows: OFF,"- Khi OFF Slide Nav: Không hiển thị các chấm tròn pagination.
+- Khi OFF Arrows: Không hiển thị nút mũi tên chuyển slide.
+- Khi ON: Hiển thị đầy đủ cả hai.",
+,,,Verify Carousel Loop functionality,,,Verify Carousel Loop functionality,Block Slideshow with 3 slides,,,,,,,,,"1. Go to Design tab -> Layout section -> Toggle ON 'Loop'
+2. Go to slide cuối cùng -> Click mũi tên 'Next'
+3. Toggle OFF 'Loop'
+4. Go to slide cuối cùng -> Observe mũi tên 'Next'",Loop: ON/OFF,"- Loop ON: Click Next ở slide cuối sẽ quay về slide 1.
+- Loop OFF: Ở slide cuối mũi tên Next bị ẩn hoặc disabled.",
+,,,Verify Exception: Partial View restriction,,,Verify Exception: Partial View restriction,Block Slideshow added,,,,,,,,,"1. Layout: Full -> Toggle ON 'Show items partially' -> Observe on Desktop
+2. Switch to Mobile view -> Observe
+3. Switch Layout to 'Split' (Desktop) -> Observe",Show items partially: ON,"- Desktop Full: Hiển thị một phần slide trước/sau.
+- Mobile hoặc Layout Split: Tính năng tự động bị vô hiệu hóa (không hiển thị partial view).",
+,,,Verify Mobile Image Override (Image Mode),,,Verify Mobile Image Override (Image Mode),Slideshow has Image background,,,,,,,,,"1. Select Slide 1 -> Upload Desktop Image
+2. Upload a different image for 'Mobile Image'
+3. Switch between Desktop and Mobile preview",Desktop Image vs Mobile Image,"- Desktop hiển thị ảnh Desktop.
+- Mobile hiển thị đúng ảnh Mobile đã upload. Các settings Size/Position/Overlay được kế thừa nếu không chỉnh riêng.",
+,,,Verify Exception: Video to Image fallback on Mobile,,,Verify Exception: Video to Image fallback on Mobile,Slideshow has Video background,,,,,,,,,"1. Select Slide 2 -> Set Video URL (Youtube)
+2. Upload an image for 'Mobile Image Video'
+3. Switch to Mobile view
+4. Observe HTML/Source code on Mobile",Video URL + Mobile Image,"- Desktop: Chạy background video.
+- Mobile: Background mode tự động chuyển sang 'Image' và hiển thị ảnh fallback. Không load video để tiết kiệm tài nguyên mobile.",
+,,,Verify Autoplay & Pause on Hover,,,Verify Autoplay & Pause on Hover,Block Slideshow added,,,,,,,,,"1. Go to Content tab -> Toggle ON 'Autoplay'
+2. Set Delay = 2s
+3. Preview -> Hover mouse on slide
+4. Move mouse out",Delay: 2s; Pause on hover: ON,"- Slide tự động chuyển sau mỗi 2s.
+- Khi hover: Slide dừng chuyển động.
+- Khi move out: Slide tiếp tục tự động chạy.",
+,,,Verify Content Filled Color & Position,,,Verify Content Filled Color & Position,Layout: Full,,,,,,,,,"1. Go to Design tab -> Content section
+2. Change 'Filled color' (với opacity)
+3. Change 'Position' to 'Top - Left'",Filled color: #000000 (50%); Position: Top-Left,"- Phần nền bao quanh text (Heading/Description) hiển thị màu đã chọn.
+- Toàn bộ khối nội dung (Text + Button) di chuyển lên góc trên bên trái slide.",
+,,,Verify Widget Action: Open Link on Media/Button,,,Verify Widget Action: Open Link on Media/Button,Block Slideshow added,,,,,,,,,"1. Edit Slide 1 -> Set Action 'Open a link' cho Media
+2. Edit Button 1 -> Set Action 'Go to page' (Cart)
+3. Preview -> Click vào ảnh và Button",Link: https://google.com; Page: Cart,"- Click vào ảnh: Mở tab mới dẫn đến Google.
+- Click vào Button: Chuyển hướng đến trang giỏ hàng.",
+,,,Verify Slide Management (Add/Dup/Del/Sort),,,Verify Slide Management (Add/Dup/Del/Sort),Block Slideshow added,,,,,,,,,"1. Click 'Add slide' (đến khi có 8 slide)
+2. Click 'Duplicate' slide 1
+3. Click 'Delete' slide 2
+4. Drag & drop slide 3 lên vị trí 1",Limit: 8 slides,"- Thêm slide thành công đến giới hạn (8).
+- Duplicate tạo bản sao chính xác.
+- Delete xóa đúng slide.
+- Sort thay đổi thứ tự hiển thị trên cả sidebar và preview.",
+,,,Verify Responsive Width logic (px/%),,,Verify Responsive Width logic (px/%),Block Slideshow added,,,,,,,,,"1. Design tab -> Common -> Set Width = 50%
+2. Set Width = 400px
+3. Observe on small screen (< 500px)",Width: 50% / 400px,"- Hiển thị đúng kích thước theo %.
+- Khi màn hình nhỏ < 500px: Code kích hoạt class 'slideshow-layout-small', slide tự động giãn rộng (thường là 80-100%) để đảm bảo nội dung dễ đọc.",
+,,,Verify Tag HTML (SEO & Semantics),,,Verify Tag HTML (SEO & Semantics),Preview mode,,,,,,,,,"1. Inspect Heading
+2. Inspect Sub-heading
+3. Inspect Description",,"- Heading: Thẻ <h2>
+- Sub-heading: Thẻ <h3>
+- Description: Thẻ <p>",

@@ -1,0 +1,2085 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+97157,1709,SB_WEB_BUILDER_LB_BRC_21,Repeated content\\\_Verify giao diện layout Carousel cũ,1,343,"Repeated content\\_Check block Repeated content trên desktop với setting layout = Slide
+
+","1. Shop:   
+ - Production: auto-block-wb.onshopbase.com (front-qe-1@beeketing.net / Front@123)   
+ - Production test: auto-block-wb-prodtest.onshopbase.com   
+ - Dev: auto-block-wb.myshopbase.net  
+2. Trong WB, ở trang Home có sẵn 2 block [Repeated content] với:  
+- Block 1: fill sẵn data block Heading ở trong. Block có layout = Carousel, Toggle Dots: turn on, Turn on Arrows, các setting khác giữ nguyên default  
+- Block 2: fill sẵn data block Paragraph ở trong. Block có layout = Carousel, Toggle Dots: turn off, Turn off Arrows, các setting khác giữ nguyên default
+
+",1,0,0,0,1,307,,0,"Tại web builder, click vào block Repeated content 1 và 2 trên webfront
+
+",,"- Sidebar: Show popup Layout với giao diện như design: https://prnt.sc/CsDOnqcUbH8r Trong đó:  
++ 3 field Arrow, Slide nav, Loop được sắp xếp theo thứ tự như ảnh design  
++ Field Dots được đổi tên thành Slide nav  
++ Field Item Per Row đổi tên thành Item Per Slide  
++ Turn on: Loop  
++ Block Repeated content 1: field Arrows = On edge  
++ Block Repeated content 2: field Arrows = None  
+- Ở Webfront, block hiển thị như setting
+
+",50
+,,,,,,,,,,,,,,,,"Edit data các field Arrows, Slide nav, Loop:  
+- Block Repeated content 1:   
++ Arrows: Inside  
++ Slide nav: Off  
++ Loop: Off  
+- Block Repeated content 2:  
++ Arrows: Outside  
++ Slide nav: On  
++ Loop: On
+
+",,"Ở webfront, block [Repeated content] 1 và 2 hiển thị như setting
+
+",50
+,,,,,,,,,,,,,,,,"Click Save -> open ngoài SF
+
+",,"Ngoài SF, Block 1 và 2 hiển thị như trong WB
+
+",50
+86177,1709,SB_WEB_BUILDER_LB_BRC_01,Check việc add block Repeated content vào preview,0,,"Check việc add block Repeated content vào preview
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+- Account: front-qe-1@beeketing.net/ Front@123    
+- Ở Homepage có:    
++ Section 1 có sẵn 1 block Repeated content với data là 4 items có chứa block Image    
++ Section 2 có blank section    
++ Section 3 có blank section    
+Ảnh settings của Repeated content ở sidebar: https://prnt.sc/IJkePDemiUy2
+
+",1,0,0,0,1,30,,0,"Click ""+"" icon trên Navigation bar
+
+",,"Mở category Basics trên insert panel:    
+- Block Repeated content nằm trong categories Layout http://joxi.ru/LmGWLgOHZG3PLm
+
+",50
+,,,,,,,,,,,,,,,,"Ở section 1, kéo thả block Repeated content vào 1 vị trí trên preview (nằm ngoài 1 block Container, Tabs, Accordion)
+
+",,"- Hiển thị ghost của block khi kéo thả http://joxi.ru/n2YJQLpc0ag4WA    
+- Hiển thị placeholder tại vị trí   
+- Thả block và đúng vị trí placeholder
+
+",50
+,,,,,,,,,,,,,,,,"Ở section 2, kéo thả block Repeated content vào trong 1 Container
+
+",,"- Hiển thị ghost của block khi kéo thả http://joxi.ru/n2YJQLpc0ag4WA    
+- Hiển thị placeholder   
+- Thả block và đúng vị trí placeholder 
+
+",50
+,,,,,,,,,,,,,,,,"Ở section 1, kéo thả Repeated content vào Item 1 thuộc block Tabs/ Accoridon
+
+",,"- Hiển thị ghost của block khi kéo thả http://joxi.ru/n2YJQLpc0ag4WA    
+- Hiển thị placeholder  
+- Thả block và đúng vị trí placeholder 
+
+",50
+,,,,,,,,,,,,,,,,"Ở section 2, hover vào blank section -> click button Add block
+
+",,"Mở category Basics trên insert panel:    
+- Block Repeated content nằm trong categories Layout http://joxi.ru/LmGWLgOHZG3PLm
+
+",50
+,,,,,,,,,,,,,,,,"Chọn block Repeated content
+
+",,"Hiển thị block Repeated content nằm trong section    
+Ở sidebar: hiển thị data default của block gồm 2 tab: Content và Design    
+- Tab Content: gồm có 4 items và button Add item    
+- Tab Design:     
++ Layout: Grid; Item per row: 4; Align: Center; Spacing: 24    
++ Align: Center    
++ Width: 100%    
++ Height: 160px    
++ Background: None    
++ Border: None    
++ Opacity: 0    
++ Radius: 0    
++ Shadow: None    
++ Padding: 0,0,0,0    
++ Margin: 0,0,0,0    
+- Ở webfront: hiển thị style default của item:    
++ 4 item có width, height bằng nhau    
++ Background default = #F7F8F8    
++ Border =  #ACB5B9, 1px, dash
+
+",50
+,,,,,,,,,,,,,,,,"Click icon Mobile nằm ở Navigation bar http://joxi.ru/brRx1gqH8Djbk2
+
+",,"Ở mobile: hiển thị 2 item per row với spacing default = 16px
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click button Preview để check hiển thị ngoài SF
+
+",,"Ngoài SF, hiển thị block Repeated content với data rỗng, ko hiển thị item trong block
+
+",50
+,,,,,,,,,,,,,,,,"Ở section 3, kéo thả block Repeated Content vào container
+
+",,"- Hiển thị block Repeated content có width container = 300px    
+- Hiển thị 3 items có min width mỗi item default= 80px và 12px padding
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click button Preview để check hiển thị ngoài SF
+
+",,"Ngoài SF, hiển thị block Repeated content với data rỗng, ko hiển thị item trong block
+
+",50
+86178,1709,SB_WEB_BUILDER_LB_BRC_02,Check các action với block Repeated content,0,,"Check các action với block Repeated content
+
+","- Shop: au-block-repeated-content.myshopbase.net  
+- Account: front-qe-1@beeketing.net/ Front@123  
+- Ở Homepage, setting:  
++ Section 1: Add block Repeated Content 1 và set position = auto  
++ Section 2: Add block Repeated Content 2 và set position = manual và có 1 block bất kì (""Block A"") ở vị trí manual đè lên block Repeated content 2  
+- Mỗi block Repeated content có 4 items, mỗi item chứa 1 block Image và 1 block Heading  
+https://prnt.sc/IJkePDemiUy2
+
+",1,0,0,0,2,238,,0,"Ở webfront, click vào block Repeated content
+
+",,"Hiển thị Quickbar settings với các option:  Move up, Move down, Duplicate, Save as template, Remove
+
+",50
+,,,,,,,,,,,,,,,,"Click Settings trên Quickbar
+
+",,"Mở tab Settings ở Sidebar, hiển thị tab Content http://joxi.ru/823YaWGuwYPqWr
+
+",50
+,,,,,,,,,,,,,,,,"Click Move up/Move down trên Quickbar của block Repeated Content 1
+
+",,"Disable option Move up/ Move down
+
+",50
+,,,,,,,,,,,,,,,,"Click Move up/Move down trên Quickbar của block Repeated Content 2
+
+",,"- Enable option Move up/Move down trên Quickbar  
+- Hiển thị block Repeated Content 2 ở bên trên/dưới block ""Block A""
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click button Preview để check hiển thị ngoài SF
+
+",,"Hiển thị block Repeated Content 2 nằm ở bên trên/dưới block ""Block A""
+
+",50
+,,,,,,,,,,,,,,,,"Click Duplicate option trên Quickbar trên block Repeated Content 1
+
+",,"- Duplicate 1 block tab mới ở bên dưới block Repeated Content 1  
+- Block mới có data giống với block Repeated Content 1
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click button Preview để check hiển thị ngoài SF
+
+",,"Hiển thị block Repeated Content nằm ngay bên dưới Repeated Content 1 có data giống hệt với block Repeated Content 1
+
+",50
+,,,,,,,,,,,,,,,,"Click Hide option trên Quickbar trên block Repeated Content 1
+
+",,"- Ẩn block khỏi preview và SF  
+- Trên Sidebar vẫn hiển thị block ở dạng Hide
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click button Preview để check hiển thị ngoài SF
+
+",,"Không hiển thị block Repeated content 1 ở ngoài SF
+
+",50
+,,,,,,,,,,,,,,,,"Click Show block Repeated Content 1 trên Sidebar
+
+",,"- Block trên sidebar hiển thị ở dạng Show  
+- Hiển thị block Repeated Content 1 trên preview và SF
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click button Preview để check hiển thị ngoài SF
+
+",,"Hiển thị block Repeated content 1 ngoài SF
+
+",50
+,,,,,,,,,,,,,,,,"Click Save as template option trên Quickbar của block Repeated Content 1 và save block vào library
+
+",,"- Save block thành công  
+- Screenshot đúng của block
+
+",50
+,,,,,,,,,,,,,,,,"Click Delete option trên Quickbar của block Repeated Content 1
+
+",,"- Xoá block khỏi preview  
+- Xoá block khỏi Sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click button Preview để check hiển thị ngoài SF
+
+",,"Không hiển thị block Repeated content 1 ở ngoài SF
+
+",50
+86179,1709,SB_WEB_BUILDER_LB_BRC_03,Check resize block Repeated content (RC) đối với layout = Grid,0,,"Check resize block Repeated content (RC) đối với layout = Grid
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+- Account: front-qe-1@beeketing.net/ Front@123    
+- Page có 1 section:    
+- Section 1: có sẵn block RC có setting layout = Grid, lẻ 1 item    
++ Có 5 items, mỗi item chứa block Image    
++ Item per row = 4    
++ Align: Center    
++ Spacing: 24    
+    
+https://prnt.sc/IJkePDemiUy2
+
+",1,0,0,0,3,238,,0,"Tại section 1, click vào block RC
+
+",,"- Hightlight block ở trạng thái selected    
+- Chỉ cho phép resize width http://joxi.ru/brRx1gqH8p4702
+
+",50
+,,,,,,,,,,,,,,,,"- Resize block có tới 1 width nhất định nằm trong khoảng:    
+[80px*số item + spacing*(số item - 1)] < WIDTH< max width của container chứa block    
+(80px là min width của 1 item)
+
+","Resize block với width = 700px
+
+","- Width của Block = 700px    
+- Số lượng item của block giữ nguyên, ko bị cắt    
+- Giảm width của mỗi item = [width của block- spacing\*(số item -1)]/ số item = 157px    
+- Spacing giữ nguyên    
+- Width của block bên trong item thay đổi theo width của item
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click button Preview để check hiển thị ngoài SF
+
+",,"- Ở desktop:    
++ Width của block =700px    
++ Width của item = 157px    
+- Ở mobile:    
++ Width của block = 100% container chứa nó    
++ Width của item = width mặc định của item trên mobile
+
+",50
+,,,,,,,,,,,,,,,,"- Resize block tới width có WIDTH =    
+[80*số item + spacing*(số item -1)]     
+(min width của item = 80px) 
+
+","Width = 392px
+
+","- Width của Block  = 392px    
+- Số lượng item của block giữ nguyên, ko bị cắt    
+- Width của mỗi item = min width = 80px    
+- Spacing giữ nguyên    
+http://joxi.ru/YmE5WgluLkjJ6m    
+- Width của block bên trong item thay đổi theo width của item
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click button Preview để check hiển thị ngoài SF
+
+",,"- Ở desktop:    
++ Width của block =392px    
++ Width của item = 80px    
+- Ở mobile:    
++ Width của block = 100% container chứa nó    
++ Width của item = width mặc định của item trên mobile
+
+",50
+,,,,,,,,,,,,,,,,"Resize block có WIDTH <    
+[80*số item + spacing*(số item -1)]     
+(min width của item = 80px)  
+
+","Width = 350px
+
+","- Width của block = 350px    
+- Block bị cắt mất 1 phần item có width = 392px -350px = 42px    
+- Width của block bên trong item thay đổi theo width của item
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click button Preview để check hiển thị ngoài SF
+
+",,"- Ở desktop:    
++ Width của block =350px    
++ Width của item = 80px    
+- Ở mobile:    
++ Width của block = 350px    
++ Width của item =80px
+
+",50
+,,,,,,,,,,,,,,,,"Resize block < Min width = 80px
+
+",,"Không cho phép resize nữa
+
+",50
+,,,,,,,,,,,,,,,,,,"- Hightlight block ở trạng thái selected    
+- Chỉ cho phép resize width http://joxi.ru/Vm6YOKjuK9Xvjr    
+- Block RC có lẻ 1 item nằm ở hàng dưới
+
+",50
+97158,1709,SB_WEB_BUILDER_LB_BRC_22,Repeated content \\\_ Verify giao diện layout Carousel ở các block [Repeated content] mới,1,,"Repeated content \\_ Verify giao diện layout Carousel ở các block [Repeated content] mới
+
+","1. Shop:   
+
+ - Production: auto-block-wb.onshopbase.com (front-qe-1@beeketing.net / Front@123)   
+
+ - Production test: auto-block-wb-prodtest.onshopbase.com   
+
+ - Dev: auto-block-wb.myshopbase.net  
+
+2. Đang ở web builder của publish theme 
+
+",1,0,0,0,4,307,,0,"Tại WB, kéo block [Repeated content] vào trang Home
+
+",,"Trên web front, hiển thị block [Repeated content] có 4 items, hiển thị default như ảnh: https://prnt.sc/MdRAVsVttG0K
+
+",50
+,,,,,,,,,,,,,,,,"Trên webfront, add block Heading vào bên trong block -> Click tab [Design] -> Chọn Layout = Slide
+
+",,"- Sidebar: Show popup Layout với giao diện như design: https://prnt.sc/keTZen6XULgd Trong đó:  
+
++ 3 field Arrow, Slide nav, Loop được sắp xếp theo thứ tự như ảnh design  
+
++ Arrows = On edge  
+
++ Turn on: Slide nav (Field Dots đổi tên thành Slide nav)  
+
++ Turn on: Loop  
+
++ Turn off: Show partial  
+
+- Trên webfront, hiển thị như setting
+
+",50
+86180,1709,SB_WEB_BUILDER_LB_BRC_04,Check resize block Repeated content (RC) đối với layout = Carousel,0,,"Check resize block Repeated content (RC) đối với layout = Carousel
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+- Account: front-qe-1@beeketing.net/ Front@123    
+- Page có 1 section:    
+- Section 1: có sẵn block RC có setting layout = Carousel, lẻ 1 item    
++ Có 5 items, mỗi item chứa block Heading    
++ Item to show: 4    
++ Spacing: 24    
++ Autoplay: None    
++ Show partial: Off    
++ Arrow: On    
++ Dots: On    
+    
+https://prnt.sc/IJkePDemiUy2
+
+",1,0,0,0,4,238,,0,"Tại section 1, click vào block RC
+
+",,"- Hightlight block ở trạng thái selected    
+- Chỉ cho phép resize width http://joxi.ru/brRx1gqH8p4702
+
+",50
+,,,,,,,,,,,,,,,,"Resize block có     
+(min width của item *số lượng item + spacing*(số lượng item -1)) (min width của item = 80px) < WIDTH < max width của container chứa block
+
+","392 px < width < 1120px    
+Resize tới 700px
+
+","- Width của Block = 700px    
+- Số lượng item của block giữ nguyên, ko bị cắt    
+- Giảm width của mỗi item = [width của block- spacing\*(số lượng item -1)]/ số lượng item = 157px    
+- Spacing giữ nguyên    
+- Đồng bộ tất cả width của các item nằm trong block    
+- Width của block bên trong item thay đổi theo width của item
+
+",50
+,,,,,,,,,,,,,,,,"Resize block có WIDTH =    
+(min width của item *số lượng item + spacing*(số lượng item -1)) (min width của item = 80px) 
+
+","Width = 392px
+
+","- Width của Block  = 392px    
+- Số lượng item của block giữ nguyên, ko bị cắt    
+- Width của mỗi item = min width = 80px    
+- Spacing giữ nguyên    
+- Đồng bộ tất cả width của các item nằm trong block    
+- Width của block bên trong item thay đổi theo width của item
+
+",50
+,,,,,,,,,,,,,,,,"Resize block có WIDTH <    
+(min width của item *số lượng item + spacing*(số lượng item -1)) (min width của item = 80px) 
+
+","Width = 350px
+
+","- Width của block = 350px    
+- Block bị cắt mất 1 phần item có width = 392px -350px = 42px    
+- Đồng bộ tất cả width của các item nằm trong block    
+- Width của block bên trong item thay đổi theo width của item
+
+",50
+,,,,,,,,,,,,,,,,"Resize block < Min width = 80px
+
+",,"Không cho phép resize nữa
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+86181,1709,SB_WEB_BUILDER_LB_BRC_05,Check setting tab Content của block RC,0,,"Check setting tab Content của block RC
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+- Account: front-qe-1@beeketing.net/ Front@123    
+- Page có 2 section    
+- Section 1: có sẵn block RC có setting layout = Grid    
++ Có 4 items, mỗi item chứa block Image    
++ Item per row = 5    
++ Align: Center    
++ Spacing: 24    
+- Section 2: có sẵn block RC có setting layout = Carousel    
++ Có 4 items, mỗi item chứa block Heading    
++ Item to show: 4    
++ Spacing: 24    
++ Autoplay: None    
++ Show partial: Off    
++ Arrow: On    
++ Dots: On    
+    
+https://prnt.sc/IJkePDemiUy2
+
+",1,0,0,0,5,30,,0,"Tại section 1, click vào block RC
+
+",,"Hiển thị sidebar gồm 2 tab: Content và Design
+
+",50
+,,,,,,,,,,,,,,,,"Click vào tab Content
+
+",,"Hiển thị 4 item được sắp xếp theo thứ tự: Item 1, Item 2, Item 3, Item 4 http://joxi.ru/gmvX01Mi0D7oQA
+
+",50
+,,,,,,,,,,,,,,,,"Click vào tên Item
+
+","Click vào Item 1
+
+","- Select vào column con của item 1 ở WB  
+- Hiển thị settings column con chứa item 1
+
+",50
+,,,,,,,,,,,,,,,,"Click button Back
+
+",,"Quay về tab Content
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon Edit của Item
+
+","Edit Item 1
+
+","Access vào setting của Repeated item http://joxi.ru/1A5Y3LEuwYBLNA
+
+",50
+,,,,,,,,,,,,,,,,"Click button Back
+
+",,"Quay về tab Content
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon Drag của item, Drag and drop item
+
+","Drag item 1 sang item 3
+
+","- Sidebar: Thay đổi thứ tự sắp xếp: Item 3 -> Item 2 -> Item 1 -> Item 4    
+- Webfront:     
++ Hiển thị trạng thái drag and drop item đồng với thao tác bên sidebar    
++ Thay đổi thứ tự sắp xếp item giống bên sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon Delete của Item
+
+","Delete Item 1
+
+","- Sidebar: ko hiển thị item 1    
+- Webfront: Hiển thị    
++ Không hiển thị Item 1    
++ Số lượng item còn lại = 3    
++ Width của item = (width của block - spacing \* (số lượng item per row - 1))/ số lượng item per row
+
+",50
+,,,,,,,,,,,,,,,,"Tiếp tục delete các item còn lại
+
+",,"- Sidebar: Cho phép xóa item đến khi chỉ còn 1 item duy nhất thì ko hiển thị icon button Delete    
+- Webfront:     
++ Số lượng item trên webfront thay đổi đồng thời với số lượng item bên sidebar    
++ Width của item = (width của block - spacing \* (số lượng item per row - 1))/ số lượng item per row
+
+",50
+,,,,,,,,,,,,,,,,"Click Add item
+
+",,"- Sidebar: Hiển thị thêm 1 item ngay bên dưới item 1, được đánh số thứ tự là Item 2    
+- Webfront:     
++ Hiển thị item 2 nằm bên phải item 1    
++ Width của item = (width của block - spacing \* (số lượng item per row - 1))/ số lượng item per row
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện add item để số lượng item <= item per row
+
+","- Add thêm 1 item -> số lượng item hiện tại= 5
+
+","- Sidebar: Số lượng item = 5    
+- Webfront:    
++ Width của item = (width của block - spacing \* (số lượng item per row - 1))/ số lượng item per row
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện add item để số lượng item > item per row
+
+","- Add thêm 1 item -> số lượng item hiện tại = 6
+
+","- Sidebar: Số lượng item = 6    
+- Webfront:    
++ Block RC chia thành 2 row: row 1 có 5 item và row 2 có 1 item, căn giữa    
++ Width của item ở row 2 = width của mỗi item của row 1    
++ Width của item = (width của block - spacing \* (số lượng item per row - 1))/ số lượng item per row
+
+",50
+,,,,,,,,,,,,,,,,"Xóa 1 item ở row 1
+
+","Xóa item 2
+
+","- Sidebar: Số lượng item = 5    
+- Webfront:     
++ Số lượng item nằm trên 1 hàng, item nằm ở hàng 2 snap vào vị trí cuối cùng bên phải    
++ Không còn hàng thứ 2
+
+",50
+,,,,,,,,,,,,,,,,"Tại section 2, click vào block RC
+
+",,"Hiển thị sidebar gồm 2 tab: Content và Design
+
+",50
+,,,,,,,,,,,,,,,,"Click vào tab Content
+
+",,"Hiển thị 4 item được sắp xếp theo thứ tự: Item 1, Item 2, Item 3, Item 4 http://joxi.ru/gmvX01Mi0D7oQA
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện add item để số lượng item <= item to show
+
+","Add thêm 1 item để số lượng item = 5
+
+","- Sidebar: Số lượng item = 5    
+- Webfront:    
++ Width của item = (width của block - spacing \* (số lượng item per row - 1))/ số lượng item per row    
++ Tất cả item nằm trên 1 slide. ko có arrow, ko có dots
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện add item để số lượng item > item to show
+
+","Add thêm 2 item để số lượng item = 7
+
+","- Sidebar: Số lượng item = 7    
+- Webfront:    
++ Có 2 silde: Slide 1 gồm 5 item và slide 2 gồm 2 item    
++ Hiển thị arrow và 2 dots
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon Drag của item, Drag and drop item
+
+","Drag item 1 sang item 7
+
+","- Sidebar: Thay đổi thứ tự sắp xếp item    
+- Webfront:     
++ Chạy slide đến vị trí drop item 
+
+",50
+,,,,,,,,,,,,,,,,"Xóa 1 item ở slide 2
+
+",,"- Sidebar: Số lượng item = 6    
+- Webfront:    
++ Có 2 silde: Slide 1 gồm 5 item và slide 2 gồm 1 item    
++ Hiển thị arrow và 2 dots
+
+",50
+,,,,,,,,,,,,,,,,"Xóa 1 item ở slide 1
+
+",,"- Sidebar: Số lượng item = 5    
+- Webfront:    
++ Chỉ còn 1 slide    
++ Không hiển thị arrow và dots
+
+",50
+97159,1709,SB_WEB_BUILDER_LB_BRC_23,"Repeated content \\\_ Verify hiển thị Arrows, Slide nav, Loop ở các block khi số item được chọn > item per slide, turn on slide nav, turn on loop",1,,"Repeated content \\_ Verify hiển thị Arrows, Slide nav, Loop ở các block  khi số item được chọn > item per slide, turn on slide nav, turn on loop
+
+","1. Shop:   
+
+ - Production: auto-block-wb.onshopbase.com (front-qe-1@beeketing.net / Front@123)   
+
+ - Production test: auto-block-wb-prodtest.onshopbase.com   
+
+ - Dev: auto-block-wb.myshopbase.net  
+
+2. Ở WB, kéo sẵn block [Repeated content] đã chọn sẵn 4 block Paragraph được fill vào block Repeated content ở trang Home với setting block: Layout = Carousel, Item per slide = 3, turn on: Slide nav, turn on Loop 
+
+",1,0,0,0,6,307,,0,"Tại Webfront, click block [Repeated content] -> Tại Sidebar, click tab [Design] -> Click field Arrows
+
+",,"field Arrows hiển thị 5 value: None, Inside, On edge, Outside, Bottom
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon None
+
+",,"Hiển thị tooltip là None
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn None
+
+",,"- Ở sidebar, Hiển thị đúng trạng thái select icon None  
+
+- Ở Webfont, không hiển thị nút Arrows, Loop  
+
+   Hiển thị nút Slide nav đúng vị trí
+
+",50
+,,,,,,,,,,,,,,,,"Click Save -> open ngoài SF
+
+",,"Ngoài SF, không hiển thị nút Arrows, Loop  
+
+Hiển thị nút Slide nav đúng vị trí giống như WB
+
+",50
+,,,,,,,,,,,,,,,,"Back lại Dashboard, Click Arrows -> Hover vào icon Inside/On edge/ Outside/ Bottom (viết gộp để sử dụng vòng lặp ở đây và các step phía dưới)
+
+",,"Hiển thị tooltip là Inside/ On edge/ Outside/ Bottom
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn Inside/ On edge/ Outside/ Bottom
+
+",,"- Ở sidebar, Hiển thị đúng trạng thái select icon  
+
+Box Arrow hiển thị đúng tên + icon đã chọn  
+
+- Ở webfront, hiển thị đúng vị trí nút Arrows, Slide nav, Loop như settings với style như design  
+
+Link design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/YheKKb9uh4eDPdHAT2PSKk/%5B-WB-%5D-Blocks?type=design&node-id=64860-28574&mode=design&t=oYwF8ICkmVlo2Y1N-0
+
+",50
+,,,,,,,,,,,,,,,,"Click nút Save
+
+",,"Ngoài SF, hiển thị đúng vị trí nút Arrows, Slide nav, Loop như trong Webfont
+
+",50
+86182,1709,SB_WEB_BUILDER_LB_BRC_06,Check drag and drop item trên màn webfront,0,,"Check drag and drop item trên màn webfront
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+
+- Account: front-qe-1@beeketing.net/ Front@123    
+
+- Page có 2 section    
+
+- Section 1: có sẵn block RC có setting layout = Grid, lẻ 1 item    
+
++ Có 6 items, mỗi item chứa block Image    
+
++ Item per row = 5    
+
++ Align: Center    
+
++ Spacing: 24    
+
+- Section 2: có sẵn block RC có setting layout = Carousel, lẻ 2 item    
+
++ Có 6 items, mỗi item chứa block Heading    
+
++ Item to show: 4    
+
++ Spacing: 24    
+
++ Autoplay: None    
+
++ Show partial: Off    
+
++ Arrow: On    
+
++ Dots: On    
+
+    
+
+https://prnt.sc/IJkePDemiUy2
+
+",1,0,0,0,6,30,,0,"Ở sidebar, tại section 1, expand block RC
+
+",,"Hiển thị list item nằm bên trong block RC gồm có: Item 1, Item 2, Item 3, Item 4, Item 5, Item 6
+
+",50
+,,,,,,,,,,,,,,,,"Drag item sang vị trí khác trên cùng 1 hàng
+
+","Drag and drop item 1 sang item 4
+
+","- Sidebar: Hiển thị trạng thái drag qua các item    
+
+- Webfront: Hiển thị trạng thái drag qua từng item đồng thời với thao tác drag bên sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Drop item vào vị trí đã chọn
+
+","Drop item vào vị trí thứ 4
+
+","- Sidebar: sắp xếp lại thứ tự của các item: Item 2 -> Item 3 -> Item 4 -> Item 1 -> Item 5 -> Item 6    
+
+- Webfront:     
+
++ Thay đổi vị trí của item theo thứ tự Item 2 -> Item 3 -> Item 4 -> Item 1 -> Item 5 -> Item 6    
+
++ Content đi theo item
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block RC, chọn tab Content
+
+",,"List item hiện tại cũng thay đổi theo thứ tự: Item 2 -> Item 3 -> Item 4 -> Item 1 -> Item 5 -> Item 6
+
+",50
+,,,,,,,,,,,,,,,,"Click button Back
+
+",,"Hiển thị layer panel
+
+",50
+,,,,,,,,,,,,,,,,"Drag item sang vị trí khác hàng
+
+","Drag and drop item 2 sang item 6
+
+","- Sidebar: Hiển thị trạng thái drag qua các item    
+
+- Webfront:     
+
++ Hiển thị trạng thái drag item đồng thời với thao tác drag bên sidebar    
+
++ Đồng thời hiển thị block 6 snap vào vị trí cuối bên phải của hàng bên trên và block 2 xuống hàng bên dưới
+
+",50
+,,,,,,,,,,,,,,,,"Drop item vào vị trí đã chọn
+
+","Drop item vào vị trí của item 6
+
+","- Sidebar: sắp xếp lại thứ tự của các item: Item 3 -> Item 4 -> Item 5 -> Item 1 -> Item 6 -> Item 2    
+
+- Webfront:     
+
++ Thay đổi vị trí của item theo thứ tự: Item 3 -> Item 4 -> Item 5 -> Item 1 -> Item 6 -> Item 2    
+
++ Content đi theo item
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block RC, chọn tab Content
+
+",,"List item hiện tại cũng thay đổi theo thứ tự: Item 3 -> Item 4 -> Item 5 -> Item 1 -> Item 6 -> Item 2
+
+",50
+,,,,,,,,,,,,,,,,"Ở sidebar, tại section 2, expand block RC
+
+",,"Hiển thị list item nằm bên trong block RC gồm có: Item 1, Item 2, Item 3, Item 4, Item 5, Item 6
+
+",50
+,,,,,,,,,,,,,,,,"Drag item sang vị trí khác trên cùng slide
+
+","Drag and drop item 1 sang item 4
+
+","- Sidebar: Hiển thị trạng thái drag qua các item    
+
+- Webfront: Hiển thị trạng thái drag qua từng item đồng thời với thao tác drag bên sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Drop item vào vị trí đã chọn
+
+","Drop item vào vị trí thứ 4
+
+","- Sidebar: sắp xếp lại thứ tự của các item: Item 2 -> Item 3 -> Item 4 -> Item 1 -> Item 5 -> Item 6    
+
+- Webfront:     
+
++ Thay đổi vị trí của item theo thứ tự Item 2 -> Item 3 -> Item 4 -> Item 1 -> Item 5 -> Item 6    
+
++ Content đi theo item
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block RC, chọn tab Content
+
+",,"List item hiện tại cũng thay đổi theo thứ tự: Item 2 -> Item 3 -> Item 4 -> Item 1 -> Item 5 -> Item 6
+
+",50
+,,,,,,,,,,,,,,,,"Click button Back
+
+",,"Hiển thị layer panel
+
+",50
+,,,,,,,,,,,,,,,,"Drag item sang vị trí khác slide
+
+","Drag and drop item 2 sang item 6
+
+","- Sidebar: Hiển thị trạng thái drag qua các item    
+
+- Webfront:     
+
++ Hiển thị trạng thái drag item đồng thời với thao tác drag bên sidebar    
+
++ Khi drag đến item 4 thì tự động chuyển đến slide 2 và item 5 dịch chuyển sang slide 1, item 5 ko còn hiển thị ở slide 2    
+
++ Item 2 snap vào vị trí của item 6 và item 6 chuyển thành đứng đầu slide 2
+
+",50
+,,,,,,,,,,,,,,,,"Drop item vào vị trí đã chọn
+
+","Drop item vào vị trí của item 6
+
+","- Sidebar: sắp xếp lại thứ tự của các item: Item 3 -> Item 4 -> Item 5 -> Item 1 -> Item 6 -> Item 2    
+
+- Webfront:     
+
++ Thay đổi vị trí của item theo thứ tự: Item 3 -> Item 4 -> Item 5 -> Item 1 -> Item 6 -> Item 2    
+
++ Content đi theo item
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block RC, chọn tab Content
+
+",,"List item hiện tại cũng thay đổi theo thứ tự: Item 3 -> Item 4 -> Item 5 -> Item 1 -> Item 6 -> Item 2
+
+",50
+86183,1709,SB_WEB_BUILDER_LB_BRC_07,Check add item trên màn webfront,0,,"Check add item trên màn webfront
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+- Account: front-qe-1@beeketing.net/ Front@123    
+- Page có 2 section    
+- Section 1: có sẵn block RC có setting layout = Grid    
++ Có 4 items, mỗi item chứa block Image    
++ Item per row = 4   
++ Align: Center    
++ Spacing: 24    
+- Section 2: có sẵn block RC có setting layout = Carousel    
++ Có 4 items, mỗi item chứa block Heading    
++ Item to show: 6    
++ Spacing: 24    
++ Autoplay: None    
++ Show partial: Off    
++ Arrow: On    
++ Dots: On    
+    
+https://prnt.sc/IJkePDemiUy2
+
+",1,0,0,0,7,30,,0,"Ở section 1, click vào block RC
+
+",,"- Highlight block RC    
+- Hiển thị button Add item ở bên dưới http://joxi.ru/ZrJKaBxikONQpm    
+- Width của mỗi item hiện tại = (width của block - spacing \* (số lượng block hiện có - 1))/ số lượng item hiện có
+
+",50
+,,,,,,,,,,,,,,,,"Click Add item để số lượng item < item per row
+
+","Số lượng item = 4
+
+","- Sidebar: Hiển thị thêm 1 item ngay bên dưới item 3, được đánh số thứ tự là Item 4   
+- Webfront:     
++ Giữ nguyên trạng thái select vào block và thêm item mới    
++ Hiển thị item 4 nằm bên phải item 3    
++ Tăng số lượng item và giảm width của item    
++ Width của mỗi item hiện tại = (width của block - spacing \* (số lượng item hiện có - 1))/ số lượng item hiện có    
++ Item mới add có data về content và design giống với data của item gần nó nhất (item 3)
+
+",50
+,,,,,,,,,,,,,,,,"Click Add item để số lượng item = item per row
+
+","Số lượng item = 6
+
+","- Sidebar: Hiển thị thêm 1 item ngay bên dưới item 4, được đánh số thứ tự là Item 5    
+- Webfront:     
++ Giữ nguyên trạng thái select vào block và thêm item mới    
++ Hiển thị item 5 nằm bên phải item 4    
++ Tăng số lượng item và giảm width của item    
++ Width của mỗi item hiện tại = (width của block - spacing \* (số lượng item per row - 1))/ item per row    
++ Item mới add có data về content và design giống với data của item gần nó nhất (item 5)
+
+
+
+ 
+",50
+,,,,,,,,,,,,,,,,"Click Add item để số lượng item > item per row
+
+","Số lượng item = 7
+
+","- Sidebar: Số lượng item = 7    
+- Webfront:    
++ Giữ nguyên trạng thái select vào block và thêm item mới    
++ Block RC chia thành 2 row: row 1 có 6 item và row 2 có 1 item    
++ Width của item ở hàng 1 giữ nguyên    
++ Width của item hàng 2 = width của item hàng 1    
++ Width của mỗi item hiện tại = (width của block - spacing \* (số lượng item per row - 1))/ item per row  
+
+
+
+ 
+",50
+,,,,,,,,,,,,,,,,"Ở section 2, click vào block RC
+
+",,"- Highlight block RC    
+- Hiển thị button Add item ở bên dưới http://joxi.ru/ZrJKaBxikONQpm
+
+",50
+,,,,,,,,,,,,,,,,"Click Add item để số lượng item < item per row
+
+","Số lượng item = 5
+
+","- Sidebar: Hiển thị thêm 1 item ngay bên dưới item 4, được đánh số thứ tự là Item 5    
+- Webfront:     
++ Giữ nguyên trạng thái select vào block và thêm item mới    
++ Hiển thị item 5 nằm bên phải item 4    
++ Tăng số lượng item và giảm width của item    
++ Width của mỗi item hiện tại = (width của block - spacing \* (số lượng item per row - 1))/ item per row      
++ Item mới add có data về content và design giống với data của item gần nó nhất (item 4)    
++ Không hiển thị dots và arrow
+
+
+
+ 
+",50
+,,,,,,,,,,,,,,,,"Click Add item để số lượng item = item per row
+
+","Số lượng item = 6
+
+","- Sidebar: Hiển thị thêm 1 item ngay bên dưới item 4, được đánh số thứ tự là Item 5    
+- Webfront:     
++ Giữ nguyên trạng thái select vào block và thêm item mới    
++ Hiển thị item 5 nằm bên phải item 4    
++ Tăng số lượng item và giảm width của item    
++ Width của mỗi item hiện tại = (width của block - spacing \* (số lượng item per row - 1))/ item per row     
++ Item mới add có data về content và design giống với data của item gần nó nhất (item 5)    
++ Không hiển thị dots và arrow
+
+
+
+ 
+",50
+,,,,,,,,,,,,,,,,"Click Add item để số lượng item > item per row
+
+","Số lượng item = 7
+
+","- Sidebar: Số lượng item = 7    
+- Webfront:    
++ Giữ nguyên trạng thái select vào block, block slide sang vị trí mới và ko select vào item mới    
++ Xuất hiện dots, active vào dots ở slide 2    
++ Hiển thị arrows    
++ Block RC chia thành 2 slide: slide 1 có 6 item và slide 2 có 1 item http://joxi.ru/Rmzy0BjHVzdGQr    
++ Width của item ở slide 1 giữ nguyên    
++ Width của item ở slide 2 = width của item slide 1    
++ Width của mỗi item hiện tại = (width của block - spacing \* (số lượng item per row - 1))/ item per row  
+
+
+
+ 
+",50
+86184,1709,SB_WEB_BUILDER_LB_BRC_08,Check add block vào item,0,,"Check add block vào item
+
+","- Shop: au-block-repeated-content.myshopbase.net  
+
+
+- Account: front-qe-1@beeketing.net/ Front@123  
+
+
+- Page có 2 section  
+
+
+- Section 1: có sẵn block RC có setting layout = Grid có default data:  
+
+
++ Có 4 items rỗng  
+
+
++ Item per row:4  
+
+
++ Spacing: 24  
+
+
+- Section 2 chứa tất cả các block
+
+",1,0,0,0,8,30,,0,"Tại section 1, Hover vào item bất kì
+
+","Hover vào item 1
+
+","Hiển thị button Add block http://joxi.ru/L21BK5gtDpRwkA
+
+",50
+,,,,,,,,,,,,,,,,"Click vào button Add block
+
+",,"Hiển thị Insert Panel gồm những block được cho phép add vào item bao gồm  
+
+
+- Heading  
+
+
+- Paragraph  
+
+
+- Image  
+
+
+- Video  
+
+
+- Button  
+
+
+- Icon  
+
+
+- Divider  
+
+
+- Star rating http://joxi.ru/p27YnZpuZRKLXr
+
+",50
+,,,,,,,,,,,,,,,,"Chọn 1 block bất kì ở Insert panel Repeatable
+
+","- Heading  
+
+
+- Paragraph  
+
+
+- Image  
+
+
+- Video  
+
+
+- Button  
+
+
+- Icon  
+
+
+- Divider  
+
+
+- Star rating
+
+","- Hiển thị block ở tất cả các item thuộc block RC
+
+",50
+,,,,,,,,,,,,,,,,"Click icon button Insert ở Navigation bar
+
+",,"Hiển thị Insert Panel bao gồm tất cả block
+
+",50
+,,,,,,,,,,,,,,,,"Chọn 1 block bất kì được cho phép add vào Item, drag vào item 2
+
+","- Heading  
+
+
+- Paragraph  
+
+
+- Image  
+
+
+- Video  
+
+
+- Button  
+
+
+- Icon  
+
+
+- Divider  
+
+
+- Star rating
+
+","Hiển thị place holder
+
+",50
+,,,,,,,,,,,,,,,,"Drop block vào item 2
+
+",,"Hiển thị block ở tất cả các item thuộc block RC http://joxi.ru/Grqabl8tbj4xVr
+
+",50
+,,,,,,,,,,,,,,,,"Click icon button Insert ở Navigation bar
+
+",,"Hiển thị Insert Panel bao gồm tất cả block
+
+",50
+,,,,,,,,,,,,,,,,"Chọn 1 block bất kì ko được cho phép add vào item, drag vào item 3
+
+","Chọn block bất kì, không phải là block thuộc list dưới đây:  
+
+
+- Heading  
+
+
+- Paragraph  
+
+
+- Image  
+
+
+- Video  
+
+
+- Button  
+
+
+- Icon  
+
+
+- Divider  
+
+
+- Star rating
+
+","- Cursor chuyển sang status Not allowed  
+
+
+- Border của item đích chuyển sang màu đỏ  
+
+
+Hiển thị warning message ko cho phép add block vào item http://joxi.ru/L21BK5gtDpWaGA
+
+",50
+,,,,,,,,,,,,,,,,"Drop block
+
+",,"- Block biến mất  
+
+
+- Hiển thị toast message: Only some certain blocks can be dragged into Repeated content
+
+",50
+,,,,,,,,,,,,,,,,"Click icon button Insert ở Navigation bar
+
+",,"Hiển thị Insert Panel bao gồm tất cả block
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Category, chọn 1 template block, drag vào item 4
+
+",,"Hiển thị warning message ko cho phép add block vào item http://joxi.ru/8AnlJa1cKaz87m
+
+",50
+,,,,,,,,,,,,,,,,"Drop block
+
+",,"- Ko hiển thị block đã drop ở trong item
+
+",50
+,,,,,,,,,,,,,,,,"Drag block được cho phép add vào item từ section/ row/column khác vào item
+
+","- Heading  
+
+
+- Paragraph  
+
+
+- Image  
+
+
+- Video  
+
+
+- Button  
+
+
+- Icon  
+
+
+- Divider  
+
+
+- Star rating
+
+","- Hiển thị placeholder
+
+",50
+,,,,,,,,,,,,,,,,"Drop block vào item 2
+
+",,"Hiển thị block ở tất cả các item thuộc block RC http://joxi.ru/Grqabl8tbj4xVr
+
+",50
+,,,,,,,,,,,,,,,,"Drag block không được cho phép add vào item từ section/ row/column khác vào item
+
+","- Heading  
+
+
+- Paragraph  
+
+
+- Image  
+
+
+- Video  
+
+
+- Button  
+
+
+- Icon  
+
+
+- Divider  
+
+
+- Star rating
+
+","Hiển thị warning message ko cho phép add block vào item http://joxi.ru/8AnlJa1cKaz87m
+
+",50
+,,,,,,,,,,,,,,,,"Drop block
+
+",,"- Ko hiển thị block đã drop ở trong item
+
+",50
+,,,,,,,,,,,,,,,,"Drag block từ item này sang item khác trong cùng 1 block RC
+
+","Drag block từ item 1 sang item 2
+
+","- Không cho phép drag block từ item này sang item khác  
+
+
+- Giữ nguyên vị trí ghost của block  
+
+
+- Cursor hiển thị not allowed  
+
+
+- Item đích hiện border màu đỏ  
+
+
+http://joxi.ru/v29YxRbujnOYq2
+
+",50
+,,,,,,,,,,,,,,,,"Drop block
+
+",,"- Block quay về vị trí ban đầu   
+
+
+- Hiện toast message: You can not move block between repeated items
+
+",50
+86185,1709,SB_WEB_BUILDER_LB_BRC_09,Check layer của mỗi item ở Sidebar,0,,"Check layer của mỗi item ở Sidebar
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+
+- Account: front-qe-1@beeketing.net/ Front@123    
+
+- Đã add block RC vào blank section    
+
+- Block RC có 4 items, mỗi item chứa block Image nhưng có content khác nhau    
+
++ Item 1: Image 1    
+
++ Item 2: Image 2    
+
++ Item 3: Image 3    
+
++ Item 4: Image 4    
+
+- Mỗi item chứa 1 block Image    
+
+https://prnt.sc/IJkePDemiUy2
+
+",1,0,0,0,9,238,,0,"Ở sidebar, expand layer block RC
+
+",,"Hiển thị layer của block RC gồm các Item:    
+
+- Item 1    
+
+- Item 2    
+
+- Item 3    
+
+- Item 4
+
+",50
+,,,,,,,,,,,,,,,,"Click vào item 1
+
+",,"- Không có setting    
+
+- Hiển thị text `No&nbsp;customizable&nbsp;style&nbsp;available`
+
+",50
+,,,,,,,,,,,,,,,,"Click button Back ở Item 1
+
+",,"Expand layer của Item 1 có structure:    
+
+Item -> Row -> Column -> Block http://joxi.ru/krDQ6gafdk4dlm
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Row thuộc Item 1
+
+",,"Không hiển thị setting
+
+",50
+,,,,,,,,,,,,,,,,"Click button Back ở Row
+
+",,"Expand layer của Item 1 có structure:    
+
+Item -> Row -> Column -> Block http://joxi.ru/krDQ6gafdk4dlm
+
+",50
+,,,,,,,,,,,,,,,,"Click button Column thuộc Item 1
+
+",,"Hiển thị setting của Column http://joxi.ru/p27YnZpuZRNxYr
+
+",50
+86186,1709,SB_WEB_BUILDER_LB_BRC_10,Check breadcrumb của mỗi Item ở webfront,0,,"Check breadcrumb của mỗi Item ở webfront
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+
+- Account: front-qe-1@beeketing.net/ Front@123    
+
+- Đã add block RC vào blank section    
+
+- Block RC có 4 items, mỗi item chứa block Image nhưng có content khác nhau    
+
++ Item 1: Image 1    
+
++ Item 2: Image 2    
+
++ Item 3: Image 3    
+
++ Item 4: Image 4    
+
+- Mỗi item chứa 1 block Image
+
+",1,0,0,0,10,238,,0,"Ở webfront, click vào block thuộc Item
+
+","Click vào block Image thuộc Item 1
+
+","Block Image ở trạng thái selected
+
+",50
+,,,,,,,,,,,,,,,,"Click vào breadcrumb của block
+
+",,"Hiển thị breadcrum: Item -> Row -> Column -> Block
+
+",50
+,,,,,,,,,,,,,,,,"Select vào breadcrumb, chọn Column
+
+",,"Không hiển thị Quick bar setting
+
+",50
+,,,,,,,,,,,,,,,,"Select vào breadcrumb, chọn Row
+
+",,"Không hiển thị Quick bar setting
+
+",50
+,,,,,,,,,,,,,,,,"Select vào breadcrumb, chọn Item. Hover ra ngoài breadcrumb
+
+",,"Hiển thị quickbar của item với 2 option Move left/Move right
+
+",50
+86187,1709,SB_WEB_BUILDER_LB_BRC_11,Check sync data giữa các item khi setting data của column,0,,"Check sync data giữa các item khi setting data của column
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+
+- Account: front-qe-1@beeketing.net/ Front@123    
+
+- Đã add block RC vào blank section    
+
+- Block RC có 4 items, mỗi item chứa block Image nhưng có content khác nhau    
+
++ Item 1: Image 1    
+
++ Item 2: Image 2    
+
++ Item 3: Image 3    
+
++ Item 4: Image 4    
+
+- Mỗi item chứa:    
+
++ 1 block Image    
+
++ 1 block Heading    
+
++ 1 block Button    
+
+https://prnt.sc/IJkePDemiUy2
+
+",1,0,0,0,11,30,,0,"Click vào Item 1
+
+",,"Hiển thị default data của column:    
+
+- Layout: Direction = Vertical; Align = Top; Spacing = 0    
+
+- Clipping content: turn off    
+
+- Border: None    
+
+- Background: None    
+
+- Padding: 0,0,0,0
+
+",50
+,,,,,,,,,,,,,,,,"Setting column của item 1 có layout = Vertical, clippping content = turn on
+
+","- Layout:    
+
++ Direction = Vertical    
+
++ Align = Center    
+
++ Spacing = 16    
+
+- Clipping content = on    
+
+- Border:    
+
++ Thickness: M    
+
++ Style: Dash    
+
++ Side: All    
+
++ Color: Color 3
+
+","- Đồng bộ setting style cho các item 1,2,3,4    
+
+- Hiển thị các block nằm trong Item 1,2,3, 4:    
+
++ Sắp xếp theo chiều dọc    
+
++ Căn giữa    
+
++ Có spacing giữa các block = 16px    
+
++ Mỗi item có border  = 4px, viền bo liền ở tất cả các cạnh, có màu 3 trong bộ màu    
+
++ 
+
+",50
+,,,,,,,,,,,,,,,,"Setting column của item 1 có layout = Horizontal, clippping content = turn off
+
+","- Layout:    
+
++ Direction = Vertical    
+
++ Align = Center    
+
++ Spacing = 16    
+
+- Clipping content = on    
+
+- Border:    
+
++ Thickness: M    
+
++ Style: Dash    
+
++ Side: All    
+
++ Color: Color 3
+
+","- Đồng bộ setting style cho các item 1,2,3,4    
+
+- Hiển thị các block nằm trong Item 1,2,3, 4:    
+
++ Sắp xếp theo chiều dọc    
+
++ Căn giữa    
+
++ Có spacing giữa các block = 16px    
+
++ Mỗi item có border  = 4px, viền bo liền ở tất cả các cạnh, có màu 3 trong bộ màu    
+
++ 
+
+",50
+86188,1709,SB_WEB_BUILDER_LB_BRC_12,Check sync data giữa các block trong item khi setting data của block,0,,"Check sync data giữa các block trong item khi setting data của block    
+
+https://prnt.sc/IJkePDemiUy2
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+
+- Account: front-qe-1@beeketing.net/ Front@123    
+
+- Đã add block RC vào blank section    
+
+- Block RC có 4 items, mỗi item chứa block Image nhưng có content khác nhau    
+
++ Item 1: Image 1    
+
++ Item 2: Image 2    
+
++ Item 3: Image 3    
+
++ Item 4: Image 4    
+
+- Mỗi item chứa:    
+
++ 1 block Image    
+
++ 1 block Heading    
+
++ 1 block Button
+
+",1,0,0,0,12,30,,0,"Click vào block Image thuộc Item 1, setting content của block
+
+",,"- Hiển thị data đã set cho block Image thuộc Item 1    
+
+ - Không đồng bộ content cho block cho toàn bộ Item
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block Image thuộc Item 1, setting style của block
+
+","- Thay đổi background    
+
+- Thay đổi width/height
+
+","- Hiển thị data đã set cho block Image thuộc Item 1    
+
+- Đồng bộ style cho toàn bộ block Image ở tất cả các Item
+
+",50
+,,,,,,,,,,,,,,,,"Ở block Heading/ Paragraph, thay đổi content của block
+
+",,"- Hiển thị data đã set cho block Image thuộc Item 1    
+
+ - Không đồng bộ content cho block cho toàn bộ Item
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi data style của block
+
+","Thay đổi data về:    
+
+- Color    
+
+- Font size    
+
+- Decorations    
+
+- Align    
+
+- Bullet    
+
+- Tag
+
+","Đồng bộ data với tất cả các block Heading cho toàn bộ Item
+
+",50
+,,,,,,,,,,,,,,,,"Remove block bất kì
+
+",,"- Đồng bộ số lượng block có trong item
+
+",50
+,,,,,,,,,,,,,,,,"Drag and drop block bất kì ra khỏi item
+
+",,"- Đồng bộ số lượng block có trong item
+
+",50
+97160,1709,SB_WEB_BUILDER_LB_BRC_24,"Repeated content \\\_ Verify hiển thị Arrows, Slide nav, Loop ở các block khi số item được chọn > max item per slide, turn off side nav, turn off loop",1,,"Verify hiển thị Arrows, Slide nav, Loop ở các block  khi số item được chọn > max item per slide, turn off side nav, turn off loop
+
+","1. Shop:   
+
+ - Production: auto-block-wb.onshopbase.com (front-qe-1@beeketing.net / Front@123)   
+
+ - Production test: auto-block-wb-prodtest.onshopbase.com   
+
+ - Dev: auto-block-wb.myshopbase.net  
+
+ 2. Data shop:   
+
+3. Ở WB, kéo sẵn block [Repeated content] đã chọn sẵn 9 block Heading ở trang Home với setting block: Layout = Carousel, Item per slide = 8, turn off: Slide nav, turn off Loop 
+
+",1,0,0,0,13,307,,0,"Tại Webfront, click block [Repeated content] -> Tại Sidebar, click tab [Design] -> Click field Arrows
+
+",,"field Arrows hiển thị 5 value: None, Inside, On edge, Outside, Bottom
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn None/ Inside/ On edge/ Outside/ Bottom
+
+",,"- Ở sidebar, Hiển thị đúng trạng thái select icon  
+
+Box Arrow hiển thị đúng tên + icon đã chọn  
+
+- Ở webfront, hiển thị đúng vị trí nút Arrows, không hiển thị Side nav,và Loop như design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/branch/YheKKb9uh4eDPdHAT2PSKk/%5B-WB-%5D-Blocks?type=design&node-id=64860-28574&mode=design&t=oYwF8ICkmVlo2Y1N-0
+
+",50
+,,,,,,,,,,,,,,,,"Click nút Save
+
+",,"Ngoài SF, hiển thị đúng vị trí nút Arrows, không hiển thị Slide nav, Loop như trong Webfont
+
+",50
+86189,1709,SB_WEB_BUILDER_LB_BRC_13,Check layout của block RC khi setting layout = Grid,0,,"Check layout của block RC khi setting layout = Grid    
+
+https://prnt.sc/IJkePDemiUy2
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+
+- Account: front-qe-1@beeketing.net/ Front@123    
+
+Section 1    
+
+- Có chứa block RC có 10 items    
+
+- Mỗi item chứa 1 block Image
+
+",1,0,0,0,13,30,,0,"Click vào block RC
+
+",,"Ở sidebar, hiển thị tab Design, có data default:     
+
++ Layout = Grid    
+
++ http://joxi.ru/bmoKqRyilLjdYm
+
+",50
+,,,,,,,,,,,,,,,,"Click vào field Layout
+
+",,"- Hiển thị popover gồm có 2 layout và setting của layout đó, mặc định hightlight layout = Grid    
+
+- Hiển thị các setting của layout Grid gồm có:    
+
++ Align: có 3 option: Lefay, Center, Right    
+
++ Item per row: range từ 1 -> 8    
+
++ Spacing: range từ 0 -> 32px    
+
+- Layout Grid có data default của Grid:    
+
++ Align: center    
+
++ Item per row: 4    
+
++ Spacing: 24px    
+
+    
+
+Webfront:     
+
+- Block RC show 10 items với 3 hàng, 2 hàng đầu tiên, mỗi hàng 4 items và hàng thứ 3 lẻ 2 items    
+
+- Căn giữa các items    
+
+- Width của các item bằng nhau    
+
+- Spacing giữa các item = 24px
+
+",50
+,,,,,,,,,,,,,,,,"Click icon Switch mobile, check hiển thị data trên mobile
+
+",,"Hiển thị setting của layout Grid trên mobile:    
+
++ Align: có 3 option: Lefay, Center, Right    
+
++ Item per row: range từ 1 -> 3    
+
++ Spacing: range từ 0 -> 32px    
+
+- Layout Grid có data default của Grid:    
+
++ Align: center    
+
++ Item per row: 2    
+
++ Spacing: 16px    
+
+    
+
+Webfront:     
+
+- Block RC show 10 items với 5 hàng, mỗi hàng có 2 items    
+
+- Width của các item bằng nhau    
+
+- Spacing giữa các item = 16px
+
+",50
+,,,,,,,,,,,,,,,,"Click icon Switch desktop.    
+
+Chọn Item per row = n (n <=3)
+
+","n = 2
+
+","- Block RC show 10 items với    
+
++ Số lượng hàng fill đủ item trên 1 hàng theo setting = số nguyên của phép chia: số lượng item hiện có trong block/ số item per row    
+
++ Số item lẻ ra sẽ tạo thêm 1 hàng mới nằm phía bên dưới
+
+",50
+,,,,,,,,,,,,,,,,"Click icon Switch mobile, check hiển thị item per row
+
+",,"Webfront:     
+
+- Hiển thị đúng số lượng item đã set    
+
+- Số lượng hàng trên mobile = số lượng hàng ở trên desktop
+
+",50
+,,,,,,,,,,,,,,,,"Click icon Switch desktop, setting item per row = y (3<y<=8)
+
+","item per row = 5
+
+","Webfront:     
+
+- Block RC show 10 items với 3 hàng, 2 hàng đầu tiên, mỗi hàng 4 items và hàng thứ 3 lẻ 2 items    
+
+- Căn giữa các items    
+
+- Width của các item bằng nhau    
+
+- Spacing giữa các item = 24px
+
+",50
+,,,,,,,,,,,,,,,,"Click icon Switch mobile,check hiển thị item per row
+
+",,"- Hiển thị 3 item trên 1 hàng    
+
+- Số lượng hàng ở mobile > số lượng hàng trên desktop
+
+",50
+,,,,,,,,,,,,,,,,"`Switch&nbsp;desktop,&nbsp;thay&nbsp;&nbsp;&nbsp;
+đổi&nbsp;Align&nbsp;bất&nbsp;kì&nbsp;và&nbsp;&nbsp;&nbsp;
+Spacing&nbsp;=&nbsp;x&nbsp;(px)&nbsp;&nbsp;&nbsp;
+(0px&nbsp;<=&nbsp;x&nbsp;<&nbsp;=32px)`
+
+","- Align = Left    
+
+- Spacing: 20px
+
+","- Hiển thị hướng của các item khi có nhiều hơn 1 row <http://joxi.ru/a2XNqljipz77ar>- Hiển thị spacing giữa các item đúng với data đã set
+
+",50
+,,,,,,,,,,,,,,,,"Click icon Switch mobile, check hiển thị bộ data vừa setting ở desktop
+
+",,"Webfront:     
+
+- Hiển thị đúng data đã setting trên desktop
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi data ở mobile
+
+","- Item per row = 1    
+
+- Align = Right    
+
+- Spacing: 10px
+
+","- Hiển thị đúng data đã setting    
+
+  
+
+",50
+,,,,,,,,,,,,,,,,"Switck desktop
+
+",,"- Hiện tại, data trên desktop độc lập với moblie
+
+",50
+86190,1709,SB_WEB_BUILDER_LB_BRC_14,Check layout của block RC khi setting layout = Slide,0,,"Check layout của block RC khi setting layout = Slide    
+https://prnt.sc/IJkePDemiUy2
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+- Account: front-qe-1@beeketing.net/ Front@123    
+- Page có 3 section:    
++ Section 1: có block Repeated content có 5 items, mỗi items có chứa block Image    
++ Section 2: có block Repeated content có 10 items, mỗi items có chứa block Button    
++ Section 3: có block Repeated content có 3 items, mỗi items có chứa block Icon
+
+",1,0,0,0,14,30,,0,"Tại section 1, click vào block Repeated content -> click chọn Layout -> chọn Layout = Slide
+
+",,,50
+,,,,,,,,,,,,,,,,"Ở block 1, không setting data, giữ nguyên data mặc định của block
+
+","Hiển thị block Repeated content nằm trong section    
+Ở sidebar: hiển thị data default của block gồm 2 tab: Content và Design    
+- Tab Content: gồm có 4 items và button Add item    
+- Tab Design:     
++ Layout: Grid; Item per row: 4; Align: Center; Spacing: 24    
++ Align: Center    
++ Width: 100%    
++ Height: 160px    
++ Background: None    
++ Border: None    
++ Opacity: 0    
++ Radius: 0    
++ Shadow: None    
++ Padding: 0,0,0,0    
++ Margin: 0,0,0,0    
+- Ở webfront: hiển thị style default của item:    
++ 4 item có width, height bằng nhau    
++ Background default = #F7F8F8    
++ Border =  #ACB5B9, 1px, dash
+
+","Webfront:     
+- Hiển thị 2 dots, active vào dot đầu tiên    
+- Hiển thị button Next/ Back    
+- Hiển thị 2 slide tương ứng với 2 dots, active vào dot đầu tiên, mỗi slide có 4 items    
+- Spacing giữa các item = 24px    
+- Không hiển thị trạng thái lấp ló của item
+
+",50
+,,,,,,,,,,,,,,,,"Ở block 2, setting data để show trạng thái lấp ló của items và tự động chuyển slide
+
+","Hiển thị block Repeated content nằm trong section    
+Ở sidebar: hiển thị data default của block gồm 2 tab: Content và Design    
+- Tab Content: gồm có 4 items và button Add item    
+- Tab Design:     
++ Layout: Grid; Item per row: 4; Align: Center; Spacing: 24    
++ Align: Center    
++ Width: 100%    
++ Height: 160px    
++ Background: None    
++ Border: None    
++ Opacity: 0    
++ Radius: 0    
++ Shadow: None    
++ Padding: 0,0,0,0    
++ Margin: 0,0,0,0    
+- Ở webfront: hiển thị style default của item:    
++ 4 item có width, height bằng nhau    
++ Background default = #F7F8F8    
++ Border =  #ACB5B9, 1px, dash
+
+","- Hiển thị 5 dots, active vào dot đầu tiên    
+-  Không hiển thị button Next/ Back    
+- Hiển thị 5 slide tương ứng với 5 dots, active vào dot đầu tiên, mỗi slide có 2 items    
+- Spacing giữa các item = 0px    
+- Hiển thị trạng thái lấp ló của items
+
+",50
+,,,,,,,,,,,,,,,,"Ở block 3, setting data
+
+","Hiển thị block Repeated content nằm trong section    
+Ở sidebar: hiển thị data default của block gồm 2 tab: Content và Design    
+- Tab Content: gồm có 4 items và button Add item    
+- Tab Design:     
++ Layout: Grid; Item per row: 4; Align: Center; Spacing: 24    
++ Align: Center    
++ Width: 100%    
++ Height: 160px    
++ Background: None    
++ Border: None    
++ Opacity: 0    
++ Radius: 0    
++ Shadow: None    
++ Padding: 0,0,0,0    
++ Margin: 0,0,0,0    
+- Ở webfront: hiển thị style default của item:    
++ 4 item có width, height bằng nhau    
++ Background default = #F7F8F8    
++ Border =  #ACB5B9, 1px, dash
+
+","- Không hiển thị dots    
+-  Không hiển thị button Next/ Back    
+- có 1 slide    
+- Spacing giữa các item = 20px    
+- Không hiển thị trạng thái lấp ló của item
+
+",50
+,,,,,,,,,,,,,,,,"Click icon button Switch mobile, click vào từng block để set layout = Slide
+
+",,"- Không đồng bộ data giữa desktop và mobile
+
+",50
+,,,,,,,,,,,,,,,,"Ở block 1, không setting data, giữ nguyên data mặc định của block
+
+","Hiển thị block Repeated content nằm trong section    
+Ở sidebar: hiển thị data default của block gồm 2 tab: Content và Design    
+- Tab Content: gồm có 4 items và button Add item    
+- Tab Design:     
++ Layout: Grid; Item per row: 4; Align: Center; Spacing: 24    
++ Align: Center    
++ Width: 100%    
++ Height: 160px    
++ Background: None    
++ Border: None    
++ Opacity: 0    
++ Radius: 0    
++ Shadow: None    
++ Padding: 0,0,0,0    
++ Margin: 0,0,0,0    
+- Ở webfront: hiển thị style default của item:    
++ 4 item có width, height bằng nhau    
++ Background default = #F7F8F8    
++ Border =  #ACB5B9, 1px, dash
+
+","Webfront:     
+- Hiển thị 2 dots, active vào dot đầu tiên    
+- Hiển thị button Next/ Back    
+- Hiển thị 2 slide tương ứng với 2 dots, active vào dot đầu tiên, mỗi slide có 2 items    
+- Spacing giữa các item = 16px    
+- Không hiển thị trạng thái lấp ló của item
+
+",50
+,,,,,,,,,,,,,,,,"Ở block 2, setting data để show trạng thái lấp ló của items và tự động chuyển slide
+
+","- Item per row = 3    
+- Spacing: 0    
+- Auto play = 3s    
+- Arrows = off    
+- Dots = on    
+- Show partial = on
+
+","Trên preview desktop + mobile:  
+- Hiển thị 4 dots, active vào dot đầu tiên    
+-  Không hiển thị button Next/ Back    
+- Hiển thị 4 slide tương ứng với 4 dots, active vào dot đầu tiên, mỗi slide có 3 items    
+- Spacing giữa các item = 0px    
+- Hiển thị trạng thái lấp ló của items   
+- Phần lấp ló = 40% item width
+
+",50
+,,,,,,,,,,,,,,,,"Ở block 3, setting data
+
+","- Item per row = 1    
+- Spacing: 5    
+- Auto play = none    
+- Arrows = off    
+- Dots = off    
+- Show partial = off
+
+","Trên preview desktop + mobile:  
+- Không hiển thị dots    
+-  Hiiển thị button Next/ Back    
+- Hiển thị 4 slide tương ứng với 4 dots, active vào dot đầu tiên, mỗi slide có 3 items    
+- Spacing giữa các item = 5px    
+- Không hiển thị trạng thái lấp ló của item
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> click button Preview, check hiển thị ngoài SF
+
+",,"Trên desktop + mobile, hiển thị block ngoài SF đúng với data đã set
+
+",50
+,,,,,,,,,,,,,,,,Back lại dashboard -> Turn on Arrows -> Save -> Open ngoài SF,,Hiển thị Arrows đúng với như trong setting,50
+,,,,,,,,,,,,,,,,Click Arrows ngoài SF,,Chuyển được slide,50
+97059,1709,SB_WEB_BUILDER_LB_BRC_16,Check block repeated content dạng carousel preload navigation dots,1,238,"Check block repeated content dạng carousel preload navigation dots
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+- Account: front-qe-1@beeketing.net/ Front@123    
+- Page có 2 section    
+- Section 1 có layout = Carousel: có chứa block RC có 10 items    
++ Mỗi item chứa 1 block Image    
+- Section 2 có setting layout = carousel có chứa 3 items
+
+",0,0,0,0,15,238,,0,"Add Block Repeated content vào webfront
+
+
+
+ 
+",,,50
+,,,,,,,,,,,,,,,,"Edit block layout carousel, nav slide on, arrows on",,hiển thị block dạng carousel có nav dots và arrows,50
+,,,,,,,,,,,,,,,,"Click button Save -> Click preview, check hiển thị ngoài SF
+
+",,Hiển thị block với nav dots đc pre-load ko bị layout shift,50
+86191,1709,SB_WEB_BUILDER_LB_BRC_15,Check common settings của block RC,0,,"Check common settings của block RC    
+https://prnt.sc/IJkePDemiUy2
+
+","- Shop: au-block-repeated-content.myshopbase.net    
+- Account: front-qe-1@beeketing.net/ Front@123    
+- Page có 2 section    
+- Section 1 có layout = Carousel: có chứa block RC có 10 items    
++ Mỗi item chứa 1 block Image    
+- Section 2 có setting layout = carousel có chứa 3 items
+
+",1,0,0,0,15,238,,0,"Click vào block RC
+
+",,"Hiển thị data default:     
++ Layout = Grid    
++ Align: Center    
++ Width: 100%    
++ Height: 160px    
++ Background: None    
++ Border: None    
++ Opacity: 0    
++ Radius: 0    
++ Shadow: None    
++ Padding: 0,0,0,0    
++ Margin: 0,0,0,0
+
+",50
+,,,,,,,,,,,,,,,,"Setting 1 bộ data
+
+","- Setting data:    
++ Layout = Grid    
++ Align: Left    
++ Width: 800px    
++ Height: Auto    
++ Background: Color 1    
++ Border: Thíckness: M, Color 3    
++ Opacity: 20    
++ Radius: 30    
++ Shadow: Light    
++ Padding: 30,20,30,40    
++ Margin: 30,20,30,40
+
+","Hiển thị data ở màn webfront:    
++ Layout = Grid    
++ Align: Left    
++ Width: 800px    
++ Height: Auto    
++ Background: Color 1    
++ Border: Thíckness: M, Color 3    
++ Opacity: 20    
++ Radius: 30    
++ Shadow: Light    
++ Padding: 30,20,30,40    
++ Margin: 30,20,30,40
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save -> Click preview, check hiển thị ngoài SF
+
+",,"Hiển thị block RC:     
++ Layout = Grid    
++ Align: Left    
++ Width: 800px    
++ Height: Auto    
++ Background: Color 1    
++ Border: Thíckness: M, Color 3    
++ Opacity: 20    
++ Radius: 30    
++ Shadow: Light    
++ Padding: 30,20,30,40    
++ Margin: 30,20,30,40
+
+",50
+97161,1709,SB_WEB_BUILDER_LB_BRC_25,"Repeated content\\\_ Verify hiển thị Arrows, Slide nav, Loop ở các block khi số item được chọn <= min item per slide, turn on side nav, turn on loop",1,,"Verify hiển thị Arrows, Slide nav, Loop ở các block  khi số item được chọn <= min item per slide, turn on side nav, turn on loop
+
+","1. Shop:   
+
+ - Production: auto-block-wb.onshopbase.com (front-qe-1@beeketing.net / Front@123)   
+
+ - Production test: auto-block-wb-prodtest.onshopbase.com   
+
+ - Dev: auto-block-wb.myshopbase.net  
+
+ 2. Data shop:   
+
+3. Ở WB, kéo sẵn block [Repeated content] đã chọn sẵn 1 block Heading, tab [Conten] chỉ có 1 Item ở trang Home với setting block: Layout = Carousel, Item per slide = 1, turn on: Slide nav, turn on Loop 
+
+",1,0,0,0,16,307,,0,"Tại Webfront, click block [Repeated content] -> Tại Sidebar, click tab [Design] -> Click field Arrows
+
+",,"field Arrows hiển thị 5 value: None, Inside, On edge, Outside, Bottom
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn None/ Inside/ On edge/ Outside/ Bottom
+
+",,"- Ở sidebar, Hiển thị đúng trạng thái select icon  
+
+Box Arrow hiển thị đúng tên + icon đã chọn  
+
+- Ở webfront, Webfont, Không hiển thị Arrows, Slide nav, Loop
+
+",50
+,,,,,,,,,,,,,,,,"Click nút Save
+
+",,"Ngoài SF, không hiển thị Slide nav, Loop, Arrows như trong Webfont
+
+",50
+97162,1709,SB_WEB_BUILDER_LB_BRC_26,"Repeated content\\\_Verify hiển thị Arrows, Slide nav, Loop trên mobile",1,,"Repeated content\\_Verify hiển thị Arrows, Slide nav, Loop trên mobile
+
+","1. Shop:   
+
+ - Production: auto-block-wb.onshopbase.com (front-qe-1@beeketing.net / Front@123)   
+
+ - Production test: auto-block-wb-prodtest.onshopbase.com   
+
+ - Dev: auto-block-wb.myshopbase.net  
+
+ 2. Data shop:   
+
+3. Ở WB, kéo sẵn block [Repeated content] đã chọn sẵn 7 block Paragraph ở trang Home với setting block: Layout = Carousel, Item per slide = 6, turn on: Slide nav, turn on Loop 
+
+",1,0,0,0,19,307,,0,"Tại Webfront, click block [Repeated content] -> Tại Sidebar, click tab [Design] -> Click field Arrows
+
+",,"field Arrows hiển thị 5 value: None, Inside, On edge, Outside, Bottom
+
+",50
+,,,,,,,,,,,,,,,,"Click chọn None/ Inside/ On edge/ Outside/ Bottom
+
+",,"- Ở sidebar, Hiển thị đúng trạng thái select icon  
+
+Box Arrow hiển thị đúng tên + icon đã chọn  
+
+- Ở webfront, Webfont, Không hiển thị Arrows, Slide nav, Loop
+
+",50
+,,,,,,,,,,,,,,,,"Click nút Save
+
+",,"Ngoài SF trên mobile, hiển thị Slide nav, Loop, Arrows như trong Webfont
+
+",50

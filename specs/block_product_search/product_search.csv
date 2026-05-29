@@ -1,0 +1,4747 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+98619,1513,SB_NEWECOM_PS_180,[NE- block product search] Kiểm tra chức năng search + sort product ở SF,0,,Kiểm tra chức năng search + sort product ở SF,"1. Env prodtest: dpro-qe-2@beeketing.net / [Dpro@123](mailto:Dpro@123)  
+- shop: <https://verify-task-sp-prodtest.onshopbase.com>  
+  
+Env prod: [trangle@beeketing.net](mailto:trangle@beeketing.net) / trang14021998  
+- shop: https://import-product-prod.onshopbase.com/  
+  
+Chuẩn bị shop có nhiều product và đang publish theme V3",0,0,0,,50,25,93,0,"Truy cập SF shop, click block Product search  
+Nhập keyword vào textbox   
+Ấn phím Enter ở bàn phím",key = buddha,"HIển thị màn hình search result chứa các product có title chứa keyword đã nhập, và được sẳp sếp theo default Newest ( sắp xếp theo thời gian tạo mới giảm dần, product tạo mới ở trên)",50
+,,,,,,,,,,,,,,,,"Click vào mục sort, chọn Oldest",,Hiển thị products được sắp xếp theo thời gian tạo mới tăng dần (product tạo mới ở dưới),50
+,,,,,,,,,,,,,,,,"Tại mục sort, chọn Alphabet A - z",,Hiển thị products được sắp xếp theo aphabet từ A -> Z,50
+,,,,,,,,,,,,,,,,"Tại mục sort, chọn Alphabet Z -> A",,Hiển thị products được sắp xếp theo aphabet từ Z -> A,50
+,,,,,,,,,,,,,,,,"Tại mục sort, chọn Price, Low to High",,Hiển thị products được sắp xếp theo giá cả từ thấp đến cao,50
+,,,,,,,,,,,,,,,,"Tại mục sort, chọn Price, High to Low",,Hiển thị products được sắp xếp theo giá cả từ cao xuống thấp,50
+93070,1513,SB_NEWECOM_PS_179,[SF - Desktop - Function] Kiểm tra tính năng search product khi chọn ngôn ngữ khác ngôn ngữ default,0,,"[SF - Desktop - Function] Kiểm tra tính năng search product khi chọn ngôn ngữ khác ngôn ngữ default
+
+","    
+- Shop có nhiều product available và được setting hiển thị ở Online store listing page:   
+  
+ + unisex T-shirt, price = $10, compare price = $10 -> Bản dịch Tiếng việt là Áo phông nam nữ  
+  
+ + T-shirts with printed names , price = $9.99, compare price = $10 -> Bản dịch tiếng việt: Áo phông in tên unisex  
+  
+ + NameABCD, price = $70, compare price = $72.5 -> Bản dịch tiếng việt: Tên ABCD  
+  
++ unisex basic T-shirt, price = $10, compare price = $12 -> chưa có bản dịch  
+  
++ T-shirt trơn nam nữ -> price = $9.99, compare price = $10 -> Bản dịch tiếng việt: Áo phông trơn nam nữ  
+  
+  
+- Shop có product unavailable: test unavailable   
+  
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt  
+  
+  
+Env dev: dpro-qe-2@beeketing.net / Dpro@123   
+  
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin  
+  
+  
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save  
+2. Ngôn ngữ default là English, đã add ngôn ngữ Vietnamese ở trạng thái published và đã có bản dịch cho các products  
+3. View SF, chọn ngôn ngữ tiếng Vietnamese
+
+",1,0,0,0,50,10,71,0,"1. Mở SF shop, click vào Search bar, nhập keyword theo ngôn ngữ default  
+2. Ấn btn Search
+
+","key = unisex
+
+","1. Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title theo ngôn ngữ E hoặc ngôn ngữ đang chọn Vietnamese chứa kí tự ""unisex""    
+
+
++ Áo phông nam nữ, price = $10, compare price = $10  
+ + Áo phông in tên unisex, price = $9.99, compare price = $10  
+ + unisex basic T-shirt,  price = $10, compare price = $12
+
+
+2. redirect đến Search result page, hiển thị list các product available của shop và có title theo ngôn ngữ E hoặc ngôn ngữ đang chọn Vietnamese chứa kí tự ""unisex""  
+
+
+ + Áo phông nam nữ, price = $10, compare price = $10  
+ + Áo phông in tên unisex, price = $9.99, compare price = $10  
+ + unisex basic T-shirt,  price = $10, compare price = $12
+
+",50
+,,,,,,,,,,,,,,,,"1. Mở SF shop, click vào Search bar, nhập keyword theo ngôn ngữ đã chọn  
+2. Ấn btn Search
+
+","key = nam
+
+","1. Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title theo ngôn ngữ E hoặc ngôn ngữ đang chọn Vietnamese chứa kí tự ""nam""    
+
+
++ Áo phông nam nữ, price = $10, compare price = $10  
+ + Áo phông in tên unisex, price = $9.99, compare price = $10  
+ +  Tên ABCD, price = $70, compare price = $72.5  
+ + Áo phông trơn nam nữ, price = $9.99, compare price = $10
+
+
+2. redirect đến Search result page, hiển thị list các product available của shop và có title theo ngôn ngữ E hoặc ngôn ngữ đang chọn Vietnamese chứa kí tự ""nam""  
+
+
+ + Áo phông nam nữ, price = $10, compare price = $10  
+ + Áo phông in tên unisex, price = $9.99, compare price = $10  
+ +  Tên ABCD, price = $70, compare price = $72.5  
+ + Áo phông trơn nam nữ, price = $9.99, compare price = $10
+
+",50
+,,,,,,,,,,,,,,,,"Chọn về ngôn ngữ English ngoài SF, search keyword tiếng Việt
+
+","key = nam
+
+","1. Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title theo ngôn ngữ default English chứa kí tự ""nam""    
+
+
+ + T-shirts with printed names , price = $9.99, compare price = $10  
+ + NameABCD, price = $70, compare price = $72.5  
+ + T-shirt trơn nam nữ -> price = $9.99, compare price = $10
+
+
+2. redirect đến Search result page, hiển thị list các product available của shop và có title theo ngôn ngữ default English chứa kí tự ""nam""     
+
+
+ + T-shirts with printed names , price = $9.99, compare price = $10  
+ + NameABCD, price = $70, compare price = $72.5  
+ + T-shirt trơn nam nữ -> price = $9.99, compare price = $10
+
+",50
+93069,1513,SB_NEWECOM_PS_178,[SF - Mobile - Function] Kiểm tra tính năng search product khi chọn ngôn ngữ khác ngôn ngữ default,0,,"[SF - Mobile - Function] Kiểm tra tính năng search product khi chọn ngôn ngữ khác ngôn ngữ default
+
+","    
+- Shop có nhiều product available và được setting hiển thị ở Online store listing page:  
+
+
++ unisex T-shirt, price = $10, compare price = $10  -> Bản dịch Tiếng việt là Áo phông nam nữ
+
+
++ T-shirts with printed names , price = $9.99, compare price = $10  -> Bản dịch tiếng việt: Áo phông in tên unisex
+
+
++ NameABCD, price = $70, compare price = $72.5  -> Bản dịch tiếng việt: Tên ABCD  
+   
+ + unisex basic T-shirt,  price = $10, compare price = $12 -> chưa có bản dịch  
+   
+ + T-shirt trơn nam nữ -> price = $9.99, compare price = $10 -> Bản dịch tiếng việt: Áo phông trơn nam nữ
+
+
+- Shop có product unavailable: test unavailable  
+
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save  
+2. Ngôn ngữ default là English, đã add ngôn ngữ Vietnamese ở trạng thái published và đã có bản dịch cho các products  
+3. View SF, chọn ngôn ngữ tiếng Vietnamese
+
+",1,0,0,0,50,10,71,0,"1. Trên trình duyệt điện thoại, mở SF shop, click vào Search bar, nhập keyword theo ngôn ngữ English  
+2. Ấn btn Search
+
+","key = unisex
+
+","1. Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title theo ngôn ngữ E hoặc ngôn ngữ đang chọn Vietnamese chứa kí tự ""unisex""    
+
+
++ Áo phông nam nữ, price = $10, compare price = $10  
+ + Áo phông in tên unisex, price = $9.99, compare price = $10  
+ + unisex basic T-shirt,  price = $10, compare price = $12
+
+
+2. redirect đến Search result page, hiển thị list các product available của shop và có title theo ngôn ngữ E hoặc ngôn ngữ đang chọn Vietnamese chứa kí tự ""unisex""  
+
+
+ + Áo phông nam nữ, price = $10, compare price = $10  
+ + Áo phông in tên unisex, price = $9.99, compare price = $10  
+ + unisex basic T-shirt,  price = $10, compare price = $12
+
+",50
+,,,,,,,,,,,,,,,,"1. Trên trình duyệt điện thoại, mở SF shop, click vào Search bar, nhập keyword theo ngôn ngữ đã chọn Vietnamese  
+2. Ấn btn Search
+
+","key = nam
+
+","1. Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title theo ngôn ngữ E hoặc ngôn ngữ đang chọn Vietnamese chứa kí tự ""nam""    
+
+
++ Áo phông nam nữ, price = $10, compare price = $10  
+ + Áo phông in tên unisex, price = $9.99, compare price = $10  
+ +  Tên ABCD, price = $70, compare price = $72.5  
+ + Áo phông trơn nam nữ, price = $9.99, compare price = $10
+
+
+2. redirect đến Search result page, hiển thị list các product available của shop và có title theo ngôn ngữ E hoặc ngôn ngữ đang chọn Vietnamese chứa kí tự ""nam""  
+
+
+ + Áo phông nam nữ, price = $10, compare price = $10  
+ + Áo phông in tên unisex, price = $9.99, compare price = $10  
+ +  Tên ABCD, price = $70, compare price = $72.5  
+ + Áo phông trơn nam nữ, price = $9.99, compare price = $10
+
+",50
+,,,,,,,,,,,,,,,,"Chọn về ngôn ngữ English ngoài SF, search keyword tiếng Việt
+
+","key = nam
+
+","1. Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title theo ngôn ngữ default English chứa kí tự ""nam""    
+
+
+ + T-shirts with printed names , price = $9.99, compare price = $10  
+ + NameABCD, price = $70, compare price = $72.5  
+ + T-shirt trơn nam nữ -> price = $9.99, compare price = $10
+
+
+2. redirect đến Search result page, hiển thị list các product available của shop và có title theo ngôn ngữ default English chứa kí tự ""nam""     
+
+
+ + T-shirts with printed names , price = $9.99, compare price = $10  
+ + NameABCD, price = $70, compare price = $72.5  
+ + T-shirt trơn nam nữ -> price = $9.99, compare price = $10
+
+",50
+92360,1513,SB_NEWECOM_PS_177,Verify UI active state of search,1,238,"Verify UI active state of search
+
+","-  Acc: front-qe-1@beeketing.net / Front@123  
+     + Dev: front-active-state-of-search  
+     + Prodtest:front-active-state-of-search-prodtest  
+     + Prod: front-active-state-of-search-dev
+
+
+- Shop setting theme V3.   
+- setup 1 section ở header có chứa block ""product search"".  
+- shop có product : ""product test""
+
+",1,0,0,0,50,240,,0,"- Click customize theme V3 > Click vào icon search trên menu bar > setting design và content cho block search product.
+
+","- Design:   
+     + Type: Icon only  
+     + Icon size: M  
+     + Color: Color 5  
+     + Alight: Center  
+     + With : Auto  
+     + Height: Auto  
+     + Background: None   
+     + Boder: None   
+     + Opacity:100  
+     + Radius: 0  
+     + Shadow: None  
+     + Padding: 0,0,0,0  
+     + Margin: 0,0,0,0  
+- Content:   
+     + show suggestion:  enable
+
+","- Setting data cho block search product thành công.   
+- Block ở webfront preview thay đổi đúng giá trị nhập
+
+",50
+,,,,,,,,,,,,,,,,"- Tại WB > Click vào preview + mở sf >.Click vào icon search trên menu bar 
+
+",,"- Hiển thị form search full screen. Và content Page hiển thị phía dưới form. ( https://joxi.net/eAOpzLYUGYkjbr )
+
+",50
+,,,,,,,,,,,,,,,,"   
+-  Nhập thông tin search
+
+","- search: product test
+
+","- Show suggestion product có title ""product test""
+
+",50
+,,,,,,,,,,,,,,,,"- Tại SF >  goto page B  >.Click vào icon search trên menu bar 
+
+","- Page B gồm : collection page,product page, ...
+
+","- Hiển thị form search full screen. Và content Page hiển thị phía dưới form. ( https://joxi.net/V2VQbDLFG3kXRm )
+
+",50
+,,,,,,,,,,,,,,,,"-  Nhập thông tin search
+
+","- search: product test
+
+","- Show suggestion product có title "" product test""
+
+",50
+,,,,,,,,,,,,,,,,"- Trên mobile Mở sf page B >.Click vào icon search trên menu bar
+
+",,"- Hiển thị form search full screen. Và content Page hiển thị phía dưới form. ( http://joxi.ru/eAOpzLYUGYkVwr )
+
+",50
+,,,,,,,,,,,,,,,,"   
+-  Nhập thông tin search
+
+","- search: product test
+
+","- Show suggestion product có title ""product test""
+
+",50
+88432,1513,SB_NEWECOM_PS_176,[Mobile - Function] Kiểm tra không hiển thị product suggestion khi turn off toggle Show suggestion trong wb,0,,"[Mobile - Function] Kiểm tra không hiển thị product suggestion khi turn off toggle Show suggestion trong wb
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login shop và mở web builder, click Switch to mobile view  
+
+2. Kéo block Product Search vào Home page trong wb, giữ nguyên setting default type = Search bar, turn off toggle Show suggestion.  
+
+3. Kéo thêm 1 block Product Search vào Home page, thay đổi setting type = Icon only, turn off toggle Show suggestion.
+
+",0,0,0,0,50,25,84,0,"Nhập keyword macth với product available của shop vào search bar block Product Search, type Search bar
+
+","key = test
+
+","Không có action gì xảy ra, không show popup product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword macth với product available của shop vào search bar 
+
+","key = test
+
+","Không có action gì xảy ra, không show popup product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"- Click btn Save.  
+
+- Trên trình duyệt điện thoại, mở trang SF shop, nhập keyword macth với product available của shop vào search bar 
+
+","key = test
+
+","Không có action gì xảy ra, không show popup product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword macth với product available của shop
+
+","key = test
+
+","Không có action gì xảy ra, không show popup product suggestion
+
+",50
+88431,1513,SB_NEWECOM_PS_175,[Desktop - Function] Kiểm tra không hiển thị product suggestion khi turn off toggle Show suggestion trong wb,0,,"[Desktop - Function] Kiểm tra không hiển thị product suggestion khi turn off toggle Show suggestion trong wb
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login shop và mở web builder  
+
+2. Kéo block Product Search vào Home page trong wb, giữ nguyên setting default type = Search bar, turn off toggle Show suggestion.  
+
+3. Kéo thêm 1 block Product Search vào Home page, thay đổi setting type = Icon only, turn off toggle Show suggestion.
+
+",0,0,0,0,50,25,84,0,"Nhập keyword macth với product available của shop vào search bar block Product Search, type Search bar
+
+","key = test
+
+","Không có action gì xảy ra, không show popup product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword macth với product available của shop vào search bar 
+
+","key = test
+
+","Không có action gì xảy ra, không show popup product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"- Click btn Save  
+
+- Click btn Preview
+
+","key = test
+
+","Hiển thị trang Preview SF sang tab mới
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword macth với product available của shop vào search bar 
+
+","key = test
+
+","Không có action gì xảy ra, không show popup product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword macth với product available của shop
+
+","key = test
+
+","Không có action gì xảy ra, không show popup product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Mở trang SF shop, nhập keyword macth với product available của shop vào search bar 
+
+","key = test
+
+","Không có action gì xảy ra, không show popup product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword macth với product available của shop
+
+","key = test
+
+","Không có action gì xảy ra, không show popup product suggestion
+
+",50
+88430,1513,SB_NEWECOM_PS_174,[SF - Mobile - Function] Kiểm tra hiển thị popover khi nhập key không match với product available nào của shop,0,,"[SF - Mobile - Function] Kiểm tra hiển thị popover khi nhập key không match với product available nào của shop
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login shop và mở web builder, click Switch to mobile view  
+
+2. Kéo block Product Search vào Home page trong wb, giữ nguyên setting default type = Search bar và turn on toggle Show suggestion  
+
+3. Kéo thêm 1 block Product Search vào Home page, thay đổi setting type = Icon only và turn on toggle Show suggestion
+
+",0,0,0,0,50,25,84,0,"Nhập keyword không macth với product available nào của shop vào search bar block Product Search, type Search bar
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a4 ,  
+
+- design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51463-302060&mode=dev 
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword không macth với product available nào của shop vào search bar 
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a4 
+
+",50
+,,,,,,,,,,,,,,,,"- Click btn Save  
+
+- Trên trình duyệt điện thoại, mở SF shop, nhập keyword không match với product available nào của shop vào search bar
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a7
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword không macth với product available nào của shop
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a8
+
+",50
+88429,1513,SB_NEWECOM_PS_173,[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword mà chỉ có đúng 5 product available thỏa mãn title chứa keyword,0,,"[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword mà chỉ có đúng 5 product available thỏa mãn title chứa keyword
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion
+
+",0,0,0,0,50,25,84,0,"Trên trình duyệt điện thoại, mở SF shop, click vào Search bar, nhập keyword 
+
+","key = tests
+
+","Popover hiển thị đúng hình ảnh, title và price của 5 product available của shop và có title chứa từ ""tests""   
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0
+
+
+Không có textlink View more
+
+",50
+88428,1513,SB_NEWECOM_PS_172,[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword là tiếng việt có dấu,0,,"[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword là tiếng việt có dấu
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion
+
+",0,0,0,0,50,25,84,0,"Trên trình duyệt điện thoại, mở SF shop, click vào Search bar, nhập keyword là từ tiếng việt có dấu
+
+","key = áo phông
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa từ ""áo phông""    
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+Không có textlink View more
+
+",50
+88427,1513,SB_NEWECOM_PS_171,[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword có kí tự số,0,,"[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword có kí tự số
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion
+
+",0,0,0,0,50,25,84,0,"Trên trình duyệt điện thoại, mở SF shop, click vào Search bar, nhập keyword có kí tự số
+
+","key = 1
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa kí tự số ""1""    
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+Không có textlink View more
+
+",50
+88426,1513,SB_NEWECOM_PS_170,[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword có khoảng trắng 2 đầu,0,,"[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword có khoảng trắng 2 đầu
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion
+
+",0,0,0,0,50,25,84,0,"Trên trình duyệt điện thoại, mở SF shop, click vào Search bar, nhập keyword chứa khoảng trắng 2 đầu
+
+","key =       test     
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa từ ""test"" không phân biệt chữ, chữ thường,   
+
++ TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9  
+
+Không có textlink View more
+
+",50
+88425,1513,SB_NEWECOM_PS_169,[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword chứa kí tự đặc biệt,0,,"[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword chứa kí tự đặc biệt
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin  
+
+   
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  
+
+ 
+
+",0,0,0,0,50,25,84,0,"Trên trình duyệt điện thoại, mở SF shop, click vào Search bar, nhập keyword chỉ toàn kí tự đặc biệt 
+
+","key = #, @, $, %, ^, &, \*
+
+","Popover hiển thị các product có title chứa các kí tự đặc biệt đã nhập ở search bar:  
+
++ unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }
+
+",50
+,,,,,,,,,,,,,,,,"Nhập emoji vào thanh search
+
+","?
+
+","Popover hiển thị các product có title chứaemoji đã nhập ở search bar:  
+
++ unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }
+
+",50
+88424,1513,SB_NEWECOM_PS_168,"[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword toàn chữ in hoa, in thường",0,,"[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword toàn chữ in hoa
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion
+
+",0,0,0,0,50,25,84,0,"Trên trình duyệt điện thoại, mở SF shop, click vào Search bar, nhập keyword toàn chữ in hoa
+
+","key = TEST
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa chữ ""TEST"" không phân biệt chữ, chữ thường, shop có 7 product thỏa mãn điều kiện nhưng popover chỉ hiển thị 5 product đầu tiên:  
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
++ product default layout, price = $195, compare price = $0
+
+
+- Hiển thị textlink View more
+
+",50
+,,,,,,,,,,,,,,,,"Click vào textlink: View more
+
+",,"Redirect đến trang search result với keyword search là ""TEST"", hiển thị đầy đủ các product thỏa mãn điều kiện search, bao gồm:  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword chứa cả chữ hoa, chữ thường vào thanh search
+
+","key = Test
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa chữ ""Test"" không phân biệt chữ, chữ thường, shop có 7 product thỏa mãn điều kiện nhưng popover chỉ hiển thị 5 product đầu tiên:  
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
++ product default layout, price = $195, compare price = $0
+
+
+- Hiển thị textlink View more
+
+",50
+88423,1513,SB_NEWECOM_PS_167,[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword trùng với title của product available,0,,"[SF - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword trùng với title của product available 
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion
+
+",0,0,0,0,50,25,84,0,"Trên trình duyệt điện thoại, đi đến trang home page trên SF của shop đã chuẩn bị
+
+",,"Home page hiển thị thanh search
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Search bar, nhập keyword trùng với product available của shop
+
+","key = Tests Adler 8-Light Chandelier, Antiqued Gold
+
+","Sau tối thiểu 0.3s buyer ngừng nhập text, popover hiển thị đúng hình ảnh, title và price của product {Tests Adler 8-Light Chandelier, Antiqued Gold}
+
+",50
+,,,,,,,,,,,,,,,,"Click vào product hiển thị ở popover
+
+","product: Tests Adler 8-Light Chandelier, Antiqued Gold
+
+","Redirect đến trang product detail trên SF của product {Tests Adler 8-Light Chandelier, Antiqued Gold}
+
+",50
+,,,,,,,,,,,,,,,,"Quay về home page, click vào Search bar, nhập keyword chưa nhiều từ trùng với product available của shop
+
+","key = test custom layout
+
+","Popover hiển thị đúng hình ảnh, title và price của các product chứa các từ trong keyword đã nhập, thứ tự hiển thị product có càng nhiều từ trong keyword thì hiện trước:  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5
+
+",50
+,,,,,,,,,,,,,,,,"Click vào textlink: View more
+
+",,"Redirect đến trang search result với keyword search là ""test custom layout"", hiển thị đầy đủ các product thỏa mãn điều kiện search, thứ tự hiển thị product có càng nhiều từ trong keyword thì hiện trước:  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+",50
+88422,1513,SB_NEWECOM_PS_166,[WB - Mobile - Function] Kiểm tra hiển thị popover khi nhập key không match với product available nào của shop,0,,"[WB - Mobile - Function] Kiểm tra hiển thị popover khi nhập key không match với product available nào của shop
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login shop và mở web builder, click Switch to mobile view  
+
+2. Kéo block Product Search vào Home page trong wb, giữ nguyên setting default type = Search bar và turn on toggle Show suggestion  
+
+3. Kéo thêm 1 block Product Search vào Home page, thay đổi setting type = Icon only và turn on toggle Show suggestion
+
+",0,0,0,0,50,25,84,0,"Nhập keyword không macth với product available nào của shop vào search bar block Product Search, type Search bar
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a4 ,  
+
+- design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51463-302060&mode=dev 
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword không macth với product available nào của shop vào search bar 
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a4 
+
+",50
+,,,,,,,,,,,,,,,,"- Click btn Save  
+
+- Trên trình duyệt điện thoại, mở SF shop, nhập keyword không match với product available nào của shop vào search bar
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a7
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword không macth với product available nào của shop
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a8
+
+",50
+88421,1513,SB_NEWECOM_PS_165,[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword mà chỉ có đúng 5 product available thỏa mãn title chứa keyword,0,,"[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword mà chỉ có đúng 5 product available thỏa mãn title chứa keyword
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  
+
+2. Login dashboard shop và open web builder, click Switch to mobile view
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword 
+
+","key = tests
+
+","Popover hiển thị đúng hình ảnh, title và price của 5 product available của shop và có title chứa từ ""tests""   
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0
+
+
+Không có textlink View more
+
+",50
+88420,1513,SB_NEWECOM_PS_164,[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword là tiếng việt có dấu,0,,"[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword là tiếng việt có dấu
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  
+
+2. Login dashboard shop và open web builder, click Switch to mobile view
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword là từ tiếng việt có dấu
+
+","key = áo phông
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa từ ""áo phông""    
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+Không có textlink View more
+
+",50
+88419,1513,SB_NEWECOM_PS_163,[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword có kí tự số,0,,"[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword có kí tự số
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  
+
+2. Login dashboard shop và open web builder, click Switch to mobile view
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword có kí tự số
+
+","key = 1
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa kí tự số ""1""    
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+Không có textlink View more
+
+",50
+88418,1513,SB_NEWECOM_PS_162,[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword có khoảng trắng 2 đầu,0,,"[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword có khoảng trắng 2 đầu
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  
+
+2. Login dashboard shop và open web builder, click Switch to mobile view
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword chứa khoảng trắng 2 đầu
+
+","key =       test     
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa từ ""test"" không phân biệt chữ, chữ thường,   
+
++ TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9  
+
+Không có textlink View more
+
+",50
+88417,1513,SB_NEWECOM_PS_161,[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword chứa kí tự đặc biệt,0,,"[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword chứa kí tự đặc biệt
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  
+
+2. Login dashboard shop và open web builder, click Switch to mobile view
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword chỉ toàn kí tự đặc biệt 
+
+","key = #, @, $, %, ^, &, \*
+
+","Popover hiển thị các product có title chứa các kí tự đặc biệt đã nhập ở search bar:  
+
++ unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }
+
+",50
+,,,,,,,,,,,,,,,,"Nhập emoji vào thanh search
+
+","?
+
+","Popover hiển thị các product có title chứaemoji đã nhập ở search bar:  
+
++ unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }
+
+",50
+88416,1513,SB_NEWECOM_PS_160,"[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword toàn chữ in hoa, in thường",0,,"[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword toàn chữ in hoa
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  
+
+2. Login dashboard shop và open web builder, click Switch to mobile view
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword toàn chữ in hoa
+
+","key = TEST
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa chữ ""TEST"" không phân biệt chữ, chữ thường, shop có 7 product thỏa mãn điều kiện nhưng popover chỉ hiển thị 5 product đầu tiên:  
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
++ product default layout, price = $195, compare price = $0
+
+
+- Hiển thị textlink View more
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword chứa cả chữ hoa, chữ thường vào thanh search
+
+","key = Test
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa chữ ""Test"" không phân biệt chữ, chữ thường, shop có 7 product thỏa mãn điều kiện nhưng popover chỉ hiển thị 5 product đầu tiên:  
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
++ product default layout, price = $195, compare price = $0
+
+
+- Hiển thị textlink View more
+
+",50
+88415,1513,SB_NEWECOM_PS_159,[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword trùng với title của product available,0,,"[WB - Mobile - Function] Kiểm tra danh sách product suggestion khi nhập keyword trùng với title của product available 
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion   
+
+2. Login dashboard shop và open web builder, click Switch to mobile view
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword trùng với product available của shop
+
+","key = Tests Adler 8-Light Chandelier, Antiqued Gold
+
+","Sau tối thiểu 0.3s buyer ngừng nhập text, popover hiển thị đúng hình ảnh, title và price của product {Tests Adler 8-Light Chandelier, Antiqued Gold}
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword chưa nhiều từ trùng với product available của shop
+
+","key = test custom layout
+
+","Popover hiển thị đúng hình ảnh, title và price của các product chứa các từ trong keyword đã nhập, thứ tự hiển thị product có càng nhiều từ trong keyword thì hiện trước:  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5
+
+",50
+88414,1513,SB_NEWECOM_PS_158,[SF - Desktop - Function] Kiểm tra hiển thị popover khi nhập key không match với product available nào của shop,0,,"[SF - Desktop - Function] Kiểm tra hiển thị popover khi nhập key không match với product available nào của shop
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login shop và mở web builder  
+
+2. Kéo block Product Search vào Home page trong wb, giữ nguyên setting default type = Search bar và turn on toggle Show suggestion   
+
+3. Kéo thêm 1 block Product Search vào Home page, thay đổi setting type = Icon only và turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Nhập keyword không macth với product available nào của shop vào search bar block Product Search, type Search bar
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a4 ,  
+
+- design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51463-302060&mode=dev 
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword không macth với product available nào của shop vào search bar 
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a4 
+
+",50
+,,,,,,,,,,,,,,,,"- Click btn Save, click btn Preview  
+
+- Trên trang preview SF, nhập keyword không match với product available nào của shop vào search bar
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a5 
+
+",50
+,,,,,,,,,,,,,,,,"Trên trang preview, click icon search ở block Product Search, type Icon only và nhập keyword không macth với product available nào của shop
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a6
+
+",50
+,,,,,,,,,,,,,,,,"Mở SF shop, nhập keyword không match với product available nào của shop vào search bar
+
+",,"Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a7
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword không macth với product available nào của shop
+
+",,"Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a8
+
+",50
+88413,1513,SB_NEWECOM_PS_157,[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword mà chỉ có đúng 5 product available thỏa mãn title chứa keyword,0,,"[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword mà chỉ có đúng 5 product available thỏa mãn title chứa keyword
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Mở SF shop, click vào Search bar, nhập keyword 
+
+","key = tests
+
+","Popover hiển thị đúng hình ảnh, title và price của 5 product available của shop và có title chứa từ ""tests""   
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0
+
+
+Không có textlink View more
+
+",50
+88412,1513,SB_NEWECOM_PS_156,[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword là tiếng việt có dấu,0,,"[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword là tiếng việt có dấu
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Mở SF shop, click vào Search bar, nhập keyword là từ tiếng việt có dấu
+
+","key = áo phông
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa từ ""áo phông""    
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+Không có textlink View more
+
+",50
+88411,1513,SB_NEWECOM_PS_155,[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword có kí tự số,0,,"[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword có kí tự số
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Mở SF shop, click vào Search bar, nhập keyword có kí tự số
+
+","key = 1
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa kí tự số ""1""    
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+Không có textlink View more
+
+",50
+88410,1513,SB_NEWECOM_PS_154,[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword có khoảng trắng 2 đầu,0,,"[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword có khoảng trắng 2 đầu
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Mở SF shop, click vào Search bar, nhập keyword chứa khoảng trắng 2 đầu
+
+","key =       test     
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa từ ""test"" không phân biệt chữ, chữ thường,   
+
++ TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9  
+
+Không có textlink View more
+
+",50
+88409,1513,SB_NEWECOM_PS_153,"[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword chứa kí tự đặc biệt, emoji",0,,"[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword chứa kí tự đặc biệt, emoji
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Mở SF shop, click vào Search bar, nhập keyword chỉ toàn kí tự đặc biệt 
+
+","key = #, @, $, %, ^ ,&,\*
+
+","Popover hiển thị các product có title chứa các kí tự đặc biệt đã nhập ở search bar:  
+
++ unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }
+
+",50
+,,,,,,,,,,,,,,,,"Nhập emoji vào thanh search
+
+","?
+
+","Popover hiển thị các product có title chứaemoji đã nhập ở search bar:  
+
++ unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }
+
+",50
+88408,1513,SB_NEWECOM_PS_152,"[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword toàn chữ in hoa, in thường",0,,"[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword toàn chữ in hoa
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Mở SF shop, click vào Search bar, nhập keyword toàn chữ in hoa
+
+","key = TEST
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa chữ ""TEST"" không phân biệt chữ, chữ thường, shop có 7 product thỏa mãn điều kiện nhưng popover chỉ hiển thị 5 product đầu tiên:  
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
++ product default layout, price = $195, compare price = $0
+
+
+- Hiển thị textlink View more
+
+",50
+,,,,,,,,,,,,,,,,"Click vào textlink: View more
+
+",,"Redirect đến trang search result với keyword search là ""TEST"", hiển thị đầy đủ các product thỏa mãn điều kiện search, bao gồm:  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword chứa cả chữ hoa, chữ thường vào thanh search
+
+","key = Test
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa chữ ""Test"" không phân biệt chữ, chữ thường, shop có 7 product thỏa mãn điều kiện nhưng popover chỉ hiển thị 5 product đầu tiên:  
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
++ product default layout, price = $195, compare price = $0
+
+
+- Hiển thị textlink View more
+
+",50
+88407,1513,SB_NEWECOM_PS_151,[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword trùng với title của product available,0,,"[SF - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword trùng với title của product available 
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Đi đến trang home page trên SF của shop đã chuẩn bị
+
+",,"Home page hiển thị thanh search
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Search bar, nhập keyword trùng với product available của shop
+
+","key = Tests Adler 8-Light Chandelier, Antiqued Gold
+
+","Sau tối thiểu 0.3s buyer ngừng nhập text, popover hiển thị đúng hình ảnh, title và price của product {Tests Adler 8-Light Chandelier, Antiqued Gold}
+
+",50
+,,,,,,,,,,,,,,,,"Click vào product hiển thị ở popover
+
+","product: Tests Adler 8-Light Chandelier, Antiqued Gold
+
+","Redirect đến trang product detail trên SF của product {Tests Adler 8-Light Chandelier, Antiqued Gold}
+
+",50
+,,,,,,,,,,,,,,,,"Quay về home page, click vào Search bar, nhập keyword chưa nhiều từ trùng với product available của shop
+
+","key = test custom layout
+
+","Popover hiển thị đúng hình ảnh, title và price của các product chứa các từ trong keyword đã nhập, thứ tự hiển thị product có càng nhiều từ trong keyword thì hiện trước:  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5
+
+",50
+,,,,,,,,,,,,,,,,"Click vào textlink: View more
+
+",,"Redirect đến trang search result với keyword search là ""test custom layout"", hiển thị đầy đủ các product thỏa mãn điều kiện search, thứ tự hiển thị product có càng nhiều từ trong keyword thì hiện trước:  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+",50
+88406,1513,SB_NEWECOM_PS_150,"[WB - Desktop - Function] Kiểm tra hiển thị popover khi nhập key không match với product available nào của shop, trong web builder",0,,"[WB - Desktop - Function] Kiểm tra hiển thị popover khi nhập key không match với product available nào của shop, trong web builder
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login shop và mở web builder  
+
+2. Kéo block Product Search vào Home page trong wb, giữ nguyên setting default type = Search bar và turn on toggle Show suggestion  
+
+3. Kéo thêm 1 block Product Search vào Home page, thay đổi setting type = Icon only và turn on toggle Show suggestion
+
+",0,0,0,0,50,25,84,0,"Nhập keyword không macth với product available nào của shop vào search bar block Product Search, type Search bar
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a4 ,  
+
+- design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51463-302060&mode=dev 
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword không macth với product available nào của shop vào search bar 
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a4 
+
+",50
+,,,,,,,,,,,,,,,,"- Click btn Save, click btn Preview  
+
+- Trên trang preview SF, nhập keyword không match với product available nào của shop vào search bar
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a5 
+
+",50
+,,,,,,,,,,,,,,,,"Trên trang preview, click icon search ở block Product Search, type Icon only và nhập keyword không macth với product available nào của shop
+
+","key = unavailable;  
+
+key = Ladie 
+
+","Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a6
+
+",50
+,,,,,,,,,,,,,,,,"Mở SF shop, nhập keyword không match với product available nào của shop vào search bar
+
+",,"Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a7
+
+",50
+,,,,,,,,,,,,,,,,"Click icon search ở block Product Search, type Icon only và nhập keyword không macth với product available nào của shop
+
+",,"Hiển thị text message: No results found for ""{Key}"", style giống design https://www.screencast.com/t/ugNgRC6a8
+
+",50
+88405,1513,SB_NEWECOM_PS_149,[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword mà chỉ có đúng 5 product available thỏa mãn title chứa keyword trong web builder,0,,"[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword mà chỉ có đúng 5 product available thỏa mãn title chứa keyword trong web builder
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save  
+
+2. Login dashboard shop và open web builder
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword 
+
+","key = tests
+
+","Popover hiển thị đúng hình ảnh, title và price của 5 product available của shop và có title chứa từ ""tests""   
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0
+
+
+Không có textlink View more
+
+",50
+88404,1513,SB_NEWECOM_PS_148,[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword là tiếng việt có dấu trong web builder,0,,"[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword là tiếng việt có dấu trong web builder
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save  
+
+2. Login dashboard shop và open web builder
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword là từ tiếng việt có dấu
+
+","key = áo phông
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa từ ""áo phông""    
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+Không có textlink View more
+
+",50
+88403,1513,SB_NEWECOM_PS_147,"[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword có kí tự số, trong web builder",0,,"[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword có kí tự số, trong web builder
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save  
+
+2. Login dashboard shop và open web builder
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword có kí tự số
+
+","key = 1
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa kí tự số ""1""    
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+Không có textlink View more
+
+",50
+88402,1513,SB_NEWECOM_PS_146,[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword có khoảng trắng 2 đầu trong web builder,0,,"[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword có khoảng trắng 2 đầu trong web builder
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt áo phông trơn, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save  
+
+2. Login dashboard shop và open web builder
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword chứa khoảng trắng 2 đầu
+
+","key =       test     
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa từ ""test"" không phân biệt chữ, chữ thường,   
+
++ TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9  
+
+Không có textlink View more
+
+",50
+88401,1513,SB_NEWECOM_PS_145,"[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword chứa kí tự đặc biệt, emoji trong web builder",0,,"[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword chứa kí tự đặc biệt, emoji trong web builder
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois #@$%%^&\*, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save  
+
+2. Login dashboard shop và open web builder
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword chỉ toàn kí tự đặc biệt 
+
+","key = #, @, $, %, ^ ,&,\*
+
+","Popover hiển thị các product có title chứa các kí tự đặc biệt đã nhập ở search bar:  
+
++ unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }
+
+",50
+,,,,,,,,,,,,,,,,"Nhập emoji vào thanh search
+
+","?
+
+","Popover hiển thị các product có title chứaemoji đã nhập ở search bar:  
+
++ unisex T-shirt kiểm tra ? { [ ( ~ ! @ # $ % ^ & *` | : ” ; ‘ < > ? , . ⁄* – + ) ] }
+
+",50
+88400,1513,SB_NEWECOM_PS_144,"[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword toàn chữ in hoa, in thường trong web builder",0,,"[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword toàn chữ in hoa, in thường trong web builder
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save  
+
+2. Login dashboard shop và open web builder
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword toàn chữ in hoa
+
+","key = TEST
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa chữ ""TEST"" không phân biệt chữ, chữ thường, shop có 7 product thỏa mãn điều kiện nhưng popover chỉ hiển thị 5 product đầu tiên:  
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
++ product default layout, price = $195, compare price = $0
+
+
+- Hiển thị textlink View more
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword chứa cả chữ hoa, chữ thường vào thanh search
+
+","key = Test
+
+","Popover hiển thị đúng hình ảnh, title và price của các product available của shop và có title chứa chữ ""Test"" không phân biệt chữ, chữ thường, shop có 7 product thỏa mãn điều kiện nhưng popover chỉ hiển thị 5 product đầu tiên:  
+
++ update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
++ Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
++ product default layout, price = $195, compare price = $0
+
+
+- Hiển thị textlink View more
+
+",50
+88399,1513,SB_NEWECOM_PS_143,[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword trùng với title của product available trong web builder,0,,"[WB - Desktop - Function] Kiểm tra danh sách product suggestion khi nhập keyword trùng với title của product available trong web builder
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Đã insert block Product search vào home page của shop và turn on toggle Show suggestion  -> click btn Save  
+
+2. Login dashboard shop và open web builder
+
+",0,0,0,0,50,25,84,0,"Click vào Search bar, nhập keyword trùng với product available của shop
+
+","key = Tests Adler 8-Light Chandelier, Antiqued Gold
+
+","Sau tối thiểu 0.3s buyer ngừng nhập text, popover hiển thị đúng hình ảnh, title và price của product {Tests Adler 8-Light Chandelier, Antiqued Gold}
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword chưa nhiều từ trùng với product available của shop
+
+","key = test custom layout
+
+","Popover hiển thị đúng hình ảnh, title và price của các product chứa các từ trong keyword đã nhập, thứ tự hiển thị product có càng nhiều từ trong keyword thì hiện trước:  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5
+
+",50
+88398,1513,SB_NEWECOM_PS_142,"[SF - Mobile - UI/UX] Kiểm tra UI, UX search product ở SF, trường hợp block Product Search type là Search bar",0,,"[SF - Mobile - UI/UX] Kiểm tra UI, UX search product ở SF, trường hợp block Product Search type là Search bar
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login dashboard shop và open web builder, click Switch to mobile view  
+
+2. Inert block Product search vào Home page và giữ nguyên  setting default: type = Search bar, không show button, turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Trên trình duyệt điện thoại, đi đến trang SF của shop, click vào ô input
+
+",,"Ô input thay đổi style:  
+
+- text color: màu 5,  
+
+- border color: màu 3   
+
+- icon color: màu 5, opacity 0.4  
+
+- design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-202602&mode=design&t=pgPpRDU7WyT6az9O-4 
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key vào thanh search
+
+","key: t-shirt
+
+","- Hiển thị icon loading kích thước 20x20px, nằm ở phía bên trái key đang nhập, cách keyword 8px  
+
+- Hiển thị icon clear text kích thước 20x20px   
+
+- design: https://imgur.com/4zpbXda  
+
+- Phía dưới ô input hiển thị popover chứa các product available, được setting hiển thị ở Online store và có title chứa keyword đã nhập, thông tin product bao gồm: hình ảnh, title, price, compare price (nếu shop enable compare price). , width của popover = width ô input, overlay màu #0000000, opacity 0.24  
+
+ + Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-202190&mode=design&t=pgPpRDU7WyT6az9O-4 
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi cài đặt ở tab Design block Product Search theo data input  
+
+- Click btn Save,   
+
+- Trên trình duyệt điênh thoại, truy cập Home page trên SF shop đó
+
+","- background: #B29494  
+
+- border: M - #DD3333  
+
+- padding: 20,30,20,30
+
+","- Trang preview hiển thị search bar có style giống setting  
+
+- Popover vẫn giữ nguyên kích thước width = width của ô input (vùng input màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword vào ô input search bar
+
+","key: t-shirt
+
+","- Hiển thị popover chứa product suggestion có kích thước width = width của ô input (vùng input màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi kích thước block Product search để width của ô input < 260px và position ở giữa viewport  
+
+- Click btn Save,   
+
+- Trên trình duyệt điênh thoại, truy cập Home page trên SF shop đó, nhập keyword vào ô input search bar trên trang preview
+
+","width của ô input = width block - padding left - padding right  = width block - 60  
+
+-> chỉnh width của block <= 320px để width của ô input <= 260px  
+
+nhập key: t-shirt
+
+","- Hiển thị popover chứa product suggestion có width = 260px, align left
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi position của block Product search gần lề phải của viewport  
+
+- Click btn Save  
+
+- Trên trình duyệt điênh thoại, truy cập Home page trên SF shop đó, nhập keyword vào ô inout search bar trên trang preview
+
+","key: t-shirt
+
+","- Hiển thị popover chứa product suggestion align right
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi position của block Product search gần lề trái của viewport  
+
+- Click btn Save,   
+
+- Trên trình duyệt điênh thoại, truy cập Home page trên SF shop đó, nhập keyword vào ô inout search bar trên trang preview
+
+","key: t-shirt
+
+","- Hiển thị popover chứa product suggestion align left
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, tại tab Content ở sidebar, turn on toggle button  
+
+- Click btn Save,   
+
+- Trên trình duyệt điện thoại, mở SF shop
+
+",,"Block Product search ở trang home page SF hiển thị thêm button label Search now
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword vào thanh search
+
+","key = tests
+
+","Hiển thị popover chứa list product suggestion, width popover = 260px
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, tăng kích thước block Product search để width của ô input > 260px  
+
+- Click btn Save,   
+
+- Trên trình duyệt điện thoại,mở SFshop, nhập keyword vào thanh search
+
+","key = tests
+
+","Hiển thị popover chứa list product suggestion, width popover = width của ô input (vùng màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"Click icon clear text
+
+",,"- Xóa keyword đã nhập khỏi ô input, hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key mới vào thanh search
+
+","key = tests
+
+","- Phía dưới ô input hiển thị các product available, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi keyword trong ô input match với nhiều hơn 5 products
+
+","key = test
+
+","- Hiển thị lại icon load trong ô input   
+
+- Phần hiển thị product suggestion của keyword trước đó giảm opacity còn 64%  
+
+- Sau khi load xong dữ liệu keyword mới thì hiển thị list product suggestion, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng; hiển thị 5 products và hiện textlink View more có style giống design: https://www.screencast.com/t/azlVQZeyiwY 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Redirect đến trang product detail đó trên SF
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang SF, nhập keyword match với nhiều hơn 5 products vào ô input  
+
+- Click textlink: View more
+
+","key = test
+
+","Redirect đến trang search result với keyword search là ""test"", hiển thị đầy đủ các product thỏa mãn điều kiện search, 
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang SF,  nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+,,,,,,,,,,,,,,,,"Xóa keyword trong ô input
+
+",,"- Ô input hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+88397,1513,SB_NEWECOM_PS_141,"[WB - Mobile - UI/UX] Kiểm tra UI, UX khi search product trong web builder, trường hợp block Product Search type là Search bar",0,,"[WB - Mobile - UI/UX] Kiểm tra UI, UX khi search product trong web builder, trường hợp block Product Search type là Search bar
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login dashboard shop và open web builder, click Switch to mobile view
+
+",0,0,0,0,50,25,84,0,"Tại Home page, insert block Product Search từ Insert panel, 
+
+",,"Hiển thị block Product search, type = Search bar, không show button
+
+",50
+,,,,,,,,,,,,,,,,"Turn on toggle Show suggestion 
+
+",,"Toggle Show suggestion  oet trạng thái turn on
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ô input
+
+",,"Hiển thị cursor như design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-201940&mode=dev  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào ô input
+
+",,"Ô input thay đổi style:  
+
+- text color: màu 5,  
+
+- border color: màu 3   
+
+- icon color: màu 5, opacity 0.4  
+
+- design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-202602&mode=design&t=pgPpRDU7WyT6az9O-4 
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key vào thanh search
+
+","key: t-shirt
+
+","- Hiển thị icon loading kích thước 20x20px, nằm ở phía bên trái key đang nhập, cách keyword 8px  
+
+- Hiển thị icon clear text kích thước 20x20px   
+
+- design: https://imgur.com/4zpbXda  
+
+- Phía dưới ô input hiển thị popover chứa các product available, được setting hiển thị ở Online store và có title chứa keyword đã nhập, thông tin product bao gồm: hình ảnh, title, price, compare price (nếu shop enable compare price). , width của popover = width ô input, overlay màu #0000000, opacity 0.24  
+
+ + Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-202190&mode=design&t=pgPpRDU7WyT6az9O-4 
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi cài đặt ở tab Design block Product Search theo data input
+
+","- background: #B29494  
+
+- border: M - #DD3333  
+
+- padding: 20,30,20,30
+
+","- Webfort hiển thị block Product search có style giống setting  
+
+- Popover vẫn giữ nguyên kích thước width = width của ô input (vùng input màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi kích thước block Product search để width của ô input <= 260px và position ở giữa viewport
+
+","width của ô input = width block - padding left - padding right  = width block - 60  
+
+-> chỉnh width của block <= 320px để width của ô input <= 260px
+
+","Popover thay đổi width = 260px, align left
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi position của block Product search gần lề phải của viewport
+
+",,"Popover thay đổi align từ align left thành align right
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi position của block Product search gần lề trái của viewport
+
+",,"Popover thay đổi align từ align right thành align left
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Content ở sidebar, turn on toggle button
+
+",,"Block Product search ở webfornt hiển thị thêm button label Search now
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword vào thanh search
+
+","key = tests
+
+","Hiển thị popover chứa list product suggestion, width popover = 260px
+
+",50
+,,,,,,,,,,,,,,,,"- Tăng kích thước block Product search để width của ô input > 260px  
+
+- Nhập keyword vào thanh search ở webfront
+
+","key = tests
+
+","Hiển thị popover chứa list product suggestion, width popover = width của ô input (vùng màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon clear text
+
+",,"Hiển thị hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click icon clear text
+
+",,"- Xóa keyword đã nhập khỏi ô input, hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key mới vào thanh search
+
+","key = tests
+
+","- Phía dưới ô input hiển thị các product available, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột hiển thị dạng cursor, không chuyển thành hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi keyword trong ô input match với nhiều hơn 5 product 
+
+","key = test
+
+","- Hiển thị lại icon load trong ô input   
+
+- Phần hiển thị product suggestion của keyword trước đó giảm opacity còn 64%  
+
+- Sau khi load xong dữ liệu keyword mới thì hiển thị list product suggestion, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng, hiển thị 5 products và hiện textlink View more có style giống design: https://www.screencast.com/t/azlVQZeyiwY 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột vẫn hiển thị dạng cursor icon, không chuyển thành hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào textlink View more
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"Click vào textlink: View more
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"Xóa keyword trong ô input
+
+",,"- Ô input hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+88396,1513,SB_NEWECOM_PS_140,"[SF - Desktop - UI/UX] Kiểm tra UI, UX search product ở SF, trường hợp block Product Search type là Search bar",0,,"[SF - Desktop - UI/UX] Kiểm tra UI, UX search product ở SF, trường hợp block Product Search type là Search bar
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login dashboard shop và open web builder  
+
+2. Inert block Product search vào Home page và giữ nguyên  setting default: type = Search bar, không show button, turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Truy cập trang Home page trên SF shop ở precondition, sau đó hover vào ô input
+
+",,"Hiển thị cursor như design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-201940&mode=dev  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào ô input
+
+",,"Ô input thay đổi style:  
+
+- text color: màu 5,  
+
+- border color: màu 3   
+
+- icon color: màu 5, opacity 0.4  
+
+- design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-202602&mode=design&t=pgPpRDU7WyT6az9O-4 
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key vào thanh search
+
+","key: t-shirt
+
+","- Hiển thị icon loading kích thước 20x20px, nằm ở phía bên trái key đang nhập, cách keyword 8px  
+
+- Hiển thị icon clear text kích thước 20x20px   
+
+- design: https://imgur.com/4zpbXda  
+
+- Phía dưới ô input hiển thị popover chứa các product available, được setting hiển thị ở Online store và có title chứa keyword đã nhập, thông tin product bao gồm: hình ảnh, title, price, compare price (nếu shop enable compare price). , width của popover = width ô input, overlay màu #0000000, opacity 0.24  
+
+ + Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-202190&mode=design&t=pgPpRDU7WyT6az9O-4 
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi cài đặt ở tab Design block Product Search theo data input  
+
+- Click btn Save,   
+
+- Truy cập Home page trên SF shop đó
+
+","- background: #B29494  
+
+- border: M - #DD3333  
+
+- padding: 20,30,20,30
+
+","- Trang preview hiển thị search bar có style giống setting  
+
+- Popover vẫn giữ nguyên kích thước width = width của ô input (vùng input màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword vào ô input search bar
+
+","key: t-shirt
+
+","- Hiển thị popover chứa product suggestion có kích thước width = width của ô input (vùng input màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi kích thước block Product search để width của ô input < 260px và position ở giữa viewport  
+
+- Click btn Save,   
+
+- Mở SF shop, nhập keyword vào ô input search bar trên trang preview
+
+","width của ô input = width block - padding left - padding right  = width block - 60  
+
+-> chỉnh width của block <= 320px để width của ô input <= 260px  
+
+nhập key: t-shirt
+
+","- Hiển thị popover chứa product suggestion có width = 260px, align left
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi position của block Product search gần lề phải của viewport  
+
+- Click btn Save  
+
+- Mở SF shop, nhập keyword vào ô inout search bar trên trang preview
+
+","key: t-shirt
+
+","- Hiển thị popover chứa product suggestion align right
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi position của block Product search gần lề trái của viewport  
+
+- Click btn Save,   
+
+- Mở SF shop, nhập keyword vào ô inout search bar trên trang preview
+
+","key: t-shirt
+
+","- Hiển thị popover chứa product suggestion align left
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, tại tab Content ở sidebar, turn on toggle button  
+
+- Click btn Save,  
+
+- Mở SF shop
+
+",,"Block Product search ở trang home page SF hiển thị thêm button label Search now
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword vào thanh search
+
+","key = tests
+
+","Hiển thị popover chứa list product suggestion, width popover = 260px
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, tăng kích thước block Product search để width của ô input > 260px  
+
+- Click btn Save,   
+
+- Mở SF shop, nhập keyword vào thanh search ở trang preview SF
+
+","key = tests
+
+","Hiển thị popover chứa list product suggestion, width popover = width của ô input (vùng màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon clear text
+
+",,"Hiển thị hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click icon clear text
+
+",,"- Xóa keyword đã nhập khỏi ô input, hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key mới vào thanh search
+
+","key = tests
+
+","- Phía dưới ô input hiển thị các product available, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột hiển thị dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi keyword trong ô input match với nhiều hơn 5 products
+
+","key = test
+
+","- Hiển thị lại icon load trong ô input   
+
+- Phần hiển thị product suggestion của keyword trước đó giảm opacity còn 64%  
+
+- Sau khi load xong dữ liệu keyword mới thì hiển thị list product suggestion, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng; hiển thị 5 products và hiện textlink View more có style giống design: https://www.screencast.com/t/azlVQZeyiwY 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào textlink View more
+
+",,"Trỏ chuột chuyển thành dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Redirect đến trang product detail đó trên SF
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang SF, nhập keyword match với nhiều hơn 5 products vào ô input  
+
+- Click textlink: View more
+
+","key = test
+
+","Redirect đến trang search result với keyword search là ""test"", hiển thị đầy đủ các product thỏa mãn điều kiện search, 
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang SF, nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+,,,,,,,,,,,,,,,,"Xóa keyword trong ô input
+
+",,"- Ô input hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+88395,1513,SB_NEWECOM_PS_139,"[WB - Desktop - UI/UX] Kiểm tra UI, UX search product khi preview page từ web builder, trường hợp block Product Search type là Search bar",0,,"[WB - Desktop - UI/UX] Kiểm tra UI, UX search product khi preview page từ web builder, trường hợp block Product Search type là Search bar
+
+","   
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+ + unisex T-shirt, price = $10, compare price = $10  
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+ + Custom layout, price = $1, compare price = $1  
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+ + tests entity layout default 1, price = $8, compare price = $0  
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+ + product default layout, price = $195, compare price = $0  
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+ + TEst search product, price = $20, compare price = $30  
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login dashboard shop và open web builder  
+2. Inert block Product search vào page và giữ nguyên setting default: type = Search bar, không show button, turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Tại page Home page trong wb, click btn Preview, sau đó hover vào ô input
+
+",,"Hiển thị cursor như design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-201940&mode=dev  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào ô input
+
+",,"Ô input thay đổi style:  
+- text color: màu 5,  
+- border color: màu 3   
+- icon color: màu 5, opacity 0.4  
+- design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-202602&mode=design&t=pgPpRDU7WyT6az9O-4 
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key vào thanh search
+
+","key: t-shirt
+
+","- Hiển thị icon loading kích thước 20x20px, nằm ở phía bên trái key đang nhập, cách keyword 8px  
+- Hiển thị icon clear text kích thước 20x20px   
+- design: https://imgur.com/4zpbXda  
+- Phía dưới ô input hiển thị popover chứa các product available, được setting hiển thị ở Online store và có title chứa keyword đã nhập, thông tin product bao gồm: hình ảnh, title, price, compare price (nếu shop enable compare price). , width của popover = width ô input, overlay màu #0000000, opacity 0.24  
+ + Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-202190&mode=design&t=pgPpRDU7WyT6az9O-4 
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi cài đặt ở tab Design block Product Search theo data input  
+- Click btn Save, sau đó click btn Preview
+
+","- background: #B29494  
+- border: M - #DD3333  
+- padding: 20,30,20,30
+
+","- Trang preview hiển thị search bar có style giống setting  
+- Popover vẫn giữ nguyên kích thước width = width của ô input (vùng input màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword vào ô input search bar
+
+","key: t-shirt
+
+","- Hiển thị popover chứa product suggestion có kích thước width = width của ô input (vùng input màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi kích thước block Product search để width của ô input <= 260px và position ở giữa viewport  
+- Click btn Save, sau đó click btn Preview  
+- Nhập keyword vào ô input search bar trên trang preview
+
+","width của ô input = width block - padding left - padding right  = width block - 60  
+-> chỉnh width của block <= 320px để width của ô input <= 260px  
+nhập key: t-shirt
+
+","- Hiển thị popover chứa product suggestion có width = 260px, align left
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi position của block Product search gần lề phải của viewport  
+- Click btn Save, click btn Preview  
+- Nhập keyword vào ô inout search bar trên trang preview
+
+","key: t-shirt
+
+","- Hiển thị popover chứa product suggestion align right
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, thay đổi position của block Product search gần lề trái của viewport  
+- Click btn Save, click btn Preview  
+- Nhập keyword vào ô inout search bar trên trang preview
+
+","key: t-shirt
+
+","- Hiển thị popover chứa product suggestion align left
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, tại tab Content ở sidebar, turn on toggle button  
+- Click btn Save, click btn Preview
+
+",,"Block Product search ở trang preview SF hiển thị thêm button label Search now
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword vào thanh search
+
+","key = tests
+
+","Hiển thị popover chứa list product suggestion, width popover = 260px
+
+",50
+,,,,,,,,,,,,,,,,"- Trong wb, tăng kích thước block Product search để width của ô input > 260px  
+- Click btn Save, click btn Preview  
+- Nhập keyword vào thanh search ở trang preview SF
+
+","key = tests
+
+","Hiển thị popover chứa list product suggestion, width popover = width của ô input (vùng màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon clear text
+
+",,"Hiển thị hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click icon clear text
+
+",,"- Xóa keyword đã nhập khỏi ô input, hiển thị lại placeholder.  
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key mới vào thanh search
+
+","key = tests
+
+","- Phía dưới ô input hiển thị các product available, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột hiển thị dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi keyword trong ô input match với nhiều hơn 5 products
+
+","key = test
+
+","- Hiển thị lại icon load trong ô input   
+- Phần hiển thị product suggestion của keyword trước đó giảm opacity còn 64%  
+- Sau khi load xong dữ liệu keyword mới thì hiển thị list product suggestion, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng; hiển thị 5 products và hiện textlink View more có style giống design: https://www.screencast.com/t/azlVQZeyiwY 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột chuyển thành dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào textlink View more
+
+",,"Trỏ chuột chuyển thành dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Redirect đến trang product detail đó trên SF
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang Preview, nhập keyword match với nhiều hơn 5 products vào ô input  
+- Click textlink: View more
+
+","key = test
+
+","Redirect đến trang search result với keyword search là ""test"", hiển thị đầy đủ các product thỏa mãn điều kiện search, 
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang Preview, nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+,,,,,,,,,,,,,,,,"Xóa keyword trong ô input
+
+",,"- Ô input hiển thị lại placeholder.  
+- Không hiển thị product suggestion
+
+",50
+88394,1513,SB_NEWECOM_PS_138,"[WB - Desktop - UI/UX] Kiểm tra UI, UX khi search product trong web builder, trường hợp block Product Search type là Searh bar",0,,"[WB - Desktop - UI/UX] Kiểm tra UI, UX khi search product trong web builder, trường hợp block Product Search type là Searh bar
+
+","   
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+ + unisex T-shirt, price = $10, compare price = $10  
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+ + Custom layout, price = $1, compare price = $1  
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+ + tests entity layout default 1, price = $8, compare price = $0  
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+ + product default layout, price = $195, compare price = $0  
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+ + TEst search product, price = $20, compare price = $30  
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login dashboard shop và open web builder
+
+",0,0,0,0,50,25,84,0,"- Tại Home page, insert block Product Search từ Insert panel  
+- Turn on toggle Show suggestion 
+
+",,"Hiển thị block Product search, default type = Search bar, không show button, style check theo design này: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-200729&mode=dev 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ô input
+
+",,"Hiển thị cursor như design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-201940&mode=dev  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào ô input
+
+",,"Ô input thay đổi style:  
+- text color: màu 5,  
+- border color: màu 3   
+- icon color: màu 5, opacity 0.4  
+- design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-202602&mode=design&t=pgPpRDU7WyT6az9O-4 
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key vào thanh search
+
+","key: t-shirt
+
+","- Hiển thị icon loading kích thước 20x20px, nằm ở phía bên trái key đang nhập, cách keyword 8px  
+- Hiển thị icon clear text kích thước 20x20px   
+- design: https://imgur.com/4zpbXda  
+- Phía dưới ô input hiển thị popover chứa các product available, được setting hiển thị ở Online store và có title chứa keyword đã nhập, thông tin product bao gồm: hình ảnh, title, price, compare price (nếu shop enable compare price). , width của popover = width ô input, overlay màu #0000000, opacity 0.24  
+ + Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51602-202190&mode=design&t=pgPpRDU7WyT6az9O-4 
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi cài đặt ở tab Design block Product Search theo data input
+
+","- background: #B29494  
+- border: M - #DD3333  
+- padding: 20,30,20,30
+
+","- Webfort hiển thị block Product search có style giống setting  
+- Popover vẫn giữ nguyên kích thước width = width của ô input (vùng input màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi kích thước block Product search để width của ô input <= 260px và position ở giữa viewport
+
+","""width của ô input = width block - padding left - padding right  = width block - 60  
+-> chỉnh width của block <= 320px để width của ô input <= 260px""
+
+","Popover thay đổi width = 260px, align left
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi position của block Product search gần lề phải của viewport
+
+",,"Popover thay đổi align từ align left thành align right
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi position của block Product search gần lề trái của viewport
+
+",,"Popover thay đổi align từ align right thành align left
+
+",50
+,,,,,,,,,,,,,,,,"Tại tab Content ở sidebar, turn on toggle button
+
+",,"Block Product search ở webfront hiển thị thêm button label Search now
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword vào thanh search
+
+","key = tests
+
+","Hiển thị popover chứa list product suggestion, width popover = 260px
+
+",50
+,,,,,,,,,,,,,,,,"- Tăng kích thước block Product search để width của ô input > 260px  
+- Nhập keyword vào thanh search
+
+","key = tests
+
+","Hiển thị popover chứa list product suggestion, width popover = width của ô input (vùng màu trắng)
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon clear text
+
+",,"Hiển thị hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click icon clear text
+
+",,"- Xóa keyword đã nhập khỏi ô input, hiển thị lại placeholder.  
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key mới vào thanh search
+
+","key = tests
+
+","- Phía dưới ô input hiển thị các product available, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột chuyển thành hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi keyword trong ô input match với nhiều hơn 5 product 
+
+","key = test
+
+","- Hiển thị lại icon load trong ô input   
+- Phần hiển thị product suggestion của keyword trước đó giảm opacity còn 64%  
+- Sau khi load xong dữ liệu keyword mới thì hiển thị list product suggestion, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng, hiển thị 5 products và hiện textlink View more có style giống design: https://www.screencast.com/t/azlVQZeyiwY 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột chuyển thành dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào textlink View more
+
+",,"Trỏ chuột chuyển thành dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"- Click textlink: View more
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"Xóa keyword trong ô input
+
+",,"- Ô input hiển thị lại placeholder.  
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+88393,1513,SB_NEWECOM_PS_137,"[SF - Mobile - UI/UX] Kiểm tra UI, UX search product ở SF, trường hợp block Product Search type là Icon only",0,,"[WB - Mobile - UI/UX] Kiểm tra UI, UX search product ở SF, trường hợp block Product Search type là Icon only
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login dashboard shop và open web builder, click Switch to mobile view  
+
+2. Inert block Product search vào Home page và setting type = Icon only, turn off button, turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Trên trình duyệt điện thoại, truy cập SF shop đã chuẩn bị ở pre-condition, sau đó click vào icon search
+
+",,"Hiển thị Search bar được stick on top của viewport của trang preview  
+
+Style search bar:  
+
+ - Overlay = 000, opacity 0.64  
+
+ - padding top, left, right đều bằng 16px  
+
+ - Ô input default: placeholder: màu 5; opacity 0.4;  
+
+    + background color: #FFF  
+
+    + border:  màu 5, opacicy 0.2  
+
+    + icon color màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ô input
+
+",,"Style search bar:   
+
+- text color: màu 5, opacicy 0.4  
+
+- background color: #FFF  
+
+- border color: màu 5, opacity 0.4  
+
+- icon color: màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Click vào ô input
+
+",,"Ô input thay đổi style:  
+
+- text color: màu 5,  
+
+- background color: #FFF  
+
+- border color: màu 3   
+
+- icon color: màu 5, opacity 0.4  
+
+https://imgur.com/KDMcx6g  
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key vào thanh search
+
+","key: t-shirt
+
+","- Hiển thị icon loading kích thước 20x20px, nằm ở phía bên trái key đang nhập, cách keyword 8px  
+
+- Hiển thị icon clear text kích thước 20x20px   
+
+- design: https://imgur.com/4zpbXda  
+
+- Phía dưới ô input hiển thị popup chứa các product available, được setting hiển thị ở Online store và có title chứa keyword đã nhập, thông tin product bao gồm: hình ảnh, title, price, compare price (nếu shop enable compare price). ,   
+
+ + Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51463-302315&mode=dev 
+
+",50
+,,,,,,,,,,,,,,,,"Click icon clear text
+
+",,"- Xóa keyword đã nhập khỏi ô input, hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key mới vào thanh search
+
+","key = tests
+
+","- Phía dưới ô input hiển thị các product available, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi keyword trong ô input match với nhiều hơn 5 products
+
+","key = test
+
+","- Hiển thị lại icon load trong ô input   
+
+- Phần hiển thị product suggestion của keyword trước đó giảm opacity còn 64%  
+
+- Sau khi load xong dữ liệu keyword mới thì hiển thị list product suggestion, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng; hiển thị 5 products và hiện textlink View more có style giống design: https://www.screencast.com/t/azlVQZeyiwY 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Redirect đến trang product detail đó trên SF
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại SF shop, click icon search, nhập keyword match với nhiều hơn 5 products vào ô input  
+
+- Click textlink: View more
+
+","key = test
+
+","Redirect đến trang search result với keyword search là ""test"", hiển thị đầy đủ các product thỏa mãn điều kiện search, 
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang SF, click icon search, nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+,,,,,,,,,,,,,,,,"Xóa keyword trong ô input
+
+",,"- Ô input hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+,,,,,,,,,,,,,,,,"Click button Cancel
+
+",,"Đóng Search bar, hiển thị lại Home page trong web builde
+
+",50
+88392,1513,SB_NEWECOM_PS_136,"[WB - Mobile - UI/UX] Kiểm tra UI, UX khi search product trong web builder, trường hợp block Product Search type là Icon only",0,,"[WB - Mobile - UI/UX] Kiểm tra UI, UX khi search product trong web builder, trường hợp block Product Search type là Icon only
+
+","   
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+ + unisex T-shirt, price = $10, compare price = $10  
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+ + Custom layout, price = $1, compare price = $1  
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+ + tests entity layout default 1, price = $8, compare price = $0  
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+ + product default layout, price = $195, compare price = $0  
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+ + TEst search product, price = $20, compare price = $30  
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login dashboard shop và open web builder, click Switch to mobile view
+
+",0,0,0,0,50,25,84,0,"Tại Home page, insert block Product Search từ Insert panel, setting type = Icon only
+
+",,"Hiển thị block Product search, type = Icon only, không show button
+
+",50
+,,,,,,,,,,,,,,,,"Turn on toggle Show suggestion 
+
+",,"Toggle Show suggestion  oet trạng thái turn on
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon search
+
+",,"Hiển thị Search bar được stick on top của viewport có:   
+ - Overlay = 000, opacity 0.64  
+ - padding top, left, right đều bằng 16px  
+ - Ô input default: placeholder: màu 5; opacity 0.4;  
+    + background color: #FFF  
+    + border:  màu 5, opacicy 0.2  
+    + icon color màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ô input
+
+",,"Style search bar:   
+- text color: màu 5, opacicy 0.4  
+- background color: #FFF  
+- border color: màu 5, opacity 0.4  
+- icon color: màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Click vào ô input
+
+",,"Ô input thay đổi style:  
+- text color: màu 5,  
+- background color: #FFF  
+- border color: màu 3   
+- icon color: màu 5, opacity 0.4  
+https://imgur.com/KDMcx6g 
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key vào thanh search
+
+","key: t-shirt
+
+","- Hiển thị icon loading kích thước 20x20px, nằm ở phía bên trái key đang nhập, cách keyword 8px  
+- Hiển thị icon clear text kích thước 20x20px   
+- design: https://imgur.com/4zpbXda  
+- Phía dưới ô input hiển thị popup chứa các product available, được setting hiển thị ở Online store và có title chứa keyword đã nhập, thông tin product bao gồm: hình ảnh, title, price, compare price (nếu shop enable compare price).   
+ + Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51463-302315&mode=dev 
+
+",50
+,,,,,,,,,,,,,,,,"Click icon clear text
+
+",,"- Xóa keyword đã nhập khỏi ô input, hiển thị lại placeholder.  
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key mới vào thanh search
+
+","key = tests
+
+","- Phía dưới ô input hiển thị các product available, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng, padding = 16px  
+- design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51463-302315&mode=design&t=fT2qNvsbcCeYHlC5-4 
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi keyword trong ô input match với nhiều hơn 5 product 
+
+","key = test
+
+","- Hiển thị lại icon load trong ô input   
+- Phần hiển thị product suggestion của keyword trước đó giảm opacity còn 64%  
+- Sau khi load xong dữ liệu keyword mới thì hiển thị list product suggestion, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng, hiển thị 5 products và hiện textlink View more có style giống design: https://www.screencast.com/t/jMROgZBzWv 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột chuyển thành hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào textlink View more
+
+",,"Trỏ chuột chuyển thành hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"- Click textlink: View more
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"Xóa keyword trong ô input
+
+",,"- Ô input hiển thị lại placeholder.  
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+,,,,,,,,,,,,,,,,"Click button Cancel
+
+",,"Đóng Search bar, hiển thị lại Home page trong web builde
+
+",50
+88391,1513,SB_NEWECOM_PS_135,"[SF - Desktop - UI/UX] Kiểm tra UI, UX search product ở SF, trường hợp block Product Search type là Icon only",0,,"[SF - Desktop - UI/UX] Kiểm tra UI, UX search product ở SF, trường hợp block Product Search type là Icon only
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login dashboard shop và open web builder  
+
+2. Inert block Product search vào Home page và setting type = Icon only, turn off toggle button, turn on toggle Show search suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Truy cập SF shop đã chuẩn bị ở pre-condition, sau đó click vào icon search
+
+",,"Hiển thị Search bar được stick on top của viewport có:   
+
+ - Overlay = 000, opacity 0.64  
+
+ - Ô input default: placeholder: màu 5; opacity 0.4;  
+
+    + background color: #FFF  
+
+    + border:  màu 5, opacicy 0.2  
+
+    + icon color màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ô input
+
+",,"Style search bar:   
+
+- text color: màu 5, opacicy 0.4  
+
+- background color: #FFF  
+
+- border color: màu 5, opacity 0.4  
+
+- icon color: màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Click vào ô input
+
+",,"Ô input thay đổi style:  
+
+- text color: màu 5,  
+
+- background color: #FFF  
+
+- border color: màu 3   
+
+- icon color: màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key vào thanh search
+
+","key: t-shirt
+
+","- Hiển thị icon loading kích thước 20x20px, nằm ở phía bên trái key đang nhập, cách keyword 8px  
+
+- Hiển thị icon clear text kích thước 20x20px   
+
+- design: https://imgur.com/4zpbXda  
+
+- Phía dưới ô input hiển thị popup chứa các product available, được setting hiển thị ở Online store và có title chứa keyword đã nhập, thông tin product bao gồm: hình ảnh, title, price, compare price (nếu shop enable compare price). , width của popover = 640px  
+
+ + Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51452-300548&mode=dev 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon clear text
+
+",,"Hiển thị hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click icon clear text
+
+",,"- Xóa keyword đã nhập khỏi ô input, hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key mới vào thanh search
+
+","key = tests
+
+","- Phía dưới ô input hiển thị các product available, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi keyword trong ô input match với nhiều hơn 5 products
+
+","key = test
+
+","- Hiển thị lại icon load trong ô input   
+
+- Phần hiển thị product suggestion của keyword trước đó giảm opacity còn 64%  
+
+- Sau khi load xong dữ liệu keyword mới thì hiển thị list product suggestion, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng; hiển thị 5 products và hiện textlink View more có style giống design: https://www.screencast.com/t/azlVQZeyiwY 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột chuyển thành dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào textlink View more
+
+",,"Trỏ chuột chuyển thành dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Redirect đến trang product detail đó trên SF
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang Home page, click icon search, nhập keyword match với nhiều hơn 5 products vào ô input  
+
+- Click textlink: View more
+
+","key = test
+
+","Redirect đến trang search result với keyword search là ""test"", hiển thị đầy đủ các product thỏa mãn điều kiện search, 
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang Home page, click icon search, nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+,,,,,,,,,,,,,,,,"Xóa keyword trong ô input
+
+",,"- Ô input hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Click button Cancel
+
+",,"Đóng Search bar, hiển thị lại Home page trong web builde
+
+",50
+88390,1513,SB_NEWECOM_PS_134,"[WB - Desktop - UI/UX] Kiểm tra UI, UX search product khi preview page từ web builder, trường hợp block Product Search type là Icon only",0,,"[WB - Desktop - UI/UX] Kiểm tra UI, UX search product khi preview page từ web builder, trường hợp block Product Search type là Icon only
+
+","   
+
+- Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+
+ + unisex T-shirt, price = $10, compare price = $10  
+
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+
+ + Custom layout, price = $1, compare price = $1  
+
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+
+ + tests entity layout default 1, price = $8, compare price = $0  
+
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+
+ + product default layout, price = $195, compare price = $0  
+
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+
+ + TEst search product, price = $20, compare price = $30  
+
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login dashboard shop và open web builder  
+
+2. Inert block Product search vào page và setting type = Icon only, turn off toggle button, turn on toggle Show suggestion  -> click btn Save
+
+",0,0,0,0,50,25,84,0,"Tại page Home page trong wb, click btn Preview, sau đó click vào icon search
+
+",,"Hiển thị Search bar được stick on top của viewport có:   
+
+ - Overlay = 000, opacity 0.64  
+
+ - Ô input default: placeholder: màu 5; opacity 0.4;  
+
+    + background color: #FFF  
+
+    + border:  màu 5, opacicy 0.2  
+
+    + icon color màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ô input
+
+",,"Style search bar:   
+
+- text color: màu 5, opacicy 0.4  
+
+- background color: #FFF  
+
+- border color: màu 5, opacity 0.4  
+
+- icon color: màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Click vào ô input
+
+",,"Ô input thay đổi style:  
+
+- text color: màu 5,  
+
+- background color: #FFF  
+
+- border color: màu 3   
+
+- icon color: màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key vào thanh search
+
+","key: t-shirt
+
+","- Hiển thị icon loading kích thước 20x20px, nằm ở phía bên trái key đang nhập, cách keyword 8px  
+
+- Hiển thị icon clear text kích thước 20x20px   
+
+- design: https://imgur.com/4zpbXda  
+
+- Phía dưới ô input hiển thị popup chứa các product available, được setting hiển thị ở Online store và có title chứa keyword đã nhập, thông tin product bao gồm: hình ảnh, title, price, compare price (nếu shop enable compare price). , width của popover = 640px  
+
+ + Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51452-300548&mode=dev 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon clear text
+
+",,"Hiển thị hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click icon clear text
+
+",,"- Xóa keyword đã nhập khỏi ô input, hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key mới vào thanh search
+
+","key = tests
+
+","- Phía dưới ô input hiển thị các product available, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi keyword trong ô input match với nhiều hơn 5 products
+
+","key = test
+
+","- Hiển thị lại icon load trong ô input   
+
+- Phần hiển thị product suggestion của keyword trước đó giảm opacity còn 64%  
+
+- Sau khi load xong dữ liệu keyword mới thì hiển thị list product suggestion, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng; hiển thị 5 products và hiện textlink View more có style giống design: https://www.screencast.com/t/azlVQZeyiwY 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột chuyển thành dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào textlink View more
+
+",,"Trỏ chuột chuyển thành dạng hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Redirect đến trang product detail đó trên SF
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang Preview, click icon search, nhập keyword match với nhiều hơn 5 products vào ô input  
+
+- Click textlink: View more
+
+","key = test
+
+","Redirect đến trang search result với keyword search là ""test"", hiển thị đầy đủ các product thỏa mãn điều kiện search, 
+
+",50
+,,,,,,,,,,,,,,,,"- Quay lại trang Preview, click icon search, nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+,,,,,,,,,,,,,,,,"Xóa keyword trong ô input
+
+",,"- Ô input hiển thị lại placeholder.  
+
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Click button Cancel
+
+",,"Đóng Search bar, hiển thị lại Home page trong web builde
+
+",50
+88389,1513,SB_NEWECOM_PS_133,"[WB - Desktop - UI/UX] Kiểm tra UI, UX khi search product trong web builder, trường hợp block Product Search type là Icon only",0,,"[WB - Desktop - UI/UX] Kiểm tra UI, UX khi search product trong web builder, trường hợp block Product Search type là Icon only
+
+"," - Shop có nhiều product availabel và được setting hiển thị ở Online store listing page:  
+ + unisex T-shirt, price = $10, compare price = $10  
+ + update ui custom layout Livingston Demilune Console tests, price = $9.99, compare price = $10  
+ + Tests Adler 8-Light Chandelier, Antiqued Gold, price = $70, compare price = $72.5  
+ + Custom layout, price = $1, compare price = $1  
+ + Livingston Demilune Console, Umber product has custom layout tests, price = $695, compare price = $700  
+ + tests entity layout default 1, price = $8, compare price = $0  
+ + Viggo Boesen Fox Outdoor Chair, TESTs Dove White, price = $10, compare price = $0  
+ + product default layout, price = $195, compare price = $0  
+ + Reed Diffuser, Feu De Bois, price = $115, compare price = $0  
+ + TEst search product, price = $20, compare price = $30  
+ + Sherpa blanket test search, price = $40.99, compare price = $60.9
+
+
+- Shop có product unavailable: test unavailable  
+- Shop có product available nhưng không được setting show Online store listing page: Ladie T-shirt
+
+
+Env dev: dpro-qe-2@beeketing.net / Dpro@123  
+- Shop: https://migrate-gmc-sb.myshopbase.net/admin
+
+
+1. Login dashboard shop và open web builder
+
+",0,0,0,0,50,25,84,0,"Tại Home page, insert block Product Search từ Insert panel, setting type = Icon only
+
+",,"Hiển thị block Product search, type = Icon only, không show button
+
+",50
+,,,,,,,,,,,,,,,,"Turn on toggle Show suggestion 
+
+",,"Toggle Show suggestion  oet trạng thái turn on
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon search
+
+",,"Hiển thị Search bar được stick on top của viewport có:   
+ - Overlay = 000, opacity 0.64  
+ - Ô input default: placeholder: màu 5; opacity 0.4;  
+    + background color: #FFF  
+    + border:  màu 5, opacicy 0.2  
+    + icon color màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào ô input
+
+",,"Style search bar:   
+- text color: màu 5, opacicy 0.4  
+- background color: #FFF  
+- border color: màu 5, opacity 0.4  
+- icon color: màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Click vào ô input
+
+",,"Ô input thay đổi style:  
+- text color: màu 5,  
+- background color: #FFF  
+- border color: màu 3   
+- icon color: màu 5, opacity 0.4
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key vào thanh search
+
+","key: t-shirt
+
+","- Hiển thị icon loading kích thước 20x20px, nằm ở phía bên trái key đang nhập, cách keyword 8px  
+- Hiển thị icon clear text kích thước 20x20px   
+- design: https://imgur.com/4zpbXda  
+- Phía dưới ô input hiển thị popup chứa các product available, được setting hiển thị ở Online store và có title chứa keyword đã nhập, thông tin product bao gồm: hình ảnh, title, price, compare price (nếu shop enable compare price). , width của popover = 640px  
+ + Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?type=design&node-id=51452-300548&mode=dev 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào icon clear text
+
+",,"Hiển thị hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click icon clear text
+
+",,"- Xóa keyword đã nhập khỏi ô input, hiển thị lại placeholder.  
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập key mới vào thanh search
+
+","key = tests
+
+","- Phía dưới ô input hiển thị các product available, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào 1 product trong list product suggestion
+
+",,"Trỏ chuột chuyển thành hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click vào 1 product trong list product suggestion
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi keyword trong ô input match với nhiều hơn 5 product 
+
+","key = test
+
+","- Hiển thị lại icon load trong ô input   
+- Phần hiển thị product suggestion của keyword trước đó giảm opacity còn 64%  
+- Sau khi load xong dữ liệu keyword mới thì hiển thị list product suggestion, trong đó title product hiển thị tối đa 2 dòng, truncate nếu quá 2 dòng, hiển thị 5 products và hiện textlink View more có style giống design: https://www.screencast.com/t/azlVQZeyiwY 
+
+",50
+,,,,,,,,,,,,,,,,"Hover vàp textlink View more
+
+",,"Trỏ chuột chuyển thành hand cursor icon
+
+",50
+,,,,,,,,,,,,,,,,"Click vào textlink: View more
+
+",,"Không có action gì xảy ra
+
+",50
+,,,,,,,,,,,,,,,,"Xóa keyword trong ô input
+
+",,"- Ô input hiển thị lại placeholder.  
+- Không hiển thị product suggestion
+
+",50
+,,,,,,,,,,,,,,,,"Nhập keyword quá dài vào ô input
+
+",,"Khi keyword dài quá không bị tràn khỏi ô input
+
+",50
+,,,,,,,,,,,,,,,,"Click button Cancel
+
+",,"Đóng Search bar, hiển thị lại Home page trong web builde
+
+",50
+83129,1513,SB_NEWECOM_PS_16,Verify remove product search block,0,,Verify remove product search block,"1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM. [Acc prod : shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F   
+2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Product search vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)",1,0,0,,50,10,98,0,"Tại dashboard, click vào btn ""Remove""  
+Đi tới SF > Verify hiển thị product search block",,Không hiển thị product search block trên sf,50
+82756,1513,SB_NEWECOM_PS_15,[Setting] Verify turn on/off trường button trong tab Settings của Product search,0,,[Setting] Verify turn on/off trường button trong tab Settings của Product search,"1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM. [Acc prod : shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F   
+2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Product search vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)",1,0,0,,50,10,,0,"Turn on button  
+Đi tới SF, verify hiển thị Product search ngoài SF",,"Trong dashboard hiển thị thêm trường Button lable với value mặc định là Search now  
+Trên SF, Product search hiển thị thêm btn Search now https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0",50
+,,,,,,,,,,,,,,,,"Turn off button  
+Đi tới SF, verify hiển thị Product search ngoài SF",,"Trong dashboard không hiển thị trường Button lable  
+Trên SF, Product search không hiển thị button  https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0",50
+82731,1513,SB_NEWECOM_PS_14,[Setting] Verify trường Placeholder trong tab Settings của Product search,1,55,[Setting] Verify trường Placeholder trong tab Settings của Product search,"1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM. [Acc prod : shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F   
+2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Product search vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)",1,0,0,,50,10,98,0,"Bỏ trống trường Placeholder > Đi tới SF, verify hiển thị Product search",,Product search không hiển thị placeholder  <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Tại trường placeholder, input value = ""Search products"" > Đi tới SF, verify hiển thị Product search",,Product search hiển thị với placeholder  tương ứng <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+82730,1513,SB_NEWECOM_PS_13,[Settings] Verify trường Icon trong tab Settings của Product search,1,55,[Settings] Verify trường Icon trong tab Settings của Product search,"1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM. [Acc prod : shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F   
+2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Product search vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)",1,0,0,,50,10,98,0,Tại trường Icon > Click vào select icon,,Hiển thị 1 list các icon,50
+,,,,,,,,,,,,,,,,"Select icon = Search   
+Đi tới SF, verify hiển thị Product search",,Hiển thị icon Search như đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Select icon = Home  
+Đi tới SF, verify hiển thị Product search",,Hiển thị icon Home như đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Input value ""Product"" vào block search > Verify hiển thị trong màn search result",,"Màn hình search result hiển thị những product chứa title = ""Product"", block hiển thị như đã setting trong dashboar  
+Design: <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/Storefront-ShopBase-Creator?node-id=11665%3A73875&t=x9cIFqSgzeNVtb5k-1>",50
+82729,1513,SB_NEWECOM_PS_12,Verify trường Type và Size của Product search,1,243,Verify trường Type và Size của Product search,"1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM. [Acc prod : shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F   
+2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Product search vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)",1,0,0,,50,10,87,0,Verify value default của trường Type và Size,,"Type: default type Search bar, size M, CTA button OFF",1
+,,,,,,,,,,,,,,,,"Tại tab design, Click trường Type của Product search",,Hiển thị popover type ngay dưới trường Type gồm 2 option Search bar và Icon only https://imgur.com/xjWvjYz,2
+,,,,,,,,,,,,,,,,"1. Select Type = Search Bar  
+2. Select CTA button  
+3. Select lần lượt các size  
+4. Đi tới SF, verify hiển thị Product search","2. ON/OFF  
+3. S, M, L","- Không cho phép resize User chỉ có thể chọn các size đã có sẵn hoặc custom size trong giới hạn đã quy định ở setting panel.  
+  
+**CTA OFF**   
+Radius lấy theo radius của button trong website settings. Icon Search fixed bên trái của input, align middle. User press enter để search.  
+- Size S Fixed height: 40px. Icon size 24x24px, font size của placeholder 14px, line-height 21.7px  
+- Size M (default) Fixed height: 48px. Icon size 32x32px.; font size của placeholder 16px, line-height 24.8px  
+- Size L Fixed height: 56px. Icon size 40x40px, font size của placeholder 18px, line-height 27.9px  
+http://joxi.ru/krDQ6gafdvGQZm  
+  
+**CTA ON**   
+Height search bar = height của button trong website settings. Icon Search fixed bên trái của input, align middle. Radius lấy theo radius của button trong website settings.  
+- Size S Fixed height: 40px. Icon size 24x24px.  
+- Size M (default) Fixed height: 48px. Icon size 32x32px.  
+- Size L Fixed height: 56px. Icon size 40x40px.  
+<https://imgur.com/BCPYebi>",3
+,,,,,,,,,,,,,,,,"1. Select Type = Icon only  
+2. Select lần lượt các size  
+3. Đi tới SF, verify hiển thị Product search","2. S, M, L","- Không cho phép resize User chỉ có thể chọn các size đã có sẵn hoặc custom size trong giới hạn đã quy định ở setting panel.  
+  
+- Size của block fix 40x40px. Icon size (icon size thay đổi không làm ảnh hưởng đến size của block, icon align center của block)   
+Size S = 16px   
+Size M = 24p (Default)   
+Size L = 32px  
+http://joxi.ru/p27YnZpuZBLQor",4
+,,,,,,,,,,,,,,,,"Input value ""Product"" vào block search > Verify hiển thị trong màn search result",,"Màn hình search result hiển thị những product chứa title = ""Product"", block hiển thị như đã setting trong dashboar  
+Design: <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/Storefront-ShopBase-Creator?node-id=11665%3A73875&t=x9cIFqSgzeNVtb5k-1>",5
+79114,1513,SB_NEWECOM_PS_11,[Setting] Verify các giá trị mặc định trong tab Settings của Product search,1,,"[Setting] Verify các giá trị mặc định trong tab Settings của Product search
+
+","1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+Acc prod: shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F  
+  
+[2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Product search vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)
+
+",1,0,0,0,50,10,98,0,Verify các giá trị mặc định của tab Settings trong dashboard,,Hiển thị các giá trị mặc định như ảnh http://joxi.ru/a2XNqljipbQX1r,50
+,,,,,,,,,,,,,,,,"Đi tới SF, Verify hiển thị Product search",,Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Input value ""Product"" vào block search > Verify hiển thị trong màn search result",,"Màn hình search result hiển thị những product chứa title = ""Product"", block hiển thị như đã setting trong dashboar  
+Design: <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/Storefront-ShopBase-Creator?node-id=11665%3A73875&t=x9cIFqSgzeNVtb5k-1>",50
+79113,1513,SB_NEWECOM_PS_10,[Style] Verify khi thay đổi setting trường Padding và Marigin,1,,"[Style] Verify khi thay đổi setting trường Padding và Marigin
+
+","1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+Acc prod: shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F  
+[2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Product search vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)
+
+",1,0,0,0,50,10,98,0,Thay đổi  value của 2 trường Padding và Marigin > Verify hiển thị Product search trên SF,"Padding = 4,5,6,7  
+Marigin = 3,4,5,6",Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Tại SF, input vào thanh search bar value cần search là ""product"" >Enter",,Hiển thị trang search result với list kết quả tương ứng,50
+79111,1513,SB_NEWECOM_PS_08,[Style] Verify khi thay đổi setting trường Opacity,1,,"[Style] Verify khi thay đổi setting trường Opacity
+
+","1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+Acc prod: shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F  
+  
+[2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Product search vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)
+
+",1,0,0,0,50,10,98,0,Điều chỉnh Opacity về 50 > Verify hiển thị Product search trên SF,,Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,Điều chỉnh Opacity về 0 > Verify hiển thị Product search trên SF,,Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Tại SF, input vào thanh search bar value cần search là ""product"" >Enter",,Hiển thị trang search result với list kết quả tương ứng,50
+79110,1513,SB_NEWECOM_PS_07,[Style] Verify trường Shadow trong tab Style của Product search,1,,"[Style] Verify trường Shadow trong tab Style của Product search
+
+","1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+Acc prod: shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F  
+  
+[2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Product search vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)
+
+",1,0,0,0,50,10,98,0,Select Shadow = Light > Verify hiển thị Product search trên SF,,Product search hiển thị với shadow tương ứng https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22978%3A397125&t=nXcj41W56MjXHqpz-0,50
+,,,,,,,,,,,,,,,,Select Shadow = Medium > Verify hiển thị Product search trên SF,,Product search hiển thị với shadow tương ứng https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22978%3A397125&t=nXcj41W56MjXHqpz-0,50
+,,,,,,,,,,,,,,,,Select Shadow = Strong> Verify hiển thị Product search trên SF,,Product search hiển thị với shadow tương ứng https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Shopbase-Creator-Dashboard?node-id=22978%3A397125&t=nXcj41W56MjXHqpz-0,50
+,,,,,,,,,,,,,,,,"Tại SF, input vào thanh search bar value cần search là ""product"" >Enter",,Hiển thị trang search result với list kết quả tương ứng,50
+79109,1513,SB_NEWECOM_PS_06,[Style] Verify trường border trong tab Style của Product search,1,,"[Style] Verify trường border trong tab Style của Product search
+
+","1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+Acc prod: shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F  
+  
+[2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Account block vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)
+
+",1,0,0,0,50,10,98,0,Setup border cho account block >Đi tới SF verify hiển thị Product search,"
+```
+""border"": {  
+  ""thickness"": ""m"",  
+  ""color"": {  
+    ""preset"": 3  
+  },  
+  ""style"": ""Solid"",  
+  ""side"": ""All""  
+},
+```
+",Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,Setup border cho account block >Đi tới SF verify hiển thị Product search,"
+```
+""border"": {  
+  ""thickness"": ""l"",  
+  ""color"": {  
+    ""preset"": 3  
+  },  
+  ""style"": ""Dash"",  
+  ""side"": ""Top""  
+},
+```
+",Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,Setup border cho account block >Đi tới SF verify hiển thị Product search,"
+```
+""border"": {  
+  ""thickness"": ""s"",  
+  ""color"": {  
+    ""preset"": 3  
+  },  
+  ""style"": ""Solid"",  
+  ""side"": ""Top & Bottom""  
+},
+```
+",Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,Setup border cho account block >Đi tới SF verify hiển thị Product search,"
+```
+{  
+  ""border"": {  
+    ""thickness"": ""m"",  
+    ""color"": {  
+      ""preset"": 3  
+    },  
+    ""style"": ""Solid"",  
+    ""side"": ""Left & Right""  
+  },
+```
+",Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Tại SF, input vào thanh search bar value cần search là ""product"" >Enter",,Hiển thị trang search result với list kết quả tương ứng,50
+79108,1513,SB_NEWECOM_PS_05,[Style] Verify trường background trong tab Style của Product search,1,,"[Style] Verify trường background trong tab Style của Product search
+
+","1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+Acc prod: shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F  
+[2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Account block vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)
+
+",1,0,0,0,50,10,98,0,Select background cho Product search > Đi tới SF sau đó verify Product search ngoài SF,"
+```
+""background"": {  
+  ""image"": ""./data/shopbase/BD_5.png"",  
+  ""size"": ""Cover"",  
+  ""position"": ""center center"",  
+  ""repeat"": ""no-repeat""  
+},
+```
+",Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Tại SF, input vào thanh search bar value cần search là ""product"" >Enter",,Hiển thị trang search result với list kết quả tương ứng,50
+79107,1513,SB_NEWECOM_PS_04,[Style] Verify trường Width trong tab Style của Product search,1,,"[Style] Verify trường Width  trong tab Style của Product search
+
+","1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+Acc prod: shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F  
+Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+Kéo block Product search vào trong template
+
+",1,0,0,0,50,10,98,0,"Select width = Auto  
+Đi tới SF verify Product search",,Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Select width = %  
+Đi tới SF verify Product search",,Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Select width =Px  
+Đi tới SF verify Product search",,Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"Tại SF, input vào thanh search bar value cần search là ""product"" >Enter",,Hiển thị trang search result với list kết quả tương ứng,50
+79106,1513,SB_NEWECOM_PS_03,[Style] Verify trường Align trong tab Style của Product search,1,,"[Style] Verify trường Align trong tab Style của Product search
+
+","1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+Acc prod: shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F  
+Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+Kéo Product search vào trong template
+
+",1,0,0,0,50,10,98,0,"Select value align = căn trái   
+Đi tới SF > Verify hiển thị Product search",,Product search hiển thị cận trái của template trên SF https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0,50
+,,,,,,,,,,,,,,,,"Select value align = căn phải  
+Đi tới SF > Verify hiển thị Product search",,Product search hiển thị cận phải của template trên SF https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0,50
+,,,,,,,,,,,,,,,,"Select value align = căn phải  
+Đi tới SF > Verify hiển thị Product search",,Product search hiển chính giữa của template trên SF https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0,50
+,,,,,,,,,,,,,,,,"Tại SF, input vào thanh search bar value cần search là ""product"" >Enter",,Hiển thị trang search result với list kết quả tương ứng,50
+79105,1513,SB_NEWECOM_PS_02,[Style] Bỏ case này vì không còn trường Position nữa Verify trường Position trong tab Style của Product search,1,,"[Style] Verify trường Position trong tab Style của Product search
+
+","1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+Acc prod: shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F  
+2. Add 1 block search từ Insert panel
+
+",0,0,0,0,50,10,98,0,"1. Select value = ""Auto"" > Đi tới SF verify hiển thị Product search",,Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"2. Select value = ""Manual"" > Đi tới SF verify hiển thị Product search",,Hiển thị như các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0>,50
+,,,,,,,,,,,,,,,,"3. Tại SF, input vào thanh search bar value cần search là ""product"" >Enter",,Hiển thị trang search result với list kết quả tương ứng,50
+79104,1513,SB_NEWECOM_PS_01,[Style] Verify các giá trị default của tab Style Product search,1,,"[Style] Verify các giá trị default của tab Style Product search
+
+","1. Login vào shop ""au-product-search-digital"", ""au-product-search-plus"", ""au-product-search-pbase"", ""au-product-search-sbase""  
+Acc dev: shopbase@beeketing.net/31zp>W/e;D(dM. [Acc prod : shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F   
+2. Shop đã setting theme ""Criadora""  
+3. Vào ""Online Store"" > Vào ""Themes"" > Click vào btn ""Customize"" theme > Click vào icon ""+""  
+4. Kéo Product search vào trong template](mailto:
+Acc&nbsp;prod:&nbsp;shopbase@beeketing.net/Q(f!3Kx+6n;?Us%F
+2.&nbsp;Shop&nbsp;đã&nbsp;setup&nbsp;theme&nbsp;""Criadora""&nbsp;trước&nbsp;đó
+Cách&nbsp;setup:&nbsp;&nbsp;Vào&nbsp;""Online&nbsp;store""&nbsp;)
+
+",1,0,0,0,50,10,98,0,"1. Verify các value default trong style detail
+
+",,"Hiển thị các giá trị mặc định  như ảnh http://joxi.ru/p27YnZpuZBLeYr
+
+",50
+,,,,,,,,,,,,,,,,"2. Mở SF > Verify Account block ngoài SF
+
+",,"Hiển thị mặc định nhưng các thông số đã setting trong dashboard <https://www.figma.com/file/zjX5lajV1FOT0uSbNxFDky/%5BCreator%5D-Storefront-ShopBase-Creator?node-id=11665%3A73875&t=YFy93ks96n6hDGt9-0> 
+
+",50
+,,,,,,,,,,,,,,,,"3. Tại SF, input vào thanh search bar value cần search là ""product"" >Enter",,Hiển thị trang search result với list kết quả tương ứng,50
+,,,,,,,,,,,,,,,,"4. Chuyển sang mobile, click vào search bar",,Hiển thị keyboard với CTA là Search https://imgur.com/BMMkaUp,50

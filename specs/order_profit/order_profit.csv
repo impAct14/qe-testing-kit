@@ -1,0 +1,1143 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+95770,1194,SB_PLB_PRO_26,[PLB] Verify profit của order khi user trong fs plb\_update\_processing\_fee,0,,[PLB]  Verify profit  của order khi user trong fs plb\_update\_processing\_fee,"- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto  
+- Shipping fee = 10.99, shipping cost = 8.99  
+- Product có processing fee=4%  
+- User trong FS: [plb\_update\_processing\_fee](https://hive.dev.shopbase.net/admin/app/featureswitch/74650/edit)",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" >Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:
+
+
+Selling price = 22.99   
+Selling price line post purchase : 59.99   
+Quantity = 2  
+- Subtotal = 82.98  
+- Shipping fee = 10.99, shipping cost = 8.99  
+- Total = 76,09   
+- Basecost = product cost = 27.48  
+- Payment fee = 2.34 (3%)  
+- Processing fee = 1.57( được cộng thêm 3%= 7%)  
+(chỉ cộng processing fee trong order, trong product vẫn giữ nguyên 4%)  
+- Profit = 37.71  
+tax include = 0  
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+95397,1194,SB_PLB_PRO_09,Verify alert slack trong trường hợp không lấy được báo giá dẫn đến không tính được profit order theo báo giá,0,,"Verify alert slack trong trường hợp không lấy được báo giá dẫn đến không tính được profit order theo báo giá
+
+","Store Plusbase:   
+Acc: plus-qe-2@beeketing.net / VDDSzj45Z0#l  
+Dev: https://au-improve-communication-message-dev.myshopbase.net/admin  
+Acc: plus-qe-2@beeketing.net / Q37t^Q7Sa4W8  
+Prodtest: au-improve-communication-message-prodtest  
+Prod: au-improve-communication-message-prod  
+Product đã được trả báo giá  
+Saukhi checkout thì không lấy được báo giá của product  
+Profit của order được tính theo line Ali
+
+",0,0,0,0,50,75,124,0,"Checkout product
+
+",,"Checkout thành công product
+
+",50
+,,,,,,,,,,,,,,,,"Login vào shop merchant > Mở trang order detail
+
+",,"Order detail hiển thị profit  
+Profit được tính theo line Ali
+
+",50
+,,,,,,,,,,,,,,,,"Vào slack > Verify alert
+
+",,"HIển thị alert thông tin về order được không lấy được báo giá
+
+",50
+95042,1194,SB_PLB_PRO_08,"Verify profit với order lúc tạo mới có phí ship, tax exclude",0,,"
+Verify profit với order lúc tạo mới có phí ship, tax include
+","- Account: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+  
+- Shop = plusbase-auto  
+Setting tax exculde",1,0,0,,50,75,,0,"Add 1 product to cart > Click button ""Checkout"" > Thực hiện checkout",Product: (Test product)Plus Size Cut Out - Adjusted= 0,Checkout thành công,50
+,,,,,,,,,,,,,,,,Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo,"Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee",Mục Profit của order được tính đúng theo công thức,50
+78612,1194,SB_PLB_PRO_7,"Verify analytics sau khi cancel order PLB, order có discount Buy X get Y với discount value là percentage, X và Y cùng 1 product template trên odoo",0,,"Verify analytics sau khi cancel order PLB, order có discount Buy X get Y với discount value là percentage, X và Y cùng 1 product template trên odoo
+
+","Store setting shipping zone đi US với giá: 4.99$  
+
+Store config PPC  
+
+Store discount type Buy x get y, Discount value: 30 %  
+
+Store có total profit = A  
+
+Account:  
+
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-crawl-ali.myshopbase.com  
+
+Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-crawl-ali-prodtest.onshopbase.com  
+
+Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-crawl-ali-prod.onshopbase.com  
+
+Go to storefront
+
+",0,0,0,0,50,75,,0,"Search product > add to cart > Checkout > add discount> Verify hiển thị màn thank you page
+
+","Check out product: (Test product) 2022 Autumn Women Hole Jeans High Waist Straight Casual Zipper Lady Denim Long Pants with Pockets  
+
+Quantity = 3  
+
+Discount code: buy x get y
+
+","Hiển thị thông tin order:  
+
+Shipping method: Standard Shipping 9.98$  
+
+Subtotal: 317.97$  
+
+Discount: -31.80$  
+
+Shipping: 20.59$  
+
+Total: 306.76$$
+
+",50
+,,,,,,,,,,,,,,,,"Vào dash board > Vào ""Analytics"" > Verify total profit 
+
+",,"Total profit: A+ 165.09$
+
+",50
+,,,,,,,,,,,,,,,,"Vào shop template > Search order vừa tạo > Vào order detail > Chọn ""More actions"" > Chọn ""Cancel order"" > Chọn cancel hết cả order > Click ""Cancel"" > Verify profit order sau khi cancel 
+
+","Request to cancel for seller  
+
+Refund product cost : 105  
+
+Refund shipping fee: 0  
+
+Refund processing fee: 6.88  
+
+Recover payment fee: 9.2  
+
+Request to cancel for buyer  
+
+Refund selling price: 286.17  
+
+Refund shipping fee: 20.59  
+
+Recover payment fee = 9.2
+
+","Total profit = A
+
+",50
+78611,1194,SB_PLB_PRO_6,"Verify analytics sau khi cancel order PLB, order có product PPC, PPC có config discount buy x get y, order có tax exclude",0,,"Verify analytics sau khi cancel order PLB, order có product PPC, PPC có config discount buy x get y, order có tax exclude
+
+","Store setting shipping zone đi US với giá: 4.99$  
+
+Store config PPC  
+
+PPC có discount Buy x get y, Discount type: Percentage  
+
+Store có total profit = A  
+
+Account:  
+
+Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / au-crawl-ali.myshopbase.com  
+
+Prod-test: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-crawl-ali-prodtest.onshopbase.com  
+
+Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / au-crawl-ali-prod.onshopbase.com  
+
+Go to storefront
+
+",0,0,0,0,50,75,,0,"Search product > add to cart > Checkout > add product PPC > Verify hiển thị màn thank you page
+
+","Check out product: (Test product) 2022 Autumn Women Hole Jeans High Waist Straight Casual Zipper Lady Denim Long Pants with Pockets  
+
+Add thêm product PPC: (Test product) HOUZHOU Baggy Jeans Trousers Male Denim Pants Black Wide Leg Pants Men's Jeans Oversize Cargo Korean Streetwear Hip Hop Harajuku  
+
+Chọn shipping: Standard Shipping
+
+","Hiển thị thông tin order:  
+
+Shipping method: Standard Shipping 9.98$  
+
+Subtotal: 138.18$  
+
+Total: 148.16$
+
+",50
+,,,,,,,,,,,,,,,,"Vào dash board > Vào ""Analytics"" > Verify total profit 
+
+",,"Total profit: A+ 70.73$
+
+",50
+,,,,,,,,,,,,,,,,"Vào shop template > Search order vừa tạo > Vào order detail > Chọn ""More actions"" > Chọn ""Cancel order"" > Chọn cancel hết cả order > Click ""Cancel"" > Verify profit order sau khi cancel 
+
+","Request to cancel for seller  
+
+Refund product cost : 50  
+
+Refund shipping fee: 10.06  
+
+Refund processing fee: 9.25  
+
+Recover payment fee: 4.44  
+
+Request to cancel for buyer  
+
+Refund selling price: 138.18  
+
+Refund shipping fee: 9.98  
+
+Recover payment fee = 4.44
+
+","Total profit = A
+
+",50
+70060,1194,PLB_PLB_PRO_27,Verify ẩn tooltip khi khách hàng tạo order có sử dụng discount code,0,,Verify ẩn tooltip khi khách hàng tạo order có sử dụng discount code,"- account: [trangnguyen@boostflow.com](mailto:trangnguyen@boostflow.com) / Trang2206@  
+- shop: orderplb-prodtest  
+- Shop có discount code:   
++ Percentage: code1 - 30%  
++ Fixed amount: code2 - 5$  
++ Freeship: code3  
++ Buy x get y: code4 (cho sản phẩm ""Test release"" - Black / 30cmx13cmx40cm)",1,0,0,,50,75,,0,"Add 1 product to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout","* Product: ""Test release"" - Black / 30cmx13cmx40cm
+* Discount: code4
+",Checkout thành công,50
+,,,,,,,,,,,,,,,,Vào dashboard > Order detail > Kiểm tra việc ẩn tooltip,,tooltip không được hiển thị như theo ảnh sau https://prnt.sc/RwUPwXEE0u7R,50
+62489,1194,PLB_PLB_PRO_26,Verify transaction trong balance sau khi order plusbase được tạo,0,,Verify transaction trong balance sau khi order plusbase được tạo,Order được tạo vào ngày .29/05/2021 07:14 PM,0,0,0,0,50,75,,0,"Login vào plusbase > Click vào avatar -> Click Balance
+
+",,"Hiển thị trong balance: Pending to review tăng đúng bằng profit của order
+
+",50
+,,,,,,,,,,,,,,,,"Click button View history
+
+",,"Hiển thị 1 hàng với :   
+- Type : IN   
+- Shop name :   
+- Content : Plusbase order collecting   
+- Amount : [profit của order vừa tạo]   
+- Status : Success   
+- Created date : May 29, 2021 07:14 PM   
+- Latest transaction date : May 29, 2021 07:14 PM
+
+",50
+,,,,,,,,,,,,,,,,"Filter theo content Plusbase order collecting
+
+",,"Hiển thị các transaction với content ""Plusbase order collecting""
+
+",50
+,,,,,,,,,,,,,,,,"Click vào content transaction
+
+",,"Hiển thị Detai - Shop :   
+- Content : Plusbase order collecting   
+- Detail : Charged from the order [tên order]  
+- Type : IN   
+- Amount = profit order   
+- Created date : thời gian tạo order Transaction  
+- Type : IN  
+- Content : Plusbase order collecting  
+- Amount : [profit của order vừa tạo]  
+- Status : Paid - Available payout : [thời gian tạo order]
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+,,,,,,,,,,,,,,,,,,,50
+62488,1194,SB_PLB_PRO_25,"Verify profit với order có markup shipping, có post purchase discount, discount code = Fixed amount, tax exclude",0,,"
+Verify profit với order có markup shipping, có post purchase discount, discount code = Fixed amount, tax exclude
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto  
+- Setting shipping zone đến US  
+- Discount code: Fixed amount 5$  
+-Bật offer post purchase: All product - (Test product)PP discount - 15%  
+setting tax exclude",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount: Fixed amount 5$
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62487,1194,SB_PLB_PRO_24,"Verify profit với order có markup shipping, có post purchase discount, discount code = Percentage, tax exclude",0,,"
+Verify profit với order có markup shipping, có post purchase discount, discount code = Percentage, tax exclude
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I  
+- Shop = plusbase-auto   
+- Setting shipping zone đến US  
+- Discount code: percentage - 10%   
+- Bật offer post purchase: All product - (Test product)PP discount - 15%",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount: percentage
+* Country: US
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62486,1194,SB_PLB_PRO_23,"Verify profit với order có lineitem post purchase, discount code = Buy X Get Y, tax exclude",0,,"
+Verify profit với order có lineitem post purchase, discount code = Buy X Get Y, tax exclude
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto - Setting shipping: freeship  
+- Discount code: buyxgety - 30%  
+- Bật offer post purchase: All product - (Test product)PP discount  
+setting tax exclude",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Quantity: 5
+* Discount: buyxgety
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62485,1194,SB_PLB_PRO_22,"Verify profit với order có markup shipping, có post purchase discount, discount freeship, tax include",0,,"
+Verify profit với order có markup shipping, có post purchase discount, discount freeship, tax include
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto  
+- Có set shipping zone cho US  
+- Discount code: Freeship  
+- Bật offer post purchase: All product - (Test product)PP discount - 15%  
+setting tax include",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Country: US
+* Discount code = Freeship
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62484,1194,SB_PLB_PRO_21,"Verify profit với order có lineitem post purchase, discount code = Percentage, tax exclude",0,,"
+Verify profit với order có lineitem post purchase, discount code = Percentage, tax exclude
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I  
+- Shop = plusbase-auto   
+- Discount code: percentage - 30%   
+- Bật offer post purchase: All product - (Test product)PP discount  
+setting tax exclude",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" >Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount: percentage
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62483,1194,SB_PLB_PRO_20,"Verify profit với order có markup shipping, có post purchase discount, discount code = Fixed amount, tax include",0,,"
+Verify profit với order có markup shipping, có post purchase discount, discount code = Fixed amount, tax include
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto  
+- Discount code: fixed - CODE2 - 6.9$  
+- Bật offer post purchase: All product - (Test product)PP discount - 15%  
+- Shipping fee = 10.99, shipping cost = 8.99  
+setting tax include",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" >Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount: CODE1
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:
+
+
+Selling price = 22.99   
+Selling price line post purchase : 59.99   
+Quantity = 2  
+- Subtotal = 82.98   
+- Discount : 15.88   
+- Shipping fee = 10.99, shipping cost = 8.99  
+- Total = 76,09   
+- Basecost = product cost = 27.48  
+- Payment fee = 2.34  
+- Processing fee = 1.57(setting y = 4)  
+- Profit = 37.71  
+tax include = 0  
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62482,1194,SB_PLB_PRO_19,"Verify profit với order có markup shipping, có post purchase discount, discount code = Percentage, tax include",0,,"
+Verify profit với order có markup shipping, có post purchase discount, discount code = Percentage, tax include
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I  
+- Shop = plusbase-auto   
+- Discount code: percentage - CODE1 -30%   
+- Bật offer post purchase: All product - (Test product)PP discount - 15%  
+- Shipping fee = 5, shipping cost = 8.99  
+setting tax include",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" >Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount: CODE1
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức   
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62481,1194,SB_PLB_PRO_18,"Verify profit với order có lineitem post purchase, discount code = Fixed amount, shipping freeship, tax exclude",0,,"
+Verify profit với order có lineitem post purchase, discount code = Fixed amount, shipping freeship, tax exclude
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto   
+- Bật offer post purchase: All product - (Test product)PP discount  
+setting tax exclude, 
+
+discount code = Fixed amount
+",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Thực hiện checkout
+
+","* Product: 
+
+
+(Test product) Auto-cpay2
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62480,1194,SB_PLB_PRO_17,"Verify profit với order có lineitem post purchase, discount code = Buy X Get Y, tax include",0,,"
+Verify profit với order có lineitem post purchase, discount code = Buy X Get Y, tax include
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto  
+- Discount code: 
+
+discount code = buyxgety- 30%
+
+- Bật offer post purchase: All product - (Test product)PP discount  
+Setting tax include,",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount: BUYXY
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62479,1194,SB_PLB_PRO_16,"Verify profit với order có lineitem post purchase, discount code = Fixed amount, shipping freeship, tax include",0,,"
+Verify profit với order có lineitem post purchase, discount code = Fixed amount, shipping freeship, tax include
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto  
+- Set shipping: freeship  
+- Discount code: fixed - CODE2 - 30%  
+- Bật offer post purchase: All product - (Test product)PP discount  
+Setting tax include",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62478,1194,SB_PLB_PRO_15,"Verify profit với order có lineitem post purchase, discount code = Percentage, tax include",0,,"Verify profit với order có lineitem post purchase, discount code = Percentage, tax include","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto  
+- Set shipping: freeship  
+- Discount code: percentage - CODE1 - 30%   
+- Bật offer post purchase: All product - (Test product)PP discount  
+Setting tax include",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62477,1194,SB_PLB_PRO_14,"Verify profit với order có lineitem post purchase, shipping freeship, tax include",0,,"
+Verify profit với order có lineitem post purchase, shipping freeship, tax include
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto   
+- Set shipping: freeship  
+- Bật offer post purchase: All product - (Test product)PP discount  
+Setting tax include  
+Tạo shipping zone đến US: Freeship",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Nhập disocunt code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Country: US
+","Checkout thành công, shipping = free
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Check out order có item post-purchase thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62476,1194,SB_PLB_PRO_13,"Verify profit với order có lineitem post purchase, shipping freeship, tax exclude",0,,"
+Verify profit với order có lineitem post purchase, shipping freeship, tax exclude
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto   
+- Discount code: buyxgety - CODE4 - 30%   
+- Bật offer post purchase: All product - (Test product)PP discount  
+Setting tax exclude  
+Tạo shipping zone đến US: freeship",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Nhập disocunt code > Thực hiện checkout
+
+","* Product: 
+
+(Test product) Auto-plus
+* country: US
+","Checkout thành công  
+Shipping = free
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Check out order có item post-purchase thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62475,1194,SB_PLB_PRO_12,"Verify profit order tạo mới có phí ship và có discount code = Buyer X Get Y, tax exclude",0,,"
+Verify profit order tạo mới có phí ship và có discount code = Buyer X Get Y, tax exclude
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto  
+- Bật offer post purchase: All product - (Test product)PP discount  
+Setting tax exclude  
+discount buy x get y: buy x get y, 10%",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Nhập disocunt code > Thực hiện checkout
+
+","* Product: (Test product)PP discount
+* Discount: buy x get y
+","Checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62474,1194,SB_PLB_PRO_11,"Verify profit order tạo mới có phí ship và có discount code là freeship, tax exclude",0,,"
+Verify profit order tạo mới có phí ship và có discount code là freeship, tax exclude
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I  
+- Shop = plusbase-auto  
+- Discount code: percentage - CODE1-30%   
+- Bật offer post purchase: All product - (Test product)PP discount  
+Setting tax exclude  
+Discount freeship: freeship",1,0,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Nhập disocunt code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount: freeship
+","Checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Check out order có item post-purchase thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:  
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62473,1194,SB_PLB_PRO_10,"Verify profit order tạo mới có phí ship và có discount code = Fixed amount, tax exclude",0,,"
+Verify profit order tạo mới có phí ship và có discount code = Fixed amount, tax exclude
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto   
+- Bật offer post purchase không có discount: All product - (Test product)PP discount  
+setting tax exclude  
+Discount: fixed amount",1,1,0,0,50,75,,0,"Add product to cart > Click button ""Checkout"" > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount code: Fixed amount
+","Checkout thành công, hiển thị popup post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Add item post-purchase vào cart
+
+","Item post-purchase: (Test product)PP discount
+
+","Checkout thành công order có item post-purchase
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62468,1194,SB_PLB_PRO_5,"Verify profit order tạo mới có phí ship và có discount code = Buyer X Get Y, tax include",0,,"
+Verify profit order tạo mới có phí ship và có discount code = Buyer X Get Y, tax include
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto   
+- Shop có discount code: Buy x get y - BUYXY - 30%   
+item x: (Test product)Plus Size Cut Out - Adjusted= 0  
+item y: (Test product)PP discount",1,0,0,0,50,75,,0,"Add product 1 và product 2 to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout
+
+","* Product 1: (Test product)Plus Size Cut Out - Adjusted= 0
+* Product 2: (Test product)PP discount
+* Discount: BUYXY
+","Checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+Order được tạo với :  
+- Item 1 : Selling price = 22.99   
+- Item 2: Selling price = 59.99   
+- Quantity = 2 - Discount 30% của Item 2   
+- Subtotal = 22.99  
+- Shiping fee : 4.99   
+- Discount : 18.00   
+- Total = 73.96  
+- Basecost = product cost = 27.48   
+- Payment fee = 2.22  
+- Processing fee = 1.41(setting y = 4)   
+- Handling fee = 3.63  
+- Profit = 33.87  
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62467,1194,SB_PLB_PRO_4,"Verify profit order tạo mới có phí ship và có discount code là freeship, tax include",0,,"
+Verify profit order tạo mới có phí ship và có discount code là freeship, tax include
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto   
+- Shop có discount code: Freeship - CODE3",1,0,0,0,50,75,,0,"Add 1 product to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount: CODE3
+","Checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:  
+Order được tạo với : Selling price = 22.99, Quantity = 1, Discount freeship, Shiping fee=4.99, Subtotal = 22.99   
+- Total = 22.99   
+- Discount = 4.99  
+- Basecost = product cost = 9.49   
+- Payment fee = 0.69   
+- Processing fee = 0.31(setting y = 4)   
+- Handling fee = 1   
+- Profit = 7.51  
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62466,1194,SB_PLB_PRO_3,"Verify profit order tạo mới có phí ship và có discount code = Fixed amount, tax include",0,,"
+Verify profit order tạo mới có phí ship và có discount code = Fixed amount, tax include
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto   
+- Shop có discount code: Fixed - CODE2 - 6.9 $",1,0,0,0,50,75,,0,"Add 1 product to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount: CODE2
+","Checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công Order được tạo với : Selling price = 22.99, Quantity = 1, Discount 6.9, Shiping fee=4.99, Subtotal = 22.99  
+- Total = 21.08   
+- Basecost = product cost = 9.49   
+- Payment fee = 0.63   
+- Processing fee = 0.24(setting y = 4)   
+- Handling fee = 0.87   
+- Profit = 5.73  
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62465,1194,SB_PLB_PRO_2,"Verify profit order tạo mới có phí ship và có discount code = Percentage, tax include",0,,"
+Verify profit order tạo mới có phí ship và có discount code = Percentage, tax include
+","- Account: shopbase6@beeketing.net/ HJevG:M]sF45I   
+- Shop = plusbase-auto   
+- Shop có discount code: Percentage - CODE1 - 30%",1,0,0,0,50,75,,0,"Add 1 product to cart > Click button ""Checkout"" > Nhập discount code > Thực hiện checkout
+
+","* Product: (Test product)Plus Size Cut Out - Adjusted= 0
+* Discount: CODE1
+","Checkout thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công Order được tạo với : Selling price = 22.99, Quantity = 1, Discount 30%, Shiping fee=4.99, Subtotal = 22.99   
+- Discount : 6.9   
+- Total = 21.08   
+- Basecost = product cost = 9.49   
+- Payment fee = 0.63   
+- Processing fee = 0.24(setting y = 4)   
+- Handling fee = 0.87   
+- Profit = 5.73  
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50
+62464,1194,SB_PLB_PRO_1,"Verify profit với order lúc tạo mới có phí ship, tax include",0,,"
+Verify profit với order lúc tạo mới có phí ship, tax include
+","- Account: shopbase@beeketing.net/31zp>W/e;D(dM.<  
+  
+- Shop = plusbase-auto  
+Setting tax include",1,0,0,0,50,75,,0,"Add 1 product to cart > Click button ""Checkout"" > Thực hiện checkout
+
+","Product: (Test product)Plus Size Cut Out - Adjusted= 0
+
+","Checkout thành công  
+Subtotal = 30.99  
+Shipping = 3.19  
+Total = 34.18  
+  
+
+
+",50
+,,,,,,,,,,,,,,,,"Vào dashboard > Order detail > Kiểm tra profit của order vừa tạo
+
+","Công thức tính:  
+- Revenue = subtotal - Discount - Refunded  
+- Subtotal = selling price*quantity   
+- Discount = 0   
+- Refunded = 0   
+- Handing fee = payment fee + processing fee  
+- Payment fee = total \* x%   
+  + total là tổng của order = paid by customer  
+  + x : default = 3   
+  + Total = tổng của order   
+- Processing fee = (subtotal - basecost - payment fee - total discount)* y%  
+- Total discount = Toàn bộ discout của order   
+- y = được setting trong hive sbase   
+- Profit = Revenue - handling fee","Mục Profit của order được tính đúng theo công thức:   
+Order đã được tạo với:   
+- Selling price = 30.99  
+- Quantity = 1  
+- Subtotal = 30.99  
+- Shiping fee = 3.19  
+- tax include = 2.3  
+- Total = 34.18  
+- Basecost = product cost = 10  
+- Payment fee = 1.03  
+- Processing fee = 0.71(setting y = 4)   
+- Handling fee = 1.74  
+- Profit = 16.69  
+  
+Bảng tính profit: <https://docs.google.com/spreadsheets/d/1QSIEI7EnILxoLkWqFBE2kc4hcOwZeMuIwvQI08FiW60/edit#gid=184696669>
+
+",50

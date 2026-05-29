@@ -1,0 +1,80 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify tạo mới Shipping Zone với các country hợp lệ,,,Verify tạo mới Shipping Zone với các country hợp lệ,"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Truy cập Settings > Shipping.",,,,,,,,,Click 'Add shipping zone'.,Zone name: Asia Premium,Zone được tạo thành công.,
+,,,,,,,,,,,,,,,,Nhập Zone name: 'Asia Premium'.,,Vietnam và Thailand hiển thị trong list countries của zone mới.,
+,,,,,,,,,,,,,,,,"Click 'Add countries' -> Chọn 'Vietnam', 'Thailand'.",,,
+,,,,,,,,,,,,,,,,Click 'Save'.,,,
+,,,Verify không được add country đã tồn tại ở zone khác,,,Verify không được add country đã tồn tại ở zone khác,"1. Đã có Zone A chứa 'United States'.
+2. Đang tạo hoặc edit Zone B.",,,,,,,,,"Tại Zone B, click 'Add countries'.",Existing zone: Zone A (US),'United States' hiển thị trạng thái disabled hoặc không xuất hiện trong list chọn.,
+,,,,,,,,,,,,,,,,Tìm kiếm 'United States'.,,Không thể add 'United States' vào Zone B.,
+,,,Verify danh sách quốc gia mặc định cho Zone US và Europe,,,Verify danh sách quốc gia mặc định cho Zone US và Europe,"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com",,,,,,,,,Kiểm tra Zone United States mặc định.,"Default Zones: US, Europe",United States bao gồm đúng 62 states.,
+,,,,,,,,,,,,,,,,Kiểm tra Zone Europe mặc định.,,"Europe bao gồm đúng danh sách các nước EU được liệt kê trong spec (Hungary, Austria, Germany, UK, France...)",
+,,,Verify enable/disable shipping lines trong 1 zone,,,Verify enable/disable shipping lines trong 1 zone,"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Zone đang có 3 lines: Standard, Fast, Eco.",,,,,,,,,"Tại zone US, Disable line 'Eco' -> Save.",,Dashboard save thành công status.,
+,,,,,,,,,,,,,,,,Ra SF checkout đi US.,,"Ngoài Storefront:
+   - Bước 2: Chỉ hiển thị Standard và Fast.
+   - Bước 4: Chỉ hiển thị Fast và Eco.",
+,,,,,,,,,,,,,,,,"Quay lại dashboard, Enable 'Eco' và Disable 'Standard' -> Save.",,,
+,,,,,,,,,,,,,,,,Check lại SF.,,,
+,,,Verify action disable line cuối cùng trong zone (Constraint),,,Verify action disable line cuối cùng trong zone (Constraint),1. Truy cập vào zone chỉ còn 1 line đang Enable.,,,,,,,,,1. Click toggle Disable line cuối cùng đó.,,"1. Hệ thống hiển thị message cảnh báo: 'You must enable at least one shipping method'.
+2. Trạng thái line không bị đổi sang Disable.",
+,,,Verify fallback về PlusBase default shipping khi product không có shipping thỏa mãn,,,Verify fallback về PlusBase default shipping khi product không có shipping thỏa mãn,"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Merchant disable tất cả các line markup cho Product A đi Zone US.
+3. Config mặc định của PlusBase cho Product A vẫn active.",,,,,,,,,1. Buyer add Product A vào cart -> Checkout đi US.,,1. Checkout vẫn hiển thị các shipping method mặc định của PlusBase đã được config (do merchant không có line nào thỏa mãn).,
+,,,Verify UI tab Shipping mới trong màn Import List,,,Verify UI tab Shipping mới trong màn Import List,"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Vào màn hình Import List của sản phẩm.",,,,,,,,,1. Kiểm tra tab 'Shipping' và tab 'Pricing'.,,"1. Xuất hiện tab 'Shipping' riêng biệt.
+2. Thông tin shipping fee trong tab 'Pricing' đã bị ẩn đi.",
+,,,Verify switch view Standard/Fast để edit giá độc lập,,,Verify switch view Standard/Fast để edit giá độc lập,"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Sản phẩm có cả 2 line Standard và Fast.",,,,,,,,,"Tại màn edit, chuyển đổi qua lại giữa view 'Standard' và 'Fast'.",,Merchant switch view mượt mà.,
+,,,,,,,,,,,,,,,,Edit giá line Fast -> Save -> Kiểm tra line Standard.,,"Giá line Fast cập nhật, line Standard giữ nguyên (tính độc lập).",
+,,,Verify hiển thị phí ship tại màn hình 'Change selling price',,,Verify hiển thị phí ship tại màn hình 'Change selling price',"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Sản phẩm đã được markup giá ship Standard và Fast.",,,,,,,,,1. Vào màn Product List > Mở popup 'Change selling price'.,,1. Hiển thị đúng phí ship Standard và Fast của sản phẩm đó.,
+,,,"Verify hiển thị nhiều line ship và ETA tại Catalog, Private Request & Checkout",,,"Verify hiển thị nhiều line ship và ETA tại Catalog, Private Request & Checkout","1. Sản phẩm A có 2 line: Standard (5$, 10-15 days) và Fast (15$, 3-5 days).",,,,,,,,,Buyer xem sản phẩm A ngoài Catalog/Product Detail và màn Private Request.,,Tại Catalog/Private Request: Hiển thị đúng các options và ETA tương ứng.,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị các method và ETA tại các màn hình này.,,Tại Checkout: Hiển thị đúng giá và ETA đồng bộ với Catalog.,
+,,,,,,,,,,,,,,,,Add sản phẩm A vào cart -> Đi đến màn Checkout.,,,
+,,,,,,,,,,,,,,,,Kiểm tra lại thông tin ship tại Checkout.,,,
+,,,Verify logic hiển thị cheapest line cho cùng Group và Name,,,Verify logic hiển thị cheapest line cho cùng Group và Name,"1. Sản phẩm A và B cùng group 'Supplier X', cùng Display Name 'Standard'.
+2. Ship A: 5$, Ship B: 7$.",,,,,,,,,1. Add A và B vào cart -> Checkout.,,"1. Chỉ hiển thị 1 line 'Standard Shipping'.
+2. Giá ship hiển thị là giá rẻ nhất thỏa mãn (5$ + add fee).",
+,,,Verify logic gộp line khi checkout nhiều sản phẩm khác Group,,,Verify logic gộp line khi checkout nhiều sản phẩm khác Group,"1. Product A (Standard, Fast).
+2. Product B (Standard).",,,,,,,,,1. Add A và B vào cart -> Checkout.,,"1. Chỉ hiển thị line 'Standard' (là group/method chung).
+2. Line 'Fast' bị ẩn vì Product B không hỗ trợ.",
+,,,Verify tính phí ship (First + Additional) cho nhiều sản phẩm,,,Verify tính phí ship (First + Additional) cho nhiều sản phẩm,"1. Product A: First 10$, Add 5$.
+2. Product B: First 12$, Add 6$.",,,,,,,,,1. Checkout 2A + 1B.,"A(10/5), B(12/6)",1. Phí ship = 12$ (Max First) + 5$*2 (Add A) = 22$.,
+,,,Verify Freeship chỉ áp dụng cho line Standard,,,Verify Freeship chỉ áp dụng cho line Standard,"1. Store có discount 'FREESHIP'.
+2. Sản phẩm A có line Standard và Fast.",,,,,,,,,"1. Checkout A -> Apply 'FREESHIP'.
+2. Kiểm tra giá line Standard và Fast.",,1. Standard: 0$. Fast: Giữ nguyên giá gốc (không được giảm).,
+,,,Verify Freeship cho order chỉ có duy nhất line Fast,,,Verify Freeship cho order chỉ có duy nhất line Fast,"1. Sản phẩm B chỉ enable duy nhất line Fast.
+2. Apply code 'FREESHIP'.",,,,,,,,,1. Thực hiện checkout.,,1. Code 'FREESHIP' không được áp dụng hoặc không giảm giá cho line Fast.,
+,,,Verify Freeship cho mixed order (Standard item + Fast item),,,Verify Freeship cho mixed order (Standard item + Fast item),1. Cart gồm: Item A (có Standard) và Item B (chỉ có Fast).,,,,,,,,,1. Apply code 'FREESHIP' -> Checkout.,,1. Chỉ miễn phí ship cho Item A. Item B vẫn tính phí ship bình thường.,
+,,,Verify Profit order khi có custom shipping markup,,,Verify Profit order khi có custom shipping markup,"1. Tài khoản Merchant:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Cost: 10, Price: 30, PB Ship: 5, Markup: 8.",,,,,,,,,"1. Buyer checkout phí ship 8$.
+2. Merchant check Profit tại Dashboard.",,1. Profit = (30 - 10) + (8 - 5) = 23$.,
+,,,Verify sync Display Name từ Odoo lên Storefront,,,Verify sync Display Name từ Odoo lên Storefront,1. Ops đổi Display Name trên Odoo.,,,,,,,,,1. Kiểm tra Dashboard Merchant và Storefront.,,1. Cả 2 nơi đều cập nhật tên mới đồng bộ.,
+,,,Verify sync khi thêm/xóa Shipping Group trên Odoo,,,Verify sync khi thêm/xóa Shipping Group trên Odoo,1. Ops thêm Group mới 'Super Express' trên Odoo.,,,,,,,,,1. Kiểm tra Dashboard Merchant.,,1. Group mới xuất hiện trong config của Merchant.,
+,,,Verify data cũ mặc định Enable all lines và giữ giá markup,,,Verify data cũ mặc định Enable all lines và giữ giá markup,"1. Tài khoản test:
+- Dev: shopbase3@beeketing.net / =l-N&YG}g<'KLJk / plb-update-price.myshopbase.net
+- Prod: shopbase3@beeketing.net / aAeg*PJR4.t6V:P / plb-update-price.onshopbase.com
+2. Store cũ đã có markup.",,,,,,,,,1. Vào Shipping Settings của store đó.,,"1. Tất cả line mặc định Enable, line Standard giữ giá markup cũ.",
+,,,Verify hiển thị giá gốc cho store chưa từng markup,,,Verify hiển thị giá gốc cho store chưa từng markup,1. Store mới chưa bao giờ config markup.,,,,,,,,,1. Buyer checkout sản phẩm.,,1. Storefront hiển thị đúng giá gốc (original price) từ hệ thống.,
+,,,Verify chỉnh sửa Shipping Method cho đơn hàng đã tạo (Order Detail),,,Verify chỉnh sửa Shipping Method cho đơn hàng đã tạo (Order Detail),"1. Đơn hàng đã được tạo thành công với line Standard.
+2. Tài khoản Admin/Merchant có quyền sửa order.",,,,,,,,,Truy cập vào Order Detail của đơn hàng đó trong Dashboard.,,Dashboard cho phép thay đổi phương thức vận chuyển sang các line khả dụng khác.,
+,,,,,,,,,,,,,,,,Tìm đến phần Shipping Information -> Click Edit/Change shipping method.,,Giá trị shipping fee và thông tin đơn hàng được cập nhật đúng theo line mới chọn.,
+,,,,,,,,,,,,,,,,Chọn chuyển sang line 'Fast' -> Save.,,Log Odoo ghi nhận đúng sự thay đổi.,
+,,,,,,,,,,,,,,,,Kiểm tra thông tin đơn hàng và log trên Odoo.,,,

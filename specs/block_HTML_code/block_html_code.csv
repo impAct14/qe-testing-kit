@@ -1,0 +1,818 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+97269,1864,SB_WEB_BUILDER_LB_HTMLC_01,Verify UI default khi add block HTML vào section chưa connect datasource,0,,"Verify UI default khi add block HTML vào section chưa connect datasource
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+    
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, add blank section chưa connect datasource page Home
+
+",1,0,0,0,1,268,,0,"Click ""Add block"" trong blank section
+
+",,"Hiển thị drawer Insert panel
+
+",50
+,,,,,,,,,,,,,,,,"Click/kéo thả block HTML code trong Insert panel
+
+",,"Hiển thị block ở vị trí vừa add block + hiển thị setting block bên sidebar:
+
+
+1. Bên tab Content:  
+
+- Custom code: Dạng dropdown, default ""Input manually""  
+
+- Add HTTPS only field:  
+
+   + Btn Expand  
+
+   + Placeholder: Enter your html code   
+
+https://jam.dev/c/97af5972-dfb6-4086-8d69-365b90c93f2f
+
+
+2. Bên Design:      
+
+
++ Common setting của 1 block:    
+
+
+Align: Center
+
+
+Width: Auto
+
+
+Height: Auto    
+
+
+Background = none    
+
+
+Border = None 
+
+
+Opacity = 100    
+
+
+Radius = 0    
+
+
+Shadow = none    
+
+
+Padding = 0,0,0,0    
+
+
+Margin = 0,0,0,0    
+
+
+https://jam.dev/c/8f80020f-b14c-4ac5-ab78-3f35142d8b20
+
+
+Webfront: Hiển thị trạng thái bank code https://jam.dev/c/2f145a06-3223-42f6-9193-8e58106d9eaf 
+
+",50
+,,,,,,,,,,,,,,,,"Hover tooltip Custom code
+
+",,"Hiển thị tooltip ""Adding custom code to your website may affect its performance""
+
+",50
+,,,,,,,,,,,,,,,,"Click dropdown Custom code
+
+",,"Chỉ có 1 option Input manually
+
+",50
+,,,,,,,,,,,,,,,,"Click preview
+
+",,"Không hiển thị block HTML code
+
+",50
+,,,,,,,,,,,,,,,,"View ngoài SF
+
+",,"Không hiển thị block HTML code
+
+",50
+97270,1864,SB_WEB_BUILDER_LB_HTMLC_02,Verify UI khi add block HTML vào section đã connect datasource,0,,"Verify UI khi add block HTML vào section đã connect datasource
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+- Shop đã add product, collection, blog, blog post  
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, add section A vào page Home, connect với source là product (Product 1)
+
+",1,0,0,0,2,268,,0,"1. Add block HTML code vào section A  
+
+2. Click dropdown Custom code
+
+",,"1. Default value của Custom code là Input manually  
+
+2. Hiển thị 2 option là: Input manually và Get content from product
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào Get content from product
+
+",,"Hiển thị option Product's description 
+
+",50
+,,,,,,,,,,,,,,,,"1. Connect section A với source là Collection  
+
+2. Click dropdown Custom code
+
+","Collection 1
+
+","1. Default value của Custom code là Input manually  
+
+2. Hiển thị 2 option là: Input manually và Get content from collection
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào Get content from collection
+
+",,"Hiển thị option Collection's description 
+
+",50
+,,,,,,,,,,,,,,,,"1. Connect section A với source là Blog  
+
+2. Click dropdown Custom code
+
+","Blog 1
+
+","1. Default value của Custom code là Input manually  
+
+2. Hiển thị 1 option là: Input manually
+
+",50
+,,,,,,,,,,,,,,,,"1. Connect section A với source là Blog post  
+
+2. Click dropdown Custom code
+
+","Blog post 1
+
+","1. Default value của Custom code là Input manually  
+
+2. Hiển thị 2 option là: Input manually và Get content from blog post
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào Get content from blog post
+
+",,"Hiển thị option Blog's content
+
+",50
+,,,,,,,,,,,,,,,,"1. Connect section A với source là Policy page  
+
+2. Click dropdown Custom code
+
+","Return policy
+
+","1. Default value của Custom code là Input manually  
+
+2. Hiển thị 2 option là: Input manually và Get content from policy
+
+",50
+,,,,,,,,,,,,,,,,"Hover vào Get content from policy
+
+",,"Hiển thị option Page's content
+
+",50
+97271,1864,SB_WEB_BUILDER_LB_HTMLC_03,Verify chỉnh sửa setting quick bar của block,0,,"Verify chỉnh sửa setting quick bar của block
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+- Shop đã add product, collection, blog, blog post  
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, Add block HTML code vào section A page Home connect data source là Product (Product 1), chọn Custom code là Product's description, add thêm 1 block Button vào section A, nằm phía dưới block HTML code
+
+",1,0,0,0,3,268,,0,"Click vào block, click Edit code
+
+",,"Mở phần Custom code bên sidebar tab content
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, click duplicate (hoặc Ctrl+D)
+
+",,"Block được duplicate đúng giá trị đang hiển thị, preview và SF hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, click Down
+
+",,"block HTML move xuống dưới block Button
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, click Up
+
+",,"block HTML move lên trên block Button
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, click Hide
+
+",,"Block được ẩn đi, preview và Sf hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Action Bar -> Layer -> Section chứa block -> Click hiển thị lại block
+
+",,"Block hiển thị ra, preview và Sf hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, click Save as template
+
+",,"Hiển thị popup Save block as template
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, Delete
+
+",,"Block bị xóa mất đi, preview và SF hiển thị tương ứng
+
+",50
+97272,1864,SB_WEB_BUILDER_LB_HTMLC_04,"Verify resize width, height của block",0,,"Verify resize width, height của block
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+- Shop đã add product, collection, blog, blog post  
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, Add block HTML code vào section A page Home connect data source là Product (Product 1), chọn Custom code là Product's description
+
+",1,0,0,0,4,268,,0,"Kéo thả giảm width, height của block
+
+",,"Width, height của block giảm tương ứng,   
+
++ content ảnh auto fit với width của block, text tự động xuống dòng   
+
++ content dài quá height của block thì hiện scroll dọc  
+
++ Min width, height của content = 40px
+
+",50
+,,,,,,,,,,,,,,,,"Kéo tăng width, height của block
+
+",,"Width, height của block tăng tương ứng, content ảnh auto fit với width của block  
+
+Scroll biến mất khi height bằng chứ đủ content trở lên, text về đúng dòng default 
+
+",50
+97273,1864,SB_WEB_BUILDER_LB_HTMLC_05,Verify input code manually,0,,"Verify input code manually
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+- Shop đã add product, collection, blog, blog post  
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, Add block HTML code vào section A page Home chưa connect datasource
+
+",1,0,0,0,5,268,,0,"1. Chọn Custom code = input manually  
+
+2. Nhập 1 đoạn text
+
+","""Test block HTML code""
+
+","Default data là một thẻ text, tại webfront, preview và SF hiển thị đúng text ""Test block HTML code""
+
+",50
+,,,,,,,,,,,,,,,,"Nhập 1 đoạn code
+
+","
+
+
+This is heading 1
+=================
+
+
+This is heading 2
+-----------------
+
+
+### This is heading 3
+
+
+#### This is heading 4
+
+
+##### This is heading 5
+
+
+###### This is heading 6
+
+
+
+","Tại webfront, preview và SF render hiển thị đúng thẻ html đã nhập  
+
+https://jam.dev/c/72df707e-c81f-4724-a404-2b72c7222185
+
+",50
+,,,,,,,,,,,,,,,,"Click btn Expand
+
+",,"Hiển thị popup Custom Code Editor, width = 800px, height = 600px https://jam.dev/c/4f065d2b-656b-49b0-aec6-825717b68cf3
+
+",50
+,,,,,,,,,,,,,,,,"Edit đoạn code, click Cancel/Close (x)
+
+",," Popup đóng lại, tại webfront, preview và SF giữ nguyên content trước đó  
+
+https://jam.dev/c/72df707e-c81f-4724-a404-2b72c7222185
+
+",50
+,,,,,,,,,,,,,,,,"Edit đoạn code, click Save
+
+","
+
+
+This is paragraph 1
+This is heading 1
+=================
+
+
+#### This is heading 4
+
+
+##### This is heading 5
+
+
+###### This is heading 6
+
+
+
+
+
+
+
+","Popup đóng lại, tại webfront, preview và SF render hiển thị đúng thẻ html đã edit  
+
+https://jam.dev/c/3741feb2-0847-41a7-9398-6859c2b4f82b
+
+",50
+97274,1864,SB_WEB_BUILDER_LB_HTMLC_06,Verify connect block với source là Product - campaign,0,,"Verify connect block với source là Product - campaign
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+- Shop đã có sẵn 1 campaign Beverage Mug có base product là Beverage Mug  
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, Add block HTML code vào section A page Home connect data source là Product (Beverage Mug)
+
+",1,0,0,0,6,268,,0,"1. Chọn Custom code = Get content from product > Product's description  
+
+2. Check màn webfront, preview/SF
+
+",,"Map style của các thẻ trong WYSIWYG Editor (Description của Collection 1) với website style trong WB và Webfront như sau:
+
+
+H1 --> H4: tương đương H1 --> H4 trong web style.
+
+
+H5, H6 --> H5, H6. Xem chi tiết styling của H5, H6 ở đây. https://www.figma.com/file/R1BQoafo2EJJq5koITiKzk/Webfront-kit?type=design&node-id=11059-1423&mode=design&t=ESJttS0od92ibupB-0
+
+
+Paragraph --> map với P2.
+
+
+Preformatted thì vẫn giữ nguyên style
+
+
+Nếu merchant override các thẻ với font family và font size riêng ở WYSIWYG editor thì text trong WB sẽ ăn theo style override.
+
+
+Ở những setting khác trong WYSIWYG Editor như thế nào thì khi render ở WF và WB sẽ hiển thị y như vậy.
+
+",50
+,,,,,,,,,,,,,,,,"Update description của base product Beverage Mug trong màn Catalog https://imgur.com/UNzuAtO
+
+",,"Data trong block HTML thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"1. Mở WB > edit fonts trong website styles > save  
+
+2. Check màn webfront, preview/SF
+
+","Heading 1 : 50  
+
+Heading 2 : 42  
+
+Heading 3 : 30  
+
+Heading 4 : 19  
+
+Heading font :  Space Grotesk   
+
+Heading style :  Regular 
+
+
+Paragraph 1: 17  
+
+Paragraph 2: 15  
+
+Paragraph 3 : 13  
+
+Paragraph font: karla  
+
+Paragraph style: Bold
+
+","Hiển thị như thay đổi font size + font family như đã edit theo : https://prnt.sc/M-22jLw0JaEX   
+
+paragraph spacing : https://prnt.sc/KjOf2fPjL5jH  
+
+Typography : https://prnt.sc/rLFx3xPXtf9A  
+
+Heading 5 Heading 6 chỉ thay đổi font family  
+
+Preformatted tương đương Quote không thay đổi font size + font family   
+
+Paragraph của block html code lấy từ Description chỉ thay đổi theo paragraph 2
+
+",50
+,,,,,,,,,,,,,,,,"1. Override site style bằng page Style > edit fonts trong website styles > save  
+
+2. Check màn webfront, preview/SF
+
+","Heading 1 : 49  
+
+Heading 2 : 40  
+
+Heading 3 : 20  
+
+Heading 4 : 18  
+
+Heading font :  Alata  
+
+Heading style :  Regular 
+
+
+Paragraph 1: 22  
+
+Paragraph 2: 18  
+
+Paragraph 3 : 15  
+
+Paragraph font: Albel   
+
+Paragraph style:  Medium 
+
+","Hiển thị như thay đổi font size + font family như đã edit theo : https://prnt.sc/M-22jLw0JaEX   
+
+paragraph spacing : https://prnt.sc/KjOf2fPjL5jH  
+
+Typography : https://prnt.sc/rLFx3xPXtf9A  
+
+Heading 5 Heading 6 chỉ thay đổi font family  
+
+Preformatted tương đương Quote không thay đổi font size + font family   
+
+Paragraph của block html code lấy từ Description chỉ thay đổi theo paragraph 2
+
+",50
+97275,1864,SB_WEB_BUILDER_LB_HTMLC_07,Verify connect block với source là Product - product shopbase,0,,"Verify connect block với source là Product - product shopbase
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+- Shop đã add product, collection, blog, blog post  
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, Add block HTML code vào section A page Home connect data source là Product shopbase (Product 1)  
+
+Product 1 có sẵn description: https://docs.google.com/document/d/1DNCRC06-lF5-RA1v6D4y6xptO0U04saxYTcwvJtgW4g/edit
+
+",1,0,0,0,7,268,,0,"1. Chọn Custom code = Get content from product > Product's description  
+
+2. Check màn webfront, preview/SF
+
+","Data: https://docs.google.com/document/d/1DNCRC06-lF5-RA1v6D4y6xptO0U04saxYTcwvJtgW4g/edit
+
+","Map style của các thẻ trong WYSIWYG Editor (Description của Collection 1) với website style trong WB và Webfront như sau:
+
+
+H1 --> H4: tương đương H1 --> H4 trong web style.
+
+
+H5, H6 --> H5, H6. Xem chi tiết styling của H5, H6 ở đây. https://www.figma.com/file/R1BQoafo2EJJq5koITiKzk/Webfront-kit?type=design&node-id=11059-1423&mode=design&t=ESJttS0od92ibupB-0
+
+
+Paragraph --> map với P2.
+
+
+Preformatted thì vẫn giữ nguyên style
+
+
+Nếu merchant override các thẻ với font family và font size riêng ở WYSIWYG editor thì text trong WB sẽ ăn theo style override.
+
+
+Ở những setting khác trong WYSIWYG Editor như thế nào thì khi render ở WF và WB sẽ hiển thị y như vậy.
+
+",50
+,,,,,,,,,,,,,,,,"Edit description của Product 1 
+
+",,"Data trong block HTML thay đổi tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"1. Mở WB > edit fonts trong website styles > save  
+
+2. Check màn webfront, preview/SF
+
+","Heading 1 : 50  
+
+Heading 2 : 42  
+
+Heading 3 : 30  
+
+Heading 4 : 19  
+
+Heading font :  Space Grotesk   
+
+Heading style :  Regular 
+
+
+Paragraph 1: 17  
+
+Paragraph 2: 15  
+
+Paragraph 3 : 13  
+
+Paragraph font: karla  
+
+Paragraph style: Bold
+
+","Hiển thị như thay đổi font size + font family như đã edit theo : https://prnt.sc/M-22jLw0JaEX   
+
+paragraph spacing : https://prnt.sc/KjOf2fPjL5jH  
+
+Typography : https://prnt.sc/rLFx3xPXtf9A  
+
+Heading 5 Heading 6 chỉ thay đổi font family  
+
+Preformatted tương đương Quote không thay đổi font size + font family   
+
+Paragraph của block html code lấy từ Description chỉ thay đổi theo paragraph 2
+
+",50
+,,,,,,,,,,,,,,,,"1. Override site style bằng page Style > edit fonts trong website styles > save  
+
+2. Check màn webfront, preview/SF
+
+","Heading 1 : 49  
+
+Heading 2 : 40  
+
+Heading 3 : 20  
+
+Heading 4 : 18  
+
+Heading font :  Alata  
+
+Heading style :  Regular 
+
+
+Paragraph 1: 22  
+
+Paragraph 2: 18  
+
+Paragraph 3 : 15  
+
+Paragraph font: Albel   
+
+Paragraph style:  Medium 
+
+","Hiển thị như thay đổi font size + font family như đã edit theo : https://prnt.sc/M-22jLw0JaEX   
+
+paragraph spacing : https://prnt.sc/KjOf2fPjL5jH  
+
+Typography : https://prnt.sc/rLFx3xPXtf9A  
+
+Heading 5 Heading 6 chỉ thay đổi font family  
+
+Preformatted tương đương Quote không thay đổi font size + font family   
+
+Paragraph của block html code lấy từ Description chỉ thay đổi theo paragraph 2
+
+",50
+97276,1864,SB_WEB_BUILDER_LB_HTMLC_08,Verify connect block với source là Collection,0,,"Verify connect block với source là Collection
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+- Shop đã add product, collection, blog, blog post  
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, Add block HTML code vào section A page Home connect data source là Collection (Collection 1)  
+
+Collection 1 có sẵn description: https://docs.google.com/document/d/1DNCRC06-lF5-RA1v6D4y6xptO0U04saxYTcwvJtgW4g/edit
+
+",1,0,0,0,8,268,,0,"1. Chọn Custom code = Get content from collection >Collection's description  
+
+2. Check màn webfront, preview/SF
+
+","Data: https://docs.google.com/document/d/1DNCRC06-lF5-RA1v6D4y6xptO0U04saxYTcwvJtgW4g/edit
+
+","Map style của các thẻ trong WYSIWYG Editor (Description của Collection 1) với website style trong WB và Webfront như sau:
+
+
+H1 --> H4: tương đương H1 --> H4 trong web style.
+
+
+H5, H6 --> H5, H6. Xem chi tiết styling của H5, H6 ở đây. https://www.figma.com/file/R1BQoafo2EJJq5koITiKzk/Webfront-kit?type=design&node-id=11059-1423&mode=design&t=ESJttS0od92ibupB-0
+
+
+Paragraph --> map với P2.
+
+
+Preformatted thì vẫn giữ nguyên style
+
+
+Nếu merchant override các thẻ với font family và font size riêng ở WYSIWYG editor thì text trong WB sẽ ăn theo style override.
+
+
+Ở những setting khác trong WYSIWYG Editor như thế nào thì khi render ở WF và WB sẽ hiển thị y như vậy.
+
+",50
+,,,,,,,,,,,,,,,,"Edit description của Collection 1 
+
+",,"Data trong block HTML thay đổi tương ứng
+
+",50
+97277,1864,SB_WEB_BUILDER_LB_HTMLC_09,Verify connect block với source là Blog post,0,,"Verify connect block với source là Blog post
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+- Shop đã add product, collection, blog, blog post  
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, Add block HTML code vào section A page Home connect data source là Blog post (Blog post 1)  
+
+Blog post 1 có sẵn content: https://docs.google.com/document/d/1DNCRC06-lF5-RA1v6D4y6xptO0U04saxYTcwvJtgW4g/edit
+
+",1,0,0,0,9,268,,0,"1. Chọn Custom code = Get content from blog post > Blog's content  
+
+2. Check màn webfront, preview/SF
+
+","Data: https://docs.google.com/document/d/1DNCRC06-lF5-RA1v6D4y6xptO0U04saxYTcwvJtgW4g/edit
+
+","Map style của các thẻ trong WYSIWYG Editor (Description của Collection 1) với website style trong WB và Webfront như sau:
+
+
+H1 --> H4: tương đương H1 --> H4 trong web style.
+
+
+H5, H6 --> H5, H6. Xem chi tiết styling của H5, H6 ở đây. https://www.figma.com/file/R1BQoafo2EJJq5koITiKzk/Webfront-kit?type=design&node-id=11059-1423&mode=design&t=ESJttS0od92ibupB-0
+
+
+Paragraph --> map với P2.
+
+
+Preformatted thì vẫn giữ nguyên style
+
+
+Nếu merchant override các thẻ với font family và font size riêng ở WYSIWYG editor thì text trong WB sẽ ăn theo style override.
+
+
+Ở những setting khác trong WYSIWYG Editor như thế nào thì khi render ở WF và WB sẽ hiển thị y như vậy.
+
+",50
+,,,,,,,,,,,,,,,,"Edit content của Blog post 1 
+
+",,"Data trong block HTML thay đổi tương ứng
+
+",50
+97278,1864,SB_WEB_BUILDER_LB_HTMLC_10,Verify connect block với source là Policy page,0,,"Verify connect block với source là Policy page
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+- Shop đã add product, collection, blog, blog post  
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, Add block HTML code vào section A page Home connect data source là Policy page (Return policy)  
+
+Return policy có sẵn content: https://docs.google.com/document/d/1otT4Mg5dqQS2ud3wIIe4ad0i4PahS3CQiTYi0Rk3Q48/edit#heading=h.1yj4kz1vwxyi
+
+",1,0,0,0,10,268,,0,"1. Chọn Custom code = Get content from policy page > Page's content  
+
+2. Check màn webfront, preview/SF
+
+","Data: https://docs.google.com/document/d/1otT4Mg5dqQS2ud3wIIe4ad0i4PahS3CQiTYi0Rk3Q48/edit#heading=h.1yj4kz1vwxyi
+
+","Map style của các thẻ trong WYSIWYG Editor (Description của Collection 1) với website style trong WB và Webfront như sau:
+
+
+H1 --> H4: tương đương H1 --> H4 trong web style.
+
+
+H5, H6 --> H5, H6. Xem chi tiết styling của H5, H6 ở đây. https://www.figma.com/file/R1BQoafo2EJJq5koITiKzk/Webfront-kit?type=design&node-id=11059-1423&mode=design&t=ESJttS0od92ibupB-0
+
+
+Paragraph --> map với P2.
+
+
+Preformatted thì vẫn giữ nguyên style
+
+
+Nếu merchant override các thẻ với font family và font size riêng ở WYSIWYG editor thì text trong WB sẽ ăn theo style override.
+
+
+Ở những setting khác trong WYSIWYG Editor như thế nào thì khi render ở WF và WB sẽ hiển thị y như vậy.
+
+",50
+,,,,,,,,,,,,,,,,"Edit content của page Return policy 
+
+",,"Data trong block HTML thay đổi tương ứng
+
+",50
+97279,1864,SB_WEB_BUILDER_LB_HTMLC_11,Verify chỉnh sửa tab Design của block,0,,"Verify chỉnh sửa tab Design của block
+
+","Shop: au-html-code  
+
+Acc:     
+
+dev: dpro-qe-1@beeketing.net / 43AhIn|VWp;[?9&  
+
+prod test/ prod live: dpro-qe-1@beeketing.net / Wb]$s>mZIm6We,x 
+
+
+- Shop đã add product, collection, blog, blog post  
+
+- Publish theme v3  
+
+- Đi đến màn Customzie theme, Add block HTML code vào section A page Home connect data source là Product (Product 1), chọn Custom code là Product's description
+
+",1,0,0,0,11,268,,0,"Edit các common setting của 1 block theo input data
+
+","Data table: https://docs.google.com/spreadsheets/d/1sfpZnjgKDzF\_uxH8r\_loziBGOQVLTgp1/edit#gid=829793137
+
+","Tại webfront, preview và SF hiển thị tương ứng các thay đổi vừa setting trong sidebar
+
+",50

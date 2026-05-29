@@ -1,0 +1,45 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check default settings khi add Bullet block vào Section,,,Check default settings khi add Bullet block vào Section,"- Shop đã active theme Website Builder.
+- Đã add section gồm 1 row, 1 column.",,,,,,,,,"1. Mở Insert panel.
+2. Kéo thả Bullet block vào Column.",N/A,"- Hiển thị block Bullet với 3 đoạn paragraph mẫu.
+- Icon mặc định: Play Circle.
+- Text mặc định: Bullet 1, Bullet 2, Bullet 3.
+- Icon color: màu [3], Text color: màu [5], Width: 50%.
+- Có khoảng cách mặc định mt-12 và gap-12.",
+,,,Check tính toán động kích thước Icon (Icon Size) theo Text Style,,,Check tính toán động kích thước Icon (Icon Size) theo Text Style,- Block Bullet đã được add default.,,,,,,,,,"1. Đổi Text style item 1 thành Heading 1.
+2. Đổi Text style item 2 thành Paragraph 1.
+3. Chuyển sang Viewport Mobile.","Heading 1, Paragraph 1, Mobile","- Size icon item 1 = line-height của Heading 1.
+- Size icon item 2 = line-height của Paragraph 1.
+- Trên mobile, size icon tự động scale theo class -xs tương ứng.",
+,,,Check thay đổi Icon qua bộ thư viện (Stock/Your icon) và ô Search,,,Check thay đổi Icon qua bộ thư viện (Stock/Your icon) và ô Search,- Mở Sidebar tab Content.,,,,,,,,,"1. Click vào icon dropdown của item 1.
+2. Chuyển qua tab 'Stock icon' và search 'Home'.
+3. Chọn icon Home.
+4. Chuyển qua tab 'Your icon' và upload ảnh mới.",Search: 'Home',"- Kết quả search hiển thị đúng icon Home.
+- Icon của item 1 thay đổi thành icon đã chọn/upload thành công.",
+,,,Check quản lý danh sách items (Add/Delete/DnD),,,Check quản lý danh sách items (Add/Delete/DnD),- Mở Sidebar tab Content.,,,,,,,,,"1. Click 'Add item'.
+2. Click icon 'x' (Delete) tại item 2.
+3. Dùng handle icon (grid) kéo item 1 xuống vị trí cuối cùng.",N/A,"- Add item: Thêm item mới cuối danh sách, icon kế thừa từ item trước.
+- Delete: Item 2 biến mất khỏi Sidebar và Canvas.
+- DnD: Thứ tự thay đổi chính xác trên cả Sidebar và Canvas.",
+,,,Check đồng bộ Text editing giữa Canvas và Sidebar,,,Check đồng bộ Text editing giữa Canvas và Sidebar,- Click chọn Bullet block.,,,,,,,,,"1. Click trực tiếp vào text của item 1 trên Canvas và sửa nội dung.
+2. Kiểm tra danh sách item trên Sidebar tab Content.",Text: 'New Content',- Nội dung text trên Canvas và Sidebar phải đồng bộ tức thì.,
+,,,Check thiết lập Align và Icon Color,,,Check thiết lập Align và Icon Color,- Mở Sidebar tab Design.,,,,,,,,,"1. Thay đổi Icon color sang một màu Custom bất kỳ.
+2. Click chọn lần lượt các nút Align: Left, Center, Right.",Color: #FF0000,"- Toàn bộ icon trong block đổi màu đồng nhất.
+- Khối nội dung căn chỉnh theo alignment đã chọn.",
+,,,"Check thiết lập Background, Border và Radius",,,"Check thiết lập Background, Border và Radius",- Mở Sidebar tab Design.,,,,,,,,,"1. Chọn Background color cho block.
+2. Cấu hình Border: kiểu Solid, Width 2px, màu Black.
+3. Thay đổi giá trị Radius thành 10.",Radius: 10px,"- Block hiển thị nền và viền đúng cấu hình.
+- Các góc block được bo tròn 10px.",
+,,,Check thiết lập Opacity và Shadow,,,Check thiết lập Opacity và Shadow,- Mở Sidebar tab Design.,,,,,,,,,"1. Kéo slider Opacity về mức 50.
+2. Chọn một kiểu Shadow preset trong danh sách.",Opacity: 50%,"- Block hiển thị độ trong suốt 50%.
+- Hiệu ứng đổ bóng áp dụng đúng xung quanh block.",
+,,,Check Padding và Margin của block,,,Check Padding và Margin của block,- Mở Sidebar tab Design.,,,,,,,,,"1. Nhập giá trị Padding (vd: 20,20,20,20).
+2. Nhập giá trị Margin (vd: 30,30,30,30).","Padding: 20, Margin: 30",- Khoảng cách đệm bên trong và lề bên ngoài block thay đổi đúng giá trị.,
+,,,Check thao tác Duplicate và Hide block trên Canvas,,,Check thao tác Duplicate và Hide block trên Canvas,- Click chọn block trên Canvas.,,,,,,,,,"1. Click icon Duplicate trên Quick Bar.
+2. Click icon Hide trên Quick Bar của block vừa tạo.
+3. Kiểm tra trạng thái block trong Layer sidebar.",N/A,"- Duplicate: Tạo ra một block mới giống hệt block gốc.
+- Hide: Block biến mất khỏi Canvas/Preview nhưng vẫn hiện diện trong Layer với icon ẩn.",
+,,,"Check Rich Text formatting (Bold, Italic, Link)",,,"Check Rich Text formatting (Bold, Italic, Link)",- Double click vào text của một item bất kỳ.,,,,,,,,,"1. Bôi đen text, chọn Bold và Italic trên Quick Bar editor.
+2. Chọn một đoạn text khác, gắn Hyperlink.
+3. Click Save và Preview ngoài Storefront.",Link: https://google.com,"- Định dạng Bold/Italic áp dụng đúng.
+- Ngoài Storefront, đoạn text có link click được và dẫn tới URL chính xác.",

@@ -1,0 +1,711 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+80975,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_14,Setting tab\_Type = Custom - Check trường Restart when = Page loaded,0,,Setting tab\_Type = Custom - Check trường Restart when = Page loaded,"- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override site style = Off http://joxi.ru/LmGZpeOiZeJpYr   
+- Đã add section A gồm 1 row, 1 column chứa default countdown block  
+https://prnt.sc/n8TnzpDq-M0D",1,1,0,,50,343,,0,Mở setting tab của countdown block > chọn type = custom,,"Mở các field minute, hour, start when với các giá trị default tương ứng là 59, 23, Page loaded  
+https://prnt.sc/qW33\_uayNepu  
+Không có trường Ngày
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Chọn Restar when = Countdown end, Check Count down sau 1p",,Web front: Countdown lại từ đầu,50
+,,,,,,,,,,,,,,,,Nhấn save > chọn preview button,,Mở SF có Countdown block với data đã set 00:01:00,50
+79410,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_13,Check remove Countdown block trên side bar,1,,"Check remove Countdown block trên side bar
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Block đang ở trạng thái default  
+https://prnt.sc/kiOnvg8j4m0W
+
+",1,0,0,0,50,38,,0,"Click vào Countdown block
+
+",,"Hiển thị block setting ở sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị Countdown block vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị Countdown block vừa xóa
+
+",50
+79409,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_12,Check duplicate Countdown block,1,,"Check duplicate Countdown block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column chứa Countdown block default  
+https://prnt.sc/kiOnvg8j4m0W
+
+",1,0,0,0,50,38,,0,"Click vào Countdown block
+
+",,"Hiển thị quick bar setting của Countdown block
+
+",50
+,,,,,,,,,,,,,,,,"Click duplicate block
+
+",,"Web front hiển thị Countdown block mới giống các setting và nằm ngay dưới block vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"SF hiển thị 2 Countdown block giống nhau, nằm sát nhau
+
+",50
+79408,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_11,Check remove Countdown block trên Quick bar setting,1,,"Check remove Countdown block trên Quick bar setting
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column chứa Countdown block default  
+https://prnt.sc/kiOnvg8j4m0W
+
+",1,0,0,0,50,38,,0,"trên web front, click vào Countdown block
+
+",,"Mở thanh quick bar và tự động mở side bar, default là style tab
+
+",50
+,,,,,,,,,,,,,,,,"Click remove block
+
+",,"Web front Không hiển thị Countdown block vừa xóa
+
+",50
+,,,,,,,,,,,,,,,,"Save và check hiển thị ngoài SF
+
+",,"Không hiển thị Countdown block vừa xóa
+
+",50
+79407,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_10,Check mở setting tab khi click Change Countdown trên quick bar,1,,"Check mở setting tab khi click Change Countdown trên quick bar
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column chứa Countdown block default  
+https://prnt.sc/kiOnvg8j4m0W
+
+",1,0,0,0,50,38,,0,"trên web front, click vào Countdown block
+
+",,"Mở thanh quick bar và tự động mở side bar, default là style tab
+
+",50
+,,,,,,,,,,,,,,,,"Click Setting trên thanh quick bar
+
+",,"Side bar tự động mở setting tab http://joxi.ru/L21MJzgiD80aQ2
+
+",50
+79406,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_9,Check resize width Countdown block,1,,"Check resize width Countdown block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column chứa Countdown block default
+
+",0,0,0,0,50,188,,0,"Click vào Countdown block
+
+",,"Hiển thị có 2 điểm ở 2 cạnh bên của block
+
+",50
+,,,,,,,,,,,,,,,,"Kéo dài size chiều ngag của Countdown block
+
+",,"- khoảng cách giữa các item thay đổi theo thao tác, kích thước item vẫn giữ nguyên  
+- Max width = width collumn
+
+",50
+,,,,,,,,,,,,,,,,"Thu hẹp size chiều ngang của Countdown block
+
+",,"- khoảng cách giữa các item thay đổi theo thao tác, kích thước item vẫn giữ nguyên  
+- Min width = width collumn
+
+",50
+,,,,,,,,,,,,,,,,"Setting position static = OFF
+
+",,"Countdown block vẫn ở nguyên vị trí cũ
+
+",50
+,,,,,,,,,,,,,,,,"Kéo dài size chiều ngag của Countdown block
+
+",,"Kéo max không giới hạn
+
+",50
+,,,,,,,,,,,,,,,,"Thu hẹp size chiều ngang của Countdown block
+
+",,"- khoảng cách giữa các item thay đổi theo thao tác, kích thước item vẫn giữ nguyên  
+- Min width = width collumn
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Countdown size thay đổi giống với web front http://joxi.ru/82Qy4QJF4j9pZ2
+
+",50
+,,,,,,,,,,,,,,,,"Trên web front, thay đổi giá trị width ở side bar
+
+","20%
+
+","Countdown size thay đổi tương ứng = 20% column width, kích thước item vẫn giữ nguyên http://joxi.ru/82Qy4QJF4j9pZ2
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Ngoài SF: Countdown size thay đổi giống với web front http://joxi.ru/82Qy4QJF4j9pZ2
+
+",50
+79405,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_8,Setting tab\_Type = Exact time - Check trường Time,1,,"Setting tab\_Type = Exact time - Check trường Time
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Setting Override site style = Off http://joxi.ru/LmGZpeOiZeJpYr   
+
+- Đã add section A gồm 1 row, 1 column chứa default countdown block
+
+",1,1,0,0,50,38,,0,"Mở setting tab của countdown block > chọn type = Exact time
+
+",,"Side bar: Default hiển thị Time, time hiện tại  
+
+Web front: hiển thị 00:00:00:00  
+
+http://joxi.ru/p27zE9pHZoN0dm
+
+",50
+,,,,,,,,,,,,,,,,"Click trường Time
+
+",,"Mở Bảng time picker, disable giờ trong quá khứ
+
+",50
+,,,,,,,,,,,,,,,,"Chọn giờ
+
+","16:20:00
+
+","side bar: import đúng giờ đã chọn  
+
+web fornt: hiển thị đúng thời gian ứng với giờ đã chọn http://joxi.ru/nAy76xlukYwkNm
+
+",50
+,,,,,,,,,,,,,,,,"Check input đúng format(giờ/phút/giây, giờ trong tương lai)
+
+","17:20:00
+
+","side bar: import đúng giờ đã chọn  
+
+web fornt: hiển thị đúng thời gian ứng với giờ đã chọn http://joxi.ru/nAy76xlukYwkNm
+
+",50
+,,,,,,,,,,,,,,,,"Check nhập giá trị không hợp lệ(kí tự không đúng định dạng, giờ trong quá khứ, bỏ trống)
+
+",,"PM chưa chốt""
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > chọn preview button
+
+",,"Mở SF có Countdown block với data đã set giống trong preview
+
+",50
+79404,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_7,Setting tab\_Type = Exact time - Check trường Date,1,,"Setting tab\_Type = Exact time - Check trường Date
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override site style = Off http://joxi.ru/LmGZpeOiZeJpYr   
+- Đã add section A gồm 1 row, 1 column chứa default countdown block  
+https://prnt.sc/kiOnvg8j4m0W
+
+",1,1,0,0,50,38,,0,"Mở setting tab của countdown block > chọn type = Exact time
+
+",,"Side bar: Default hiển thị date, time hiện tại  
+Web front: hiển thị 00:00:00:00  
+http://joxi.ru/p27zE9pHZoN0dm
+
+",50
+,,,,,,,,,,,,,,,,"Click trường Date
+
+",,"Mở Bảng time picker, disable ngày trong quá khứ
+
+",50
+,,,,,,,,,,,,,,,,"Chọn ngày
+
+","26/11/2022
+
+","side bar: import đúng ngày đã chọn  
+web fornt: hiển thị đúng thời gian ứng với ngày đã chọn http://joxi.ru/v299yPbTj3p4W2 
+
+",50
+,,,,,,,,,,,,,,,,"Check input đúng format(ngày/tháng/năm, ngày trong tương lai)
+
+","27/11/2022
+
+","side bar: import đúng ngày đã chọn  
+web fornt: hiển thị đúng thời gian ứng với ngày đã chọn http://joxi.ru/v299yPbTj3p4W2 
+
+",50
+,,,,,,,,,,,,,,,,"Check nhập giá trị không hợp lệ(kí tự không đúng định dạng, ngày trong quá khứ, bỏ trống)
+
+",,"PM chưa chốt""
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > chọn preview button
+
+",,"Mở SF có Countdown block với data đã set giống trong preview
+
+",50
+79403,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_6,Setting tab\_Type = Custom - Check trường Restart when = countdown end,1,,"Setting tab\_Type = Custom - Check trường Restart when = countdown end
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override site style = Off http://joxi.ru/LmGZpeOiZeJpYr   
+- Đã add section A gồm 1 row, 1 column chứa default countdown block  
+https://prnt.sc/kiOnvg8j4m0W
+
+",1,0,0,0,50,38,,0,"Mở setting tab của countdown block > chọn type = custom
+
+",,"Mở các field minute, hour, start when với các giá trị default tương ứng là 59, 23, Page loaded  
+http://joxi.ru/v299yPbTj3zK82  
+Không có trường Ngày
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi hours = 0; minutes = 1
+
+",,"web front hiển thị đúng giá trị vừa set http://joxi.ru/LmGZpeOiZeJydr
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save, reload lại dashboard
+
+",,"Countdown lại từ đầu 00:01:00
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn preview button
+
+",,"Mở SF có Countdown block với data đã set 00:01:00
+
+",50
+,,,,,,,,,,,,,,,,"Reload lại SF
+
+",,"Countdown lại từ đầu 00:01:00
+
+",50
+,,,,,,,,,,,,,,,,"Dashboard > Mở setting tab của countdown block > chọn type = custom
+
+",,"Mở các field minute, hour, start when với các giá trị default tương ứng là 59, 23, Page loaded  
+http://joxi.ru/v299yPbTj3zK82  
+Không có trường Ngày
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Restar when = Countdown end, Check Count down sau 1p
+
+",,"Web front: Countdown lại từ đầu
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > chọn preview button
+
+",,"Mở SF có Countdown block với data đã set 00:01:00
+
+",50
+,,,,,,,,,,,,,,,,"Check Count down sau 1p
+
+",,"SF: Countdown lại từ đầu
+
+",50
+79402,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_5,Setting tab\_Type = Custom - Check setting minute,1,,"Setting tab\_Type = Custom - Check setting minute
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+
+Account: shopbase@beeketing.net  
+
+Pass: Q(f!3Kx+6n;?Us%F  
+
+- Shop add theme website builder và active theme này  
+
+- Customize website builder active  
+
+- Setting Override site style = Off http://joxi.ru/LmGZpeOiZeJpYr   
+
+- Đã add section A gồm 1 row, 1 column chứa default countdown block
+
+",1,0,0,0,50,38,,0,"Mở setting tab của countdown block > chọn type = custom
+
+",,"Mở các field minute, hour, start when với các giá trị default tương ứng là 59, 23, Page loaded  
+
+http://joxi.ru/v299yPbTj3zK82  
+
+Không có trường Ngày
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị minutes < = 60
+
+","40
+
+","web front: chuyển giá trị minute tương ứng sau 0.3s; second default = 00 http://joxi.ru/MAjWeonFY4xn1r
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị minutes > 60
+
+","63
+
+","web front:   
+
+- Tự động cộng thêm số phút dư  
+
+vào giá trị giờ  
+
+- Tự động cộng số giờ dư vào giá trị ngày = 1  
+
+- chuyển giá trị minute tương ứng = 3 sau 0.3s; second default = 00 http://joxi.ru/gmvkVvMU0Lv7Q2
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị minute > 4 chữ số
+
+","55555
+
+","Side bar: Tự động define giá trị về 9999  
+
+Web front:   
+
+- Tự động cộng thêm số phút dư  
+
+vào giá trị giờ: 23 + 166h = 21h  
+
+- Tự động cộng số giờ dư vào giá trị ngày = 7  
+
+- chuyển giá trị minute tương ứng = 37 sau 0.3s  
+
+- second default = 00 http://joxi.ru/Vm6p3xjiKDjOYA
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị minute = kí tự
+
+","abc
+
+","Side bar: trường minute rỗng  
+
+Web front: tự define thành 00h
+
+",50
+,,,,,,,,,,,,,,,,"Bỏ trống giá trị minutes
+
+",,"Side bar: trường minute rỗng  
+
+Web front: tự define thành 00h
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị minute với các giá trị đã set
+
+",50
+79401,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_4,Setting tab\_Type = Custom - Check setting Hour,1,,"Setting tab\_Type = Custom - Check setting Hour
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override site style = Off http://joxi.ru/LmGZpeOiZeJpYr   
+- Đã add section A gồm 1 row, 1 column chứa default countdown block  
+https://prnt.sc/kiOnvg8j4m0W
+
+",1,0,0,0,50,38,,0,"Mở setting tab của countdown block > chọn type = custom
+
+",,"Mở các field Hour, hour, start when với các giá trị default tương ứng là 59, 23, Page loaded  
+http://joxi.ru/v299yPbTj3zK82  
+Không có trường Ngày
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị Hours < = 24
+
+","1
+
+","web front: chuyển giá trị Hour = 1 tương ứng sau 0.3s; minute + second default = 00 http://joxi.ru/V2VqvL0FGxKgEm
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị Hours > 24
+
+","63
+
+","web front:   
+- Tự động cộng thêm số giờ dư  
+vào giá trị ngày, hiển thị ngày = 2  
+- chuyển giá trị Hour tương ứng = 15 sau 0.3s  
+- minute + second default = 00 http://joxi.ru/DrlLMoxtdv0Wdr
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị Hour > 4 chữ số
+
+","55555
+
+","Side bar: Tự động define giá trị về 9999  
+Web front:   
+- Tự động cộng thêm số giờ dư  
+vào giá trị ngày: 416  
+- chuyển giá trị Hour tương ứng = 15 sau 0.3s  
+- second + minute default = 00 http://joxi.ru/brR7n5qu8JYa1m 
+
+",50
+,,,,,,,,,,,,,,,,"Nhập giá trị Hour = kí tự
+
+","abc
+
+","Side bar: trường hour rỗng  
+Web front: tự define thành 00h
+
+",50
+,,,,,,,,,,,,,,,,"Bỏ trống giá trị Hours
+
+",,"Side bar: trường hour rỗng  
+Web front: tự define thành 00h
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị hour với các giá trị đã set
+
+",50
+79400,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_3,Check hiển thị Countdown block trên web front & SF khi thay đổi setting data của Countdown block,1,,"Check hiển thị Countdown block trên web front & SF khi thay đổi setting data của Countdown block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override site style = Off http://joxi.ru/LmGZpeOiZeJpYr   
+- Đã add section A gồm 1 row, 1 column chứa default countdown block  
+https://prnt.sc/kiOnvg8j4m0W
+
+",1,0,0,0,50,38,,0,"- Set data cho Countdown block như sau:  
++ STYLE:  
+Number Color: Màu [1]  
+Unit Color: Màu [2]  
+Align: left  
+Width = 500px  
+Height = 400%  
+Background = none  
+Border = S  
+Opacity = 100%  
+Radius = 50px  
+Shadow = light  
+Padding = 10,10,10,10  
+Margin = 20,10,10,10
+
+
++ SETTINGS:  
+Type: Custom  
+Hour: 0  
+Minutes: 1  
+Restart when: Countdown end
+
+
+- Check hiển thị sidebar và Web front của Countdown block
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Web front: Hiển thị Countdown block đúng các setting như ảnh dưới  
+http://joxi.ru/82Qy4QJF4jyZl2  
+STYLE Tab:  
+- Color: màu 1 trong bảng preset  
+- Align: Left  
+- Width: 50Px  
+- Height: 200%  
+- Background: màu 2 preset  
+- Border: S  
+- Opacity: 80  
+- Radius: 30  
+- Shadow: 100%  
+- Padding: 60,10,10,10  
+- Margin: 20,20,10,10
+
+
+SETTINGS Tab:  
+- Countdown: Home  
+- Action: Open A Link - Target URL = www.google.com - New tab: off  
+http://joxi.ru/Q2KOqYkug4wWw2
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button. Check hiển thị Countdown block ngoài web front
+
+",,"Web front: Hiển thị Countdown block đúng các setting như ảnh dưới  
+http://joxi.ru/82Qy4QJF4jyZl2  
+STYLE Tab:  
+- Color: màu 1 trong bảng preset  
+- Align: Left  
+- Width: 50Px  
+- Height: 200%  
+- Background: màu 2 preset  
+- Border: S  
+- Opacity: 80  
+- Radius: 30  
+- Shadow: 100%  
+- Padding: 60,10,10,10  
+- Margin: 20,20,10,10
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Check Count down sau 1p
+
+",,"Countdown lại từ đầu
+
+",50
+79399,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_2,Check font style của Number font và unit font,1,,"Check font style của Number font và unit font
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override site style = Off http://joxi.ru/LmGZpeOiZeJpYr   
+- Đã add section A gồm 1 row, 1 column chứa default countdown block  
+https://prnt.sc/kiOnvg8j4m0W
+
+",0,0,0,0,50,188,,0,"Mở website styles > fonts http://joxi.ru/V2VqvL0FGxKaDm
+
+",,"- Number font style của countdown block là Heading 4 trên web font  
+- Unit font style của countdown block là Paragraph 3 trên web font
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi Heading 4
+
+","45Px
+
+","Web front: Number font style của countdown block thay đổi theo giá trị vừa set
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi Paragraph 3
+
+","20Px
+
+","Web front: Unit font style của countdown block thay đổi theo giá trị vừa set http://joxi.ru/xAePXDZUVpgZ42
+
+",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"SF hiển thị Number & Unit font style với các giá trị đã set
+
+",50
+79398,1527,SB_WEB_BUILDER_LB_COUNTDOWN_BLOCK_1,Check default setting khi add Countdown block,1,,"Check default setting khi add Countdown block
+
+","- Shop: https://au-wsb-sections.onshopbase.com/  
+Account: shopbase@beeketing.net  
+Pass: Q(f!3Kx+6n;?Us%F  
+- Shop add theme website builder và active theme này  
+- Customize website builder active  
+- Setting Override Website style = Off  
+- Đã add section A gồm 1 row, 1 column  
+https://prnt.sc/kiOnvg8j4m0W
+
+",1,0,0,0,50,38,,0,"Tại column, click Add block
+
+",,"Hiển thị drawer Insert block có Countdown block http://joxi.ru/1A5jJxEHwnnWnr
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Countdown block
+
+",,"- Hiển thị Countdown ở vị trí vừa add block + hiển thị setting block bên sidebar  
+- Bên sidebar:   
++ STYLE Tab:  
+Number Color: Màu [5]  
+Unit Color: Màu [5]  
+Width = 220px  
+Height = Auto  
+Background = none  
+Border = none, tuy nhiên màu mặc định là màu C4.  
+Opacity = 100%  
+Radius = 0px  
+Shadow = none  
+Padding = 0  
+Margin = 0  
+http://joxi.ru/KAxyMo0FwMMQgr 
+
+
++ SETTINGS Tab:   
+Type Custom  
+Hour: 23  
+Minutes: 59  
+Restart when: Page Loaded  
+http://joxi.ru/zANxBY7CwBBgMm 
+
+
+- Bên Web front:  
++ Hiển thị mặc định Countdown block http://joxi.ru/KAxyMo0FwMMQgr 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Countdown block với data default   
+http://joxi.ru/5mdwnYKFJkkV5r
+
+",50
+,,,,,,,,,,,,,,,,"Trong web front, click Insert panel button
+
+",,"Hiển thị drawer Insert block có Countdown block http://joxi.ru/1A5jJxEHwnnWnr
+
+",50
+,,,,,,,,,,,,,,,,"Kéo Countdown block và thả vào webfront khác vị trí static
+
+",,"- Hiển thị Countdown ở vị trí vừa add block + hiển thị setting block bên sidebar  
+- Bên sidebar:   
++ STYLE Tab:  
+Number Color: Màu [5]  
+Unit Color: Màu [5]  
+Width = 220px  
+Height = Auto  
+Background = none  
+Border = none, tuy nhiên màu mặc định là màu C4.  
+Opacity = 100%  
+Radius = 0px  
+Shadow = none  
+Padding = 0  
+Margin = 0  
+http://joxi.ru/KAxyMo0FwMMQgr 
+
+
++ SETTINGS Tab:   
+Type Custom  
+Hour: 23  
+Minutes: 59  
+Restart when: Page Loaded  
+http://joxi.ru/zANxBY7CwBBgMm 
+
+
+- Bên Web front:  
++ Hiển thị mặc định Countdown block http://joxi.ru/KAxyMo0FwMMQgr 
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Nhấn save > click preview button
+
+",,"Mở SF có Countdown block với data default   
+http://joxi.ru/5mdwnYKFJkkV5r
+
+",50

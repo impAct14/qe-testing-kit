@@ -1,0 +1,2296 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+103318,1924,SB_OLS_THE_SB_PC_TH_41,Verify save web của theme premium sử dụng page cho các theme khác trong shop,0,,"Verify save web của theme premium sử dụng page cho các theme khác trong shop
+
+","Login shop  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+ - Online store > Design   
++ Theme Basic : 4,99$ đã mua thành công  
++ Theme ID: 123456  
+- Library name: HoaTest  
++ Library ID: 55555   
+- Library detail:  
++ Web template: Basic (theme premium), Packwise (Free theme)
+
+",0,0,0,0,1,42,,0,"Login shop đã mua theme premium >  Online store > Design, click Customize theme premium đã mua   
+- Trong WB, tại Home page, click Save this page as a template và nhập thông tin trong popup   
+> click button Save
+
+","Template name: Home page 1  
+Library: HoaTest","Save thành công page vào library
+
+",50
+,,,,,,,,,,,,,,,,"Click button Exit, trong dashboard, click Customize 1 theme khác (theme free)  
+- Đợi mở WB, click button Page template > click Your templates, xóa data ở ô search
+
+",,"Hiển thị các templates đã save, bao gồm cả template save từ theme free và premium",50
+,,,,,,,,,,,,,,,,"Click button Apply template save từ theme premium
+
+",Template name: Home page 1,"Apply thành công page template đã chọn, home page hiển thị layout của page template
+
+",50
+101531,1924,SB_OLS_THE_SB_PC_TH_39,[FSW] Verify purchase theme flash sale sau khi được edit lại discount,0,,"[FSW] Verify purchase theme flash sale sau khi được edit lại discount 
+
+","1.  Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234  
+
+   
+
+2. Pre-condition:  
+
+ Online store > Design > WebBase > Edit   
+
+3. List template:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Pet: 12.99$  
+
+- Discount theme: 10% đang chạy flash sale  
+
+4. Balance : 1000$
+
+",1,0,0,0,1,42,,0,"Click Browse template >   
+
+Click button Apply tại cart Basic  theme -> Click button Apply
+
+",,"- Apply theme thành công -> đóng Unlock the Power of Premium Templates page   
+
+- Hiển thị theme Basic tại website template:   
+
++ Ẩn template ID  
+
++ Hiển thị  lable  Theme trail   
+
++ Hiển thị button Buy thay cho button publish  
+
+Link design: https://jam.dev/c/b453988d-3429-404f-854a-9a2a6d9c164f 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Buy của template Basic
+
+",,"Hiển thi popup Confirm purchase bao gồm các thông tin :  
+
+- Theme name : Theme Basic  
+
+- Price : $9.00  
+
+- Discount: 1$  
+
+- Content:   
+
+One-time charge  
+
+This is a non-refundable purchase. It will be charged to your account immediately  
+
+Link design:  https://jam.dev/c/b6dba51c-dc88-43be-9339-33b85be552bb 
+
+",50
+,,,,,,,,,,,,,,,,"Shop template:  
+
+Click button Setup discounts ->Edit % discount cho theme Bacsic = 20%-> Save
+
+",,"Edit % discount thành công
+
+",50
+,,,,,,,,,,,,,,,,"1. Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template   
+
+Click button Buy của template Basic
+
+",,"Hiển thi popup Confirm purchase bao gồm các thông tin :  
+
+- Theme name : Theme Basic  
+
+- Price : $8.00  
+
+- Discount: 2$  
+
+- Content:   
+
+One-time charge  
+
+This is a non-refundable purchase. It will be charged to your account immediately  
+
+Link design:  https://jam.dev/c/b6dba51c-dc88-43be-9339-33b85be552bb 
+
+",50
+,,,,,,,,,,,,,,,,"Click avarta shopbase -> kiểm tra số dư trong balance
+
+",,"- Balance hiển thị số dư còn lại sau khi mua theme Basic = 991$
+
+",50
+,,,,,,,,,,,,,,,," Click balance > click View transactions
+
+",,"- Hiển thi log purchase theme tại list  
+
+Design: https://jam.dev/c/5e7a3011-16e3-4dda-a48c-95f2a73a5d3d 
+
+",50
+101530,1924,SB_OLS_THE_SB_PC_TH_38,[FSW] Verify purchase theme flash sale,0,,"[FSW] Verify purchase theme flash sale
+
+","1.  Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234  
+
+   
+
+2. Pre-condition:  
+
+ Online store > Design > WebBase > Edit   
+
+3. List template:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Pet: 12.99$  
+
+- Discount theme: 10% đang chạy flash sale  
+
+4. Balance : 1000$
+
+",1,0,0,0,1,42,,0,"Click Browse template >   
+
+Click button Apply tại cart Basic  theme -> Click button Apply
+
+",,"- Apply theme thành công -> đóng Unlock the Power of Premium Templates page   
+
+- Hiển thị theme Basic tại website template:   
+
++ Ẩn template ID  
+
++ Hiển thị  lable  Theme trail   
+
++ Hiển thị button Buy thay cho button publish  
+
+Link design: https://jam.dev/c/b453988d-3429-404f-854a-9a2a6d9c164f 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Buy của template Basic
+
+",,"Hiển thi popup Confirm purchase bao gồm các thông tin :  
+
+- Theme name : Theme Basic  
+
+- Price : $9.00  
+
+- Discount: 1$  
+
+- Content:   
+
+One-time charge  
+
+This is a non-refundable purchase. It will be charged to your account immediately  
+
+Link design:  https://jam.dev/c/b6dba51c-dc88-43be-9339-33b85be552bb 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Pay Now
+
+",,"- Đóng popup Confirm Purchase  
+
+- Purchase theme thành công   
+
+-  Template đã mua hiển thị các thông tin   
+
++ Template ID  
+
++ Label Trial -> Publish   
+
++ Button Buy -> Publish   
+
+Link design : https://jam.dev/c/013ad909-d5bc-4306-a1bc-487cbba0f2ca 
+
+",50
+,,,,,,,,,,,,,,,,"Click avarta shopbase -> kiểm tra số dư trong balance
+
+",,"- Balance hiển thị số dư còn lại sau khi mua theme Basic = 991$
+
+",50
+101529,1924,SB_OLS_THE_SB_PC_TH_37,[FSW] Verify edit flashsale đang chạy,0,,"[FSW] Verify edit flashsale đang chạy 
+
+","1.  Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234  
+
+   
+
+2. Pre-condition:  
+
+ Online store > Design > WebBase > Edit   
+
+3. List template:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Pet: 12.99$  
+
+- Discount theme: 10% đang chạy flash sale
+
+",1,0,0,0,1,42,,0,"Click button Setup discounts -> Remove theme Pet khỏi list template đươc discount -> Save
+
+",,"Remove theme khỏi list thành công
+
+",50
+,,,,,,,,,,,,,,,,"1. Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template   
+
+2. Open website https://templates.shopbase.com/   
+
+",,"- Không hiển thị flash sales với theme Pet  
+
+- Theme hiển thị giá bán là giá gốc: 12.99$
+
+",50
+,,,,,,,,,,,,,,,,"Shop template:  
+
+Click button Setup discounts -> Add theme Pet vào list template đươc discount -> Discount 10% -> Save
+
+",,"Add theme thành công
+
+",50
+,,,,,,,,,,,,,,,,"1. Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template   
+
+2. Open website https://templates.shopbase.com/   
+
+",,"- Hiển thị flash sales với theme Pet  
+
+- Theme hiển thị giá bán là giá đã được discount: 11.69$
+
+",50
+,,,,,,,,,,,,,,,,"Shop template:  
+
+Click button Setup discounts ->Edit % discount cho từng theme -> Save
+
+","List template:  
+
++ Basic : 15%  
+
++ Packwise : 10%  
+
++ Pet: 20%
+
+","Edit % discount thành công
+
+",50
+,,,,,,,,,,,,,,,,"1. Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template   
+
+2. Open website https://templates.shopbase.com/   
+
+",,"- Hiển thị giá mua theme là giá vừa mới được update lại discount  
+
++ Basic : 8.5$  
+
++ Packwise : 4.5$  
+
++ Pet: 10.93$
+
+",50
+,,,,,,,,,,,,,,,,"Shop template:  
+
+Click button Setup discounts ->Edit thời gian off flash sale -> Save
+
+","15:30 1/4/2025  
+
+-> 18:00 2/4/2025
+
+","Edit thời gian off flash sale thành công
+
+",50
+,,,,,,,,,,,,,,,,"1. Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template   
+
+2. Open website https://templates.shopbase.com/   
+
+",,"Update lại thười gian đếm người off flash sale theo thời gian mới được update theo shop template
+
+",50
+101528,1924,SB_OLS_THE_SB_PC_TH_36,[FSW] Verify status của deal flash sales,0,,"[FSW] Verify status của deal flash sales
+
+","1.  Login on shop template:  
+https://shop-template-ne.myshopbase.net/admin    
+Acc:  chucdao@beeketing.net / abc@1234  
+   
+2. Pre-condition:  
+ Online store > Design > WebBase > Edit   
+3. List template:  
++ Basic : 10$  
++ Packwise : 4.99$  
++ Pet: 12.99$  
+- Discount theme: 10% đang chạy flash sale",1,0,0,0,1,42,,0,Click button Setup discounts > Edit thời gian off flash sale là thời gian đã kết thúc,,"Setting thành công  
+discount hiển thị status : Expired",50
+,,,,,,,,,,,,,,,,"1. Login shop  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+ - Online store > Design > Click Browse template   
+2. Open website https://templates.shopbase.com/",,"- Ân flash sales   
+- Các theme hiển thị 1 giá là giá được setting trong shop template",50
+,,,,,,,,,,,,,,,,Click button Setup discounts > Edit thời gian off flash sale là thời gian chưa sảy ra,,"Setting thành công  
+Discount hiển thị status = Active",50
+,,,,,,,,,,,,,,,,"1. Login shop  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+ - Online store > Design > Click Browse template   
+2. Open website https://templates.shopbase.com/",,"- Hiển thị flash sales  
+- Các theme được set discount hiển thị giá mua = giá đã được discount
+
+",50
+101527,1924,SB_OLS_THE_SB_PC_TH_35,[FSW] Verify disable / enable flash sales tại shop template,0,,"[FSW] Verify  disable / enable flash sales tại shop template
+
+","1.  Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234  
+
+   
+
+2. Pre-condition:  
+
+ Online store > Design > WebBase > Edit   
+
+3. List template:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Travis Template : free  
+
+- Discount theme: 10%
+
+",1,0,0,0,1,42,,0,"Click button Setup discounts -> Click button Deactive 
+
+","Select theme:  
+
+- Basic : 20%  
+
+- Packwise: 5%
+
+","Deactive discount thành công  
+
+- Hiển thị label Inactive
+
+",50
+,,,,,,,,,,,,,,,,"Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template 
+
+",,"Không hiển thị flash save   
+
+Các theme hiển thi giá mua là giá gốc   
+
++ Basic : 10$  
+
++ Packwise : 4.99$
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/ 
+
+",,"Không hiển thị flash save   
+
+Các theme hiển thi giá mua là giá gốc   
+
++ Basic : 10$  
+
++ Packwise : 4.99$
+
+",50
+,,,,,,,,,,,,,,,,"Shop template:   
+
+Click button Setup discounts > Click button Active
+
+",,"Active discount thành công  
+
+- Status = Active
+
+",50
+,,,,,,,,,,,,,,,,"Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template 
+
+",,"Hiển thị flash sales:   
+
+Các theme hiển thi giá mua là giá đã được flash sale   
+
++ Basic : 9$  
+
++ Packwise : 4.5$
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/ 
+
+",,"Hiển thị flash sales:   
+
+Các theme hiển thi giá mua là giá đã được flash sale   
+
++ Basic : 9$  
+
++ Packwise : 4.5$
+
+",50
+101526,1924,SB_OLS_THE_SB_PC_TH_34,[FSW] Verify edit flash sales theme,0,,"[FSW] Verify edit flash sales theme
+
+","1.  Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234  
+
+   
+
+2. Pre-condition:  
+
+ Online store > Design > WebBase > Edit   
+
+3. List template:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Travis Template : free  
+
+- Discount theme: 10%
+
+",1,0,0,0,1,42,,0,"Click button Setup discounts > input % discount cho từng theme  
+
+-> Click button Save
+
+","Select theme:  
+
+- Basic : 20%  
+
+- Packwise: 5%
+
+","Edit discount theme thành công
+
+",50
+,,,,,,,,,,,,,,,,"Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template 
+
+",,"Theme Basic hiển thị flash sales   
+
+- Giá của theme được hiển thị giá mua là đã được sales vừa update:   
+
++ Basic: $8  
+
++ Packwise: $4.74  
+
+Link design: https://jam.dev/c/de48cc72-c2fe-4a9c-be08-460057ffdfc3 
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/ 
+
+",,"Theme Basic hiển thị flash sales   
+
+- Giá của theme được hiển thị giá mua là đã được sales vừa update:   
+
++ Basic: $8  
+
++ Packwise: $4.74  
+
+Link design: https://jam.dev/c/de48cc72-c2fe-4a9c-be08-460057ffdfc3 
+
+",50
+,,,,,,,,,,,,,,,,"Shop template:   
+
+Click button Setup discounts > input % discount cho theme Basic = 30%  
+
+- Remove theme Packwise ra khỏi list theme được flash sales   
+
+-> Save
+
+",,"Edit discount theme thành công
+
+",50
+,,,,,,,,,,,,,,,,"Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template 
+
+",,"Theme Basic hiển thị flash sales   
+
+- Giá của theme được hiển thị giá mua là đã được sales vừa update:   
+
++ Basic: $7  
+
+- Theme Packwise không hiển thi flash sale, hiển thị giá gốc theme = 4.99$  
+
+Link design: https://jam.dev/c/de48cc72-c2fe-4a9c-be08-460057ffdfc3 
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/ 
+
+",,"Theme Basic hiển thị flash sales   
+
+- Giá của theme được hiển thị giá mua là đã được sales vừa update:   
+
++ Basic: $7  
+
+- Theme Packwise không hiển thi flash sale, hiển thị giá gốc theme = 4.99$  
+
+Link design: https://jam.dev/c/de48cc72-c2fe-4a9c-be08-460057ffdfc3 
+
+",50
+101525,1924,SB_OLS_THE_SB_PC_TH_33,[FSW] Verify tạo flash sales cho multiple theme tại shop template,0,,"[FSW] Verify tạo flash sales cho multiple theme tại shop template
+
+","1.  Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234  
+
+   
+
+2. Pre-condition:  
+
+ Online store > Design > WebBase > Edit   
+
+3. List template:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Travis Template : free
+
+",1,0,0,0,1,42,,0,"Click button Setup discounts > select template  > Click button Done tại droplist
+
+","Select theme:  
+
+- Basic  
+
+- Packwise
+
+","Select template thành công
+
+",50
+,,,,,,,,,,,,,,,,"Input discount : 10% (theme Basic , Packwise)
+
+",,"Iput thành công
+
+",50
+,,,,,,,,,,,,,,,,"Set thời gian flash sales theo data
+
+","1. Start date: 1/4/2025  
+
+2. Start time: 15:30  
+
+3. End date: 5/4/2025  
+
+4. End time: 15:30
+
+","set thời gian flash sale thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save discount 
+
+",,"Save discount thành công  
+
+ Hiển thị discount với status = Active
+
+",50
+,,,,,,,,,,,,,,,,"Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template 
+
+",,"Theme Basic hiển thị flash sales   
+
+- Giá của theme được hiển thị giá mua là đã được sales:   
+
++ Basic: $9  
+
++ Packwise: $4.5  
+
+Link design: https://jam.dev/c/de48cc72-c2fe-4a9c-be08-460057ffdfc3 
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/ 
+
+",,"Theme Basic hiển thị flash sales   
+
+- Giá của theme được hiển thị giá mua là đã được sales:   
+
++ Basic: $9  
+
++ Packwise: $4.5  
+
+Link design: https://jam.dev/c/de48cc72-c2fe-4a9c-be08-460057ffdfc3 
+
+",50
+101524,1924,SB_OLS_THE_SB_PC_TH_32,[FSW] Verify tạo flash sales cho 1 theme thành công,0,,"[FSW] Verify tạo flash sales cho 1 theme thành công
+
+","1.  Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234  
+
+   
+
+2. Pre-condition:  
+
+ Online store > Design > WebBase > Edit   
+
+3. List template:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Travis Template : free
+
+",1,0,0,0,1,42,,0,"Click button Setup discounts > select template : Basic > Click button Done tại droplist
+
+",,"Select template thành công
+
+",50
+,,,,,,,,,,,,,,,,"Input discount : 10%
+
+",,,50
+,,,,,,,,,,,,,,,,"Set thời gian flash sales theo data
+
+","1. Start date: 1/4/2025  
+
+2. Start time: 15:30  
+
+3. End date: 5/4/2025  
+
+4. End time: 15:30
+
+","set thời gian flash sale thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Save discount 
+
+",,"Save discount thành công  
+
+ Hiển thị discount với status = Active
+
+",50
+,,,,,,,,,,,,,,,,"Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template 
+
+",,"Theme Basic hiển thị flash sales   
+
+- Giá của theme được hiển thị giá mua là đã được sales: $9  
+
+Link design: https://jam.dev/c/de48cc72-c2fe-4a9c-be08-460057ffdfc3 
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/ 
+
+",,"Theme Basic hiển thị flash sales   
+
+- Giá của theme được hiển thị giá mua là đã được sales: $9  
+
+Link design: https://jam.dev/c/de48cc72-c2fe-4a9c-be08-460057ffdfc3 
+
+",50
+101523,1924,SB_OLS_THE_SB_PC_TH_31,[FSW] Verify UI màn Template discount tại shop template,0,,"[FSW] Verify UI màn Template discount tại shop template
+
+","1.  Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234  
+
+   
+
+2. Pre-condition:  
+
+ Online store > Design > WebBase   
+
+3. List template:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Travis Template : free
+
+",1,0,0,0,1,42,,0,"
+> 
+> Edit 
+> 
+> 
+> 
+
+",,"- Hiển thị button Setup discounts  
+
+link design: https://jam.dev/c/14bbb0eb-adab-432c-907c-6cf456d0382d 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Setup discounts
+
+",,"Chuyển sang màn Template discount   
+
+- Bao gồm :   
+
++ Select template   
+
++ Active date  
+
+link design : https://jam.dev/c/cb0de1c3-b7ab-46d2-88fe-fde947642fc7 
+
+",50
+,,,,,,,,,,,,,,,,"Click droplist Select template
+
+",,"HIển thị list template có giá :  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
+link design: https://jam.dev/c/952a3314-6c3f-4201-8562-a943148e3cd3 
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện search template theo data 
+
+","1. abcsd  
+
+2. a   
+
+3. Ba  
+
+4. Basic
+
+","1. Không hiển thị template nào  
+
+2. Hiển thị list template :  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
+3. Hiển thị template : Basic  
+
+4. Hiển thị template : Basic
+
+",50
+,,,,,,,,,,,,,,,,"Select theme theo data >click button  Cancel
+
+","data:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$
+
+","Đóng drop list, không template nào được chọn
+
+",50
+,,,,,,,,,,,,,,,,"Select theme theo data >click button Done
+
+","data:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$
+
+","Đóng drop list, hiển thị template vừa chọn tại màn Template discount   
+
+Link design: https://jam.dev/c/7e167c5f-40e3-4f54-a863-f1534f69d874 
+
+",50
+,,,,,,,,,,,,,,,,"Input % discount cho theme
+
+","Input  % discount:  
+
+1. -20%  
+
+2. 0%  
+
+3. 10%  
+
+4. 100%  
+
+5. 110%
+
+","Input thành công  
+
+1. Default 0%  
+
+2. 0%  
+
+3. 10%  
+
+4. 100%  
+
+5. 100%
+
+",50
+,,,,,,,,,,,,,,,,"Click các option theo data 
+
+","1. Start date  
+
+2. Start time  
+
+3. End date  
+
+4. End time
+
+","HIển thị popup select day và time  
+
+link design : https://jam.dev/c/30efd2c5-75a2-4124-9d0c-5a50c92a2ca5 
+
+",50
+101500,1924,SB_OLS_THE_SB_PC_TH_30,Verify copy page trong theme và paste vào WB store,0,,"Verify copy page trong theme và paste vào WB store
+
+","Login shop  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+ - Online store > Design   
++ Theme Basic : 4,99$ đã mua thành công  
++ Theme ID: 123456  
+- Library name: HoaTest  
++ Library ID: 55555   
+- Library detail:  
++ Section, block template:  
+ Basic (theme premium): copy page collections (customize > collection page > button ... -> Copy page https://jam.dev/c/7033d071-bade-491f-8326-4251d1686b7d  )
+
+",1,0,0,0,1,42,,0,"Login shop:   
+https://shop-test-purchase-theme-dev-01.myshopbase.net/admin     (Shop chưa mua theme Basic)  
+Acc: hoanguyen3@beeketing.net / Hoa1510@ 
+
+
+ - Online store > Design  > Custumize theme > button 3 chấm  
+
+",,"Không hiển thị option Copy page đối với theme premium, với free theme vẫn hiển thị ",50
+101499,1924,SB_OLS_THE_SB_PC_TH_29,Verify copy từng section / block trong theme và paste vào WB store,0,,"Verify copy từng section / block trong theme và paste vào WB store
+
+","Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design   
+
++ Theme Basic : 4,99$ đã mua thành công  
+
++ Theme ID: 123456  
+
+- Library name: HoaTest  
+
++ Library ID: 55555   
+
+- Library detail:  
+
++ Section, block template:  
+
+ Basic (theme premium): copy block\_basic , copy section\_basic (Ctr + C)
+
+",1,0,0,0,1,42,,0,"Login shop:   
+
+https://shop-test-purchase-theme-dev-01.myshopbase.net/admin     (Shop chưa mua theme Basic)  
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@ 
+
+
+ - Online store > Design  > Custumize theme > product page > Ctr+V  
+
+",,"Copy block\_basic , section \_ basic thành công
+
+",50
+101498,1924,SB_OLS_THE_SB_PC_TH_28,"Verify save Section, block của theme premium và đi share library cho shop khác",0,,"Verify save Section, block của theme premium và đi share library cho shop khác
+
+","Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design   
+
++ Theme Basic : 4,99$ đã mua thành công  
+
++ Theme ID: 123456  
+
+- Library name: HoaTest  
+
++ Library ID: 55555   
+
+- Library detail:  
+
++ Section, block template:  
+
+ Basic (theme premium): Block\_basic, section\_basic  
+
+Packwise (Theme free): block\_packwise, section\_packwise 
+
+",1,0,0,0,1,42,,0,"Login shop:   
+
+https://shop-test-purchase-theme-dev-01.myshopbase.net/admin     (Shop chưa mua theme Basic)  
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@ 
+
+
+ - Online store > Design  > Link a library 55555 > Click button Link Library 
+
+",,"Link library thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Edit của Library Hoatest  > section / block template
+
+",,"HIển thị Library detail  
+
+Web template hiển thị tất cả các page template của theme Basic và Packwise  
+
++ Basic: không hiển thi lable Premium  
+
++ Packwise: Không hiển thị lable Premium
+
+",50
+,,,,,,,,,,,,,,,,"Click customize theme > Click button insert  > HoaTest 
+
+",,"Hiển thị tất cả các section đã được save tại 2 theme Basic và Packwise: section\_basic , section\_packwise 
+
+",50
+,,,,,,,,,,,,,,,,"Search block Block\_basic,  block\_packwise 
+
+",,"Hiển thị block trong board , apply block thành công
+
+",50
+101497,1924,SB_OLS_THE_SB_PC_TH_27,Verify save page của theme premium và đi share library cho shop khác,0,,"Verify save page của theme premium và đi share library cho shop khác
+
+","Login shop  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+ - Online store > Design   
++ Theme Basic : 4,99$ đã mua thành công  
++ Theme ID: 123456  
+- Library name: HoaTest  
++ Library ID: 55555   
+- Library detail:  
++ Page template:  
+Các page của Basic (theme premium): Home, Collection, Collection\_detail,..  
+Cac page của Packwise (Theme free): Home\_01, Collection\_01, collection\_detail\_01,.. 
+
+",1,0,0,0,1,42,,0,"Login shop:   
+https://shop-test-purchase-theme-dev-01.myshopbase.net/admin     (Shop chưa mua theme Basic)  
+Acc: hoanguyen3@beeketing.net / Hoa1510@ 
+
+
+ - Online store > Design  > Link a library 55555 > Click button Link Library 
+
+",,"Link library thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Edit của Library Hoatest  > Page template
+
+",,"HIển thị Library detail  
+Web template hiển thị tất cả các page template của theme Basic và Packwise  
++ Không hiển thị các page của theme Basic  
++ Packwise: Không hiển thị lable Premium  
+Link design: https://jam.dev/c/f3ad6f23-efe0-4540-af73-05ec6b21c612 
+
+",50
+,,,,,,,,,,,,,,,,"Customize theme -> Vào các page theo data > click button Page template > Click button Your template
+
+","1. Home  
+2. Collection detail   
+3. Collection   
+...
+
+","Mở Unlock the Power of Premium Templates page   
+1. Chỉ hiển page template của theme Packwise: Home\_01  
+2. Chỉ hiển page template của theme Packwise: Collection\_01  
+3. Chỉ hiển page template của theme Packwise: Collection\_detail\_01
+
+",50
+101496,1924,SB_OLS_THE_SB_PC_TH_26,Verify save web của theme premium và đi share library cho shop khác,0,,"Verify save web của theme premium và đi share library cho shop khác
+
+","Login shop  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+ - Online store > Design   
++ Theme Basic : 4,99$ đã mua thành công  
++ Theme ID: 123456  
+- Library name: HoaTest  
++ Library ID: 55555   
+- Library detail:  
++ Web template: Basic (theme premium), Packwise (Free theme)
+
+",1,0,0,0,1,42,,0,"Login shop:   
+https://shop-test-purchase-theme-dev-01.myshopbase.net/admin     (Shop chưa mua theme Basic)  
+Acc: hoanguyen3@beeketing.net / Hoa1510@ 
+
+
+ - Online store > Design  > Link a library 55555 > Click button Link Library 
+
+",,"Link library thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Edit của Library Hoatest 
+
+",,"HIển thị Library detail  
+Web template hiển thị list các template  
+- Không hiển theme Basic   
++ Packwise: Không hiển thị lable Premium  
+Link design: https://jam.dev/c/f3ad6f23-efe0-4540-af73-05ec6b21c612 
+
+",50
+,,,,,,,,,,,,,,,,"Back lại màn Design > Click button Bowse theme > click button Your templates
+
+",,"Mở Unlock the Power of Premium Templates page   
+- Chỉ hiển thị Packwise theme 
+
+",50
+101495,1924,SB_OLS_THE_SB_PC_TH_25,Verify chặn paste theme khi lấy share theme ID duplicate và shop được paste chưa mua theme,0,,"Verify chặn paste theme khi lấy share theme ID duplicate và shop được paste chưa mua theme
+
+","Login shop  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+ - Online store > Design   
++ Theme Basic : 4,99$ đã mua thành công  
++ Theme ID: 123456
+
+",1,0,0,0,1,42,,0,"- Duplicate theme Basic -> Basic 01 (Theme id: 123457)  
+- Mark as Public theme Bacsic 01
+
+",,"Duplicate theme thành công 
+
+",50
+,,,,,,,,,,,,,,,,"Login shop:   
+https://shop-test-purchase-theme-dev-01.myshopbase.net/admin     (Shop chưa mua theme Basic)  
+Acc: hoanguyen3@beeketing.net / Hoa1510@ 
+
+
+ - Online store > Design  > Copy a template > input id của theme Basic 123457 > Click button Copy theme 
+
+",,"Hiển thi message báo coppy theme không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Login shop:   
+https://shop-test-purchase-theme-dev-02.myshopbase.net/admin     (Shop đã mua theme Basic)  
+Acc: hoanguyen3@beeketing.net / Hoa1510@ 
+
+
+ - Online store > Design  > Copy a template > input id của theme Basic 123457 > Click button Copy theme 
+
+",,"Copy theme thành công 
+
+",50
+101494,1924,SB_OLS_THE_SB_PC_TH_24,[FSW] Verify chặn paste theme khi shop được paste chưa mua theme,0,,"[FSW] Verify chặn paste theme khi shop được paste chưa mua theme
+
+","Login shop  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin       
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+ - Online store > Design   
++ Theme Basic : 4,99$ đã mua thành công  
++ Theme ID: 123456  
++ Theme Mark as Public
+
+",1,0,0,0,1,42,,0,"Login shop:   
+https://shop-test-purchase-theme-dev-01.myshopbase.net/admin     (Shop chưa mua theme Basic)  
+Acc: hoanguyen3@beeketing.net / Hoa1510@ 
+
+
+ - Online store > Design  > Copy a template > input id của theme Basic 123456 > Click button Copy theme 
+
+",,"Hiển thi message báo coppy theme không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Login shop:   
+https://shop-test-purchase-theme-dev-02.myshopbase.net/admin     (Shop đã mua theme Basic)  
+Acc: hoanguyen3@beeketing.net / Hoa1510@ 
+
+
+ - Online store > Design  > Copy a template > input id của theme Basic 123456 > Click button Copy theme 
+
+",,"Copy theme thành công 
+
+",50
+100688,1924,SB_OLS_THE_SB_PC_TH_23,[FSW] Verify Transaction purchase sau khi purchase theme,0,,"[FSW] Verify Transaction purchase sau khi purchase theme 
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Balance : 1000$  
+
+- Shop purchase template các template  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Travis Template : free
+
+
+ 
+
+",1,0,0,0,1,42,326,0,"Click avarta shopbase -> Click balance > click View transactions
+
+",,"- Hiển thi log purchase theme tại list  
+
+Design: https://jam.dev/c/5e7a3011-16e3-4dda-a48c-95f2a73a5d3d 
+
+",50
+100687,1924,SB_OLS_THE_SB_PC_TH_22,[FSW] Verify purchase theme cho user có nhiều store front,0,,"[FSW] Verify purchase theme cho user có nhiều store front
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Balance : 1000$  
+
+- Shop đã purchase template   
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
+ - Online store > Design > Website templates  
+
+ 
+
+",0,0,0,0,1,42,326,0,"Click button Buy của template Basic > Pay now
+
+",,"- Đóng popup Confirm Purchase  
+
+- Purchase theme thành công 
+
+",50
+,,,,,,,,,,,,,,,,"Click avarta shopbase -> kiểm tra số dư trong balance
+
+",,"- Balance hiển thị số dư còn lại sau khi mua theme Basic = 990$
+
+",50
+,,,,,,,,,,,,,,,,"Mở Store thứ 2 của merchant  
+
+ - Online store > Design > Click Browse template 
+
+",,"- Mở Unlock the Power of Premium Templates page  
+
+- Không hiển thị theme   
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
+Link design: https://jam.dev/c/319bba2e-3e1b-4144-bcee-06ad66c2f3ee 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Apply theme Packwise 
+
+",,"- Apply theme thành công -> đóng Unlock the Power of Premium Templates page 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Buy của template Packwise > Pay now
+
+",,"- Đóng popup Confirm Purchase  
+
+- Purchase theme thành công 
+
+",50
+,,,,,,,,,,,,,,,,"Click avarta shopbase -> kiểm tra số dư trong balance
+
+",,"- Balance hiển thị số dư còn lại sau khi mua theme Basic = 985,01$
+
+",50
+,,,,,,,,,,,,,,,,"Mở Store thứ 3 của merchant  
+
+ - Online store > Design > Click Browse template 
+
+",,"- Mở Unlock the Power of Premium Templates page  
+
+- Không hiển thị giá mới của theme   
+
++ Basic : 10$  
+
+Link design: https://jam.dev/c/319bba2e-3e1b-4144-bcee-06ad66c2f3ee 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Apply theme 
+
+",,"- Apply theme thành công -> đóng Unlock the Power of Premium Templates page 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Buy của template Basic > Pay now
+
+",,"- Đóng popup Confirm Purchase  
+
+- Purchase theme thành công 
+
+",50
+,,,,,,,,,,,,,,,,"Click avarta shopbase -> kiểm tra số dư trong balance
+
+",,"- Balance hiển thị số dư còn lại sau khi mua theme Basic = 980$
+
+",50
+100686,1924,SB_OLS_THE_SB_PC_TH_21,[FSW] Verify edit giá theme trong shop template khi user chưa thanh toán thành công tiền mua theme trước đó,0,,"[FSW] Verify edit giá theme trong shop template khi user chưa thanh toán thành công tiền mua theme trước đó 
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Balance : 5$  
+
+- Shop appply template   
+
++ Basic : 10$  
+
+ - Online store > Design > Website templates  
+
+ 
+
+",1,0,0,0,1,42,326,0,"Click button Buy của template Basic > Pay now
+
+",,"- Đóng popup Confirm Purchase  
+
+- Purchase theme thành công 
+
+",50
+,,,,,,,,,,,,,,,," Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234
+
+
+Edit price của template theo data > Save 
+
+","Price = 20$
+
+","Edit Price thành công
+
+",50
+,,,,,,,,,,,,,,,,"Top up Balance 1000$
+
+",,"Top up thành công Balance = 1005$
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện retry purchase theme lần 1 
+
+",,"Retry thành công trừ 10$   
+
+(Vẫn trừ giá cũ của theme)
+
+",50
+100685,1924,SB_OLS_THE_SB_PC_TH_20,[FSW] Verify paid theme sau khi retry 3 lần nhưng vẫn không đủ số dư,0,,"[FSW] Verify paid theme sau khi retry 3 lần nhưng vẫn không đủ số dư
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Balance : 5$  
+
+- Shop appply template   
+
++ Basic : 10$  
+
+ - Online store > Design > Website templates  
+
+ 
+
+",0,0,0,0,1,42,,0,"Click button Buy của template Basic > Pay now
+
+",,"- Đóng popup Confirm Purchase  
+
+- Purchase theme thành công 
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện retry purchase theme lần 1 
+
+",,"Retry không thành công   
+
+Theme vẫn hoạt động bình thường
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện retry purchase theme lần 2
+
+",,"Retry không thành công   
+
+Theme vẫn hoạt động bình thường
+
+",50
+,,,,,,,,,,,,,,,,"Thực hiện retry purchase theme lần 3
+
+",,"Retry không thành công   
+
+Theme vẫn hoạt động bình thường  
+
+Logic cũ: Acc retry 3 lần không thành công user bị đóng băng
+
+",50
+100684,1924,SB_OLS_THE_SB_PC_TH_19,[FSW] Verify purchase theme thành công khi balance không đủ số dư,0,,"[FSW] Verify purchase theme thành công khi balance không đủ số dư
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Balance : 5$  
+
+- Shop appply template   
+
++ Basic : 10$  
+
+ - Online store > Design > Website templates  
+
+ 
+
+",0,0,0,0,1,42,,0,"Click button Buy của template Basic
+
+",,"Hiển thi popup Confirm purchase bao gồm các thông tin :  
+
+- Theme name : Theme Basic  
+
+- Price : $10.00  
+
+- Content:   
+
+One-time charge  
+
+This is a non-refundable purchase. It will be charged to your account immediately  
+
+Link design:  https://jam.dev/c/b6dba51c-dc88-43be-9339-33b85be552bb 
+
+",50
+,,,,,,,,,,,,,,,,"Click button X
+
+",,"- Đóng popup Confirm Purchase  
+
+- Purchase theme không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Pay now
+
+",,"- Đóng popup Confirm Purchase  
+
+- Purchase theme thành công   
+
+-  Template đã mua hiển thị các thông tin   
+
++ Template ID  
+
++ Label Trial -> Publish   
+
++ Button Buy -> Publish   
+
+Link design : https://jam.dev/c/013ad909-d5bc-4306-a1bc-487cbba0f2ca 
+
+",50
+,,,,,,,,,,,,,,,,"Click button 3 chấm 
+
+",,"User không bị giới hạn bất kỳ tính năng năng nào, Hiển thị list action   
+
+- Preview  
+
+- Edit language  
+
+- Rename  
+
+- Duplicate  
+
+- Mark as Public   
+
+- Remove   
+
+- Save as template
+
+",50
+,,,,,,,,,,,,,,,,"Click button Customize
+
+",,"- Open web builder:  
+
+- Template không bị giới hạn các tính năng   
+
+1. Save page as template  
+
+2. Copy section / block  
+
+3. Save section / block as template
+
+",50
+,,,,,,,,,,,,,,,,"Click avarta shopbase -> kiểm tra số dư trong balance
+
+",,"- Balance hiển thị số dư còn lại sau khi mua theme Basic = 990$
+
+",50
+,,,,,,,,,,,,,,,,"Click Browse template
+
+",,"- Mở Unlock the Power of Premium Templates page  
+
+- Ẩn giá của theme Basic   
+
+- Hiển thị Label = Purchased   
+
+Link design: https://jam.dev/c/e6d9b869-2286-4525-a90d-d42cc0185dcc 
+
+",50
+100683,1924,SB_OLS_THE_SB_PC_TH_18,[FSW] Verify edit giá theme trong shop template sau khi purchase theme thành công,0,,"[FSW] Verify edit giá theme trong shop template sau khi purchase theme thành công 
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Balance : 1000$  
+
+- Shop đã purchase template   
+
++ Basic : 10$  
+
+ - Online store > Design > Website templates  
+
+ 
+
+",0,0,0,0,1,42,326,0," Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234
+
+
+Edit price của template theo data > Save 
+
+","Price = 20$
+
+","Edit Price thành công
+
+",50
+,,,,,,,,,,,,,,,,"Login shop  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin      
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+ - Online store > Design > Click Browse template 
+
+",,"- Mở Unlock the Power of Premium Templates page  
+
+- Không hiển thị giá mới của theme   
+
+- Hiển thị Label = Purchased   
+
+Link design: https://jam.dev/c/319bba2e-3e1b-4144-bcee-06ad66c2f3ee 
+
+",50
+,,,,,,,,,,,,,,,,"Mở Store thứ 2 của merchant  
+
+ - Online store > Design > Click Browse template 
+
+",,"- Mở Unlock the Power of Premium Templates page  
+
+- Không hiển thị giá mới của theme   
+
++ Basic : 20$  
+
+Link design: https://jam.dev/c/319bba2e-3e1b-4144-bcee-06ad66c2f3ee 
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/
+
+",,"- Mở Unlock the Power of Premium Templates page  
+
+- Không hiển thị giá mới của theme   
+
++ Basic : 20$  
+
+Link design: https://jam.dev/c/319bba2e-3e1b-4144-bcee-06ad66c2f3ee 
+
+",50
+100682,1924,SB_OLS_THE_SB_PC_TH_17,[FSW] Verify purchase theme thành công khi balance đủ số dư,0,,"[FSW] Verify purchase theme thành công khi balance đủ số dư 
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Balance : 1000$  
+
+- Shop appply template   
+
++ Basic : 10$  
+
+ - Online store > Design > Website templates  
+
+ 
+
+",1,0,0,0,1,42,326,0,"Click button Buy của template Basic
+
+",,"Hiển thi popup Confirm purchase bao gồm các thông tin :  
+
+- Theme name : Theme Basic  
+
+- Price : $10.00  
+
+- Content:   
+
+One-time charge  
+
+This is a non-refundable purchase. It will be charged to your account immediately  
+
+Link design:  https://jam.dev/c/b6dba51c-dc88-43be-9339-33b85be552bb 
+
+",50
+,,,,,,,,,,,,,,,,"Click button x
+
+",,"- Đóng popup Confirm Purchase  
+
+- Purchase theme không thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Pay Now
+
+",,"- Đóng popup Confirm Purchase  
+
+- Purchase theme thành công   
+
+-  Template đã mua hiển thị các thông tin   
+
++ Template ID  
+
++ Label Trial -> Publish   
+
++ Button Buy -> Publish   
+
+Link design : https://jam.dev/c/013ad909-d5bc-4306-a1bc-487cbba0f2ca 
+
+",50
+,,,,,,,,,,,,,,,,"Click button 3 chấm 
+
+",,"User không bị giới hạn bất kỳ tính năng năng nào, Hiển thị list action   
+
+- Preview  
+
+- Edit language  
+
+- Rename  
+
+- Duplicate  
+
+- Mark as Public   
+
+- Remove   
+
+- Save as template
+
+",50
+,,,,,,,,,,,,,,,,"Click button Customize
+
+",,"- Open web builder:  
+
+- Template không bị giới hạn các tính năng   
+
+1. Save page as template  
+
+2. Copy section / block  
+
+3. Save section / block as template
+
+",50
+,,,,,,,,,,,,,,,,"Click avarta shopbase -> kiểm tra số dư trong balance
+
+",,"- Balance hiển thị số dư còn lại sau khi mua theme Basic = 990$
+
+",50
+,,,,,,,,,,,,,,,,"Click Browse template
+
+",,"- Mở Unlock the Power of Premium Templates page  
+
+- Ẩn giá của theme Basic   
+
+- Hiển thị Label = Purchased   
+
+Link design: https://jam.dev/c/319bba2e-3e1b-4144-bcee-06ad66c2f3ee 
+
+",50
+100681,1924,SB_OLS_THE_SB_PC_TH_16,[FSW] Verify ẩn các tính năng trong customize theme đối với theme paid đang trial,0,,"[FSW] Verify ẩn các tính năng trong customize theme
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Shop appply template   
+
++ Basic : 10$  
+
+ - Online store > Design > 
+
+",1,0,0,0,1,42,326,0,"Click button Customize > Open product page 
+
+",,"- Open web builder:  
+
+- Ẩn các tính năng  
+
++ Save page as template  
+
++ Copy section / block  
+
++ Save section / block as template  
+
+Link design: https://jam.dev/c/ac914efd-32d4-40f7-87ee-e38f62005d33 
+
+",50
+,,,,,,,,,,,,,,,,"Click button  Page template 
+
+",,"- Mở Unlock the Power of Premium Templates page   
+
+- Hiển thi popup Apply page template  
+
+Link design: https://jam.dev/c/cde30d64-f72f-4659-b09d-2573299e7a48 
+
+",50
+100680,1924,SB_OLS_THE_SB_PC_TH_15,[FSW] Verify theme trial bị hạn chế các tính năng,0,,"[FSW] Verify theme trial bị hạn chế các tính năng
+
+","1.  Login on shop:  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+   
+2. Pre-condition:  
+- Shop appply template   
++ Basic : 10$  
+ - Online store > Design > 
+
+",1,0,0,0,1,42,326,0,"Website templates   
+Click icon 3 chấm 
+
+",,"User bị giới hạn các tính năng năng chỉ giữ lại 2 action :   
+- Preview  
+- Remove 
+
+",50
+,,,,,,,,,,,,,,,,"Click button Preview theme
+
+",,"Mở preview page của theme thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Remove theme > Remove
+
+",,"Xóa theme khỏi list thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click avarta shopbase -> kiểm tra số dư trong balance
+
+",,"- Balance không bị trừ tiền
+
+",50
+100679,1924,SB_OLS_THE_SB_PC_TH_14,[FSW] Verify apply 1 paid theme tại tại browse template và website https://templates.shopbase.com/,0,,"[FSW] Verify apply 1 paid theme tại tại browse template và website https://templates.shopbase.com/ 
+
+","1.  Login on shop:  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+   
+2. Pre-condition:  
+- Shop template có các theme:  
++ Basic : 10$  
++ Packwise : 4.99$  
++ Travis Template : free  
+ - Online store > Design > 
+
+",1,0,0,0,1,42,326,0,"Click Browse template >   
+Click button Apply tại cart Basic  theme -> Click button Apply
+
+",,"- Apply theme thành công -> đóng Unlock the Power of Premium Templates page   
+- Hiển thị theme Basic tại website template:   
++ Ẩn template ID  
++ Hiển thị  lable  Theme trail   
++ Hiển thị button Buy thay cho button publish  
+Link design: <https://jam.dev/c/b453988d-3429-404f-854a-9a2a6d9c164f>  
+
+",50
+,,,,,,,,,,,,,,,,"Click Browse template
+
+",,"Hiển thị theme Basic với label giá 10.00$
+
+",50
+,,,,,,,,,,,,,,,,"Open website theo data >Click button Add template tại cart Travis Template theme -> Choose where to add this website template  chọn theo data > click button Add template
+
+","**Dev**: <https://templates-next.dev.shopbase.net/>   
+**Prod:**  <https://templates.shopbase.com/>   
+  
+1. An existing store  
+2.  A new store 
+
+","- Apply theme thành công -> đóng Unlock the Power of Premium Templates page   
+- Đăng nhập vào shop > hiển thị theme Travis Template tại website template  
+- Hiển thị theme Basic tại website template:   
++ Ẩn template ID  
++ Hiển thị  lable  Theme trail   
++ Hiển thị button Buy thay cho button publish  
+Link design: <https://jam.dev/c/b453988d-3429-404f-854a-9a2a6d9c164f> 
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/   
+
+",,"Hiển thị giá của theme Basic với label = 10$
+
+",50
+100678,1924,SB_OLS_THE_SB_PC_TH_13,[FSW] Verify các tính năng của theme có price = free,0,,"[FSW] Verify các tính năng của theme có price = free
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Shop appply template   
+
++ Travis Template : free  
+
+ - Online store > Design > 
+
+",1,0,0,0,1,42,326,0,"Website templates   
+
+Click icon 3 chấm 
+
+",,"User không bị giới hạn bất kỳ tính năng năng nào, Hiển thị list action   
+
+- Preview  
+
+- Edit language  
+
+- Rename  
+
+- Duplicate  
+
+- Mark as Public   
+
+- Remove   
+
+- Save as template
+
+",50
+,,,,,,,,,,,,,,,,"Click button Pushlish 
+
+",,"Pushlish theme thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button Customize
+
+",,"- Open web builder:  
+
+- Template không bị giới hạn các tính năng   
+
+1. Save page as template  
+
+2. Copy section / block  
+
+3. Save section / block as template
+
+",50
+100677,1924,SB_OLS_THE_SB_PC_TH_12,[FSW]Verify apply 1 free theme tại tại browse template và website https://templates.shopbase.com/,0,,"[FSW] Verify apply 1 free theme tại tại browse template và website https://templates.shopbase.com/ 
+
+","1.  Login on shop:  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+   
+2. Pre-condition:  
+- Shop template có các theme:  
++ Basic : 10$  
++ Packwise : 4.99$  
++ Travis Template : free  
+ - Online store > Design > 
+
+",1,0,0,0,1,42,,0,"Click Browse template >   
+Click button Apply tại cart Travis Template theme -> Click button Apply
+
+",,"- Apply theme thành công -> đóng Unlock the Power of Premium Templates page   
+- Hiển thị theme Travis Template tại website template
+
+",50
+,,,,,,,,,,,,,,,,"Click Browse template
+
+",,"Hiển thị theme Travis Template với label = Free
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/   >Click button Add template tại cart Travis Template theme -> Choose where to add this website template  chọn theo data > click button Add template
+
+","Dev: <https://templates-next.dev.shopbase.net/>   
+Prod:  <https://templates.shopbase.com/>   
+  
+1. An existing store  
+2.  A new store 
+
+","- Apply theme thành công -> đóng Unlock the Power of Premium Templates page   
+- Đăng nhập vào shop > hiển thị theme Travis Template tại website template
+
+",50
+100676,1924,SB_OLS_THE_SB_PC_TH_11,[FSW] Verify preview theme tại tại browse template và website https://templates.shopbase.com/,0,,"[FSW] Verify preview theme tại tại browse template và website https://templates.shopbase.com/ 
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Shop template có các theme:  
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Travis Template : free  
+
+ - Online store > Design 
+
+",0,0,0,0,1,42,,0,"Click Browse template > >Click button Preview tại cart Travis Template theme 
+
+",,"Mở preview page của Travis Template theme  thành công
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/   >Click button Preview tại cart Travis Template theme 
+
+",,"Mở preview page của Travis Template theme  thành công
+
+",50
+100675,1924,SB_OLS_THE_SB_PC_TH_10,[FSW] Verify thực hiện filter theme theo giá tại browse template và website https://templates.shopbase.com/,0,,"[FSW] Verify thực hiện filter theme theo giá tại browse template và website https://templates.shopbase.com/
+
+","1.  Login on shop:  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin     
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+   
+2. Pre-condition:  
+- Shop template có các theme:  
++ Basic : 10$  
++ Packwise : 4.99$  
++ Travis Template : free  
+ - Online store > Design   
++ Hoa test: 3.00$ discount 30%
+
+",1,0,0,0,1,42,,0,"Click Browse template > Click button filter theo data
+
+","1. Free  
+2. Paid  
+3. All   
+4. Discount
+
+","1. Chỉ hiển thị các theme có giá là Free :   
++Travis Template : free   
+2. Chỉ hiển thị các theme có giá :  
++ Basic : 10$  
++ Packwise : 4.99$  
+3. Hiển thị All theme   
++ Basic : 10$  
++ Packwise : 4.99$  
++ Travis Template : free   
++ Hoa Test: 3.00$ discount 30%  
+4. Hiển thị các theme đang đươc flash sales  
++ Hoa Test: 3.00$ discount 30%
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/   >  Click button filter theo data
+
+","Dev: <https://templates-next.dev.shopbase.net/>   
+Prod:  <https://templates.shopbase.com/>   
+  
+1. Free  
+2. Paid  
+3. All 
+
+","1. Chỉ hiển thị các theme có giá là Free :   
++Travis Template : free   
+2. Chỉ hiển thị các theme có giá :  
++ Basic : 10$  
++ Packwise : 4.99$  
+3. Hiển thị All theme   
++ Basic : 10$  
++ Packwise : 4.99$  
++ Travis Template : free  
+4. Hiển thị các theme đang đươc flash sales   
++ Hoa Test: 3.00$ discount 30%
+
+",50
+100673,1924,SB_OLS_THE_SB_PC_TH_08,[FSW] Verify hiển thị template tại browse template và website https://templates.shopbase.com/,0,,"[FSW] Verify hiển thị template tại browse template và website https://templates.shopbase.com/
+
+","1.  Login on shop:  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin    
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+   
+2. Pre-condition:  
+- Shop template có các theme:  
++ Basic : 10$  
++ Packwise : 4.99$  
++ Travis Template : free  
+ - Online store > Design 
+
+",1,0,0,0,1,42,,0,"Click Browse template
+
+",,"- Mở Unlock the Power of Premium Templates page  
+- Hiển thị giá của từng theme theo setting trong shop template  
++ Basic : 10$  
++ Packwise : 4.99$  
++ Travis Template : free  
+- Hiển thị các filter theo giá  
+Link design: https://jam.dev/c/63d0d952-3236-4fae-a3a6-609cc17a3b5b 
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/ 
+
+","Dev: <https://templates-next.dev.shopbase.net/>   
+Prod:  <https://templates.shopbase.com/> ","- Mở Unlock the Power of Premium Templates page  
+- Hiển thị giá của từng theme theo setting trong shop template  
++ Basic : 10$  
++ Packwise : 4.99$  
++ Travis Template : free  
+- Hiển thị các filter theo giá  
+Link design: https://jam.dev/c/63d0d952-3236-4fae-a3a6-609cc17a3b5b 
+
+",50
+100672,1924,SB_OLS_THE_SB_PC_TH_07,[FS]Verify các theme đã được Add vào shop trước khi bật FT (free theme + paid theme),0,,"[FS]Verify các theme đã được Add vào shop trước khi bật FT (free theme + paid theme)
+
+","1.  Login on shop:  
+
+https://shop-test-purchase-theme-dev.myshopbase.net/admin    
+
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+
+   
+
+2. Pre-condition:  
+
+- Shop đã apply các theme: Basic, Travis Template
+
+
+- Shop template có các theme:   
+
++ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Travis Template : free  
+
+ - Online store > Design 
+
+",0,0,0,0,1,42,326,0,"  Bật FSW `paid_theme_jan2025` cho user 
+
+
+
+> 
+>  Click Browse template 
+> 
+> 
+> 
+
+",,"- Mở Unlock the Power of Premium Templates page  
+
+- Hiển thị giá của từng theme theo setting trong shop template  
+
++ Basic : purchased  
+
++ Packwise : 4.99$  
+
++ Travis Template : free
+
+",50
+,,,,,,,,,,,,,,,,"Website templates   
+
+Click icon 3 chấm của từng theme theo data
+
+","`+ Basic : 10$  
+
++ Packwise : 4.99$  
+
++ Travis Template
+
+","User không bị giới hạn bất kỳ tính năng năng nào, Hiển thị list action   
+
+- Preview  
+
+- Edit language  
+
+- Rename  
+
+- Duplicate  
+
+- Mark as Public   
+
+- Remove   
+
+- Save as template
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+100671,1924,SB_OLS_THE_SB_PC_TH_06,[FSW]Verify edit giá của theme,0,,"[FSW]Verify edit giá của theme 
+
+","1.  Login on shop:  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin    
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+   
+2. Pre-condition:  
+- Shop đã apply các theme: Basic, Travis Template
+
+
+- Shop template có các theme:   
++ Basic : 10$  
++ Packwise : 4.99$  
++ Travis Template : free  
+ - Online store > Design 
+
+",0,0,0,0,1,42,326,0," Login on shop template:  
+https://shop-template-ne.myshopbase.net/admin    
+Acc:  chucdao@beeketing.net / abc@1234
+
+
+Edit price của template theo data > Save 
+
+","+ Basic : 15$  
++ Packwise : free  
++ Travis Template : 20$
+
+","Edit Price thành công
+
+",50
+,,,,,,,,,,,,,,,,"Login shop  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin      
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+ - Online store > Design > Click Browse template 
+
+",,"- Mở Unlock the Power of Premium Templates page  
+- Hiển thị giá mới của theme   
++ Basic : 15.00$  
++ Packwise : free  
++ Travis Template : 20.00$  
+Link design: <https://jam.dev/c/319bba2e-3e1b-4144-bcee-06ad66c2f3ee>  
+
+",50
+,,,,,,,,,,,,,,,,,,,50
+100670,1924,SB_OLS_THE_SB_PC_TH_05,[FSW]Verify trường hợp tạo template có price = paid,0,,"[FSW]Verify trường hợp tạo template có price = paid
+
+","1.  Login on shop template:  
+https://shop-template-ne.myshopbase.net/admin    
+Acc:  chucdao@beeketing.net / abc@1234  
+   
+2. Pre-condition:  
+ Online store > Design > WebBase > Edit > Web template > Click Edit info template Basic > Price
+
+",0,0,0,0,1,42,326,0,"- Click chọn option Paid
+
+",,"- Input giá của option Paid enable  
+  
+
+
+",50
+,,,,,,,,,,,,,,,,"- Input price theo data 
+
+","input price:   
+1. Hợp lệ : 10  
+2. Không hợp lệ: -15  
+3. Nhập số thập phân: 4,99  
+4. Nhập số thập phân nhiều hơn 2 chữ số: 5,99999
+
+","1. Input thành công  
+2. Hiển thi message báo lỗi ""Price must be greater than $0""  
+3. Input thành công  
+4. Giữ 2 chữ số sau giấu phẩy: 5,99 -> input thành công
+
+",50
+,,,,,,,,,,,,,,,,"Click button theo data 
+
+","1. Save  
+2. Cancel
+
+","1. Save price thành công -> đóng popup Edit Web template information  
+2. Giá của template không được lưu -> đóng popup Edit Web template information 
+
+",50
+100669,1924,SB_OLS_THE_SB_PC_TH_04,[FSW]Verify trường hợp tạo template có price = free,0,,"[FSW]Verify trường hợp tạo template có price = free
+
+","1.  Login on shop template:  
+https://shop-template-ne.myshopbase.net/admin    
+Acc:  chucdao@beeketing.net / abc@1234  
+   
+2. Pre-condition:  
+ Online store > Design > WebBase > Edit
+
+",0,0,0,0,1,42,326,0,"Web template > Click Edit info template Basic > Price
+
+",,"- Default price = free  
+- Option Paid: input giá bị disable
+
+",50
+,,,,,,,,,,,,,,,,Click button save,,Save giá theme thành công,50
+100668,1924,SB_OLS_THE_SB_PC_TH_03,[FSW] Verify UI màn Edit Web template infomation,0,,"[FSW] Verify UI màn Edit  Web template infomation
+
+","1.  Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234  
+
+   
+
+2. Pre-condition:  
+
+ Online store > Design > WebBase > Edit
+
+",0,0,0,0,1,42,,0,"Web template > Click Edit info
+
+",,"Chuyển title Selling type --> Business type  
+
+Thêm mục Price: Free và Paid  
+
+Link design: https://jam.dev/c/95b90493-995b-4bb4-9465-e2df90840725 
+
+",50
+100667,1924,SB_OLS_THE_SB_PC_TH_02,[Ngoài FSW] Verify template tại browse template và website https://templates.shopbase.com/ không hiển thi giá và filter theo giá,0,,"[Ngoài FSW] Verify template tại browse template và website https://templates.shopbase.com/ không hiển thi giá và filter theo giá
+
+","1.  Login on shop:  
+https://shop-test-purchase-theme-dev.myshopbase.net/admin   
+Acc: hoanguyen3@beeketing.net / Hoa1510@  
+   
+2. Pre-condition:  
+ Online store > Design 
+
+",0,0,0,0,1,42,,0,"Click Browse template
+
+",,"- Không hiển thị giá của các theme  
+- Không hiển thị các filter theo giá  
+Link ảnh: https://jam.dev/c/33cd4435-12fa-4bbd-88b0-225c2bb98855 
+
+",50
+,,,,,,,,,,,,,,,,"Open website https://templates.shopbase.com/ 
+
+","Dev: <https://templates-next.dev.shopbase.net/>   
+Prod:  <https://templates.shopbase.com/> ","- Không hiển thị giá của các theme  
+- Không hiển thị các filter theo giá  
+Link ảnh: https://jam.dev/c/40e1dad8-7dee-4d88-95de-2235b534f889 
+
+",50
+100666,1924,SB_OLS_THE_SB_PC_TH_01,[Ngoài FSW] Verify UI màn màn Edit Web template infomation,0,,"[Ngoài FSW] Verify UI màn màn Edit  Web template infomation
+
+","1.  Login on shop template:  
+
+https://shop-template-ne.myshopbase.net/admin    
+
+Acc:  chucdao@beeketing.net / abc@1234  
+
+   
+
+2. Pre-condition:  
+
+ Online store > Design > WebBase > Edit
+
+",0,0,0,0,1,42,,0,"Web template > Click Edit info
+
+",,"- Giữ nguyên title trường Selling type   
+
+- Không hiển thị mục Price: Free và Paid
+
+",50
+101532,1924,SB_OLS_THE_SB_PC_TH_40,[FSW] Verify flash sale sau khi bị dừng đột ngột hoặc tự dừng theo bấm giờ,0,,"[FSW] Verify flash sale sau khi bị dừng đột ngột hoặc tự dừng theo bấm giờ
+
+",,0,0,0,0,50,,,0,,,,50
+100674,1924,SB_OLS_THE_SB_PC_TH_09,[FSW] Verify giá của theme tại web site https://templates.shopbase.com/ khi có Global Markets,0,,,,0,0,0,0,50,,326,0,,,,50

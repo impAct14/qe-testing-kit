@@ -1,0 +1,67 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Kiểm tra logic phân luồng tự động của các Tab trên Order List,,,Kiểm tra logic phân luồng tự động của các Tab trên Order List,"Có 4 đơn hàng thỏa mãn các điều kiện: Đơn A (tạo > 6h, Authorized), Đơn B (đã Approved), Đơn C (Approved > 1 ngày, chưa fulfill), Đơn D (On hold).",,,,,,,,,"1. Đăng nhập Dashboard PlusBase Ops (ordermanagement.onshopbase.com).
+2. Vào mục Orders.
+3. Lần lượt click vào các tab: All, On hold, Need to approve, Need to fulfill, Late processing.
+4. Mở More filters -> Chọn Have combo variant = Yes.",,"- Tab All: Chứa cả 4 đơn.
+- Tab Need to approve: Chỉ chứa Đơn A (thỏa time > 6h, status Unapproved, Payment Authorized).
+- Tab Need to fulfill: Chỉ chứa Đơn B.
+- Tab Late processing: Chỉ chứa Đơn C.
+- Tab On hold: Chỉ chứa Đơn D.
+- Filter Combo hoạt động hiển thị đúng đơn hàng có Combo variant.",
+,,,Bulk Actions & Pagination (Mass Approve),,,Bulk Actions & Pagination (Mass Approve),Có > 100 orders ở tab Need to approve.,,,,,,,,,"1. Vào tab Need to approve.
+2. Chọn số hiển thị Row per page = 50.
+3. Tick vào checkbox Select All trên header.
+4. Click vào hyperlink `Select all 100+ orders`.
+5. Click More Actions > Approve order.",,"- Popup xác nhận số lượng đúng với tổng order.
+- Hệ thống xử lý Mass Approve thành công không bị timeout.
+- Toàn bộ > 100 orders chuyển trạng thái và biến mất khỏi tab Need to approve, nhảy sang Need to fulfill.",
+,,,Approve Order thành công (Capture Success),,,Approve Order thành công (Capture Success),Đơn hàng ở trạng thái Payment `Authorized`. Thẻ thanh toán khách hàng hợp lệ.,,,,,,,,,"1. Click vào đơn hàng.
+2. Kiểm tra Approval status đang là Unapproved.
+3. Click More actions > Approve order.",,"- Capture payment trên cổng thành công.
+- Approval status đổi thành Approved.
+- Payment status đổi thành Paid.
+- Đơn hàng chuyển sang tab Need to fulfill.
+- Activity log ghi nhận: `{User} approve this order` và `A {amount} payment was processed`.",
+,,,Approve Order thất bại (Capture Fail),,,Approve Order thất bại (Capture Fail),Đơn hàng ở trạng thái Payment `Authorized`. Giả lập thẻ thanh toán lỗi (hoặc cổng reject).,,,,,,,,,"1. Click More actions > Approve order.
+2. Chờ kết quả xử lý từ cổng payment trả về lỗi.
+3. Sau khi bị lỗi, cố gắng click Approve order một lần nữa.",,"- Lần 1: Approve thất bại. Payment status chuyển sang Pending (hoặc Voided nếu non-retryable). Activity log ghi nhận `PlusBase failed to capture payment. Reason: ...`
+- Lần 2: Hệ thống chặn lại và báo lỗi popup `Cannot approve order` do payment status không còn là Authorized.",
+,,,Kiểm tra tính toán Shipping/Profit và hiển thị Tooltips cho Combo Variants,,,Kiểm tra tính toán Shipping/Profit và hiển thị Tooltips cho Combo Variants,"Order có Combo product (VD: sp A nặng 0.2, sp B nặng 0.4).",,,,,,,,,"1. Mở Order detail có chứa combo.
+2. Hover chuột vào line item combo.
+3. Kiểm tra phần Tag hiển thị.
+4. Kiểm tra Shipping fee, Product cost, Profit.",,"- Hover hiển thị tooltip: `Part of combo line item...`
+- Tag hiển thị là `Combo`.
+- Product cost = Tổng cost các item cấu thành.
+- Shipping fee tính đúng theo rule: Phí của Item nặng nhất (First item) + Phí của các Item phụ (Additional items).
+- Profit (Orig. Profit) tính tổng chính xác theo công thức.",
+,,,Refund một phần line item trong Combo,,,Refund một phần line item trong Combo,Order có Combo đang ở trạng thái Paid/Approved.,,,,,,,,,"1. Chọn Order detail -> Click Refund.
+2. Nhập quantity refund cho chỉ 1 line item nhỏ thuộc cụm Combo.
+3. Click Refund.",,"- Hệ thống tách line item thành công. 1 dòng báo Refunded kèm số lượng, dòng còn lại giữ trạng thái bình thường.
+- Total order amount, Profit, Refund amount to merchant/buyer được tính toán giảm trừ chính xác.",
+,,,Verify Activity Logs & Timeline tracking (Data-Driven),,,Verify Activity Logs & Timeline tracking (Data-Driven),Đơn hàng hợp lệ.,,,,,,,,,"1. Thực hiện lần lượt các thao tác từ danh sách Test Data.
+2. Sau mỗi thao tác, mở Activity Log và Order Timeline để kiểm tra nội dung được in ra.",Data Actions: [Hold order / Edit Shipping Address / Cancel Fulfillment / Import Tracking Number / Cancel Authorized Order / Refund],"- Nội dung Log hiển thị format chuẩn xác với {User} và tham số tương ứng.
+- Refund/Cancel có ghi rõ `Refund amount to merchant / buyer`.
+- Import tracking có show `tracking_number`.
+- Edit address hiển thị rõ Old Address và New Address.",
+,,,Xử lý đơn hàng có AliExpress Integration (Chờ Quotation),,,Xử lý đơn hàng có AliExpress Integration (Chờ Quotation),Tạo order chứa Custom Product (Import link AliExpress). Chưa có team Sourcing cập nhật báo giá trên Odoo.,,,,,,,,,"1. Mở Order detail.
+2. Kiểm tra các Tag.
+3. Thực hiện Approve order.
+4. Thử thực hiện Fulfill order.",,"- Tag `Aliexpress` được tự động gắn vào line item.
+- Order cho phép tính profit tạm tính như 1 item bình thường.
+- Cho phép Approve thành công.
+- KHÔNG cho phép Fulfill (hoặc bị block) cho đến khi Product cost / Shipping fee được Sourcing chốt (send quotation) trên Odoo.",
+,,,Gửi và theo dõi Claim Request,,,Gửi và theo dõi Claim Request,Đơn hàng đã được Fulfill thành công. Khách hàng báo lỗi/thiếu hàng.,,,,,,,,,"1. Mở Order detail -> Click Create Claim.
+2. Chọn lý do (VD: Resend) -> Nhập mô tả.
+3. Kiểm tra log Activity và trang Claim list.",Reason: Resend,"- Activity log hiển thị: `{User} sent claim request. Preferred solution: Resend`.
+- Xuất hiện button `View claim` dẫn tới chi tiết ticket khiếu nại.",
+,,,Tính toán Tax theo cấu hình Overrides,,,Tính toán Tax theo cấu hình Overrides,Store Template có setup Tax Overrides cho State/Country cụ thể.,,,,,,,,,"1. Checkout đơn hàng thỏa mãn điều kiện địa chỉ Overrides.
+2. Kiểm tra Tax line trong Order Detail Dashboard.",Rate Overrides: 10%,"- Hệ thống ưu tiên tính Tax theo rate của Overrides (State > Country) thay vì rate chung.
+- Hiển thị rõ dòng Tax line và số tiền chính xác.",
+,,,Đồng bộ dữ liệu Analytics & Balance khi Order thay đổi,,,Đồng bộ dữ liệu Analytics & Balance khi Order thay đổi,Tài khoản Merchant hoạt động bình thường. Đã Approve đơn hàng.,,,,,,,,,"1. Thực hiện Refund 1 phần hoặc toàn bộ đơn hàng.
+2. Kiểm tra Dashboard Analytics > Profit.
+3. Kiểm tra Balance > Invoice list.",,"- Analytics tự động cập nhật giảm Profit tương ứng ngay lập tức.
+- Balance tạo thêm transaction Refund với số tiền khớp với kịch bản.",
+,,,Tìm kiếm hàng loạt đơn hàng (Search Multi-orders),,,Tìm kiếm hàng loạt đơn hàng (Search Multi-orders),Admin/Ops có danh sách nhiều mã Order cần kiểm tra.,,,,,,,,,"1. Click vào thanh Search.
+2. Nhập nhiều mã Order Name hoặc ID (cách nhau bởi dấu phẩy).
+3. Click Done/Search.","Input: #1001, #1002, #1003","- Order list lọc và hiển thị chính xác toàn bộ danh sách các đơn đã nhập.
+- Hiển thị button `Clear filter` để reset tìm kiếm.",

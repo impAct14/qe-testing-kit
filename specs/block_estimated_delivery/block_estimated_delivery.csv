@@ -1,0 +1,218 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+82551,1599,SB_NEWECOM_ETA_01,Verify block Estimated delivery được add vào web buider,0,,"Verify block  Estimated delivery được add vào web buider
+
+","- Acc dev, prodtest, prod:   
+
+ + shopbase4@beeketing.net / H7mQdQ]Zj]%[Nm?  
+
+ + shop: shopbaseCreator  
+
+- precondition: Vào dashboard chọn product: ""Test block estimated delivery"" > Click Design sales page > mở Website Builder
+
+",0,0,0,0,1,38,6,0,"Header bar > click Insert 
+
+",,"Basics hiển thị block estimated delivery 
+
+",50
+,,,,,,,,,,,,,,,,"Kéo block  Estimated delivery vào khu vực Page có data
+
+",,"- Hiển thị block ở khu vực Page  
+
+- Có thể kéo để sắp xếp thứ vị trí của block trong Sections.  
+
+- Hiển thị default data của block  Estimated delivery  
+
+- Hiển thị Quick bar setting và common setting như design: https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Dashboard-Shopbase-Creator?node-id=25621%3A422456&t=OJyD1g33WGnbWsGa-0 
+
+",50
+82553,1599,SB_NEWECOM_ETA_03,Verify styles của block Estimated delivery,0,,"Verify styles của block  Estimated delivery
+
+"," - Acc dev, prodtest, prod:   
+ + shopbase4@beeketing.net / H7mQdQ]Zj]%[Nm?  
+ + shop: shopbaseCreator  
+- precondition: Vào dashboard chọn product: ""Test block estimated delivery"" > Click Design sales page > mở Website Builder: ở Header bar > click Insert > ở Basics: Kéo block  Estimated delivery vào khu vực Page có data  Estimated delivery
+
+",1,1,0,0,3,38,6,0,"Thay đổi stytes của block 
+
+","Icon: Rocket  
+Color: Red
+
+","Hiển thị đúng icon và màu text sang màu đỏ.
+
+",50
+,,,,,,,,,,,,,,,,"Click ""Preview on new tab""  
+
+",,"Hiển thị đúng icon và màu text màu đỏ giống styles color.
+
+",50
+82554,1599,SB_NEWECOM_ETA_04,Verify setting common của block Estimated delivery,0,,"Verify setting common của block  Estimated delivery
+
+"," - Acc dev, prodtest, prod:   
+
+ + shopbase4@beeketing.net / H7mQdQ]Zj]%[Nm?  
+
+ + shop: shopbaseCreator  
+
+- precondition: Vào dashboard chọn product: ""Test block estimated delivery"" > Click Design sales page > mở Website Builder: ở Header bar > click Insert > ở Basics: Kéo block  Estimated delivery vào khu vực Page có data  Estimated delivery
+
+",0,0,0,0,4,38,6,0,"Verify data default của block  Estimated delivery
+
+",,"Hiển thị data default:  
+
+Icon: Car  
+
+Position: Auto  
+
+Opacity: 100  
+
+Radius: 8  
+
+Padding: 30,30,30,30  
+
+Margin: 30,30,30,30  
+
+Design: https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Dashboard-Shopbase-Creator?node-id=25621%3A422456&t=OJyD1g33WGnbWsGa-0 
+
+",50
+,,,,,,,,,,,,,,,,"Edit data styles > Verify UI block sau khi edit
+
+","Icon: Box  
+
+Position: Auto  
+
+Opacity: 50  
+
+Radius: 10  
+
+Padding: 50,50,50,50  
+
+Margin: 50,50,50,50
+
+","Block Estimated delivery thay đổi đúng theo data styles mới
+
+",50
+82556,1599,SB_NEWECOM_ETA_06,Verify kéo block Estimated delivery vào section không có data Estimated delivery,0,,"Verify kéo block  Estimated delivery vào section không có data  Estimated delivery
+
+"," - Acc dev, prodtest, prod:   
+
+ + shopbase4@beeketing.net / H7mQdQ]Zj]%[Nm?  
+
+ + shop: shopbaseCreator  
+
+- precondition: Vào dashboard chọn product: ""Test block estimated delivery"" > Click Design sales page > mở Website Builder> ở Header bar > click Insert 
+
+",0,0,0,0,6,38,6,0,"Kéo block  Estimated delivery vào khu vực Page không có data  Estimated delivery
+
+","Kéo vào section: order tracking page
+
+","Hiển thị alert màu vàng: `There's&nbsp;no&nbsp;estimated&nbsp;delivery&nbsp;date.&nbsp;It&nbsp;won't&nbsp;show&nbsp;on&nbsp;your&nbsp;online&nbsp;store.`  
+
+Không thể kéo block  Estimated delivery vào
+
+",50
+,,,,,,,,,,,,,,,,"Click link text ""Learn more""
+
+",,"Open newtab Link tới helpdoc: https://help.shopbase.com/en/article/display-estimated-delivery-date-on-your-store-1kxsecv/ 
+
+",50
+82557,1599,SB_NEWECOM_ETA_07,Verify block Estimated delivery khi thay đổi kích thước,0,,"Verify block  Estimated delivery khi thay đổi kích thước
+
+"," - Acc dev, prodtest, prod:   
+
+ + shopbase4@beeketing.net / H7mQdQ]Zj]%[Nm?  
+
+ + shop: shopbaseCreator  
+
+- precondition: Vào dashboard chọn product: ""Test block estimated delivery"" > Click Design sales page > mở Website Builder: ở Header bar > click Insert > ở Basics: Kéo block  Estimated delivery vào khu vực Page có data  Estimated delivery
+
+",0,0,0,0,7,38,6,0,"Kéo cho block to ra 
+
+",,"- Icon hiển thị không bị thay đổi kích thước  
+
+- Text: Chiều ngang được thay đổi khi kéo, height không thay đổi  
+
+https://prnt.sc/flDaqvB6q6vh   
+
+Design: https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Dashboard-Shopbase-Creator?node-id=25621%3A422456&t=54pvoXaMa4k8IFXM-0 
+
+",50
+,,,,,,,,,,,,,,,,"Kéo cho block bé lại 
+
+","Kéo < default và > min width
+
+","- Icon không thay đổi kích thước  
+
+- Text sẽ được xuống dòng  
+
+https://prnt.sc/jyBhAwvciqdt 
+
+",50
+,,,,,,,,,,,,,,,,"Kéo cho block bé hơn min width
+
+",,"Block sẽ được clipcontent  
+
+https://prnt.sc/02dpuSpFoVyc 
+
+",50
+82558,1599,SB_NEWECOM_ETA_08,Verify UI của block Estimated delivery theo mobile,0,,"Verify UI của block  Estimated delivery theo mobile
+
+"," - Acc dev, prodtest, prod:   
+
+ + shopbase4@beeketing.net / H7mQdQ]Zj]%[Nm?  
+
+ + shop: shopbaseCreator  
+
+- precondition: Vào dashboard chọn product: ""Test block estimated delivery"" > Click Design sales page > mở Website Builder: ở Header bar > click Insert
+
+",0,0,0,0,8,38,6,0,"Basics: Kéo block  Estimated delivery vào khu vực Page có data  Estimated delivery
+
+",,"- Hiển thị block ở khu vực Page  
+
+- Có thể kéo để sắp xếp thứ vị trí của block trong Sections.  
+
+- Hiển thị default data của block  Estimated delivery  
+
+- Hiển thị Quick bar setting và common setting như design: https://www.figma.com/file/iWtDIFZS6GIi3OS95CIZxV/Dashboard-Shopbase-Creator?node-id=25621%3A422456&t=OJyD1g33WGnbWsGa-0 
+
+",50
+,,,,,,,,,,,,,,,,"Click "" Swich to mobile view""
+
+",,"Hiển thị như desktop   
+
+https://prnt.sc/d9eou6WsoJpU 
+
+",50
+98206,1599,SB_NEWECOM_ETA_02,Verify hiển thị data Estimated delivery đối với product Ali/CJ,0,,"Verify hiển thị data  Estimated delivery đối với product Ali/CJ
+
+"," - Acc dev, prodtest, prod:   
+ + shopbase4@beeketing.net / H7mQdQ]Zj]%[Nm?  
+ + shop: shopbaseCreator  
+- precondition: Vào dashboard chọn product: ""Test block estimated delivery"" > Click Design sales page > mở Website Builder: ở Header bar > click Insert > ở Basics: Kéo block  Estimated delivery vào khu vực Page có data  Estimated delivery  
+- Product Ali: ""Test block estimated delivery"" - Link Ali: <https://www.aliexpress.us/item/3256806477607855.html> có ETA :May 31 - Jun 09   
+- Product CJ:  ""Test block estimated delivery CJ"" - Link CJ: [Summer Sleeveless Solid Color A-line Dress Lace-up Suspender Mini Skirt For Womens Clothing - CJdropshipping](https://cjdropshipping.com/product/summer-sleeveless-solid-color-a-line-dress-lace-up-suspender-mini-skirt-for-womens-clothing-p-1772620032078925824.html)
+
+",1,1,0,0,9,38,6,0,"View product Ali ngoài sale page 
+
+",Data: May 31 - Jun 09,"Hiển thị  Estimated delivery shipping của product có dạng:Arrive on {month} {start date} - {month} {end date} Như ETA bên Ali: May 31 - Jun 09   
+https://prnt.sc/b1iDrPKgG8gV",50
+,,,,,,,,,,,,,,,,View product CJ ngoài sale page ,Data eta: 7-12 ngày,"Hiển thị  Estimated delivery shipping của product có dạng:Arrive on {month} {start date} - {month} {end date} Như ETA bên CJ: ngày hiện tại checkout + ETA( business day)  
+https://prnt.sc/b1iDrPKgG8gV",50
+82559,1599,SB_NEWECOM_ETA_09,Verify hiển thị data Estimated delivery đối với product có start date và end date cùng 1 ngày,0,,"Verify hiển thị data  Estimated delivery đối với product có start date và end date cùng 1 ngày
+
+"," - Acc dev, prodtest, prod:   
+ + shopbase4@beeketing.net / H7mQdQ]Zj]%[Nm?  
+ + shop: shopbaseCreator  
+- precondition: Vào dashboard chọn product: ""Test block estimated delivery"" > Click Design sales page > mở Website Builder: ở Header bar > click Insert > ở Basics: Kéo block  Estimated delivery vào khu vực Page có data  Estimated delivery  
+- Product: ""Test block estimated delivery"" có start date và end date cùng 1 ngày
+
+",1,1,0,0,9,38,6,0,"View product ngoài sale page có eta Start date và end date cùng ngày
+
+","Data: Start date và end date cùng ngày
+
+","Hiển thị  Estimated delivery shipping của product có dạng: Arrive on {date}  
+https://prnt.sc/b1iDrPKgG8gV",50
+,,,,,,,,,,,,,,,," 
+
+",,,50
+,,,,,,,,,,,,,,,,View product ngoài sale page có eta Start date và end date khác tháng,Data: Start date và end date khác tháng,"Hiển thị  Estimated delivery shipping của product có dạng: Arrive on {month} {start date} - {month} {end date}  
+https://prnt.sc/ZMFj9wwJQOKR",50

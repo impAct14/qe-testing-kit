@@ -1,0 +1,26 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check chèn block và dữ liệu mặc định,,,Check chèn block và dữ liệu mặc định,Đang ở màn hình Web Builder,,,,,,,,,Tìm kiếm và kéo block 'Visitor Counter' vào trang.,N/A,Block được chèn thành công.,
+,,,,,,,,,,,,,,,,Kiểm tra các giá trị mặc định tại tab Content và Design.,,"Default Content: From = 10, To = 50.",
+,,,,,,,,,,,,,,,,,,"Default Design: Highlight Type = Fill, Highlight Color = Red, Align = Left.",
+,,,Check thiết lập dải số Random [1 - 2000],,,Check thiết lập dải số Random [1 - 2000],Đã add block Visitor Counter,,,,,,,,,"Tại tab Content, nhập giá trị From = 1 và To = 2000.","From=1, To=2000","Ngoài Storefront, số lượng khách truy cập phải nằm trong khoảng [1, 2000].",
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,"Khi refresh page, con số phải thay đổi ngẫu nhiên trong dải này.",
+,,,Check validation khi nhập giá trị ngoài dải [1 - 2000],,,Check validation khi nhập giá trị ngoài dải [1 - 2000],Đã add block Visitor Counter,,,,,,,,,Nhập giá trị < 1 (VD: 0).,"0, 2500",Hệ thống không cho phép nhập hoặc tự động đưa về giá trị biên (1 hoặc 2000).,
+,,,,,,,,,,,,,,,,Nhập giá trị > 2000 (VD: 2500).,,Hiển thị thông báo lỗi nếu có.,
+,,,,,,,,,,,,,,,,Kiểm tra thông báo lỗi/giới hạn của input.,,,
+,,,Check validation khi From > To,,,Check validation khi From > To,Đã add block Visitor Counter,,,,,,,,,"1. Nhập From = 100, To = 50.
+2. Kiểm tra thông báo lỗi.",From > To,1. Hiển thị thông báo lỗi: 'From number must be less than To number' (hoặc tương đương).,
+,,,"Check tùy chỉnh Highlight Type (None, Fill, Outline)",,,"Check tùy chỉnh Highlight Type (None, Fill, Outline)",Đã add block Visitor Counter,,,,,,,,,"Tại tab Design, lần lượt chọn Highlight Type: None, Fill, Outline.","None, Fill, Outline",None: Số không có nền/viền.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront.,,Fill: Số nằm trong ô màu đặc.,
+,,,,,,,,,,,,,,,,,,"Outline: Số nằm trong ô có viền, nền trong suốt.",
+,,,Check tùy chỉnh Highlight Color,,,Check tùy chỉnh Highlight Color,Đã add block Visitor Counter,,,,,,,,,"1. Thay đổi 'Highlight Color' sang màu xanh (#00FF00).
+2. Nhấn Save và verify hiển thị ngoài Storefront.",#00FF00,1. Màu sắc của nền (Fill) hoặc viền (Outline) ngoài Storefront cập nhật đúng màu đã chọn.,
+,,,Check cơ chế tự động cập nhật số liệu (5s interval),,,Check cơ chế tự động cập nhật số liệu (5s interval),Đang xem trang sản phẩm ngoài Storefront,,,,,,,,,"1. Mở trang sản phẩm ngoài Storefront.
+2. Quan sát con số hiển thị trong block Visitor Counter.
+3. Chờ sau 5 giây và quan sát tiếp.",N/A,"1. Sau mỗi 5 giây, con số hiển thị phải tự động thay đổi (nhảy số ngẫu nhiên) mà không cần reload trang.",
+,,,"Check các thiết lập Common Design (Align, Width, Spacing)",,,"Check các thiết lập Common Design (Align, Width, Spacing)",Đã add block Visitor Counter,,,,,,,,,"1. Thay đổi Align: Left, Center, Right.
+2. Thay đổi Width, Padding, Margin.
+3. Nhấn Save và verify hiển thị ngoài Storefront.",N/A,1. Các thiết lập căn lề và khoảng cách được áp dụng chính xác ngoài Storefront.,
+,,,Check hiển thị Responsive trên Mobile,,,Check hiển thị Responsive trên Mobile,Chế độ Mobile view,,,,,,,,,"1. Chuyển sang Mobile view trong Web Builder.
+2. Kiểm tra hiển thị của block.",N/A,"1. Block hiển thị cân đối trên màn hình Mobile, không bị vỡ layout.",
+,,,Check các thao tác trên Quick Bar,,,Check các thao tác trên Quick Bar,N/A,,,,,,,,,"1. Click vào block Visitor Counter để hiện Quick Bar.
+2. Thực hiện: Hide, Duplicate, Delete.",N/A,"1. Các thao tác Hide, Duplicate, Delete hoạt động đúng chức năng.",

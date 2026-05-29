@@ -1,0 +1,616 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+100106,1902,SB_RPF_SC_16,Verify delete size chart đã mapping product trên Jan,0,,"Verify delete  size chart đã mapping product trên Jan
+
+","Đăng nhập vào Jan   
+
+Vào size chart list theo đường dẫn Admin > Size chart 
+
+",1,0,0,0,50,380,,0,"Click size chart
+
+",,"HIển thị size chart detail
+
+",50
+,,,,,,,,,,,,,,,,"Click delete > Confirm delete
+
+",,"HIển thị các base product đã map sizechart đấy  
+
+Delete thành công size chart  
+
+Các base product đã map sizechart đấy > remove sizechart khỏi base product
+
+",50
+100105,1902,SB_RPF_SC_15,Verify delete size chart chưa mapping product trên Jan,0,,"Verify delete  size chart chưa mapping product trên Jan
+
+","Đăng nhập vào Jan   
+
+Vào size chart list theo đường dẫn Admin > Size chart 
+
+",1,0,0,0,50,380,,0,"Click size chart
+
+",,"HIển thị size chart detail
+
+",50
+,,,,,,,,,,,,,,,,"Click delete > Confirm delete
+
+",,"Delete thành công size chart
+
+",50
+100104,1902,SB_RPF_SC_14,Verify update thành công size chart trên Hive,0,,"Verify update thành công size chart trên Hive
+
+","Đăng nhập vào Jan   
+
+Vào size chart list theo đường dẫn Admin > Size chart 
+
+",1,0,0,0,50,380,,0,"Click size chart
+
+",,"HIển thị size chart detail
+
+",50
+,,,,,,,,,,,,,,,,"Update thông tin size chart > Click Save
+
+","Title = size\_chart\_test    
+
+Format version = v3    
+
+Description =    
+
+{    
+
+  ""title"":""Kích cỡ cốc"",    
+
+  ""img"":""https://cf.shopee.vn/file/4d2222f030cb91ddeea48df80a574ac4"",    
+
+  ""heading"":[""Loại"", ""Dung tích""],    
+
+  ""use\_tab"":false,    
+
+  ""list"":[    
+
+    {""values"":[""Nhỏ"", ""250 ml""]},    
+
+    {""values"":[""To"", ""500 ml""]}    
+
+  ]    
+
+}
+
+","Update thành công size chart
+
+",50
+99370,1902,SB_RPF_SC_13,check hiển thị vị trí [Size guide] khi thay đổi label name size với campaign,0,,"check hiển thị vị trí [Size guide] khi thay đổi label name size
+
+","Đăng nhập vào Jan    
+
+Tạo và setting thành công size chart cho các base product    
+
+- Lên camp A với base Unisex tank với size S,M,L,XL,2XL,... - Label name: Size
+
+",0,0,0,0,50,259,,0,"Màn product all -> Camp A -> Edit options -> Thay đổi label name size -> US Size
+
+",,"Thay đổi label name thành công
+
+",50
+,,,,,,,,,,,,,,,,"View campaign ngoài SF Check hiển thị vị trí [Size guide] ngoài SF
+
+",,"Size guide hiển thị đúng vị trí bên cạnh label name http://joxi.ru/Dr8pp3eTJv3zPr
+
+",50
+99369,1902,SB_RPF_SC_12,SF : Hiển thị size chart tương ứng khi focus base product,0,,"SF : Hiển thị size chart tương ứng khi focus base product
+
+","Đăng nhập vào Jan  
+
+Tạo và setting thành công size chart cho các base product: Unisex T shirt, Unisex tank    
+
+Tạo campaign với 2 base product    
+
+  - Unisex T shirt    
+
+  - Unisex tank     
+
+View campaign trên SF
+
+",0,0,0,0,50,259,,0,"1. Click base "" Unisex T-shirt""     
+
+2. Click ""Size guide""
+
+",,"Hiển thị popup size guide với size chart "" Unisex T-shirt""     
+
+Nội dung size chart của "" Unisex Tshirt""
+
+",50
+,,,,,,,,,,,,,,,,"3. Click base "" Unisex Tank""     
+
+4. Click ""Size guide""
+
+",,"Hiển thị popup size guide với size chart ""  Unisex Tank""     
+
+Nội dung size chart của "" Unisex Tank""
+
+",50
+99368,1902,SB_RPF_SC_11,Check size chart với TH base mới lấy theo Display name base,0,,"Check size chart với TH base mới lấy theo Display name base  config trong hive
+
+","Đăng nhập vào Jan       
+
+Tạo và setting thành công size chart cho các base product mới    
+
+  - AOP Multi Piece Hoodie    
+
+  - AOP Multi Piece Zip Hoodie    
+
+  - Polo Shirt  White    
+
+Lên campaign  với base mới      
+
+  - AOP Multi Piece Hoodie    
+
+  - AOP Multi Piece Zip Hoodie    
+
+  - Polo Shirt  White
+
+",0,0,0,0,50,259,,0,"1.View campaign vừa tạo trên SF     
+
+2.Focus vào base ""Cut and Sew Zip Hoodie""    
+
+3.Click `Size&nbsp;guide`
+
+",,"Hiển thị popup Size guide
+
+",50
+,,,,,,,,,,,,,,,,"4.Check size guide đang được chọn trong list size guide
+
+",,"Chọn ""Cut and Sew Zip Hoodie""
+
+",50
+,,,,,,,,,,,,,,,,"5. Check list danh sách hiển thị size guide
+
+",,"Hiển thị danh sách size guide với name     
+
+""Cut and Sew Zip Hoodie""    
+
+Cut and Sew Hoodie    
+
+Polo Shirt  White
+
+",50
+,,,,,,,,,,,,,,,,"6. Select vào từng size guide
+
+",,"Hiển thị size guide tương ứng
+
+",50
+99367,1902,SB_RPF_SC_10,Verify size chart khi bật tắt popup size guide và click qua lại nhiều lần giữa inch và cm,0,,"Verify size chart khi bật tắt popup size guide và  click qua lại nhiều lần giữa inch và cm
+
+","Đăng nhập vào Jan  
+Tạo và setting thành công size chart cho base product Unisex T-shirt    
+Lauch campaing A với base product  Unisex T-shirt
+
+",0,0,0,0,50,30,,0,"View campaign A ngoài SF
+
+",,,50
+,,,,,,,,,,,,,,,,"Click vào Size guide
+
+",,,50
+,,,,,,,,,,,,,,,,"Click vào Inch    
+Verify thông tin trong bảng inch
+
+",,,50
+,,,,,,,,,,,,,,,,"Click vào cm    
+Verify thông tin trong bảng cm
+
+",,,50
+,,,,,,,,,,,,,,,,"Tắt size chart và bật lại    
+Verify thông tin trong bảng inch
+
+",,"Bảng inch hiển thị các thông số như ban đầu không bị thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"Click lại vào cm    
+Verify thông tin trong bảng cm
+
+",,"Bảng cm hiển thị các thông số như ban đầu không bị thay đổi
+
+",50
+99366,1902,SB_RPF_SC_09,Verify hiển thị đúng size chart trên SF theo từng base product,0,,"Verify hiển thị đúng size chart trên SF theo từng base product
+
+","Acc:    
+domain: au-size-chart-pbase    
+dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<    
+prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F
+
+",0,0,0,0,50,30,,0,"1. Vào màn Catalog, select các base: Unisex T-shirt,  Unisex Hoodie, Unisex Tank, Classic Long Sleeve Tee, Beverage Mug, Bedding Set > Click btn Create new campaign    
+2. Add layer cho base product > Sync layer giữa các base > Click btn Continue    
+3. Input title: Campaign test size chart > Click btn Launch
+
+","Layer text    
+Layer image
+
+","Lanching campaign thành công với các base product
+
+",50
+,,,,,,,,,,,,,,,,"View product ngoài SF
+
+","Layer text    
+Layer image
+
+","Hiển thị button link : ""Size Guide"" ở cạnh option Size
+
+",50
+,,,,,,,,,,,,,,,,"- Select style Unisex T-shirt     
+- Click button Size Guide 
+
+",,"- Mở lên popup Size chart    
+- Hiển thị default size chart của Unisex T-shirt     
+- Hiển thị droplist bao gồm các base product đã được add    
+<https://www.screencast.com/t/C8NHwHSL1> 
+
+",50
+,,,,,,,,,,,,,,,,"NAME?
+=====
+
+",,"Hiển thị đúng size chart của base product Beverage Mug    
+<https://www.screencast.com/t/0Zd8EuMF> 
+
+",50
+99365,1902,SB_RPF_SC_08,[PBase] Kiểm tra tạo thành công size chart trên Hive,0,,"Kiểm tra tạo thành công size chart trên Hive
+
+","Đăng nhập vào Jan   
+
+Vào size chart list theo đường dẫn Admin > Size chart
+
+",1,0,0,0,50,380,,0,"Click Add new >Nhập title, format version, Description Inc >Click Create
+
+","Title = size\_chart\_test    
+
+Format version = v3    
+
+Description =    
+
+{    
+
+  ""title"":""Kích cỡ cốc"",    
+
+  ""img"":""https://cf.shopee.vn/file/4d2222f030cb91ddeea48df80a574ac4"",    
+
+  ""heading"":[""Loại"", ""Dung tích""],    
+
+  ""use\_tab"":false,    
+
+  ""list"":[    
+
+    {""values"":[""Nhỏ"", ""250 ml""]},    
+
+    {""values"":[""To"", ""500 ml""]}    
+
+  ]    
+
+}
+
+","Tạo mới size chart thành công    
+
+ Hiển thị đúng thông tin size chart đã nhập
+
+",50
+99364,1902,SB_RPF_SC_07,[PBase] Kiểm tra không tạo được size chart khi bỏ trống Title,0,,"Kiểm tra không tạo được size chart khi thiếu Title
+
+","Đăng nhập vào Jan    
+
+Vào size chart list theo đường dẫn Admin > Size chart
+
+",0,0,0,0,50,259,,0,"Click btn ""Add new"" > Bỏ trống Title Nhập Description Inc > Click btn Create
+
+","{    
+
+  ""title"":""Kích cỡ cốc"",    
+
+  ""img"":""https://cf.shopee.vn/file/4d2222f030cb91ddeea48df80a574ac4"",    
+
+  ""heading"":[""Loại"", ""Dung tích""],    
+
+  ""use\_tab"":false,    
+
+  ""list"":[    
+
+    {""values"":[""Nhỏ"", ""250 ml""]},    
+
+    {""values"":[""To"", ""500 ml""]}    
+
+  ]    
+
+}
+
+","Tạo size chart không thành công, hiển thị message ""Please fill out this field""
+
+",50
+99363,1902,SB_RPF_SC_06,[PBase] Kiểm tra apply size chart cho base product,0,,"Kiểm tra apply size chart cho base product
+
+","Đăng nhập vào Jan  
+
+Đã có size chart, ví dụ ""size\_chart\_test""    
+
+Vào PBase products list theo đường dẫn Admin > PBase Product    
+
+    
+
+Note: Các case liên quan đến hive chỉ viết trên env Dev
+
+",0,0,0,0,50,259,,0,"Click vào edit product
+
+","Tìm base clone hoặc base có ít người dùng nhất
+
+","Chuyển sang màn hình edit base product
+
+",50
+,,,,,,,,,,,,,,,,"Ở section Image > Size chart, chọn size chart  > Click vào btn ""Update""
+
+","ví dụ ""size\_chart\_test""
+
+","Update size chart vào base product thành công và hiển thị thông báo thành công
+
+",50
+,,,,,,,,,,,,,,,,"Login vào shop SBase/PBase trên env dev (shop này chị tự tạo nhé) > Lên camp với base vừa apply size chart > View camp ngoài SF > Click vào ""Size Guide"" 
+
+",,"Hiển thị thông tin Description Inc của size chart ""size\_chart\_test""
+
+",50
+99362,1902,SB_RPF_SC_05,[Theme v3] [PBase] Kiểm tra apply size chart cho base product,0,,"[Theme v3] [PBase] Kiểm tra apply size chart cho base product
+
+","Đăng nhập vào Jan
+
+
+shopbase / 123456    
+
+
+Đã có size chart, ví dụ ""size\_chart\_test""    
+
+
+Vào PBase products list theo đường dẫn Admin > PBase Product    
+
+
+  
+
+
+Note: Các case liên quan đến hive chỉ viết trên env Dev
+
+",0,0,0,0,50,259,,0,"Click vào edit product
+
+","Tìm base clone hoặc base có ít người dùng nhất
+
+","Chuyển sang màn hình edit base product
+
+",50
+,,,,,,,,,,,,,,,,"Ở section Image > Size chart, chọn size chart  > Click vào btn ""Update""
+
+","ví dụ ""size\_chart\_test""
+
+","Update size chart vào base product thành công và hiển thị thông báo thành công
+
+",50
+,,,,,,,,,,,,,,,,"Login vào shop SBase/PBase trên env dev, Publish theme v3 > Lên camp với base vừa apply size chart > View camp ngoài SF > Click vào ""Size Guide"" 
+
+",,"Hiển thị thông tin Description Inc của size chart ""size\_chart\_test""
+
+",50
+99361,1902,SB_RPF_SC_04,[Theme v3] Verify hiển thị đúng size chart trên SF theo từng base product,0,,"[Theme v3] Verify hiển thị đúng size chart trên SF theo từng base product
+
+","Acc:      
+
+domain: au-size-chart-pbase      
+
+dev: shopbase@beeketing.net / 31zp>W/e;D(dM.<      
+
+prod/prodtest: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F
+
+
+Online store > Publish theme v3
+
+",0,0,0,0,50,259,,0,"1. Vào màn Catalog, select các base: Unisex T-shirt,  Unisex Hoodie, Unisex Tank, Classic Long Sleeve Tee, Beverage Mug, Bedding Set > Click btn Create new campaign      
+
+2. Add layer cho base product > Sync layer giữa các base > Click btn Continue      
+
+3. Input title: Campaign test size chart > Click btn Launch
+
+","Layer text      
+
+Layer image
+
+","Lanching campaign thành công với các base product
+
+",50
+,,,,,,,,,,,,,,,,"View product ngoài SF
+
+","Layer text      
+
+Layer image
+
+","Hiển thị button link : ""Size Guide"" ở cạnh option Size
+
+",50
+,,,,,,,,,,,,,,,,"- Select style Unisex T-shirt       
+
+- Click button Size Guide 
+
+",,"- Mở lên popup Size chart      
+
+- Hiển thị default size chart của Unisex T-shirt       
+
+- Hiển thị droplist bao gồm các base product đã được add      
+
+<https://www.screencast.com/t/C8NHwHSL1> 
+
+",50
+,,,,,,,,,,,,,,,,"- Tại popup Size chart, chọn droplist = Beverage Mug
+
+",,"Hiển thị đúng size chart của base product Beverage Mug      
+
+<https://www.screencast.com/t/0Zd8EuMF> 
+
+",50
+,,,,,,,,,,,,,,,,"- Tắt popup Size guide, select style Quilt  
+
+- Click lại btn Size guide
+
+",,"Mở lên popup Size chart - Hiển thị default size chart của Quilt
+
+",50
+99360,1902,SB_RPF_SC_03,[Theme v3] Check size chart với TH base mới lấy theo Display name base,0,,"[Theme v3] Check size chart với TH base mới lấy theo Display name base
+
+","Đăng nhập vào Jan
+
+
+Tạo và setting thành công size chart cho base product Unisex T-shirt    
+
+
+Lauch campaing A với base product  Unisex T-shirt
+
+
+Online store > Publish theme v3
+
+",0,0,0,0,50,259,,0,"View campaign A ngoài SF > Click vào Size guide
+
+
+ 
+
+",,"Hiển thị popup Size guide
+
+",50
+,,,,,,,,,,,,,,,,"Click vào Inch    
+
+
+Verify thông tin trong bảng inch
+
+",,"Hiển thị thông tin size chart giống với config
+
+",50
+,,,,,,,,,,,,,,,,"Click vào cm    
+
+
+Verify thông tin trong bảng cm
+
+",,"Hiển thị thông tin size chart giống với config
+
+",50
+,,,,,,,,,,,,,,,,"Tắt size chart và bật lại    
+
+
+Verify thông tin trong bảng inch
+
+",,"Bảng inch hiển thị các thông số như ban đầu không bị thay đổi
+
+",50
+,,,,,,,,,,,,,,,,"Click lại vào cm    
+
+
+Verify thông tin trong bảng cm
+
+",,"Bảng cm hiển thị các thông số như ban đầu không bị thay đổi
+
+",50
+99359,1902,SB_RPF_SC_02,[Theme v3] Check size chart với TH base mới lấy theo Display name base,0,,"[Theme v3] Check size chart với TH base mới lấy theo Display name base
+
+","Đăng nhập Jan    
+
+
+Tạo và setting thành công size chart cho các base product mới    
+
+
+- AOP Multi Piece Hoodie    
+
+
+- AOP Multi Piece Zip Hoodie    
+
+
+- Polo Shirt  White    
+
+
+Lên campaign  với base mới      
+
+
+- AOP Multi Piece Hoodie    
+
+
+- AOP Multi Piece Zip Hoodie    
+
+
+- Polo Shirt  White
+
+
+Online store > Publish theme v3
+
+",0,0,0,0,50,259,,0,"1.View campaign vừa tạo trên SF     
+
+
+2.Focus vào base ""Cut and Sew Zip Hoodie""    
+
+
+3.Click `Size&nbsp;Guide`
+
+",,"Hiển thị popup Size guide
+
+",50
+,,,,,,,,,,,,,,,,"4.Check size guide đang được chọn trong list size guide
+
+",,"Chọn ""Cut and Sew Zip Hoodie""
+
+",50
+,,,,,,,,,,,,,,,,"5. Check list danh sách hiển thị size guide
+
+",,"Hiển thị danh sách size guide với name     
+
+
+""Cut and Sew Zip Hoodie""    
+
+
+Cut and Sew Hoodie    
+
+
+Polo Shirt  White
+
+",50
+,,,,,,,,,,,,,,,,"6. Select vào từng size guide
+
+",,"Hiển thị size guide tương ứng
+
+",50
+99358,1902,SB_RPF_SC_01,[Theme v3] SF : Hiển thị size chart tương ứng khi focus base product,0,,"[Theme v3] SF : Hiển thị size chart tương ứng khi focus base product
+
+","Đăng nhập Jan  
+
+
+Tạo và setting thành công size chart cho các base product: Unisex T shirt, Unisex tank    
+
+
+Tạo campaign với 2 base product    
+
+
+- Unisex T shirt    
+
+
+- Unisex tank   
+
+
+Online store > Publish theme v3
+
+
+View campaign trên SF
+
+",0,0,0,0,50,259,,0,"1. Click base "" Unisex T-shirt""     
+
+
+2. Click ""Size guide""
+
+",,"Hiển thị popup size guide với size chart "" Unisex T-shirt""     
+
+
+Nội dung size chart của "" Unisex Tshirt""
+
+",50
+,,,,,,,,,,,,,,,,"3. Click base "" Unisex Tank""     
+
+
+4. Click ""Size guide""
+
+",,"Hiển thị popup size guide với size chart ""  Unisex Tank""     
+
+
+Nội dung size chart của "" Unisex Tank""
+
+",50

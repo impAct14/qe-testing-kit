@@ -1,0 +1,19 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Check kéo thả và hiển thị mặc định (Placeholder),,,Check kéo thả và hiển thị mặc định (Placeholder),Đang ở Web Builder,,,,,,,,,Kéo thả block Trustpilot từ Insert Panel vào Canvas.,N/A,Canvas hiển thị placeholder gồm 5 icon ngôi sao và text: 'Setup your Trustpilot domain.'.,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị trên Canvas và Sidebar.,,Sidebar hiển thị ô nhập Domain trống.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify ngoài Storefront.,,Ngoài Storefront: Block ẩn hoàn toàn (không hiển thị gì).,
+,,,Check hiển thị block khi nhập Domain hợp lệ,,,Check hiển thị block khi nhập Domain hợp lệ,Đã add block Trustpilot,,,,,,,,,Nhập một domain có thật trên Trustpilot (VD: shopbase.com).,Valid Domain,Sidebar enable option Type.,
+,,,,,,,,,,,,,,,,Nhấn Enter.,,Preview hiển thị widget Trustpilot thực tế.,
+,,,Check hiển thị khi nhập Domain không hợp lệ,,,Check hiển thị khi nhập Domain không hợp lệ,Đã add block Trustpilot,,,,,,,,,Nhập domain sai định dạng hoặc không tồn tại.,Invalid Domain,Sidebar hiển thị thông báo lỗi: 'No Trustpilot account was found' hoặc 'Invalid domain'.,
+,,,,,,,,,,,,,,,,Nhấn Enter.,,Storefront không hiển thị block.,
+,,,Check các loại Widget cho Domain Plan Free,,,Check các loại Widget cho Domain Plan Free,Domain sử dụng Plan Free,,,,,,,,,1. Kiểm tra dropdown Type trong tab Content.,Plan Free Domain,1. Chỉ hiển thị 2 loại: Review Collector và Micro review count.,
+,,,Check các loại Widget cho Domain Plan Standard,,,Check các loại Widget cho Domain Plan Standard,Domain sử dụng Plan Standard,,,,,,,,,1. Kiểm tra dropdown Type trong tab Content.,Plan Standard Domain,"1. Hiển thị đủ 6 loại: Review Collector, Micro Button, Micro Trustscore, Micro Review Count, Micro Star, Micro Combo.",
+,,,Check tự động thay đổi Locale (Đa ngôn ngữ),,,Check tự động thay đổi Locale (Đa ngôn ngữ),Shop có locale khác en-US,,,,,,,,,"1. Thay đổi ngôn ngữ chính của shop (VD: sang tiếng Pháp - fr).
+2. Kiểm tra widget ngoài Storefront.",Shop Locale = fr,1. Widget Trustpilot tự động đổi sang ngôn ngữ tương ứng (data-locale='fr-FR').,
+,,,Check chuyển hướng khi Click vào Widget,,,Check chuyển hướng khi Click vào Widget,Đang ở Storefront,,,,,,,,,1. Click vào bất kỳ vị trí nào trên widget Trustpilot.,N/A,1. Mở tab mới và redirect đúng về trang review của domain đó trên trustpilot.com.,
+,,,"Check thiết lập Design chung (Align, Width, Background, Border, Radius, Shadow, Padding, Margin)",,,"Check thiết lập Design chung (Align, Width, Background, Border, Radius, Shadow, Padding, Margin)",Đang ở WB,,,,,,,,,Thay đổi Align (Left/Center/Right).,N/A,Align và Width hoạt động đúng vị trí và khung kéo.,
+,,,,,,,,,,,,,,,,Kéo resize Width của block.,,"Block áp dụng chính xác các thiết lập về màu sắc, bo góc, bóng đổ và khoảng cách (padding/margin) ngoài Storefront.",
+,,,,,,,,,,,,,,,,"Thay đổi lần lượt các thuộc tính: Background, Border, Radius, Shadow, Padding, Margin.",,,
+,,,,,,,,,,,,,,,,Nhấn Save và verify ngoài Storefront.,,,
+,,,Check các thao tác Quick Bar,,,Check các thao tác Quick Bar,N/A,,,,,,,,,"1. Click chọn block để hiện Quick Bar.
+2. Thử nghiệm Hide, Duplicate, Delete.",N/A,1. Hoạt động chính xác theo logic chung của WB.,

@@ -1,0 +1,720 @@
+﻿case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+80250,1537,SB_WEB_BUILDER_PRD_15,Verify hiển thị UI default khi add block price,1,268,"block\_price\_Inser panel\_ Verify hiển thị UI default khi add block price
+
+","- Shop: https://sbase-production.onshopbase.com/    
+- Acc: hoanguyen3@beeketing.net / Hoa1510@   
+
+
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price""     
+- Đã add blank section A, đã connect với current page      
+      
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",1,1,0,0,1,42,,0,"Click ""Add block"" trong blank section
+
+",,"Hiển thị drawer Insert block
+
+",50
+,,,,,,,,,,,,,,,,"Click add block Price trong blank section
+
+",,"- Hiển thị block price ở vị trí vừa add block + hiển thị setting block bên sidebar  
+
+
+- Tab design:      
++ Price color: mặc định Color 5      
++ Price size: mặc định chọn size L      
++ Saving shape: mặc định chọn shape Pill      
++ Common setting của 1 block:      
+ Width: Auto       
+ Align: Center      
+ Background = None      
+ Border = None      
+ Opacity = 100%      
+ Radius = 0      
+ Shadow = none      
+Padding = 0,0,0,0      
+Margin = 0,0,0,0      
+      
+https://imgur.com/MOSwPGE
+
+
+    
+Default spacing giữa các element = 8px  
+Các element align left
+
+
+  
+Compare price color = Color 5 - Opacity 0.48    
+Badge backgound color = Color 4, label color 1
+
+
+-  Hiển thị preview và SF tương ứng với các setting, giá trị của price hiển thị đúng giá của product đang được connect (giá của variant đầu tiên available)
+
+",50
+,,,,,,,,,,,,,,,,"Tại sidebar, click tab content
+
+",,"- Bên sidebar, tab Content:      
+ + Data source: mặc định hiển thị icon database, mặc định connect với product database, khi hover vào hiển thị tooltip: ""{{Product name}}""      
++ Price: mặc định hiện      
++ Compared price: có thể setting ẩn/hiện. mặc định hiện      
++ Saving badge: có thể setting ẩn/hiện. mặc định hiện      
++ Saving type: Dạng Mặc định để droplist với 2 option: Percentage, và amount. Mặc định chọn dạng Percentage      
+https://imgur.com/oTs9dKQ      
+-  Hiển thị preview và SF tương ứng với các setting
+
+",50
+79995,1537,SB_WEB_BUILDER_LB_PR_1,block\_price\_Inser panel\_ Verify hiển thị UI default khi add block price,1,,"block\_price\_Inser panel\_ Verify hiển thị UI default khi add block price  
+
+","- Shop: https://wb-block-button.onshopbase.com/   
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A
+
+",1,0,0,0,1,10,,0,"Tại Action bar, click Insert Panel
+
+",,"Hiển thị drawer Insert block
+
+",50
+,,,,,,,,,,,,,,,," Click add block Price trong blank section. Check UI default  sidebar tại tab styles
+
+",,"- Hiển thị block price ở vị trí vừa add block + hiển thị setting block bên sidebar  
+- Bên sidebar, tab styles:  
++ Price color: mặc định theo Web/Page Style  
++ Price size: mặc định chọn size L  
++ Saving shape: mặc định chọn shape Pill  
++ Common setting của 1 block:  
+ Width: Auto   
+ Height = px (Theo Size button của Web/Page Style)  
+ Background = Theo Web/Page Style  
+ Border = Theo Web/Page Style  
+ Opacity = 100%  
+ Radius = Theo Web/Page Style  
+ Shadow = none  
+Padding = Left,Right Theo Web/Page Style (Size)  
+Margin = 0  
+<https://imgur.com/0dG4cv1> 
+
+
+- Hiển thị preview tương ứng với các setting
+
+
+**Pricing size**
+# Small
+Pricing size = 18
+Compare price = 18
+Sale value = 12
+# Medium
+Pricing size = 28
+Compare price = 18
+Sale value = 12
+# Large
+Pricing size = 40
+Compare price = 20
+Sale value = 14
+ 
+Compare price color = Color 5 - Opacity 0.48
+Badge color = Color 4
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",50
+,,,,,,,,,,,,,,,,"Tại sidebar, click tab Setting. Check UI default tab Settings
+
+",,"- Bên sidebar, tab Settings:  
++ Price: mặc định hiển thị icon database, mặc định connect với product database, khi hover vào hiển thị tooltip: ""Product data connected""  
++ Compare price: mặc định hiện  
++ Saving badge: mặc định hiện  
++ Saving type: Dạng Mặc định để droplist với 2 option: Percentage, và amount. Mặc định chọn dạng Percentage  
+<https://imgur.com/CQVkZTK>   
+-  Hiển thị preview tương ứng với các setting
+
+",50
+84821,1537,SB_WEB_BUILDER_PRD_36,Verify chỉnh sửa setting common của block,1,268,"Verify chỉnh sửa setting common của block
+
+","- Shop: https://sbase-production.onshopbase.com/    
+- Acc: hoanguyen3@beeketing.net / Hoa1510@       
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price""     
+- Đã insert block Price trong section đã connect với current product page    
+      
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",1,1,0,0,2,42,,0,"Click vào block, click duplicate (hoặc Ctrl+D)
+
+",,"Block được duplicate đúng giá trị đang hiển thị, preview và SF hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, click Hide
+
+",,"Block được ẩn đi, preview và Sf hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Action Bar -> Layer -> Section chứa block -> Click hiển thị lại block
+
+",,"Block hiển thị ra, preview và Sf hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, Delete
+
+",,"Block bị xóa mất đi, preview và SF hiển thị tương ứng
+
+",50
+79996,1537,SB_WEB_BUILDER_LB_PR_2,block\_price\_Verify trạng thái hiển thị khi link/không link với 1 biến product price,1,,"block\_price\_Verify trạng thái hiển thị khi link/không link với 1 biến product price
+
+","- Shop: https://wb-block-button.onshopbase.com/   
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A -> Đã insert 1 block price 
+
+",1,0,0,0,2,10,,0,"Tại sidebar, click tab Setting. Check UI default tab Settings
+
+",,"Mặc định connect với product database:   
++ Khi connect được với product data -> hover vào hiển thị tooltip: ""Product data connected""  
++ Khi không connect được với product data hiển thị icon báo lỗi và msg lỗi ""Section containing this block must be connected to product data. Connect"" (Connect dạng hyperlink)
+
+",50
+,,,,,,,,,,,,,,,,"Với trường hợp không connect được data product, retry connect bằng cách ấn vào hyperlink Connect 
+
+",," + Khi đã được connect với data source phù hợp  
+- Ấn vào connect tự động connect với product data  
+- Đổi icon báo lỗi thành icon database  
+- block sẽ tự động được bind với biến trong data sourse
+
+
++ Trong trường hợp render lỗi, hiển thị msg thông báo lỗi ""Your Section doesn't connect to any Data Source""
+
+",50
+80252,1537,SB_WEB_BUILDER_PRD_17,Verify chỉnh sửa tab content của block Price,1,268,"Verify chỉnh sửa tab content của block Price
+
+","- Shop: https://sbase-production.onshopbase.com/    
+- Acc: hoanguyen3@beeketing.net / Hoa1510@       
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price""     
+- Đã insert block Price    
+      
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",1,1,0,0,3,42,,0,"Tại sidebar, click tab Content
+
+",,"Hiển thị theo thứ tự:    
+- Price: mặc định hiện      
+- Compared price mặc định hiện, tại icon mắt khi hover vào hiển thị tooltip Hide      
+- Saving badge: mặc định hiện, tại icon mắt khi hover vào hiển thị tooltip Hide  
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon eye trên option Compared price
+
+",,"- Hide option Compare price đi, tại preview không hiển thị phần compare price      
+- Hover vào icon eye hiển thị tooltip Show
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon eye trên option Compared price
+
+",,"- Show option Compare price đi, tại preview hiển thị phần compare price      
+- Hover vào icon eye hiển thị tooltip Hide
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon eye trên option Saving badge
+
+",,"- Hide option Saving badge đi, tại preview không hiển thị phần Saving badge      
+- Hover vào icon eye hiển thị tooltip Show
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon eye trên option Saving badge
+
+",,"- Show option Saving badge đi, tại preview hiển thị phần Saving badge      
+- Hover vào icon eye hiển thị tooltip Hide
+
+",50
+,,,,,,,,,,,,,,,,"Tại sidebar, click tab Content. Check trang thái option Saving type
+
+",,"Option Saving type dạng droplist gồm 2 lựa chọn:       
++ Percentage      
++ Amount
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option Percentage -> Save
+
+",,"Tại preview và web front hiển thị saving type dạng  %.      
+ Ex: $20.00  $40 50% OFF      
+<https://imgur.com/jbcA6Tp>
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option Amount -> Save
+
+",,"Tại preview và web front hiển thị saving type dạng số tiền      
+ Ex: $20.00  $40 $20 OFF    
+<https://imgur.com/g2pd3Rq>
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả thay đổi vị trí 3 element
+
+","Thay đổi vị trí thành Saving Badge- price-compared price 
+
+","Tại preview và web front hiển thị vị trí các element tương ứng
+
+",50
+79997,1537,SB_WEB_BUILDER_LB_PR_3,block\_price\_Verify các option hiển thị trên sale page,1,,"Verify các option hiển thị trên sale page
+
+","- Shop: https://wb-block-button.onshopbase.com/  
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A -> Đã insert 1 block price   
+- Đi đến webfront của product vừa tạo
+
+",1,0,0,0,3,10,84,0,"Tại sidebar, click tab Setting. Check trang thái option Compare price
+
+",,"- Option Compare mặc định hiện, price compare lấy từ data product  
+- Tại icon mắt khi hover vào hiển thị tooltip Hide
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon eye trên option Compare price
+
+",,"- Hide option Compare price đi, tại preview không hiển thị phần compare price  
+- Hover vào icon eye hiển thị tooltip Show
+
+",50
+,,,,,,,,,,,,,,,,"Click vào icon eye trên option Compare price
+
+",,"- Show option Compare price đi, tại preview hiển thị phần compare price  
+- Hover vào icon eye hiển thị tooltip Hide
+
+",50
+,,,,,,,,,,,,,,,,"Tại sidebar, click tab Setting. Check trang thái option Saving type
+
+",,"Option Saving type dạng droplist gồm 2 lựa chọn:   
++ Percentage  
++ Amount
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option Percentage -> Save
+
+",,"Tại preview và web front hiển thị saving type dạng  %.  
+ Ex: $20.00  $40 50% OFF  
+<https://imgur.com/jbcA6Tp>  
+
+",50
+,,,,,,,,,,,,,,,,"Chọn option Amount -> Save
+
+",,"Tại preview và web front hiển thị saving type dạng số tiền  
+ Ex: $20.00  $40 $20 OFF
+
+",50
+,,,,,,,,,,,,,,,,"Chọn saving shape dạng Ribbons với các size S, M, L",,"Tại preview và web front hiển thị saving shape dạng Ribbons: tương ứng với các size S, M, L với kích thước:  
+Pricing size   
+Small  
+Pricing size = 18  
+Compare price = 18  
+Sale value = 12  
+Medium  
+Pricing size = 28  
+Compare price = 18  
+Sale value = 12  
+Large  
+Pricing size = 40  
+Compare price = 20  
+Sale value = 14  
+<https://imgur.com/ZMGWPgZ> ",50
+,,,,,,,,,,,,,,,,"Chọn saving shape dạng pill với các size S, M, L",,"Tại preview và web front hiển thị saving shape dạng pill: tương ứng với các size S, M, L với kích thước:  
+Pricing size   
+Small  
+Pricing size = 18  
+Compare price = 18  
+Sale value = 12  
+Medium  
+Pricing size = 28  
+Compare price = 18  
+Sale value = 12  
+Large  
+Pricing size = 40  
+Compare price = 20  
+Sale value = 14   
+<https://imgur.com/8H9Ooh1> ",50
+,,,,,,,,,,,,,,,,Chọn saving shape dạng rectangle,,"Tại preview và web front hiển thị saving shape dạng rectangle:   
+tương ứng với các size S, M, L với kích thước:  
+Pricing size   
+Small  
+Pricing size = 18  
+Compare price = 18  
+Sale value = 12  
+Medium  
+Pricing size = 28  
+Compare price = 18  
+Sale value = 12  
+Large  
+Pricing size = 40  
+Compare price = 20  
+Sale value = 14  
+<https://imgur.com/gtWjiHt> ",50
+80253,1537,SB_WEB_BUILDER_PRD_18,Verify customize design cho block,1,188,"Verify customize design cho block
+
+","- Shop: https://sbase-production.onshopbase.com/    
+- Acc: hoanguyen3@beeketing.net / Hoa1510@     
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price""     
+- Đã insert block Price    
+      
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",1,1,0,0,4,42,,0,"Tại tab design, price color click vào box chọn màu, chọn 1 màu bất kỳ
+
+","Chọn màu green
+
+","Tại preview và web front hiển thị màu của price là màu vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Chỉnh sửa Icon shape và size tại tab Design
+
+","1. Ribbons - size S, M, L    
+2. Pill - size S, M, L    
+3. Rectangle - size S, M, L  
+
+","Tại preview và web front hiển thị saving shape và size tương ứng với kích thước:  
+
+
+Small      
+Pricing size = 18      
+Compare price = 18      
+Sale value = 12      
+Medium      
+Pricing size = 28      
+Compare price = 18      
+Sale value = 12      
+Large      
+Pricing size = 40      
+Compare price = 20      
+Sale value = 14  
+
+
+<https://imgur.com/ZMGWPgZ>    
+<https://imgur.com/8H9Ooh1>    
+<https://imgur.com/gtWjiHt>
+
+",50
+,,,,,,,,,,,,,,,,"Edit các common setting của 1 block theo input data 
+
+","Data table: https://docs.google.com/spreadsheets/d/1sfpZnjgKDzF\_uxH8r\_loziBGOQVLTgp1/edit#gid=829793137
+
+","Tại preview và webfront preview hiển thị tương ứng các thay đổi vừa setting trong sidebar
+
+",50
+79998,1537,SB_WEB_BUILDER_LB_PR_4,block\_price\_Verify customize style cho block,1,,"Verify customize style cho block
+
+","- Shop: https://wb-block-button.onshopbase.com/   
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A -> Đã insert 1 block price 
+
+",1,0,0,0,4,10,84,0,"Tại sidebar, click tab Styles. Tại price color click vào box chọn màu, chọn 1 màu bất kỳ 
+
+","Chọn màu green
+
+"," Tại preview hiển thị màu của price là màu vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Click Save -> Ra trang sale page của product vừa setting
+
+",,"Tại trang sale page hiển thị màu của price là màu vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Tại sidebar, click tab Styles. Tại compare price color click vào box chọn màu, chọn 1 màu bất kỳ 
+
+","Chọn màu yellow
+
+"," Tại preview hiển thị màu của price compare là màu vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Click Save -> Ra trang sale page của product vừa setting
+
+",,"Tại trang sale page hiển thị màu của price compare là màu vừa chọn
+
+",50
+,,,,,,,,,,,,,,,,"Edit các common setting của 1 block:  
+Algin: căn phải  
+ Width: 560px  
+Background = click background từ device  
+ Border = 2 px  
+ Opacity = 50%  
+ Radius = 10 px  
+ Shadow = strong  
+Padding = 30, 30, 30, 30  
+Margin = 30, 30, 30, 30
+
+
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,"Tại preview hiển thị tương ứng các thay đổi vừa setting trong sidebar
+
+",50
+,,,,,,,,,,,,,,,,"Edit các common setting của 1 block:  
+Algin: căn giữa  
+ Width: 650px  
+Background = click background từ device  
+ Border = 20 px  
+ Opacity = 150%  
+ Radius = 5 px  
+ Shadow =  strong  
+Padding = 25, 25, 25, 25  
+Margin = 30, 30, 30, 30
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,Tại preview hiển thị tương ứng các thay đổi vừa setting trong sidebar,50
+,,,,,,,,,,,,,,,,"Edit các common setting của 1 block:  
+Algin: căn giữa  
+ Width: 100px  
+Background = click background từ device  
+ Border = 10 px  
+ Opacity = 100%  
+ Radius = 15 px  
+ Shadow =  strong  
+Padding = 30, 30, 30, 30  
+Margin = 25, 25, 25, 25
+![](chrome-extension://bpggmmljdiliancllaapiggllnkbjocb/logo/48.png)",,Tại preview hiển thị tương ứng các thay đổi vừa setting trong sidebar,50
+,,,,,,,,,,,,,,,,Click Save -> Ra trang sale page của product vừa setting,,Tại trang sale page hiển thị price của product tương ứng với các setting trong  WB,50
+84823,1537,SB_WEB_BUILDER_PRD_38,Verify resize width block,1,268,"Verify resize width block
+
+","- Shop: https://sbase-production.onshopbase.com/    
+- Acc: hoanguyen3@beeketing.net / Hoa1510@       
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price""     
+- Đã insert block Price    
+      
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",1,1,0,0,5,42,,0,"Resize tăng width của block
+
+",,"Chỉ resize được width của block    
+Fixed spacing giữa các element (horizontal) = 8px.  
+Width của các element vẫn giữ nguyên.  
+Các element align left. <https://imgur.com/Cd9pFZv> 
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả resize giảm width của block
+
+",,"Fixed spacing giữa các element (vertical) = 8px.  
+Các element sẽ lần lượt xuống dòng.  
+Trường hợp chỉ còn pricing  -> xuống dòng theo từng kí tự.  
+https://imgur.com/yEDRwZy  
+Min width = 40px       
+Start clipping = 80 px  
+  
+block này sử dụng core của team front, min width = 20px
+
+",50
+79999,1537,SB_WEB_BUILDER_LB_PR_5,block\_price\_Verify thay đổi đơn vị tiền tại currency setting,1,,"Verify thay đổi đơn vị tiền tại currency setting
+
+","- Shop: https://wb-block-button.onshopbase.com/   
+- Acc: shopbase@beeketing.net / Q(f!3Kx+6n;?Us%F  
+- Product page> Add mới product > Design sale page > Apply Blank page   
+- Đã add blank section A -> Đã insert 1 block price 
+
+",1,0,0,0,5,10,84,0,"Chọn Setting trên menu dashboard shop creator -> Settings -> General. Verify đơn vị tiền tại store curency
+
+",,"Đơn vị tiền mặc định được chọn là US dollar (USD)
+
+",50
+,,,,,,,,,,,,,,,," Product page> Add mới product > Design sale page > Apply Blank page > click Insert Panel block Price -> Save
+
+","product: Product Online Course
+
+"," - Hiển thị block price ở vị trí vừa add block + hiển thị setting block bên sidebar  
+ - Tại phần preview hiển thị giá của product với đơn vị tiền là $
+
+",50
+,,,,,,,,,,,,,,,,"Chọn Exit -> Chọn Setting trên menu dashboard shop creator -> Settings -> General. Chọn đơn vị tiền tại store curency là CNY (¥) -> Save
+
+",,"Hiển thị toast báo save thành công
+
+",50
+,,,,,,,,,,,,,,,,"Vào design sale page của product vừa tạo -> chọn block Price
+
+",,"Đơn vị tiền được đổi thành tệ (CNY (¥) )
+
+",50
+84822,1537,SB_WEB_BUILDER_PRD_37,Verify chỉnh sửa giá trong Dashboard,1,268,"Verify chỉnh sửa giá trong Dashboard
+
+","- Shop: https://sbase-production.onshopbase.com/    
+- Acc: hoanguyen3@beeketing.net / Hoa1510@       
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price""     
+- Đã insert block Price    
+      
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",1,1,0,0,6,42,,0,"Khi width đang ở default, thay đổi giá của product trong DB thành số dài hơn. Reload lại web builder setting block price
+
+","price: $20 -> $20000
+
+","Tại preview và webfront: Hiển thị thông tin giá mới, Width block thay đổi , dài hơn để fit với price mới
+
+",50
+,,,,,,,,,,,,,,,,"Khi width đang ở default, thay đổi giá của product trong DB thành số ngắn hơn. Reload lại web builder setting block price
+
+","price: $20000 -> $30
+
+","Tại preview và webfront: Hiển thị thông tin giá mới, Width block thay đổi , dài hơn để fit với price mới
+
+",50
+80254,1537,SB_WEB_BUILDER_PRD_19,Verify khi thay đổi đơn vị tiền tệ,1,268,"Verify thay đổi đơn vị tiền tại currency setting
+
+","- Shop: https://sbase-production.onshopbase.com/    
+- Acc: hoanguyen3@beeketing.net / Hoa1510@ 
+
+
+- Từ menu dashboard shop -> Settings -> Global -> add market China, đơn vị tiền tệ là CNY (¥)      
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price""    
+- Đã add blank section A 
+
+
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",1,1,0,0,7,42,,0,"Insert block global switcher
+
+",,"- Hiển thị block global swicher ở vị trí vừa add block    
+- Đơn vị tiền mặc định được chọn là US dollar (USD)
+
+",50
+,,,,,,,,,,,,,,,,"Insert block price
+
+",,"- Hiển thị block price ở vị trí vừa add block + hiển thị setting block bên sidebar      
+- Tại phần preview hiển thị giá của product với đơn vị tiền là $
+
+",50
+,,,,,,,,,,,,,,,,"tại block global switcher chọn đơn vị tiền tệ là CNY (¥) -> Save
+
+",,"Đơn vị tiền được đổi thành tệ (CNY (¥) )
+
+",50
+,,,,,,,,,,,,,,,,"tại block global switcher chọn lại đơn vị tiền tệ là US dollar (USD) -> Save
+
+",,"Đơn vị tiền tệ được đổi thành US dollar (USD)
+
+",50
+84824,1537,SB_WEB_BUILDER_PRD_39,Verify price được connect đúng với data source,1,268,"Verify price được connect đúng với data source
+
+","- Shop: https://sbase-production.onshopbase.com/    
+- Acc: hoanguyen3@beeketing.net / Hoa1510@      
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price"" có giá 5$    
+- Đã insert block Price trong section đã connect với current product page    
+- Tồn tại product A : price 10$    
+- Tồn tại collection B, blog C, blog post D    
+      
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",1,1,0,0,8,42,,0,"Thay đổi data source của section chứa block quantity = none
+
+",,"Hiển thị sample data, data source của block chưa connect với product nào    
+https://imgur.com/aqfbqGC
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi data source của section chứa block price cả  product theo data  
+
+","Product A
+
+","data source của block cũng connect với product đó, hiển thị giá tương ứng với product = 10$
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi data source của section chứa block price = 1 collection theo data
+
+","datasource:  
+- collection B  
+- blog C  
+blog post D  
+  
+
+
+","Hiển thị sample data, data source của block chưa connect với product nào    
+https://imgur.com/aqfbqGC
+
+",50
+,,,,,,,,,,,,,,,,"Thay đổi data source của section chứa block price về current product page
+
+","product ""Test block price""
+
+","data source của block cũng connect với current product, hiển thị giá tương ứng 5$
+
+",50
+84812,1537,SB_WEB_BUILDER_PRD_30,block\\_price\\_Verify resize width block,1,,"Verify resize width block
+
+","- Shop: https://sbase-production.onshopbase.com/  
+- Acc: hoanguyen3@beeketing.net / Hoa1510@     
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price""   
+- Đã insert block Price  
+    
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",0,0,0,0,50,,,0,"Resize tăng width của block
+
+","1. Width = 200  
+2. Width = 400
+
+","Chỉ resize được width của block  
+Thay đổi spacing giữa các element “Price, Compare price và Sale badge” Width của các element giữ nguyên    
+<https://imgur.com/ChqsaMy>
+
+",50
+,,,,,,,,,,,,,,,,"Kéo thả resize giảm width của block
+
+",,"Min spacing = 8px    
+Các element sẽ lần lượt xuống dòng    
+Min width = 80px     
+Start clipping = 100 px
+
+",50
+,,,,,,,,,,,,,,,,"Chỉnh sửa width của block < min width = 80 px trên sidebar
+
+","width = 70
+
+","Tại sidebar: Tự động nhảy Width về 80. Tại preview hiển thị size block price là 80px
+
+",50
+84811,1537,SB_WEB_BUILDER_PRD_29,Verify chỉnh sửa giá trong Dashboard,0,,"Verify chỉnh sửa giá trong Dashboard
+
+","- Shop: https://sbase-production.onshopbase.com/  
+
+- Acc: hoanguyen3@beeketing.net / Hoa1510@     
+
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price""   
+
+- Đã insert block Price  
+
+    
+
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",0,0,0,0,50,,,0,"Khi width đang ở default, thay đổi giá của product trong DB thành số dài hơn. Reload lại web builder setting block price
+
+","price: $20 -> $20000
+
+","Tại preview và webfront: Hiển thị thông tin giá mới, Width block thay đổi , dài hơn để fit với price mới
+
+",50
+,,,,,,,,,,,,,,,,"Khi width đang ở default, thay đổi giá của product trong DB thành số ngắn hơn. Reload lại web builder setting block price
+
+","price: $20000 -> $30
+
+","Tại preview và webfront: Hiển thị thông tin giá mới, Width block thay đổi , dài hơn để fit với price mới
+
+",50
+84810,1537,SB_WEB_BUILDER_PRD_28,Verify chỉnh sửa setting common của block,0,,"Verify chỉnh sửa setting common của block
+
+","- Shop: https://sbase-production.onshopbase.com/  
+
+- Acc: hoanguyen3@beeketing.net / Hoa1510@     
+
+- Online store -> Theme -> Chọn customize theme Criadora -> Chọn Product details page -> Chọn product ""Test block price""   
+
+- Đã insert block Price trong section đã connect với current product page  
+
+    
+
+Design: https://www.figma.com/file/9J11n3j1lG01kkCASUhmjc/Website-Builder?node-id=17824-302674&t=4C3xUqNpEvJLg9Rt-0
+
+",0,0,0,0,50,,,0,"Click vào block, click duplicate (hoặc Ctrl+D)
+
+",,"Block được duplicate đúng giá trị đang hiển thị, preview và SF hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, click Hide
+
+",,"Block được ẩn đi, preview và Sf hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Action Bar -> Layer -> Section chứa block -> Click hiển thị lại block
+
+",,"Block hiển thị ra, preview và Sf hiển thị tương ứng
+
+",50
+,,,,,,,,,,,,,,,,"Click vào block, Delete
+
+",,"Block bị xóa mất đi, preview và SF hiển thị tương ứng
+
+",50

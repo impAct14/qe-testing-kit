@@ -1,0 +1,38 @@
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
+,,,Verify Default State & Data Source Binding,,,Verify Default State & Data Source Binding,Web Builder,,,,,,,,,Insert Featured Collection block.,,Preview: Hiển thị Sample Products (mặc định 4 items).,
+,,,,,,,,,,,,,,,,"Kiểm tra các trường mặc định tại Tab Content (Heading, Description, Button Label).",,Các trường Heading/Description/Button Label hiển thị mặc định theo nguồn Dynamic.,
+,,,,,,,,,,,,,,,,Click 'Data source' > Search và chọn 1 collection.,,Ngoài SF: Block hiển thị đúng các sản phẩm thực tế từ collection đã chọn.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị sản phẩm từ collection đã chọn ngoài Storefront.,,,
+,,,"Data Binding Logic cho Heading, Description & Button Label",,,"Data Binding Logic cho Heading, Description & Button Label",Đã chọn collection,,,,,,,,,"Lần lượt click icon Dynamic (v) tại 3 trường Heading, Description, Button Label.","'None', 'Translate', 'Collection'",Khi chọn 'None': Ô input cho phép nhập tay và hiển thị đúng trên SF sau khi Save.,
+,,,,,,,,,,,,,,,,Chọn 'None' -> Nhập text manual mới.,,Khi chọn nguồn Dynamic: Nội dung manual bị ghi đè hoàn toàn bởi dữ liệu từ hệ thống.,
+,,,,,,,,,,,,,,,,Chọn nguồn Dynamic khác (Translate label / Get text from shop / Get text from collection).,,Storefront luôn đồng bộ với thiết lập nguồn dữ liệu mới nhất.,
+,,,,,,,,,,,,,,,,Nhấn Save và verify hiển thị ngoài Storefront cho từng trạng thái.,,,
+,,,Verify Button Label Fallback Logic,,,Verify Button Label Fallback Logic,Đã chọn collection,,,,,,,,,"Tại trường Button Label, chọn nguồn là 'None'.",'Xem tất cả',Khi nhập manual: Nút hiển thị đúng text 'Xem tất cả'.,
+,,,,,,,,,,,,,,,,Nhập text manual 'Xem tất cả'.,,Khi xóa sạch text (để trống): Nút phải Fallback về text mặc định là 'View All' thay vì bị ẩn.,
+,,,,,,,,,,,,,,,,Xóa sạch toàn bộ text vừa nhập (để trống ô input).,,,
+,,,,,,,,,,,,,,,,Kiểm tra hiển thị nút bấm tại Preview và Storefront (SF).,,,
+,,,Layout Grid: Row & Spacing Chi tiết,,,Layout Grid: Row & Spacing Chi tiết,Đang ở layout Grid,,,,,,,,,"1. Chỉnh 'Product per row' Desktop (2-6).
+2. Chỉnh 'Spacing' slider.
+3. Nhấn Save và verify hiển thị ngoài Storefront.",2-6 per row,1. Số sản phẩm trên hàng và khoảng cách (Spacing) thay đổi chính xác trên SF.,
+,,,Layout Mix & Brick: Layout Structure,,,Layout Mix & Brick: Layout Structure,Đang ở Web Builder,,,,,,,,,"1. Chọn layout Mix hoặc Brick.
+2. Chỉnh Spacing slider.
+3. Nhấn Save và verify hiển thị ngoài Storefront.",Mix/Brick,1. Các layout hiển thị đúng cấu trúc đặc thù trên cả WB và SF.,
+,,,Mobile Layout Rules & Fallback,,,Mobile Layout Rules & Fallback,Mobile View,,,,,,,,,Chuyển sang Mobile view.,Mobile,Layout Mix tự động fallback sang Grid trên Mobile.,
+,,,,,,,,,,,,,,,,Đang ở layout Mix (Desktop) -> Verify fallback sang Grid.,,Số lượng sản phẩm trên hàng hiển thị đúng theo cấu hình Mobile.,
+,,,,,,,,,,,,,,,,Kiểm tra số lượng sản phẩm trên hàng theo Row settings của Mobile.,,,
+,,,Layout Slide: Rows & Items per row,,,Layout Slide: Rows & Items per row,Layout Slide,,,,,,,,,"1. Chọn layout Slide.
+2. Thay đổi dropdown 'Number Of Row' và 'Product Per Row'.
+3. Nhấn Save và verify hiển thị ngoài Storefront.","1-2 rows, 2-6 per row",1. Số lượng hàng và số lượng sản phẩm trên mỗi hàng thay đổi chính xác ngoài SF.,
+,,,Layout Slide: Arrows Settings,,,Layout Slide: Arrows Settings,Layout Slide,,,,,,,,,"1. Tại dropdown 'Arrows': Chọn On Edge, Inside, Outside, None.
+2. Nhấn Save và verify hiển thị ngoài Storefront.",Arrows settings,1. Mũi tên điều hướng hiển thị đúng vị trí đã chọn trên SF.,
+,,,Layout Slide: Slide Nav & Loop Toggles,,,Layout Slide: Slide Nav & Loop Toggles,Layout Slide,,,,,,,,,"1. Toggle 'Slide Nav' và 'Loop'.
+2. Nhấn Save và verify hiển thị ngoài Storefront.",Toggle ON/OFF,1. Slide Nav và Loop hoạt động chính xác trên SF theo trạng thái Toggle.,
+,,,Carousel Mobile UX: Hint 32px,,,Carousel Mobile UX: Hint 32px,Mobile Slide,,,,,,,,,"1. Chuyển Mobile view (Layout Slide).
+2. Verify item tiếp theo hiển thị một phần (~32px).",32px hint,1. Item tiếp theo hiển thị một phần để gợi ý người dùng vuốt ngang.,
+,,,Redirect Logic: Card vs Button Click,,,Redirect Logic: Card vs Button Click,Storefront,,,,,,,,,Click Card ảnh/Title/Price của sản phẩm bất kỳ.,,Card click -> Về trang Product Detail chính xác.,
+,,,,,,,,,,,,,,,,Click nút điều hướng (View All).,,Button click -> Về trang Collection Detail chính xác.,
+,,,,,,,,,,,,,,,,Verify đích đến (URL).,,,
+,,,Mobile Touch & Swipe Interaction,,,Mobile Touch & Swipe Interaction,Mobile View,,,,,,,,,"1. Thực hiện Swipe ngang trên Carousel.
+2. Thực hiện Tap vào các sản phẩm.",,"1. Vuốt ngang mượt mà, Tap nhận diện đúng sản phẩm.",
+,,,Block Resizing & Width Constraints,,,Block Resizing & Width Constraints,Web Builder,,,,,,,,,Drag để thay đổi Width block.,,Block thay đổi chiều rộng mượt mà.,
+,,,,,,,,,,,,,,,,Cố gắng kéo nhỏ hơn min-width.,,Bị chặn (constrain) khi đạt đến min-width cấu hình.,
