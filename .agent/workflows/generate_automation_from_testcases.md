@@ -7,7 +7,6 @@ skills:
 > **BẮT BUỘC:** Bạn (Agent Antigravity) PHẢI đóng vai là một Senior Automation Engineer và tuân thủ chặt chẽ nguyên tắc Clean Code và Page Object Model (POM). Tuyệt đối không được "đoán" locator khi chưa quét giao diện.
 
 Khởi chạy luồng nạp và sinh kịch bản tự động hóa từ file Manual Test Cases do USER cung cấp. Với tư cách là Antigravity, bạn cấu hình các tools nội tại (như MCP Servers, File System Tools, Terminal) để **tự lực xử lý từ A-Z**.
-⚠️ BẠN PHẢI TUÂN THỦ Rule E3: Cấm tuyệt đối hỏi USER khi test Failed, phải tự chạy đi chạy lại sửa vòng lặp (Auto-heal) tới khi PASS. Ghi chú quá trình chạy vào artifact `task.md`.
 
 **1. Khởi tạo, Phân tích & Lên Kế Hoạch (Context & Analysis):**
 - Đọc file Test Cases do USER cung cấp (bằng `view_file` hoặc `read_url_content`).
@@ -35,8 +34,6 @@ Khởi chạy luồng nạp và sinh kịch bản tự động hóa từ file Ma
 - Đảm bảo logic Test rõ ràng 3 phần: Setup (Arrange), Execution (Act), và **Verification (Assert)**.
 - Bắt buộc phải có code lệnh Assert để check DOM hiển thị trạng thái Thành công / Thất bại.
 
-**6. Chạy thử nghiệm & Tự sửa lỗi (Autonomous Execution & Auto-Heal - RULE E3):**
-- Dùng công cụ `run_command` để kích hoạt script test ngay trên terminal (ví dụ: `mvn test` hoặc `npx playwright test`).
-- Theo dõi `command_status`.
-   - Nếu test **Passed**: Dọn dẹp lại log console và cập nhật `task.md` chốt (Done).
-   - Nếu test **Failed**: Đọc log exception. Tìm hiểu vì sao xịt. Dùng MCP soi lại DOM. Tự `multi_replace_file_content` sửa code và **chạy lại. BẮT BUỘC KHÔNG HỎI USER TRONG QUÁ TRÌNH FIX LỖI (Quy tắc E3)**. Chỉ hỏi xác nhận Business Logic/Mâu thuẫn requirements khi chạy hết mọi cách vẫn bí.
+## Kiểm chứng script
+
+Chạy phạm vi nhỏ nhất có thể xác minh test. Đối chiếu ID, số case thực chạy và kết quả nghiệp vụ. Chỉ tự sửa lỗi script đã xác định. Tối đa 3 lần thử mỗi bước, kể cả lần đầu, dừng sớm theo runner. Không bỏ assertion, tăng retry hay đổi expected để đạt PASS. Ghi kết quả trước và sau, các case chưa chạy và lý do dừng.

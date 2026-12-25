@@ -19,6 +19,10 @@ End-to-end orchestrator: nhận một file CSV test-case của Web Builder block
 
 ---
 
+## Kiểm tra CSV trước khi mở trình duyệt
+
+Chạy `npm run parse-csv -- "<đường dẫn CSV>"` trong thư mục CLI. Dùng đối tượng đã parse để xác định mã, tiền điều kiện, dữ liệu, các bước và expected. Không đếm dòng vật lý trong CSV. Kiểm tra đúng scope, không chạy file lỗi, bộ rỗng hoặc TC không có expected. Giữ mã gốc trong báo cáo. Không công bố dữ liệu nhạy cảm từ output.
+
 ## Workflow (per TC)
 
 1. **Pre-condition**:
@@ -27,8 +31,8 @@ End-to-end orchestrator: nhận một file CSV test-case của Web Builder block
    - Login nếu chưa auth: `playwright-cli fill <email-ref> $TEST_EMAIL`, `playwright-cli fill <pass-ref> $TEST_PASSWORD`, `playwright-cli click <submit-ref>`. (Nếu có `state-save`/`state-load` cho auth state, replay — xem SKILL `wb_auth_state` khi có.)
    - Wait WB load xong (Layer panel + Preview hiển thị).
    - Inject Iframe Fix (SKILL `iframe_pointer_fix`).
-   - Cleanup: tìm `[data-block-component="<block>"]` trong `#preview`; nếu có → delete via Quick Bar + Save + chờ SKILL `save_spinner_wait`.
-   - Drag-add block via SKILL `drag-drop-block` (lần đầu, dùng làm pre-condition cho hầu hết TC).
+   - Ghi nhận baseline của block độc lập qua data-block-id. Không dọn trang hay xóa block có sẵn.
+   - Chỉ thêm block khi tiền điều kiện hoặc bước test yêu cầu. Đọc trực tiếp SKILL `drag-drop-block` và xác minh thay đổi so với baseline.
 
 2. **For each step trong TC**:
    1. `playwright-cli snapshot` (top frame) — lấy summary ref-indexed (~50–300 lines). KHÔNG paste full YAML vào prompt — full YAML được cache vào disk; nếu cần detail, đọc cached YAML qua Read tool hoặc grep.
@@ -52,7 +56,7 @@ End-to-end orchestrator: nhận một file CSV test-case của Web Builder block
       - SF verify: `playwright-cli tab-new $TEST_SF_URL` → wait load → `eval` computed CSS → assert → `tab-close`.
    4. Re-`snapshot` to verify expected state change. Verify CSS / DOM thay vì pixel khi có thể (DOM-first rule).
    5. If assertion fail → `playwright-cli screenshot fail_<TC>_step<N>` và retry với locator khác (xem Loop control).
-3. **Post-TC cleanup** (trừ TC cuối nếu là Delete case): delete block via Quick Bar + Save + chờ spinner; re-inject iframe fix nếu cần.
+3. **Reset giữa các TC** theo [quy tắc CLI](../../../CLAUDE.md). Quay lại URL ban đầu, xác nhận hộp thoại nếu có và kiểm tra lại trạng thái. Chỉ thao tác Delete khi TC quy định, đúng block thuộc lượt test.
 
 ---
 
@@ -266,7 +270,7 @@ Rule:
 
 - **Trước mỗi TC** (sau pre-condition, ngay trước step 1): capture `t_start = Date.now()`.
 - **Khởi tạo** `loop_iterations = 0` cho TC này. Mỗi lần một step thực hiện self-fix attempt (retry locator khác / re-snapshot do stale element / etc.) → `loop_iterations += 1`. Attempt đầu tiên (PASS lần đầu) KHÔNG tính — chỉ đếm các attempt thêm. TC PASS sạch lần đầu → `loop_iterations = 0`.
-- **Sau mỗi TC** (PASS/FAIL/SKIP, sau post-TC cleanup): capture `t_end = Date.now()`, compute `duration_ms = t_end - t_start`.
+- **Sau mỗi TC** (PASS/FAIL/SKIP, sau reset nếu có): capture `t_end = Date.now()`, compute `duration_ms = t_end - t_start`.
 - Push values vào TestCaseResult object kèm `id`/`scenario`/`result`/`note`:
   ```ts
   results.push({
@@ -408,56 +412,11 @@ Format mỗi SC event:
 
 Retro skill scan SC events để phát hiện pattern lặp → propose SKILL improvement. Nếu retry không log → pattern invisible → SKILL không được fix → AI cứ lặp lại lỗi.
 
-#### Example — path resolution drift (2026-05-24 evidence)
+#### Ví dụ ghi nhận khi bước bị lỗi
 
-Sonnet trying inject iframe_pointer_fix script:
+Nếu hai lần đầu thất bại và lần thứ ba thành công, ghi đủ ba lần với lỗi, thời gian đo và bằng chứng đã làm sạch từ lần chạy thực tế. Nếu lần thứ ba vẫn thất bại, ghi FAIL và dừng bước. Không chuyển sang cách thứ tư. Khi lỗi thuộc loại cần dừng ngay thì áp dụng điều kiện dừng sớm.
 
-WRONG action-log (đã xảy ra):
-
-```
-### Step 2 — Iframe pointer fix
-- Tool invoked: playwright-cli eval "() => document.querySelector('#preview').style.pointerEvents = 'auto'"
-- Result: PASS
-```
-
-(Missed 3 retries before final inline approach.)
-
-CORRECT action-log:
-
-```
-### Step 2 — Iframe pointer fix
-
-- Tool invoked (attempt 1): playwright-cli run-code --filename=../.agent/skills/iframe_pointer_fix/fix.js
-- Selector: N/A
-- Result: FAIL
-- stderr: Error: ENOENT '/Users/.../sbase-ai/qe-testing-kit/.agent/skills/iframe_pointer_fix/fix.js'
-- Duration attempt 1: ~1s
-
-- Tool invoked (attempt 2): playwright-cli run-code --filename=qe-testing-kit/.agent/skills/iframe_pointer_fix/fix.js
-- Result: FAIL
-- stderr: Error: ENOENT '/Users/.../playwright-agent-cli/qe-testing-kit/.agent/skills/iframe_pointer_fix/fix.js'
-- Duration attempt 2: ~1s
-
-- Tool invoked (attempt 3): playwright-cli run-code --filename=../../.agent/skills/iframe_pointer_fix/fix.js
-- Result: FAIL
-- stderr: Error: ENOENT '/Users/.../sbase-ai/.agent/skills/iframe_pointer_fix/fix.js'
-- Duration attempt 3: ~1s
-
-- Tool invoked (attempt 4 — fallback inline): playwright-cli run-code "async page => { await page.evaluate(...) }"
-- Result: PASS
-- Evidence: document.querySelector('#preview').style.pointerEvents === 'auto'
-- Duration attempt 4: ~1s
-
-## Self-correction events
-
-### SC-1 — Step 2: Path resolution drift cho fix.js
-- category: tool-misuse
-- tried: --filename với 3 path khác nhau (`.agent/...`, `qe-testing-kit/.agent/...`, `../../.agent/...`)
-- failed_error: ENOENT — all 3 paths resolve sai CWD
-- corrected_to: Bỏ --filename, inline JS trực tiếp vào run-code
-- proposed_fix: "Bỏ file fix.js dependency, SKILL iframe_pointer_fix chỉ document inline approach"
-- handled_by: ""
-```
+Với iframe, đọc hướng dẫn hiện tại trong [iframe_pointer_fix](../iframe_pointer_fix/SKILL.md) trước khi chạy. Không dùng đường dẫn script của phiên cũ.
 
 ---
 

@@ -105,7 +105,8 @@ node_modules/
 # Figma comparison screenshots (binary files, no need to track in git)
 report-compare-figma/**/*.png
 report-compare-figma/**/*.jpg
-report-compare-figma/**/*.webpdata_generate/
+report-compare-figma/**/*.webp
+data_generate/
 chore
 .cache
 # Runtime reports / logs

@@ -1,62 +1,42 @@
-# playwright-agent-cli-qe
+# Playwright Agent CLI cho QA
 
-## Purpose
+Thư mục này gồm công cụ đọc CSV, tạo báo cáo TOML và hướng dẫn cho agent điều khiển Web Builder. Lệnh npm dùng để kiểm tra code và đọc dữ liệu. Lệnh bắt đầu bằng dấu / dùng trong chat của agent hỗ trợ lệnh đó.
 
-QE wrapper around [Microsoft Playwright Agent CLI](https://playwright.dev/agent-cli/introduction). This folder contains only QE-specific glue code. It does NOT re-implement anything that `@playwright/cli` already provides natively.
+## Kiểm tra offline
 
-## What this folder contains
-
-- `src/csv-parser.ts` — Parse QE test case CSVs into typed `TestCase[]` objects.
-- `src/toml-reporter.ts` — Write TOML execution reports matching the `test_reports/` schema. Supports optional session-level meta fields for model tiering benchmark (Topic 4): `timestamp_start`, `timestamp_end`, `total_duration_ms`, `ai_client`, `ai_model`, `ai_effort`, `ai_provider`, `prompt_tokens`, `completion_tokens`, `total_tokens`. All optional — undefined fields are skipped (backward compatible with older reports).
-
-  Example `[info]` block (all fields present):
-
-  ```toml
-  [info]
-  block_name = "Divider"
-  timestamp_start = "2026-05-22T09:00:00.000Z"
-  timestamp_end = "2026-05-22T09:18:42.512Z"
-  total_duration_ms = 1122512
-  timestamp = "2026-05-22T09:18:42+07:00"
-  status = "PASS"
-  ai_client = "Claude Code"
-  ai_model = "claude-opus-4-7"
-  ai_effort = "xhigh"
-  ai_provider = "Anthropic"
-  prompt_tokens = 124500
-  completion_tokens = 18230
-  total_tokens = 142730
-  ```
-
-  Benchmark against another model:
-
-  ```bash
-  AI_MODEL="claude-sonnet-4-6" AI_EFFORT="medium" npm run tc:divider
-  AI_MODEL="gemini-2.5-pro" AI_PROVIDER="Google" npm run tc:divider
-  ```
-- `src/smoke.ts` — Offline smoke test that validates the QE glue (no browser, no daemon needed).
-
-## What this folder does NOT contain
-
-- Daemon / persistent browser management — provided by `@playwright/cli` (`playwright-cli start`)
-- HTTP cmd client — provided by `@playwright/cli` (`playwright-cli cmd`)
-- A11y snapshot summarizer — provided by `@playwright/cli` (`playwright-cli snapshot`)
-
-Custom SKILLs at `../.agent/skills/` will invoke MS CLI verbs when needed.
-
-## Setup
+Chạy trong `playwright-agent-cli/` với Node.js 20.6+. Các bước này không dùng thông tin đăng nhập và không mở browser.
 
 ```bash
-cp .env.example .env
-# Fill in TEST_BUILDER_URL, TEST_EMAIL, TEST_PASSWORD, TEST_SF_URL
-
-npm install
+npm ci
+npm run typecheck
+npm test
 npm run smoke
+npm run parse-csv -- ../test_cases/testcases_block_divider.csv
 ```
 
-`SMOKE PASS` confirms the QE glue (CSV parser + TOML reporter) works offline.
+`parse-csv` in JSON ra terminal. Không đưa output có dữ liệu thật vào chat hoặc log công khai. Smoke chỉ kiểm tra bộ đọc và ghi báo cáo bằng dữ liệu giả lập.
 
-## Reference
+## Thiết kế và đọc test case
 
-- Old POC (read-only): `../poc-playwright-cli/` — deprecated, kept as implementation reference.
-- MS Playwright Agent CLI docs: https://playwright.dev/agent-cli/introduction
+- Dùng [generate_td_tc_istqb](.claude/commands/generate_td_tc_istqb.md) để lập TD, TC và RTM. Xem [ví dụ 9 TC](../.agents/skills/istqb-td-tc/examples/output/tc.csv). Kiểm tra CSV không đồng nghĩa đã chạy ứng dụng.
+- File chuẩn có TC ID, Test Scenario hoặc Test Title, Test Steps và Expected Result. CSV 9 cột có thêm module, risk, tiền điều kiện, dữ liệu và ưu tiên. Giữ mã trong file.
+- TestHub 20 cột dùng case_name, step_action và step_expected_result. Dòng thiếu tên có thể là bước tiếp theo. Parser dùng case_code, sau đó case_id, cuối cùng là TC_01, TC_02 theo thứ tự. Dấu % là mã giữ chỗ. ID theo thứ tự chỉ ổn định khi giữ nguyên thứ tự bản xuất.
+- File trống, mã trùng, bước mồ côi hoặc case thiếu hành động hay expected sẽ gây lỗi. Đối chiếu nguồn khi có lỗi, không tự bổ sung kết quả theo actual.
+
+### Rà một thư mục CSV
+
+Dùng `npm run audit:csv` để kiểm tra các file CSV ngay trong `../test_cases/`, hoặc `npm run audit:csv -- <thư-mục-chứa-TC>`. Lệnh không duyệt thư mục con. Chỉ chọn nơi chứa file TC, tránh trộn TD hoặc RTM vào cùng đợt quét. Lệnh trả mã 1 khi có lỗi và chỉ tính TC trong các file đọc trọn vẹn. Việc đọc thành công chưa xác minh logic nghiệp vụ.
+
+## Chạy Web Builder
+
+Cấu hình `TEST_BUILDER_URL`, `TEST_SF_URL`, `TEST_EMAIL` và `TEST_PASSWORD` trong môi trường cục bộ theo [.env.example](.env.example). Giữ xác thực ngoài repo và chat. Đọc [quy ước](AGENTS.md) và [quy tắc chạy](CLAUDE.md).
+
+Ví dụ gửi cho agent trong thư mục này sau khi kiểm tra môi trường.
+
+```text
+/run-tc block_divider TC_01
+```
+
+[Xem quy trình run-tc](.claude/commands/run-tc.md). Lệnh dành cho Web Builder. Khi viết hoặc chạy API, dùng [hướng dẫn Playwright](../docs/qe/PLAYWRIGHT.md) hoặc [Karate](../docs/qe/KARATE.md) trong dự án tương ứng.
+
+Xem [mẫu báo cáo TOML](docs/specs/toml-report-schema.md) và [log theo lượt](docs/specs/action-log-format.md). Tách phần chưa chạy, SKIP và FAIL. Không công bố PASS khi danh sách rỗng, thiếu assertion hoặc có case bị bỏ qua.

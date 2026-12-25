@@ -5,8 +5,11 @@
 	"description": "QE wrapper around Microsoft Playwright Agent CLI. Provides QE-specific CSV parser, TOML reporter, and skill orchestration. Does NOT re-implement daemon, snapshot, or cmd client — those are provided by @playwright/cli.",
 	"type": "module",
 	"scripts": {
-		"smoke": "tsx src/smoke.ts",
-		"parse-csv": "tsx -e 'import(\"./src/csv-parser.js\").then(m => m.parseTestCasesCsv(process.argv[1])).then(r => console.log(JSON.stringify(r,null,2)))'"
+		"smoke": "node --import tsx src/smoke.ts",
+		"test": "node --import tsx --test src/csv.test.ts ../tests/istqb.test.mjs ../tests/interop.test.mjs",
+		"typecheck": "tsc --noEmit",
+		"audit:csv": "node --import tsx src/audit-csv.ts",
+		"parse-csv": "node --import tsx src/parse-csv.ts"
 	},
 	"dependencies": {
 		"@playwright/cli": "^0.1.13",

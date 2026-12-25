@@ -1,33 +1,13 @@
 ---
-description: Generate API tests from Swagger specification.
-skills:
-  - execute_tc_for_block_wb
+description: Thiết kế test từ Swagger hoặc OpenAPI, sinh script khi được yêu cầu.
 ---
 
-> **BẮT BUỘC (MANDATORY SKILL):** Bạn PHẢI nạp và đọc kỹ nội dung của skill **`execute-tc-for-block-wb`** (tại `.agent/skills/execute_tc_for_block_wb/SKILL.md`) trước khi bắt đầu thực hiện tác vụ này.
+Đọc [hướng dẫn istqb-td-tc](../skills/istqb-td-tc/SKILL.md) trước khi xử lý.
 
-Generate API test cases and automation tests from Swagger.
+Ghi phiên bản hợp đồng, method, path và operationId. Lập TD theo trường bắt buộc, kiểu, biên, enum, điều kiện liên trường và quyền truy cập đã mô tả. Phân biệt thiếu trường, null, chuỗi rỗng. Đưa quy tắc chưa rõ vào danh sách câu hỏi.
 
-Steps:
+Sinh TC có request giả lập, status và kết quả nghiệp vụ cụ thể. Đối chiếu dữ liệu sau lệnh ghi khi có căn cứ. Tránh đặt SLA, mã lỗi hoặc tác dụng phụ ngoài tài liệu.
 
-1. Analyze the Swagger or OpenAPI specification.
-2. Identify available endpoints.
-3. Generate API test scenarios.
-4. Generate REST Assured automation tests.
+Chỉ khi được yêu cầu code, dùng framework và client đã có trong dự án. Đọc hướng dẫn API tương ứng trong docs/qe từ thư mục gốc. Gắn ID case vào script. Không kích hoạt luồng chạy Web Builder cho API.
 
-Validate:
-
-- HTTP status code
-- response body
-- error scenarios
-- edge cases
-
-Framework:
-
-Java  
-REST Assured
-
-Output:
-
-- API test cases
-- REST Assured automation tests
+Ghi kết quả ở thư mục mới do người dùng chọn hoặc trong `../test_cases/<module>/<version>/` tính từ thư mục làm việc. Không ghi đè bộ case cũ. Nếu chỉ có chat, trả bảng tương đương.

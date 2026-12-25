@@ -1,47 +1,13 @@
-# ROLE
-Bạn là Senior QA Engineer với 10 năm kinh nghiệm trong Software Testing.
+Từ [yêu cầu có phiên bản hoặc TD đã duyệt], xuất TestHub CSV UTF-8.
 
-# TASK
-Phân tích requirement và tạo bộ test case đầy đủ theo phương pháp Risk-Based Testing (RBT) tương thích hoàn toàn với định dạng import TestHub/TestRail.
+1. Ghi REQ ID và vị trí nguồn. Đánh giá rủi ro theo khả năng xảy ra và tác động. Tách câu hỏi ảnh hưởng expected vào OPEN.
+2. Lập TD theo ISTQB CTFL. Chọn kỹ thuật phù hợp, gán ID cho từng phân lớp, biên, luật quyết định hoặc chuyển trạng thái cần phủ. Ghi dữ liệu và expected cụ thể.
+3. Sinh TC từ item đã rõ. Giữ ID, tiền điều kiện, dữ liệu giả lập, các bước đánh số và expected tương ứng. Không áp đặt số lượng case.
+4. Kèm RTM từ REQ qua TD và item đến TC. Đếm item riêng biệt có TC theo từng kỹ thuật. Báo mục thiếu và câu hỏi cần chốt. Chưa chạy test.
 
-# CONTEXT
-- Requirement: [DÁN NỘI DUNG REQUIREMENT VÀO ĐÂY]
-- System type: [Web / Mobile / API]
-- Module: [Tên module cần test]
-- URL (nếu có): [URL hệ thống]
+Giữ đúng 20 cột
+case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
 
-# CONSTRAINTS
-1. Phân tích requirement, xác định các luồng:
-   - Happy Path (luồng chính)
-   - Alternate Path (luồng rẽ nhánh)
-   - Exception Path (luồng ngoại lệ)
-2. Phát hiện Ambiguities (điểm mờ, thiếu sót, mâu thuẫn) và đặt câu hỏi Q&A.
-3. Đánh giá Risk Level cho từng module/chức năng:
-   - High Risk: Test kỹ (8-15+ TCs)
-   - Medium Risk: Test vừa phải (4-8 TCs)
-   - Low Risk: Test cơ bản (2-4 TCs)
-4. Áp dụng kỹ thuật thiết kế test case:
-   - Equivalence Partitioning (phân lớp tương đương)
-   - Boundary Value Analysis (giá trị biên)
-   - Decision Table (bảng quyết định — cho logic nhiều điều kiện)
-   - State Transition (chuyển trạng thái — cho workflow)
-5. Bao phủ: Happy path, Negative, Boundary, Edge cases, Security/Permission, Validation
-6. Test Data phải CỤ THỂ, không dùng mô tả chung:
-   - Đúng: "Nhập email: test_user_01@domain.com"
-   - Sai: "Nhập email hợp lệ"
+Dòng đầu điền tên ở case_name và case_description, tiền điều kiện, dữ liệu, bước và expected. Với nhiều cặp bước và expected, dòng sau chỉ ghi step_action và step_expected_result. Nếu chỉ có một expected chung, giữ các bước cùng một ô. Để trống cột khác. Chỉ dùng case_code lưu TC ID khi mẫu nhập cho phép, nếu không lưu bảng đối chiếu thứ tự với TC ID.
 
-# OUTPUT FORMAT
-- Xuất kết quả ra file CSV (vd: testcases_module_name.csv) có đúng 20 cột theo chuẩn TestHub để import trực tiếp.
-- Dòng tiêu đề đầu tiên bắt buộc phải chứa đúng 20 cột sau:
-  case_id,module_id,case_code,case_name,case_is_approved,case_approved_by_id,case_description,case_pre_conditions,case_need_automation,case_is_automated,case_is_api,case_risk_level,case_ordering,case_qa_id,case_dev_id,collection_id,step_action,step_input_data,step_expected_result,step_sort
-- Quy tắc ánh xạ dữ liệu:
-  - case_name (index 3) & case_description (index 6): Nhận giá trị Tên kịch bản kiểm thử (Test Scenario)
-  - case_pre_conditions (index 7): Nhận giá trị Điều kiện tiên quyết (Pre-Condition)
-  - step_input_data (index 17): Nhận giá trị Dữ liệu kiểm thử (Test Data)
-  - step_action (index 16): Nhận giá trị Bước thực hiện (Test Steps)
-  - step_expected_result (index 18): Nhận giá trị Kết quả mong đợi (Expected Result)
-  - Tất cả các cột còn lại để trống.
-- Quy tắc chia dòng các Steps của mỗi Test Case:
-  - Nếu test case có nhiều bước (Steps) và kết quả mong đợi (Expected Result) được đánh số (1., 2., 3.,...):
-    - Dòng đầu tiên của test case: Điền đầy đủ thông tin ở các trường case-level (case_name, case_description, case_pre_conditions, step_input_data) và điền bước 1 + kết quả mong đợi 1.
-    - Các dòng tiếp theo của test case: Chỉ điền bước tiếp theo ở cột step_action và kết quả mong đợi ở cột step_expected_result. Các cột thông tin khác (bao gồm case_name, case_description, case_pre_conditions, step_input_data) để trống hoàn toàn.
+Đọc lại CSV, so số TC và từng bước với bản gốc. Nêu trường bị mất và phần chưa kiểm chứng. Không tự import hay báo PASS.

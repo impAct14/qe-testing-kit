@@ -1,31 +1,21 @@
-# Bước 6: Chuẩn hóa Format (Template Mapping)
+# 06. Xuất file và kiểm tra liên kết
 
+Dùng [định dạng trao đổi](../../../.agents/skills/istqb-td-tc/references/format.md). Xuất vào thư mục mới. Giữ file JSON, TD và RTM cạnh bản CSV. So tập TC ID hai chiều trước và sau chuyển đổi. Đếm item riêng biệt theo kỹ thuật. Ghi rõ phần chưa được chạy.
 
----
+## Bàn giao
 
-## Mục đích
+TD, TC, RTM, báo cáo mức liên kết và danh sách câu hỏi. Nếu chỉ có TD, không tự tạo TC để lấp đầy báo cáo.
 
-Đóng gói toàn bộ Test Cases đã sinh ở Bước 5 sang bảng Markdown chuẩn, sẵn sàng copy sang **Excel**, **Google Sheets**, hoặc import thẳng lên **TestRail**.
+[Prompt cho bước này](prompt.txt) · [Quay lại sáu bước](../README.md)
 
-## Cách sử dụng
+## Chuyển TC 9 cột sang TestHub
 
-1. Gửi file `prompt.txt` sau khi đã review test cases ở Bước 5.
-2. AI sẽ xuất bảng Markdown với format:
-   ```
-   | TC ID | Module | Risk Level | Test Title | Pre-Condition | Test Steps | Expected Result | Priority | Test Data |
-   ```
-3. Copy kết quả bảng → paste vào công cụ quản lý test.
+Chạy từ gốc repo sau khi xuất bản mẫu trong README. Tạo file mới để giữ nguyên đầu vào.
 
-## Quy tắc TC ID
+```bash
+node .agent/skills/convert_testcase_format/scripts/convert.js out/coupon/tc.csv out/coupon/testhub.csv --keep-id
+```
 
-Format mặc định: `[DỰ_ÁN]_[MODULE]_TC_[SỐ]`
+Dùng `--keep-id` nếu hệ thống nhận mã ngoài ở `case_code`. Bỏ cờ để trống mã theo mẫu nhập cũ. Khi đó lưu bảng đối chiếu thứ tự case với mã gốc trước khi import. Các trường module, risk, priority của file 9 cột không tự chuyển sang ID nội bộ của hệ thống. Đối chiếu mẫu import tại nơi sử dụng.
 
-Ví dụ: `CRM_CUST_TC_001`, `CRM_LOGIN_TC_001`
-
-Nếu dự án có quy ước ID riêng, thay đổi trong phần `[Tùy chỉnh]` của prompt.txt.
-
-## Xử lý khi quá dài
-
-Nếu tổng số Test Cases > 30, AI sẽ tự chia thành **Part 1, Part 2...** và hỏi bạn trước khi tiếp tục. Đảm bảo:
-- Không bỏ sót TC nào giữa các phần
-- Số thứ tự TC ID liên tục giữa các phần
+[Quy tắc ánh xạ](../../../.agent/skills/convert_testcase_format/SKILL.md) áp dụng cho phiên bản 20 cột này. Kiểm tra bằng cách đọc lại CSV trước khi import.

@@ -99,6 +99,9 @@ export function buildActionLogFileName(
 }
 
 export function writeReport(report: Report, outputDir: string): string {
+  if (!report.test_cases.length || report.status !== rollupStatus(report.test_cases)) {
+    throw new Error("Báo cáo rỗng hoặc trạng thái không khớp với kết quả test case")
+  }
   fs.mkdirSync(outputDir, { recursive: true });
   const ts = new Date(report.timestamp);
   const file = path.join(outputDir, buildFileName(report.block_name, ts));
@@ -166,9 +169,5 @@ export function buildTimestamp(): string {
 }
 
 export function rollupStatus(tcs: TestCaseResult[]): "PASS" | "FAIL" {
-  return tcs.every((t) => t.result === "PASS") ? "PASS" : "FAIL";
+  return tcs.length > 0 && tcs.every((t) => t.result === "PASS") ? "PASS" : "FAIL";
 }
-
-
-
-

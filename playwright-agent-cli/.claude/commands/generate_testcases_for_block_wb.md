@@ -4,21 +4,25 @@ skills:
   - generate-test-cases-for-block-wb
 ---
 
-> **BẮT BUỘC (MANDATORY SKILL):** Bạn PHẢI nạp và đọc kỹ nội dung của skill **`generate-test-cases-for-block-wb`** (tại `.agent/skills/generate-test-cases-for-block-wb/SKILL.md`) trước khi bắt đầu thực hiện tác vụ này.
+> **BẮT BUỘC (MANDATORY SKILL):** Bạn PHẢI nạp và đọc kỹ nội dung của skill **`generate-test-cases-for-block-wb`** (tại [hướng dẫn Web Builder](../skills/generate-test-cases-for-block-wb/SKILL.md)) trước khi bắt đầu thực hiện tác vụ này.
 
 # Workflow: Sinh Test Cases cho Web Builder Block từ Source Code
 
 Workflow này sử dụng skill `generate-test-cases-for-block-wb` để báo cho AI biết cách đọc mã code của các khối Web Builder (ví dụ: `BreadCrumb.tsx`) và sinh ra bộ test cases RBT có bao hàm các luồng config content, design, rules. 
 
 > [!NOTE]
-> Workflow này dành cho bot Antigravity khi dùng qua lệnh (slash command). 
+> Workflow này dành cho agent khi dùng qua lệnh (slash command).
 > Nếu khách hàng/QA/QC muốn dùng ChatGPT/Claude để tự làm bằng tay thì họ có thể sử dụng Prompt tại thư mục `prompt_templates/prompt_13_generate_testcases_for_block_wb.txt`.
+
+## Căn cứ kiểm thử
+
+Dùng [hướng dẫn thiết kế](../skills/istqb-td-tc/SKILL.md) để ghi ID nguồn, TD và liên kết TC. Đánh dấu khác biệt giữa code và yêu cầu, giữ OPEN khi chưa xác nhận expected.
 
 ## ⚠️ Nguyên tắc thực thi
 
 - **Đọc toàn bộ file**: Bắt buộc đọc file gốc (Block file) và các resources (import utils/hooks/constants/types) quan trọng của nó nếu có rẽ nhánh logic phức tạp.
 - **Tuân thủ Format Markdown**: Các test case phải xuất đúng chuẩn Bảng 9 cột của QAs (TC ID, Module, Risk Level, Test Title, Pre-Condition, Test Steps, Expected Result, Priority, Test Data), có kèm theo Bảng tóm tắt Risk Assessment.
-- **Lưu file test.md**: Toàn bộ nội dung xuất test cases sẽ lưu vào `/home/ocg/sbase-ai/qe-testing-kit/test_cases/sc_test_cases_[tên_block].md` (với prefix `sc_` đại diện cho Source Code).
+- **Lưu file test.md**: Toàn bộ nội dung xuất test cases sẽ lưu vào `../test_cases/sc_test_cases_[tên_block].md` (với prefix `sc_` đại diện cho Source Code).
 
 ## Các bước thực hiện
 
@@ -43,5 +47,5 @@ Quy trình chi tiết:
 2. Các step phải ghi rõ cụ thể ("Bật toggle Hide Homepage") dựa trên mã code thật. Không mơ hồ.
 
 ### Bước 5: Lưu kết quả
-1. Gọi tool lưu file `.md` vào `/home/ocg/sbase-ai/qe-testing-kit/test_cases/`.
+1. Gọi tool lưu file `.md` vào `../test_cases/`.
 2. Trình bày tổng thể thành quả cho User.

@@ -11,8 +11,7 @@ export default defineConfig({
   use: {
     actionTimeout: 30000,
     navigationTimeout: 60000,
-    trace: 'on-first-retry',
-    viewport: { width: 1920, height: 1080 },
+    trace: 'retain-on-failure',
     headless: true,
   },
   fullyParallel: false,
@@ -24,7 +23,7 @@ export default defineConfig({
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      use: { ...devices['Desktop Chrome'], viewport: { width: 1920, height: 1080 } },
     },
   ],
 });

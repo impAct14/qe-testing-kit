@@ -1,19 +1,7 @@
-/generate_testcases_from_requirements
+/generate_td_tc_istqb
+Chế độ TD + TC cho [module, vai trò và phiên bản] theo [tài liệu].
 
-# CONTEXT
-- System type: [Web / Mobile / API]
-- Module: [Tên module cần test]
-- URL (nếu có): [URL hệ thống]
-- Requirement: [DÁN NỘI DUNG REQUIREMENT VÀO ĐÂY / UPLOAD FILE]
-
-# MODE
-# [Chọn 1 trong 2 modes]
-# - QUICK: Sinh test cases nhanh (mặc định nếu không chỉ định)
-# - FULL RBT: Quy trình 6 bước đầy đủ → thay bằng /generate_manual_testcases_rbt
-
-# OUTPUT FORMAT
-# [Chọn 1 trong các format: CSV / Excel (.xlsx) / TXT / Markdown (.md)]
-- Xuất kết quả ra file CSV. (vd: testcases_module_name.csv)
-- Các cột bắt buộc:
-  TC ID, Module, Test Scenario, Pre-Condition, Test Steps, Test Data, Expected Result, Priority
-- Quy tắc TC ID: [DỰ_ÁN]_[MODULE]_TC_[SỐ] (Ví dụ: CRM_LOGIN_TC_001)
+1. Ghi REQ ID và vị trí nguồn. Đánh giá rủi ro theo khả năng xảy ra và tác động. Tách câu hỏi ảnh hưởng expected vào OPEN.
+2. Lập TD theo ISTQB CTFL. Chọn kỹ thuật phù hợp, gán ID cho từng phân lớp, biên, luật quyết định hoặc chuyển trạng thái cần phủ. Ghi dữ liệu và expected cụ thể.
+3. Sinh TC từ item đã rõ. Giữ ID, tiền điều kiện, dữ liệu giả lập, các bước đánh số và expected tương ứng. Không áp đặt số lượng case.
+4. Kèm RTM từ REQ qua TD và item đến TC. Đếm item riêng biệt có TC theo từng kỹ thuật. Báo mục thiếu và câu hỏi cần chốt. Chưa chạy test.

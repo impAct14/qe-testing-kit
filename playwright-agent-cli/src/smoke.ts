@@ -1,3 +1,4 @@
+import { tmpdir } from "node:os";
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -10,14 +11,6 @@ function fail(reason: string): never {
 }
 
 async function main() {
-  // Load .env — required to be present (even if keys are empty for offline smoke)
-  const envPath = path.resolve(__dirname, "../.env");
-  if (!fs.existsSync(envPath)) {
-    fail(`.env not found at ${envPath}. Copy .env.example → .env first.`);
-  }
-  const { default: dotenv } = await import("dotenv");
-  dotenv.config({ path: envPath });
-
   // Step 1: CSV parser smoke
   const { parseTestCasesCsv } = await import("./csv-parser.js");
   const csvPath = path.resolve(__dirname, "../../test_cases/testcases_block_divider.csv");
@@ -49,8 +42,8 @@ async function main() {
     ],
   };
 
-  const ts = Date.now();
-  const tmpDir = `/tmp/smoke_${ts}`;
+  const tmpDir = fs.mkdtempSync(path.join(tmpdir(), "qe-smoke-"));
+  process.on("exit", () => fs.rmSync(tmpDir, { recursive: true, force: true }));
   let outFile: string;
   try {
     outFile = writeReport(fakeReport, tmpDir);

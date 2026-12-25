@@ -4,6 +4,7 @@
 
 | Khi cần | Đọc |
 |---|---|
+| Phân tích nguồn, sinh hoặc review TD, TC và RTM | [Thiết kế theo ISTQB](../../.agents/skills/istqb-td-tc/SKILL.md) |
 | Chọn case, chạy trước và sau khi sửa, bàn giao | [Quy trình theo từng case](WORKFLOW.md) |
 | Phân biệt lỗi ứng dụng, script, dữ liệu và môi trường | [Chẩn đoán lỗi](DEBUGGING.md) |
 | Bảo trì UI hoặc API bằng TypeScript | [Playwright](PLAYWRIGHT.md) |
