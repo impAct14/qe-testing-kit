@@ -1,0 +1,316 @@
+{
+  "module": "Mã giảm giá",
+  "basis": "Hợp đồng giả lập Coupon v1, dữ liệu cô lập cho mỗi case",
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "source": "v1 §1 — POST /preview",
+      "text": "qty là số nguyên. Ngoài [1,10] trả 422 QTY trước mọi kiểm tra khác. Trong khoảng này, áp dụng §2."
+    },
+    {
+      "id": "REQ-02",
+      "source": "v1 §2 — POST /preview",
+      "text": "Với qty hợp lệ, trả HTTP 200. Nếu active=false thì reason=EXPIRED. Nếu active=true và member=false thì reason=MEMBER_ONLY. Còn lại reason=OK. eligible=true chỉ khi reason=OK. Preview không thay đổi trạng thái mã."
+    },
+    {
+      "id": "REQ-03",
+      "source": "v1 §3 — POST /holds/{id}/release",
+      "text": "Từ HELD, lệnh release trả 200 và chuyển sang RELEASED. Từ RELEASED, lệnh này trả 409 ALREADY_RELEASED và giữ nguyên trạng thái. GET /holds/{id} trả 200 kèm trạng thái hiện tại."
+    }
+  ],
+  "designs": [
+    {
+      "id": "TD-01",
+      "requirement": "REQ-01",
+      "condition": "Phân loại qty với mã còn hạn và khách là thành viên.",
+      "technique": "EP",
+      "risk": "High",
+      "rationale": "Kiểm tra mỗi phân lớp vì lỗi xác thực có thể cho phép giảm giá sai ở mọi giao dịch.",
+      "items": [
+        {
+          "id": "EP-LOW",
+          "focus": "qty < 1",
+          "expected": "422 QTY"
+        },
+        {
+          "id": "EP-IN",
+          "focus": "1 ≤ qty ≤ 10",
+          "expected": "200, eligible=true, reason=OK"
+        },
+        {
+          "id": "EP-HIGH",
+          "focus": "qty > 10",
+          "expected": "422 QTY"
+        }
+      ]
+    },
+    {
+      "id": "TD-02",
+      "requirement": "REQ-01",
+      "condition": "Kiểm tra hai phía biên nguyên với active=true và member=true.",
+      "technique": "BVA2",
+      "risk": "High",
+      "rationale": "Sai toán tử so sánh sẽ từ chối đơn hợp lệ hoặc chấp nhận số lượng không hợp lệ.",
+      "items": [
+        {
+          "id": "B-0",
+          "focus": "qty=0",
+          "expected": "422 QTY"
+        },
+        {
+          "id": "B-1",
+          "focus": "qty=1",
+          "expected": "200, eligible=true, reason=OK"
+        },
+        {
+          "id": "B-10",
+          "focus": "qty=10",
+          "expected": "200, eligible=true, reason=OK"
+        },
+        {
+          "id": "B-11",
+          "focus": "qty=11",
+          "expected": "422 QTY"
+        }
+      ]
+    },
+    {
+      "id": "TD-03",
+      "requirement": "REQ-02",
+      "condition": "Kiểm tra 4 tổ hợp khả thi khi qty hợp lệ, kể cả hai điều kiện sai đồng thời.",
+      "technique": "DT",
+      "risk": "High",
+      "rationale": "Rule chồng lấn có thể làm khách không đủ điều kiện vẫn nhận ưu đãi.",
+      "items": [
+        {
+          "id": "D-TT",
+          "focus": "active=true, member=true",
+          "expected": "200, eligible=true, reason=OK"
+        },
+        {
+          "id": "D-TF",
+          "focus": "active=true, member=false",
+          "expected": "200, eligible=false, reason=MEMBER_ONLY"
+        },
+        {
+          "id": "D-FT",
+          "focus": "active=false, member=true",
+          "expected": "200, eligible=false, reason=EXPIRED"
+        },
+        {
+          "id": "D-FF",
+          "focus": "active=false, member=false",
+          "expected": "200, eligible=false, reason=EXPIRED"
+        }
+      ]
+    },
+    {
+      "id": "TD-04",
+      "requirement": "REQ-03",
+      "condition": "Kiểm tra mọi chuyển trạng thái của sự kiện release trong mô hình hai trạng thái.",
+      "technique": "STATE",
+      "risk": "Medium",
+      "rationale": "Người dùng có thể gửi lại lệnh sau khi mất kết nối. Cần kiểm tra cả trạng thái lưu.",
+      "items": [
+        {
+          "id": "S-HELD",
+          "focus": "HELD + release",
+          "expected": "200, RELEASED"
+        },
+        {
+          "id": "S-RELEASED",
+          "focus": "RELEASED + release",
+          "expected": "409 ALREADY_RELEASED, vẫn RELEASED"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "TC-01",
+      "items": [
+        "EP-LOW",
+        "B-0"
+      ],
+      "scenario": "Kiểm tra qty=0, mã còn hạn, khách là thành viên",
+      "precondition": "Fixture C01 có active=true. Phiên U01 có member=true. Đã ghi nhận trạng thái ban đầu của C01.",
+      "data": "{\"code\":\"C01\",\"qty\":0}",
+      "steps": [
+        {
+          "action": "Gửi POST /preview bằng phiên U01 với body trong Test Data.",
+          "expected": "HTTP 422 QTY."
+        },
+        {
+          "action": "Đọc lại trạng thái C01 trong fixture.",
+          "expected": "Trạng thái C01 giống trước khi gọi preview."
+        }
+      ],
+      "priority": "High"
+    },
+    {
+      "id": "TC-02",
+      "items": [
+        "EP-IN",
+        "B-1",
+        "D-TT"
+      ],
+      "scenario": "Kiểm tra qty=1, mã còn hạn, khách là thành viên",
+      "precondition": "Fixture C01 có active=true. Phiên U01 có member=true. Đã ghi nhận trạng thái ban đầu của C01.",
+      "data": "{\"code\":\"C01\",\"qty\":1}",
+      "steps": [
+        {
+          "action": "Gửi POST /preview bằng phiên U01 với body trong Test Data.",
+          "expected": "HTTP 200, eligible=true, reason=OK."
+        },
+        {
+          "action": "Đọc lại trạng thái C01 trong fixture.",
+          "expected": "Trạng thái C01 giống trước khi gọi preview."
+        }
+      ],
+      "priority": "High"
+    },
+    {
+      "id": "TC-03",
+      "items": [
+        "EP-IN",
+        "B-10",
+        "D-TT"
+      ],
+      "scenario": "Kiểm tra qty=10, mã còn hạn, khách là thành viên",
+      "precondition": "Fixture C01 có active=true. Phiên U01 có member=true. Đã ghi nhận trạng thái ban đầu của C01.",
+      "data": "{\"code\":\"C01\",\"qty\":10}",
+      "steps": [
+        {
+          "action": "Gửi POST /preview bằng phiên U01 với body trong Test Data.",
+          "expected": "HTTP 200, eligible=true, reason=OK."
+        },
+        {
+          "action": "Đọc lại trạng thái C01 trong fixture.",
+          "expected": "Trạng thái C01 giống trước khi gọi preview."
+        }
+      ],
+      "priority": "High"
+    },
+    {
+      "id": "TC-04",
+      "items": [
+        "EP-HIGH",
+        "B-11"
+      ],
+      "scenario": "Kiểm tra qty=11, mã còn hạn, khách là thành viên",
+      "precondition": "Fixture C01 có active=true. Phiên U01 có member=true. Đã ghi nhận trạng thái ban đầu của C01.",
+      "data": "{\"code\":\"C01\",\"qty\":11}",
+      "steps": [
+        {
+          "action": "Gửi POST /preview bằng phiên U01 với body trong Test Data.",
+          "expected": "HTTP 422 QTY."
+        },
+        {
+          "action": "Đọc lại trạng thái C01 trong fixture.",
+          "expected": "Trạng thái C01 giống trước khi gọi preview."
+        }
+      ],
+      "priority": "High"
+    },
+    {
+      "id": "TC-05",
+      "items": [
+        "D-TF"
+      ],
+      "scenario": "Kiểm tra qty=5, mã còn hạn, khách vãng lai",
+      "precondition": "Fixture C01 có active=true. Phiên U01 có member=false. Đã ghi nhận trạng thái ban đầu của C01.",
+      "data": "{\"code\":\"C01\",\"qty\":5}",
+      "steps": [
+        {
+          "action": "Gửi POST /preview bằng phiên U01 với body trong Test Data.",
+          "expected": "HTTP 200, eligible=false, reason=MEMBER_ONLY."
+        },
+        {
+          "action": "Đọc lại trạng thái C01 trong fixture.",
+          "expected": "Trạng thái C01 giống trước khi gọi preview."
+        }
+      ],
+      "priority": "High"
+    },
+    {
+      "id": "TC-06",
+      "items": [
+        "D-FT"
+      ],
+      "scenario": "Kiểm tra qty=5, mã hết hạn, khách là thành viên",
+      "precondition": "Fixture C01 có active=false. Phiên U01 có member=true. Đã ghi nhận trạng thái ban đầu của C01.",
+      "data": "{\"code\":\"C01\",\"qty\":5}",
+      "steps": [
+        {
+          "action": "Gửi POST /preview bằng phiên U01 với body trong Test Data.",
+          "expected": "HTTP 200, eligible=false, reason=EXPIRED."
+        },
+        {
+          "action": "Đọc lại trạng thái C01 trong fixture.",
+          "expected": "Trạng thái C01 giống trước khi gọi preview."
+        }
+      ],
+      "priority": "High"
+    },
+    {
+      "id": "TC-07",
+      "items": [
+        "D-FF"
+      ],
+      "scenario": "Kiểm tra qty=5, mã hết hạn, khách vãng lai",
+      "precondition": "Fixture C01 có active=false. Phiên U01 có member=false. Đã ghi nhận trạng thái ban đầu của C01.",
+      "data": "{\"code\":\"C01\",\"qty\":5}",
+      "steps": [
+        {
+          "action": "Gửi POST /preview bằng phiên U01 với body trong Test Data.",
+          "expected": "HTTP 200, eligible=false, reason=EXPIRED."
+        },
+        {
+          "action": "Đọc lại trạng thái C01 trong fixture.",
+          "expected": "Trạng thái C01 giống trước khi gọi preview."
+        }
+      ],
+      "priority": "High"
+    },
+    {
+      "id": "TC-08",
+      "items": [
+        "S-HELD"
+      ],
+      "scenario": "Giải phóng mã khi trạng thái là HELD",
+      "precondition": "Đã tạo bản ghi H01 riêng ở trạng thái HELD.",
+      "data": "id=H01",
+      "steps": [
+        {
+          "action": "Gửi POST /holds/H01/release.",
+          "expected": "HTTP 200."
+        },
+        {
+          "action": "Gửi GET /holds/H01.",
+          "expected": "HTTP 200, state=RELEASED."
+        }
+      ],
+      "priority": "Medium"
+    },
+    {
+      "id": "TC-09",
+      "items": [
+        "S-RELEASED"
+      ],
+      "scenario": "Giải phóng mã khi trạng thái là RELEASED",
+      "precondition": "Đã tạo bản ghi H01 riêng ở trạng thái RELEASED.",
+      "data": "id=H01",
+      "steps": [
+        {
+          "action": "Gửi POST /holds/H01/release.",
+          "expected": "HTTP 409, mã ALREADY_RELEASED."
+        },
+        {
+          "action": "Gửi GET /holds/H01.",
+          "expected": "HTTP 200, state=RELEASED."
+        }
+      ],
+      "priority": "Medium"
+    }
+  ]
+}

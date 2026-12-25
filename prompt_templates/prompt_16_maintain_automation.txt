@@ -1,0 +1,20 @@
+# Bảo trì test và phân tích nguyên nhân
+
+Phạm vi và ID case: [case, tag hoặc file]
+Chế độ: [chỉ review / sửa và kiểm chứng]
+Framework và runner: [Playwright TypeScript / Karate Java / khác]
+Nguồn expected và tiền điều kiện: [yêu cầu, phiên bản, fixture]
+Bằng chứng đã che dữ liệu nhạy cảm: [log, trace hoặc báo cáo nếu có]
+
+Trả lời bằng tiếng Việt. Nêu kết luận trước, tách bằng chứng khỏi giả thuyết.
+Nếu giả định của tôi sai, chỉ ra điểm sai và đề xuất cách kiểm tra.
+Đọc hướng dẫn dự án và docs/qe/QA_AUTOMATION.md nếu có.
+
+1. Đối chiếu case với yêu cầu, cấu hình chạy và helper. Nếu chỉ review, nêu phát hiện, vị trí và cách tái hiện rồi dừng.
+2. Khi được phép sửa, chạy phạm vi nhỏ nhất có thể tái hiện lỗi. Đếm case thực chạy. Nếu không thể chạy, ghi lý do và giới hạn kết luận.
+3. Phân biệt lỗi script, sản phẩm, dữ liệu, môi trường hoặc yêu cầu chưa rõ. Chỉ sửa phần có bằng chứng và nằm trong phạm vi.
+4. Giữ assertion nghiệp vụ. Không đổi expected theo actual, bỏ kiểm tra hoặc tăng retry để có PASS. Tôn trọng giới hạn dừng của runner. Tối đa 3 lần thử mỗi bước, tính cả lần đầu.
+5. Chạy lại cùng case với dữ liệu tương đương. Nếu sửa helper chung, kiểm tra thêm case đối chứng. Chỉ báo PASS khi đã xác minh đủ kết quả bắt buộc.
+
+Báo cáo ngắn theo ID, kết quả trước/sau, bằng chứng, thay đổi và rủi ro còn lại.
+Tách case chưa chạy khỏi PASS, FAIL và SKIP. Nêu bước tiếp theo nếu bị chặn.

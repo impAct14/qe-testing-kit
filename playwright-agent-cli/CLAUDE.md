@@ -2,30 +2,16 @@
 
 Đây là **CLI path** của QE testing kit. Folder isolation: KHÔNG cross-reference root `qe-testing-kit/.agent/` (đó là AG path).
 
-## Working scope
+Nếu chưa nạp từ thư mục gốc, đọc [quy tắc QA dùng chung](../docs/qe/QA_AUTOMATION.md). Khi chạy CSV, giữ nguyên giới hạn dừng, phân loại A/B/C và mẫu báo cáo của CLI. Sau HARD STOP, chỉ phân tích sâu ở lượt retro.
 
-- **SKILLs**: `.claude/skills/` — single source of truth cho mọi AI agent (Claude Code, Antigravity, Cursor, etc.). 15 QE SKILL + 1 MS `playwright-cli` skill từ `install --skills`.
+## Phạm vi
 
-  **Working mode 2026-05-25+**: `.agent/` bridge folder DELETED. `.claude/` là single source cho AI agent (Claude Code, AG, Cursor, etc.). KHÔNG còn cần sync 2 folders. Tracked previously trong TD-9 (now closed) — xem [docs/project/active-work-tracker.md](docs/project/active-work-tracker.md).
+- [Thiết kế TD và TC](.claude/skills/istqb-td-tc/SKILL.md) cho API và UI. Chỉ chạy trình duyệt khi đã được giao thực thi.
+- [README](README.md) ghi cách kiểm tra offline, đọc CSV và phân giải ID. Kiểm tra parser trước bước đăng nhập.
+- Dùng `.claude/skills/`, `.claude/commands/` và `.claude/docs/rules/` tại đây cho Web Builder. Code hỗ trợ nằm trong `src/`. Dữ liệu phiên gồm `logs/`, `reports/` và `.cache/` phải được bảo vệ.
+- Ghi nhận công việc theo [tracker](docs/project/active-work-tracker.md) sau khi đối chiếu bằng chứng hiện tại. Không coi trạng thái pilot cũ là kết quả của bản đang chạy.
 
-- **Slash commands / Workflows**: `.claude/commands/` (20 file, gen-_ + execute*test*_).
-- **Rules reference**: `.claude/docs/rules/` (automation, figma_comparison, locator_strategy, playwright_rules) — đọc khi liên quan
-- **Source**: `src/` (csv-parser, toml-reporter, smoke)
-- **Reports**: `reports/` (TOML output, committed) + `reports/archive/` (legacy pattern preserved)
-- **Docs** (committed knowledge): `docs/`
-  - `docs/specs/` — log/action-log/toml/manual-verify/app-bug format specs
-  - `docs/design/` — agent-team, block-identification, skill-mapping, workflow-drift
-  - `docs/reference/` — ms-skills-inventory, testid-audit, wb-ui-map (future)
-  - `docs/project/` — goal, report, session-handover, curated-tc-list, RETRO, STILL-OPEN, retro-summary
-  - `docs/app-bugs/` — BUG-NNN\_\*.md (Google Sheet companion)
-  - `docs/fix-proposals/` — applied SKILL fix proposals history
-  - `docs/archive/` — deprecated docs + legacy-logs/
-- **Logs** (GITIGNORED runtime): `logs/`
-  - `logs/action-logs/` — per-TC audit + screenshots/dom/console/processed/archive subfolders
-  - `logs/aggregates/` — retro analysis output
-- **Cache**: `.cache/` (auth.json, gitignored)
-
-## Tool — Microsoft Playwright Agent CLI v0.1.13
+## Microsoft Playwright Agent CLI
 
 Repo: https://github.com/microsoft/playwright-cli  
 Docs: https://playwright.dev/agent-cli/introduction
@@ -94,7 +80,7 @@ playwright-cli close                 # stop daemon
 - Bug workaround → [docs/project/RETRO.md](docs/project/RETRO.md)
 - Skill drift → [docs/design/workflow-drift-report.md](docs/design/workflow-drift-report.md)
 - Block identification → [docs/design/block-identification.md](docs/design/block-identification.md)
-- App bug registry → [docs/app-bugs/](docs/app-bugs/) (uses Google Sheet for tracking, not JIRA)
+- Mẫu lỗi ứng dụng → [docs/specs/app-bug-template.md](docs/specs/app-bug-template.md)
 - Format specs → [docs/specs/](docs/specs/)
-- Per-run audit trail → [logs/action-logs/](logs/action-logs/) (gitignored runtime; AI reads from disk)
+- Per-run audit trail → `logs/action-logs/` (gitignored runtime; AI reads from disk)
 - Retro skill (failure + selector analysis 3-phase) → [.claude/commands/retro-skill-improve.md](.claude/commands/retro-skill-improve.md). Trigger sau pilot run hoặc batch.

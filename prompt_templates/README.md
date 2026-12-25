@@ -1,35 +1,26 @@
-# Prompt Templates — Hướng Dẫn Sử Dụng
+# Chọn prompt theo công việc
 
-Thư mục này chứa các **prompt mẫu** dùng nhanh cho từng tác vụ QA cụ thể.
-Khác với `plan/` (quy trình 6 bước), các prompt ở đây là **1 lần dùng**, copy → paste → gửi.
+Bắt đầu bằng [prompt 17](prompt_17_generate_td_tc_istqb.txt) khi cần thiết kế test từ tài liệu. Dán vào AI chỉ hỗ trợ chat, điền phạm vi và đính kèm tài liệu đã loại thông tin nhạy cảm. Với repo đầy đủ, xem [quy trình TD và TC](../.agents/skills/istqb-td-tc/SKILL.md).
 
----
+| Số | Nhiệm vụ |
+|---|---|
+| 01 | [Phân tích yêu cầu từ website](prompt_01_generate_requirements.txt) |
+| 02 | [Sinh nhanh TD và TC](prompt_02_create_test_cases.txt) |
+| 03 | [Tạo framework Playwright](prompt_03_create_framework_playwright.txt) |
+| 04 | [Viết script Playwright](prompt_04_create_script_playwright.txt) |
+| 05 | [Chuyển case thủ công sang tự động](prompt_05_convert_manual_to_automation.txt) |
+| 06 | [Review automation](prompt_06_review_automation_code.txt) |
+| 07 | [Tạo dữ liệu test](prompt_07_generate_test_data.txt) |
+| 08 | [Tìm nguyên nhân flaky test](prompt_08_analyze_flaky_tests.txt) |
+| 09 | [Thiết kế test API và viết script](prompt_09_create_api_tests.txt) |
+| 10 | [Chạy smoke có chọn lọc](prompt_10_turbo_mode.txt) |
+| 11 | [Chạy theo lô và theo dõi lỗi](prompt_11_hyper_extreme_mode.txt) |
+| 12 | [Chuyển RBT sang bước thực hiện](prompt_12_convert_rbt_to_technical_script.txt) |
+| 13 | [Phân tích Web Builder từ code](prompt_13_generate_testcases_for_block_wb.txt) |
+| 13 | [Phân tích thiết kế Figma](prompt_13_generate_testcases_from_figma.txt) |
+| 14 | [Review yêu cầu, code và TC cũ](prompt_14_create_testcase_mix_source_code.txt) |
+| 15 | [Xuất bộ case TestHub](prompt_15_create_test_cases_testhub.txt) |
+| 16 | [Bảo trì automation](prompt_16_maintain_automation.txt) |
+| 17 | [Thiết kế TD, TC và RTM theo ISTQB](prompt_17_generate_td_tc_istqb.txt) |
 
-## Danh Sách Prompt
-
-| # | File | Mục đích | Workflow liên quan |
-|---|------|----------|--------------------|
-| 01 | `prompt_01_generate_requirements.txt` | Phân tích website sinh Requirements | `/generate_requirements_from_website` |
-| 02 | `prompt_02_create_test_cases.txt` | Sinh test cases từ requirements | `/generate_testcases_from_requirements` |
-| 03 | `prompt_03_create_framework_playwright.txt` | Dựng framework Playwright TS từ đầu | `/generate_automation_framework` |
-| 04 | `prompt_04_create_script_playwright.txt` | Viết test script Playwright TS | `/generate_automation_from_testcases` |
-| 05 | `prompt_05_convert_manual_to_automation.txt` | Chuyển manual TC sang automation | `/generate_automation_from_testcases` |
-| 06 | `prompt_06_review_automation_code.txt` | Review code automation | — |
-| 07 | `prompt_07_generate_test_data.txt` | Sinh test data có cấu trúc | `/generate_test_data` |
-| 08 | `prompt_08_analyze_flaky_tests.txt` | Phân tích test không ổn định | `/analyze_flaky_tests` |
-| 09 | `prompt_09_create_api_tests.txt` | Viết test API từ Swagger | `/generate_api_tests_from_swagger` |
-
-## Cách sử dụng
-
-1. Chọn prompt phù hợp với tác vụ
-2. Mở file `.txt`
-3. Thay thế các phần trong `[...]` bằng dữ liệu thực tế
-4. Copy toàn bộ nội dung → paste vào Antigravity chat → gửi
-
-## Khác biệt với plan/
-
-| | `prompt_template/` | `plan/manual/` | `plan/automation/` |
-|---|---|---|---|
-| Kiểu | 1 prompt dùng 1 lần | 6 bước tuần tự | 6 bước tuần tự |
-| Phù hợp | Tác vụ đơn lẻ, nhanh | Sinh TC thủ công chuyên sâu | Xây dựng automation hoàn chỉnh |
-| Context | Mỗi prompt độc lập | Cùng 1 conversation | Cùng 1 conversation |
+Tên file cũ được giữ để các liên kết hiện tại tiếp tục hoạt động. Prompt 10 và 11 giảm phạm vi hoặc chia lô khi thiếu thời gian. Giữ nguyên các kiểm tra bắt buộc, giới hạn thử và bằng chứng theo từng case.

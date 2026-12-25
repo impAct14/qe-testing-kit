@@ -7,17 +7,13 @@
 
 ## Mục đích
 
-Bước cốt lõi — AI kết hợp POM (Bước 3) và Data Strategy (Bước 4) để sinh file Test script hoàn chỉnh, chạy test, và tự sửa nếu fail.
+AI dùng Page Object từ Bước 3 và dữ liệu từ Bước 4 để viết script, chạy test và xác minh kết quả.
 
 ## Cách sử dụng
 
 1. Gửi file `prompt.txt` cho AI.
-2. AI sẽ:
-   - Sinh file Test script hoàn chỉnh
-   - **Tự chạy test** bằng terminal
-   - Nếu fail → **tự đọc log, tự sửa, tự chạy lại**
-   - Lặp đến khi PASS ổn định
-3. Khi test PASS → sang Bước 6.
+2. Kiểm tra ID, số test thực chạy và bằng chứng cho từng assertion bắt buộc.
+3. Khi đạt tiêu chí ổn định của dự án, sang Bước 6.
 
 ## Code Pattern: Arrange → Act → Assert
 
@@ -27,19 +23,9 @@ Act:     Thực hiện hành động
 Assert:  Kiểm tra kết quả
 ```
 
-## Self-fix Loop (Tự sửa)
+## Khi test thất bại
 
-AI thực hiện vòng lặp:
-```
-Sinh code → Chạy test → FAIL?
-    ├── Đọc error log
-    ├── Phân tích root cause
-    ├── Sửa code
-    └── Chạy lại → PASS? → DONE ✅
-```
+Đối chiếu [bảng chẩn đoán](../../../docs/qe/DEBUGGING.md) trước khi sửa. Chỉ tự sửa lỗi script có bằng chứng. Tối đa 3 lần thử mỗi bước, tính cả lần đầu. Dừng sớm khi runner yêu cầu. Giữ lỗi nghiệp vụ và ghi rõ phần chưa kiểm chứng.
 
-## Lưu ý
-
-- AI sẽ **không hỏi user** trong quá trình self-fix (trừ khi gặp business rule mâu thuẫn).
 - Smart Waits bắt buộc — xem `.agent/rules/playwright_rules.md`.
 - Mỗi test case phải có **assertion rõ ràng** ở cuối.

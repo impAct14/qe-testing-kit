@@ -1,92 +1,71 @@
+# QE Testing Kit
 
+Bộ công cụ hỗ trợ QA phân tích yêu cầu, thiết kế kiểm thử, viết test case và bảo trì automation. Có thể dùng riêng phần thiết kế cho API hoặc UI. Các ví dụ Web Builder trong `specs/` và `test_cases/` thuộc dự án mẫu, cần đối chiếu phiên bản trước khi dùng lại.
 
-## 🌟 Tính Năng Nổi Bật
+## Bắt đầu với Test Design (TD) và Test Case (TC)
 
-- **🔁 Quy Trình AI Hoàn Thiện (End-to-End):** Được xây dựng thành một quy trình ứng dụng AI khép kín — từ phân tích yêu cầu (Requirements), thiết kế test cases (Manual), đến viết script tự động (Automation), tích hợp CI/CD và báo cáo kết quả — tất cả đều có AI hỗ trợ.
-- **📋 Hỗ Trợ Cả Manual & Automation Testing:** Không chỉ dừng lại ở Automation, Kit còn trang bị đầy đủ quy trình, skill và prompt cho **Manual Tester** — bao gồm phân tích rủi ro (RBT), thiết kế test cases chất lượng cao và quản lý kết quả kiểm thử.
-- **🧠 Tối ưu cho QA/Tester:** Tất cả các prompt, rule và workflow đều được tinh chỉnh dựa trên tư duy và quy trình làm việc thực tế của cả **Manual Tester** lẫn **Automation Engineer**.
-- **🌐 Hỗ trợ Đa Nền Tảng:** Tương thích với Web (Playwright) và API (Playwright, REST Assured).
-- **🛡️ Tuân thủ Tiêu Chuẩn Cao (Strict Rules):** Đảm bảo AI luôn đi theo cấu trúc Page Object Model (POM), viết code rõ ràng, không đoán bừa locator và tự động sửa lỗi (Self-fix).
-- **🇻🇳 Giao Tiếp Bằng Tiếng Việt:** AI được cấu hình để trao đổi, giải thích và báo cáo hoàn toàn bằng Tiếng Việt, thân thiện với người dùng Việt Nam.
+Đưa cho AI tài liệu có phiên bản, phạm vi, quy tắc nghiệp vụ và mẫu output nếu có. Chọn một trong bốn chế độ của [istqb-td-tc](.agents/skills/istqb-td-tc/SKILL.md) — chỉ TD, viết TC từ TD, sinh cả hai hoặc review bộ cũ.
 
----
+| Nơi làm việc | Cách gọi |
+|---|---|
+| Agent đọc repo | Yêu cầu đọc `.agents/skills/istqb-td-tc/SKILL.md` rồi giao nhiệm vụ |
+| Claude Code tại gốc hoặc trong `playwright-agent-cli/` | `/istqb-td-tc` kèm phạm vi và tài liệu |
+| Antigravity tại gốc hoặc lệnh trong thư mục CLI | [Quy trình /generate_td_tc_istqb](.agent/workflows/generate_td_tc_istqb.md) · [Lệnh CLI](playwright-agent-cli/.claude/commands/generate_td_tc_istqb.md) |
+| AI chỉ nhận văn bản | Dán [prompt 17](prompt_templates/prompt_17_generate_td_tc_istqb.txt) cùng phần yêu cầu đã loại thông tin nhạy cảm |
 
-## 📂 Cấu Trúc Thư Mục Chính
+Ví dụ giao việc theo hai lượt khi cần duyệt thiết kế trước khi viết TC.
 
-```
-qe-testing-kit/
-├── .agent/              # Bộ não của AI (Rules, Skills, Workflows)
-├── automation-suite/    # Mã nguồn Automation (Playwright, POM, Tests)
-├── plans/               # Quy trình thực thi AI 6 bước chuyên sâu
-│   ├── manual/          # Quy trình sinh Manual Test Cases (AI-RBT)
-│   └── automation/      # Quy trình sinh Automation Scripts
-├── prompt_templates/    # Thư viện Prompt mẫu tối ưu
-├── requirements/        # Nơi lưu trữ tập trung các tài liệu Yêu cầu (.md)
-├── scripts/             # Công cụ bổ trợ và tích hợp
-├── test_cases/          # Nơi lưu trữ tập trung các file Test Case (.md, .csv)
-├── GEMINI.md            # Nguyên tắc hoạt động cốt lõi của AI Agent
-└── TIPS_QUOTA.md        # Bí kíp tối ưu hóa sử dụng token
+```text
+/istqb-td-tc Chỉ sinh TD cho API theo hợp đồng v2 đính kèm.
+Tách từng REQ, ghi nguồn và rủi ro. Chọn kỹ thuật theo dữ liệu và quy tắc.
+Ghi câu hỏi nếu thiếu expected. Dừng sau TD để tôi review.
 ```
 
-### 🤖 `.agent/` — Cấu hình AI Agent
+```text
+/istqb-td-tc Sinh TC từ TD đã duyệt. Giữ nguyên mã, mỗi bước có expected.
+Xuất TC, ma trận truy vết và danh sách mục chưa có TC. Chưa chạy API.
+```
 
-| Thư mục | Vai trò |
-|---------|--------|
-| `rules/` | Quy tắc bắt buộc: POM, locator strategy, smart waits, Playwright rules |
-| `skills/` | 7+ kỹ năng chuyên biệt: automation engineer, manual testing, UI debug, test data generator... |
-| `workflows/` | 14+ slash commands: `/generate_automation_from_testcases`, `/generate_turbo_automation_ci`... |
+## Xem một bộ hoàn chỉnh
 
-### 🚀 `automation-suite/` — Playwright Automation
+Ví dụ [Coupon v1](.agents/skills/istqb-td-tc/examples/coupon.json) dùng dữ liệu giả lập. Với số lượng nguyên từ 1 đến 10, các giá trị 0, 1, 10, 11 kiểm tra hai phía biên. TC-02 vừa kiểm tra qty=1, vừa kiểm tra lớp hợp lệ và luật giảm giá cho thành viên. Mỗi mục chỉ được tính một lần khi tổng hợp.
 
-Nơi chứa toàn bộ mã nguồn automation được quản lý theo mô hình **Page Object Model (POM)**:
-- `pages/`: Định nghĩa các Page Classes và Locators.
-- `tests/`: Chứa các script kiểm thử (Checkout, Hybrid Turbo...).
-- `playwright.config.ts`: Cấu hình môi trường chạy test.
+| Đầu ra | Nội dung ví dụ |
+|---|---|
+| [td.csv](.agents/skills/istqb-td-tc/examples/output/td.csv) | 3 yêu cầu, 4 TD, 13 mục cần phủ |
+| [tc.csv](.agents/skills/istqb-td-tc/examples/output/tc.csv) | 9 TC có dữ liệu và expected theo bước |
+| [rtm.csv](.agents/skills/istqb-td-tc/examples/output/rtm.csv) | 15 liên kết REQ → TD → item → TC |
+| [coverage.md](.agents/skills/istqb-td-tc/examples/output/coverage.md) | Số mục có TC theo từng kỹ thuật. Chưa chạy test. |
 
-### 📝 `plans/` — Quy Trình 6 Bước Chuyên Sâu
+AI hoặc QA thực hiện phần phân tích và viết [kế hoạch JSON](.agents/skills/istqb-td-tc/references/format.md). Script kiểm tra cấu trúc và xuất file, không cần tài khoản, mạng hoặc thư viện ngoài. Chạy từ gốc với Node.js 20.6+ và thư mục đích mới.
 
-Dành cho các tác vụ phức tạp, cần thực hiện **tuần tự trong cùng 1 conversation**.
+```bash
+node .agents/skills/istqb-td-tc/scripts/export.mjs .agents/skills/istqb-td-tc/examples/coupon.json out/coupon
+node --test tests/istqb.test.mjs
+```
 
-| Plan | Mô tả | Bắt đầu nhanh |
-|------|-------|---------------|
-| `plans/manual/` | Sinh Manual Test Cases theo quy trình **AI-RBT 6 bước** | Xem `plans/manual/QUICK_START.md` |
-| `plans/automation/` | Sinh Automation Scripts theo **6 bước** từ context → review | Xem `plans/automation/QUICK_START.md` |
+Dùng `--td-only` cho bản thiết kế hoặc `--allow-gaps` cho bản nháp còn thiếu liên kết. Mặc định công cụ báo lỗi khi còn câu hỏi mở hoặc liên kết thiếu. Xem [kỹ thuật theo ISTQB CTFL v4.0.1](.agents/skills/istqb-td-tc/references/techniques.md) và [chuyển đổi TestHub](plans/manual/06_template_mapping/README.md). Mẫu CSV và cách đặt ID là quy ước của kit.
 
-### ⚡ `prompt_templates/` — Thư viện Prompt Mẫu
+## Chọn phần cần dùng
 
-Sao chép và tùy chỉnh dữ liệu trong `[...]` để sử dụng ngay.
+- **Review và thiết kế** — [6 bước theo rủi ro](plans/manual/README.md), [thư viện prompt](prompt_templates/README.md) và [chia lô theo ID](TIPS_QUOTA.md).
+- **Automation** — [quy trình từng case](docs/qe/WORKFLOW.md), [chẩn đoán lỗi](docs/qe/DEBUGGING.md), [Playwright TypeScript](docs/qe/PLAYWRIGHT.md), [Karate Java](docs/qe/KARATE.md). Repo có suite Playwright mẫu. Hướng dẫn Karate dùng với dự án Java đã có runner.
+- **Thực thi Web Builder** — chọn [Antigravity](.agent/workflows/) hoặc [Playwright Agent CLI](playwright-agent-cli/README.md). Xem [phạm vi từng công cụ](agent_architecture_overview.md) trước khi sửa hành vi chạy.
 
-| # | Prompt | Mục đích |
-|---|--------|----------|
-| 01 | `prompt_01_generate_requirements.txt` | Phân tích website sinh Requirements |
-| 02 | `prompt_02_create_test_cases.txt` | Sinh test cases từ requirements |
-| 03 | `prompt_03_create_framework_playwright.txt` | Dựng framework Playwright TS |
-| 04 | `prompt_04_create_script_playwright.txt` | Viết test script Playwright TS |
-| 05 | `prompt_05_convert_manual_to_automation.txt` | Chuyển manual TC sang automation |
-| 06 | `prompt_06_review_automation_code.txt` | Review code automation |
-| 07 | `prompt_07_generate_test_data.txt` | Sinh test data có cấu trúc |
-| 08 | `prompt_08_analyze_flaky_tests.txt` | Phân tích test không ổn định |
-| 09 | `prompt_09_create_api_tests.txt` | Viết test API từ Swagger |
-| 10 | `prompt_10_turbo_mode.txt` | Tối ưu script chạy tốc độ cao (Turbo) |
-| 11 | `prompt_11_hyper_extreme_mode.txt` | Script siêu tốc độ, bỏ qua các bước chờ |
-| 12 | `prompt_12_convert_rbt_to_technical_script.txt` | Chuyển đổi bảng RBT sang danh sách các bước |
+## Kiểm tra cục bộ
 
----
+Từ thư mục gốc, dùng lockfile của từng package. Các lệnh sau không cần đăng nhập và không chạy UI.
 
-## ✳️ Hướng Dẫn Sử Dụng Trong Antigravity
+```bash
+cd playwright-agent-cli
+npm ci
+npm run typecheck
+npm test
+npm run smoke
+npm run parse-csv -- ../.agents/skills/istqb-td-tc/examples/output/tc.csv
+cd ../automation-suite
+npm ci
+npm test -- --list
+```
 
-1. **Clone Repo này về máy:**
-   Hoặc bạn có thể copy trực tiếp thư mục `.agent` từ repo này.
-   
-2. **Tích hợp vào dự án của bạn:**
-   Copy thư mục `.agent` vào thư mục gốc (root directory) của dự án mà bạn đang làm việc.
-
-3. **Bắt đầu trò chuyện với AI trên Antigravity:**
-   Khi mở dự án, AI sẽ tự động nhận diện thư mục `.agent` và áp dụng cấu hình của **Anh Tester**.
-
-4. **Sử dụng Plan hoặc Prompt Template:**
-   - Tác vụ phức tạp → Mở `plans/manual/QUICK_START.md` hoặc `plans/automation/QUICK_START.md`
-   - Tác vụ nhanh → Copy prompt từ `prompt_templates/` → paste vào chat
-
----
-
+Chỉ chạy trên môi trường đã xác định với dữ liệu kiểm thử. Không commit token, cookie, file .env, dữ liệu nhận dạng hay trace chưa được kiểm tra. Đọc [quy tắc QA](docs/qe/QA_AUTOMATION.md) trước khi sửa test hoặc kết luận lỗi.

@@ -9,7 +9,7 @@ Sử dụng AI để tự động hóa quá trình xây dựng Automation Framew
 2. **POM Architecture:** Mọi script tuân thủ Page Object Model — phân tách rõ Pages và Tests.
 3. **Smart Waits & Stability:** Không hard sleep (`Thread.sleep`, `waitForTimeout`). Chỉ dùng auto-waiting.
 4. **Deterministic Data:** Test data unique + traceable, không hardcode.
-5. **Self-fix Loop:** AI tự chạy test → nếu fail → tự đọc log, sửa code, chạy lại → đến khi PASS.
+5. **Tự sửa có giới hạn.** Chỉ sửa lỗi automation có bằng chứng. Mỗi bước tối đa 3 lần thử kể cả lần đầu. Xem [quy trình chẩn đoán](../../docs/qe/DEBUGGING.md).
 
 ---
 
@@ -40,7 +40,7 @@ Sử dụng thủ công từng file `prompt.txt` (01 → 06):
 ### Cách 2: One-Click Auto Workflow (Đề xuất)
 
 Gọi workflow `/generate_automation_from_testcases` + đính kèm Test Cases:
-- Agent tự: Đọc TC → Mở Browser → Lấy Locator → Sinh POM → Sinh Script → Chạy Test → Sửa Bug → Đến khi PASS
+- Agent tự: Đọc TC → Mở Browser → Lấy Locator → Sinh POM → Sinh Script → Chạy Test → Phân loại lỗi → Báo kết quả đã kiểm chứng
 - **Ưu điểm:** Toàn bộ tự động sau 1 lệnh duy nhất
 
 ---

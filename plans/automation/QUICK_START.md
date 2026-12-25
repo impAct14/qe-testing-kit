@@ -8,14 +8,14 @@
 /generate_automation_from_testcases
 
 URL: [https://your-app.com/login]
-Tài khoản: [admin@test.com / Test@123]
+Tài khoản test lấy từ [tên biến môi trường]
 Framework: [Playwright TypeScript / Selenium Java]
 
 Manual Test Cases:
 [Paste test cases vào đây]
 ```
 
-→ Agent tự chạy hết 6 bước, tự fix đến khi test PASS.
+→ Agent chạy theo [quy tắc QA](../../docs/qe/QA_AUTOMATION.md). Chỉ tự sửa khi có bằng chứng lỗi script, tối đa 3 lần thử mỗi bước, kể cả lần đầu.
 
 ---
 
@@ -28,7 +28,7 @@ Manual Test Cases:
 | **2** | Copy `02.../prompt.txt` + điền URL & TCs | ✅ Review locators |
 | **3** | Copy `03.../prompt.txt` | Review POM |
 | **4** | Copy `04.../prompt.txt` | Review nhanh |
-| **5** | Copy `05.../prompt.txt` | Chờ test PASS |
+| **5** | Copy `05.../prompt.txt` | Kiểm tra kết quả |
 | **6** | Copy `06.../prompt.txt` | Nhận clean code |
 
 ### Luồng thực hiện:
@@ -44,9 +44,9 @@ Manual Test Cases:
 [Bước 4] AI sinh Data Generator class
     ↓  User review nhanh
 [Bước 5] AI sinh test script + tự chạy
-    ↓  Tự fix loop đến khi PASS ✅
+    ↓  Kiểm chứng kết quả hoặc ghi rõ nguyên nhân dừng
 [Bước 6] AI cleanup code
-    ↓  User nhận clean code → commit ✅
+    ↓  Chỉ bàn giao khi đạt tiêu chí kiểm thử
 ```
 
 ---
@@ -56,4 +56,4 @@ Manual Test Cases:
 1. **Dùng Cách 1** cho 80% trường hợp — nhanh và hiệu quả nhất
 2. **Dùng Cách 2** khi project lớn hoặc cần kiểm soát chi tiết từng module
 3. **Luôn chạy trong cùng 1 conversation** để AI giữ context
-4. **Cung cấp tài khoản test** nếu app yêu cầu login
+4. **Cấu hình tài khoản test** qua môi trường chạy. Không dán mật khẩu vào prompt.

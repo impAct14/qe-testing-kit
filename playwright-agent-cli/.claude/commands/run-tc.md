@@ -1,6 +1,6 @@
 ---
 name: run-tc
-description: Execute test case(s) for a block CSV file using playwright-cli (Microsoft v0.1.13). Single TC or full suite mode. Outputs action-log + TOML report per current spec.
+description: Execute test case(s) for a block CSV file using playwright-cli. Single TC or full suite mode. Outputs action-log + TOML report per current spec.
 ---
 
 # /run-tc — Execute Test Case(s) [shorthand command]
@@ -52,7 +52,7 @@ Nếu client của bạn **không support slash command** như `/run-tc`, hãy �
 
 - **Không giả định** các SKILL/spec được auto-load — hãy **explicitly read** toàn bộ files trong mục **Read first** trước khi chạy.
 - **Giữ nguyên tool layer constraints** của file này: chỉ dùng **Bash + `npx playwright-cli ...`**. Nếu client không support workflow Bash-based này, **STOP** và report blocker thay vì tự chuyển sang MCP/native browser tools.
-- **CLI override precedence is HARD**: nếu user đã pass đủ `--builder` + `--sf` + `--email` + `--password`, agent **MUST NOT read `.env` at all**. Không được mở `.env` để "check", "confirm", hay "inspect" nữa vì mọi required runtime inputs đã được resolve từ CLI args.
+- URL có thể lấy từ tham số, thông tin xác thực chỉ lấy tại môi trường cục bộ.
 
 ## Usage
 
@@ -62,31 +62,10 @@ Nếu client của bạn **không support slash command** như `/run-tc`, hãy �
 
 Args:
 
-- `<csv-name>` — CSV filename WITHOUT `testcases_` prefix và `.csv` extension. Examples:
-  - `block_divider`
-  - `block_button_full`
-  - `popup`
-  - `paragraph`
-  - `block_html_code`
-  - `styling_settings`
-- `<scope>` — One of:
-  - `TC_NN` — Single TC by ordinal (e.g. `TC_01`, `TC_02_2`, `TC_06`, `TC_18`)
-  - `full` — All TCs in the CSV (cascade with stop conditions)
-- `--builder=<url>` — Optional. Override Web Builder URL. Default: `.env` `TEST_BUILDER_URL`
-- `--sf=<url>` — Optional. Override Storefront preview URL. Default: `.env` `TEST_SF_URL`
-- `--email=<email>` — Optional. Override login email. Default: `.env` `TEST_EMAIL`
-- `--password=<password>` — Optional. Override login password. Default: `.env` `TEST_PASSWORD`
-- `--headless` — Optional. Run browser trong headless mode (no visible window). Default: **headed** (visible window, dễ debug).
-
-### ⚠ Security note credentials override
-
-`--email` + `--password` args giúp test multi-account (vd test tenant khác / sandbox khác). NHƯNG có risks:
-
-- **Chat history persist**: credentials xuất hiện trong conversation log → đừng commit chat log
-- **Logs**: tránh paste vào public Slack / GitHub issue
-- **Default behavior**: nếu KHÔNG cần multi-account → bỏ flag, dùng `.env` (an toàn hơn — credentials không vào chat)
-
-**Recommend**: chỉ dùng `--email`/`--password` cho sandbox test accounts hoặc isolated tenants, KHÔNG cho production credentials.
+- `<csv-name>` — dùng tên ngắn như `block_divider` hoặc đường dẫn tương đối tới CSV trong `../test_cases/` như `divider/v2/tc.csv`. Kiểm tra đường dẫn đã chuẩn hóa nằm trong thư mục này.
+- `<scope>` — ID cụ thể theo kết quả parser, hoặc `full` cho cả file. Chỉ dùng thứ tự TC_NN khi file không có ID.
+- `--builder=<url>`, `--sf=<url>` — URL của môi trường được chọn.
+- `--headless` — mặc định chạy headed. Không truyền thông tin đăng nhập qua tham số hoặc chat.
 
 ### Headed vs Headless
 
@@ -122,55 +101,11 @@ Examples:
 
 ## Pre-flight checks
 
-1. Verify CWD = `qe-testing-kit/playwright-agent-cli/`. Nếu sai → exit + ask user `cd` first.
-2. **Resolve URLs + credentials + mode** (dynamic args + `.env` fallback).
-   - Parse `--builder=<url>`, `--sf=<url>`, `--email=<email>`, `--password=<password>`, `--headless` flags từ args trước.
-   - **Nếu đã có đủ 4 override** `--builder` + `--sf` + `--email` + `--password` → **KHÔNG đọc `.env`**.
-   - Chỉ đọc/check `.env` cho các giá trị còn thiếu sau khi parse CLI overrides.
-   - Nếu sau bước resolve vẫn thiếu giá trị required thì mới ERROR.
-     2.5. **Resolve URLs + credentials + mode** (dynamic args + `.env` fallback):
-   - Parse `--builder=<url>`, `--sf=<url>`, `--email=<email>`, `--password=<password>`, `--headless` flags từ args
-   - `builder_url`:
-     - If `--builder=<url>` provided → use override
-     - Else → use `.env` `TEST_BUILDER_URL`
-     - If both missing → ERROR `"TEST_BUILDER_URL required (set in .env or pass --builder=<url>)"`
-   - `sf_url`:
-     - If `--sf=<url>` provided → use override
-     - Else → use `.env` `TEST_SF_URL`
-     - If both missing → ERROR `"TEST_SF_URL required (set in .env or pass --sf=<url>)"`
-   - `email`:
-     - If `--email=<email>` provided → use override (security warning logged)
-     - Else → use `.env` `TEST_EMAIL`
-     - If both missing → ERROR `"TEST_EMAIL required (set in .env or pass --email=<email>)"`
-   - `password`:
-     - If `--password=<password>` provided → use override (security warning logged)
-     - Else → use `.env` `TEST_PASSWORD`
-     - If both missing → ERROR `"TEST_PASSWORD required (set in .env or pass --password=<password>)"`
-   - `browser_mode`:
-     - If `--headless` present → `headless`
-     - Else → `headed` (default)
-   - Verify URLs match pattern `http(s)://...` (basic format check). Trailing space → trim + warn.
-   - **Print resolved config trước run** (mask password):
-     ```
-     Resolved config:
-     - Builder URL: <url>          (source: cli-override | .env)
-     - SF URL:      <url>          (source: cli-override | .env)
-     - Email:       <email>        (source: cli-override | .env)
-     - Password:    *****          (source: cli-override | .env)
-     - Browser:     <headed | headless>
-     - CSV:         <csv-name>
-     - Scope:       <scope>
-     - AI:          <model + effort>
-     ```
-   - Nếu credentials đến từ cli-override → log security warning "credentials in chat history, recommend .env cho daily use".
-3. Locate CSV at `../test_cases/testcases_<csv-name>.csv`. Nếu missing → list available CSVs trong `../test_cases/` matching `testcases_*<csv-name-fragment>*.csv`.
-4. Parse scope:
-   - If `TC_NN` → verify TC exists trong CSV (count unique `case_name` rows, find ordinal). Nếu missing → list available TC ordinals.
-   - If `full` → count TCs in CSV. Nếu > 10 → ask user confirm (may take > 1h) trước khi proceed.
-5. Verify Q2 SKILL fixes runtime-ready (csv_tc_runner has `frameLocator.evaluate` + console subscribe + screenshot regex — verified W3a2):
-   ```bash
-   grep -q "frameLocator.*evaluate.*outerHTML" .claude/skills/csv_tc_runner/SKILL.md && echo "Q2 fixes detected ✓"
-   ```
+1. Chạy trong `playwright-agent-cli/`. Với tên ngắn, dùng `../test_cases/testcases_<csv-name>.csv`. Với đường dẫn, lấy tương đối từ `../test_cases/`. Kiểm tra đúng file, không tự thay bằng file gần giống.
+2. Chạy `npm run parse-csv -- "<đường dẫn CSV>"`. Dừng khi parse lỗi, bộ rỗng hoặc scope không khớp. Xác minh đây là TC Web Builder. Lấy ID và số TC từ output, không đếm dòng CSV. Không đưa toàn bộ dữ liệu vào log.
+3. Với `full` trên 10 TC, xác nhận phạm vi lớn trước khi chạy. Với một TC, kiểm tra đúng ID và giữ mã đó trong log.
+4. Kiểm tra URL từ tham số hoặc TEST_BUILDER_URL và TEST_SF_URL trong môi trường. Chỉ lấy TEST_EMAIL và TEST_PASSWORD từ môi trường cục bộ. Nếu thiếu, báo tên biến cần thiết. Không in giá trị đăng nhập, token, cookie hoặc query nhạy cảm.
+5. Chọn headed mặc định, headless khi có cờ tương ứng. Đọc quy tắc runner và kiểm tra tiền điều kiện trước khi bắt đầu.
 
 ### Print resolved config (BẮT BUỘC trước khi run)
 
@@ -179,7 +114,7 @@ Resolved config for this run:
 - Builder URL: <url>          (source: <cli-override | .env>)
 - SF URL:      <url>          (source: <cli-override | .env>)
 - Browser:     <headed | headless>
-- Email:       <email from .env>
+- Email:       [đã ẩn]
 - CSV:         <csv-name>
 - Scope:       <scope>
 - AI:          <model + effort>
@@ -235,18 +170,18 @@ Order matters — locked decisions first, then format specs, then SKILLs, then T
 7. [.claude/skills/drag-drop-block/SKILL.md](../skills/drag-drop-block/SKILL.md) — canonical drag-add workflow; read before any drag-add step
 8. [.claude/skills/iframe_pointer_fix/SKILL.md](../skills/iframe_pointer_fix/SKILL.md)
 9. [.claude/skills/wb_auth_state/SKILL.md](../skills/wb_auth_state/SKILL.md)
-10. `../test_cases/testcases_<csv-name>.csv` → filter by scope
+10. Dùng danh sách case đã parse và lọc ở Pre-flight.
 
 ## Execute workflow
 
 Follow `execute_tc_for_block_wb` workflow + `csv_tc_runner` orchestration:
 
-1. **Daemon start** — invoke theo `browser_mode` resolved ở Pre-flight 2.5:
+1. **Daemon start** — invoke theo `browser_mode` resolved ở Pre-flight:
    - **headed (default)**: `npx playwright-cli open --headed "<resolved_builder_url>"`
    - **headless** (`--headless` flag): `npx playwright-cli open "<resolved_builder_url>"` (KHÔNG --headed flag)
-   - Use `builder_url` từ Pre-flight 2.5 (KHÔNG dùng `$TEST_BUILDER_URL` env directly nếu override provided)
+   - Use `builder_url` từ Pre-flight (KHÔNG dùng `$TEST_BUILDER_URL` env directly nếu override provided)
 
-2. **Auth flow** — try `state-load .cache/auth.json` first. Verify via DOM `!!document.querySelector('input[type=password]')` (SPA auth quirk). Nếu invalid → fresh login dùng resolved `email` + `password` từ Pre-flight 2.5 → `state-save .cache/auth.json` (chỉ save nếu credentials từ `.env`, KHÔNG save khi credentials đến từ cli-override để tránh persist credentials vào cache file).
+2. **Auth flow** — try `state-load .cache/auth.json` first. Verify via DOM `!!document.querySelector('input[type=password]')` (SPA auth quirk). Nếu phiên cũ hết hạn, dùng tài khoản test được cấu hình cục bộ. Không in thông tin đăng nhập hoặc lưu cache vào git.
 
 3. **Viewport setup** — dual verify (only **CSS viewport** trong headless mode):
    - CSS viewport: `playwright-cli resize 1920 1080` (cả 2 modes)
@@ -259,12 +194,12 @@ Follow `execute_tc_for_block_wb` workflow + `csv_tc_runner` orchestration:
 5. **Baseline snapshot** — `playwright-cli run-code` → `frameLocator('#preview').locator('body').evaluate(...)` extract all `data-block-id` → baseline cho delta verify.
 
 6. **Per-TC loop**:
-   - Read CSV row for current TC
+   - Read parsed TC object for current ID
    - Build `## Planned steps` + print `Planned steps for <tc_id>` before executing any step
    - Execute steps theo `step_action` text
    - Drag-add default = follow SKILL `drag-drop-block` Path 1 via `playwright-cli run-code` full mouse sequence
    - Settings verify via sidebar + DOM
-   - SF cross-frame verify — `playwright-cli tab-new "<resolved_sf_url>"`. Use `sf_url` từ Pre-flight check 2.5 (KHÔNG dùng `$TEST_SF_URL` env directly nếu override provided). Then `getComputedStyle` on `[data-block-id]`.
+   - SF cross-frame verify — `playwright-cli tab-new "<resolved_sf_url>"`. Use `sf_url` từ Pre-flight (KHÔNG dùng `$TEST_SF_URL` env directly nếu override provided). Then `getComputedStyle` on `[data-block-id]`.
    - Save → wait save spinner stop (SKILL `save_spinner_wait`)
    - TC isolation reset (between TCs): `dialog-accept` → `goto <resolved_builder_url>`
 
@@ -278,7 +213,7 @@ Follow `execute_tc_for_block_wb` workflow + `csv_tc_runner` orchestration:
 
 ## Mandatory outputs
 
-### Single TC mode (`TC_NN`)
+### Single TC mode (ID từ parser)
 
 1. **TOML report**: `reports/<YYYYMMDDTHHMMSS>_run_<tc_id>_<ai_short>.toml`
    - Schema: [docs/specs/toml-report-schema.md](../../docs/specs/toml-report-schema.md)

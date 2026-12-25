@@ -1,0 +1,28 @@
+"TC ID","Module","Risk Level","Test Scenario","Pre-Condition","Test Steps","Test Data","Expected Result","Priority"
+"TC-01","Mã giảm giá","High","Kiểm tra qty=0, mã còn hạn, khách là thành viên","Fixture C01 có active=true. Phiên U01 có member=true. Đã ghi nhận trạng thái ban đầu của C01.","1. Gửi POST /preview bằng phiên U01 với body trong Test Data.
+2. Đọc lại trạng thái C01 trong fixture.","{""code"":""C01"",""qty"":0}","1. HTTP 422 QTY.
+2. Trạng thái C01 giống trước khi gọi preview.","High"
+"TC-02","Mã giảm giá","High","Kiểm tra qty=1, mã còn hạn, khách là thành viên","Fixture C01 có active=true. Phiên U01 có member=true. Đã ghi nhận trạng thái ban đầu của C01.","1. Gửi POST /preview bằng phiên U01 với body trong Test Data.
+2. Đọc lại trạng thái C01 trong fixture.","{""code"":""C01"",""qty"":1}","1. HTTP 200, eligible=true, reason=OK.
+2. Trạng thái C01 giống trước khi gọi preview.","High"
+"TC-03","Mã giảm giá","High","Kiểm tra qty=10, mã còn hạn, khách là thành viên","Fixture C01 có active=true. Phiên U01 có member=true. Đã ghi nhận trạng thái ban đầu của C01.","1. Gửi POST /preview bằng phiên U01 với body trong Test Data.
+2. Đọc lại trạng thái C01 trong fixture.","{""code"":""C01"",""qty"":10}","1. HTTP 200, eligible=true, reason=OK.
+2. Trạng thái C01 giống trước khi gọi preview.","High"
+"TC-04","Mã giảm giá","High","Kiểm tra qty=11, mã còn hạn, khách là thành viên","Fixture C01 có active=true. Phiên U01 có member=true. Đã ghi nhận trạng thái ban đầu của C01.","1. Gửi POST /preview bằng phiên U01 với body trong Test Data.
+2. Đọc lại trạng thái C01 trong fixture.","{""code"":""C01"",""qty"":11}","1. HTTP 422 QTY.
+2. Trạng thái C01 giống trước khi gọi preview.","High"
+"TC-05","Mã giảm giá","High","Kiểm tra qty=5, mã còn hạn, khách vãng lai","Fixture C01 có active=true. Phiên U01 có member=false. Đã ghi nhận trạng thái ban đầu của C01.","1. Gửi POST /preview bằng phiên U01 với body trong Test Data.
+2. Đọc lại trạng thái C01 trong fixture.","{""code"":""C01"",""qty"":5}","1. HTTP 200, eligible=false, reason=MEMBER_ONLY.
+2. Trạng thái C01 giống trước khi gọi preview.","High"
+"TC-06","Mã giảm giá","High","Kiểm tra qty=5, mã hết hạn, khách là thành viên","Fixture C01 có active=false. Phiên U01 có member=true. Đã ghi nhận trạng thái ban đầu của C01.","1. Gửi POST /preview bằng phiên U01 với body trong Test Data.
+2. Đọc lại trạng thái C01 trong fixture.","{""code"":""C01"",""qty"":5}","1. HTTP 200, eligible=false, reason=EXPIRED.
+2. Trạng thái C01 giống trước khi gọi preview.","High"
+"TC-07","Mã giảm giá","High","Kiểm tra qty=5, mã hết hạn, khách vãng lai","Fixture C01 có active=false. Phiên U01 có member=false. Đã ghi nhận trạng thái ban đầu của C01.","1. Gửi POST /preview bằng phiên U01 với body trong Test Data.
+2. Đọc lại trạng thái C01 trong fixture.","{""code"":""C01"",""qty"":5}","1. HTTP 200, eligible=false, reason=EXPIRED.
+2. Trạng thái C01 giống trước khi gọi preview.","High"
+"TC-08","Mã giảm giá","Medium","Giải phóng mã khi trạng thái là HELD","Đã tạo bản ghi H01 riêng ở trạng thái HELD.","1. Gửi POST /holds/H01/release.
+2. Gửi GET /holds/H01.","id=H01","1. HTTP 200.
+2. HTTP 200, state=RELEASED.","Medium"
+"TC-09","Mã giảm giá","Medium","Giải phóng mã khi trạng thái là RELEASED","Đã tạo bản ghi H01 riêng ở trạng thái RELEASED.","1. Gửi POST /holds/H01/release.
+2. Gửi GET /holds/H01.","id=H01","1. HTTP 409, mã ALREADY_RELEASED.
+2. HTTP 200, state=RELEASED.","Medium"

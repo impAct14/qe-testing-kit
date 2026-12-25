@@ -4,9 +4,11 @@ Workspace dùng được bởi mọi AI coding agent (Claude Code, Antigravity, 
 
 `.claude/` folder name historical (Claude Code native) nhưng content tool-agnostic — mọi AI agent có thể đọc.
 
+Đọc [quy tắc QA dùng chung](../docs/qe/QA_AUTOMATION.md) nếu chưa đọc từ thư mục gốc. Khi chạy CSV, áp dụng giới hạn dừng và cách ghi nhận kết quả trong mục Loop control bên dưới.
+
 ## Tool layer
 
-**Microsoft Playwright Agent CLI v0.1.13** (`npx playwright-cli`). Daemon-based browser automation. Invoke qua Bash tool.
+**Microsoft Playwright Agent CLI** (`npx playwright-cli`). Daemon-based browser automation. Invoke qua Bash tool.
 
 Alternative: Playwright MCP server (xem `.claude/commands/run-tc-mcp.md`) cho MCP-capable agents.
 
@@ -25,6 +27,7 @@ description: <1-line summary>
 
 Major SKILLs (auto-discover hoặc read manual):
 
+- `istqb-td-tc` — [thiết kế và review TD/TC](.claude/skills/istqb-td-tc/SKILL.md) trước giai đoạn chạy.
 - `drag-drop-block` — canonical WB drag-add workflow. Read the SKILL directly before any drag-add step; do not copy DnD internals into this file.
 - `csv_tc_runner` — orchestration với action-log embedded events (self-correction + loop-fix per-run, not global)
 - `execute_tc_for_block_wb` — main TC workflow
@@ -38,6 +41,7 @@ Location: `.claude/commands/<name>.md`
 
 | Command                                                 | Purpose                                                               |
 | ------------------------------------------------------- | --------------------------------------------------------------------- |
+| `/generate_td_tc_istqb` | Sinh TD, TC và RTM theo từng item |
 | `/run-tc <csv> <scope> [--builder] [--sf] [--headless]` | Run single TC                                                         |
 | `/run-tc-mcp`                                           | MCP variant cho cross-frame edge cases                                |
 | `/retro-skill-improve`                                  | 3-phase retro: verify app-bug + failure analysis + selector aggregate |
@@ -112,14 +116,13 @@ Google Sheet (NOT JIRA). Per-bug file ở `docs/app-bugs/BUG-NNN_<slug>.md`. Sta
 ## Read first cho any AI agent
 
 1. `CLAUDE.md` — locked decisions (CLI-specific viewport, selector tiers, TC isolation, etc.)
-2. `docs/project/session-handover.md` — current state context (updated cuối mỗi work session)
-3. `docs/project/timeline.md` — active plan + ETA
-4. `docs/project/active-work-tracker.md` — open items + tech debt
-5. AGENTS.md (this file) — workspace conventions
+2. `docs/project/session-handover.md` — bối cảnh lịch sử, kiểm tra lại với code hiện tại
+3. `docs/project/active-work-tracker.md` — open items + tech debt
+4. AGENTS.md (this file) — workspace conventions
 
 ## Env vars (`.env`)
 
-Required:
+Chỉ cần cho thực thi Web Builder, không cần cho thiết kế và kiểm tra offline:
 
 - `TEST_BUILDER_URL` — Web Builder URL
 - `TEST_SF_URL` — Storefront preview URL
@@ -128,41 +131,6 @@ Required:
 
 Optional override via command flags `--builder=<url>` `--sf=<url>` (xem `/run-tc` spec). Email/password ALWAYS từ `.env` (security).
 
-## Folder structure
+## Phạm vi
 
-```
-playwright-agent-cli/
-├── AGENTS.md                    ← THIS FILE — workspace convention
-├── CLAUDE.md                    ← locked decisions
-├── .claude/                     ← single source SKILLs + commands cho mọi AI agent
-│   ├── skills/<name>/SKILL.md
-│   ├── commands/<name>.md
-│   ├── agents/                  ← Claude Code agent team (orchestrator + executor + refiner)
-│   └── docs/rules/              ← Playwright rules reference
-├── docs/
-│   ├── README.md                ← docs navigation index
-│   ├── specs/                   ← format documentation
-│   ├── reference/               ← external refs
-│   ├── design/                  ← architecture (wb-dnd-internals, agent-team, workflow-drift, etc.)
-│   ├── project/                 ← active state (timeline, session-handover, etc.)
-│   ├── pilot-analysis/          ← pilot outputs
-│   ├── app-bugs/                ← BUG-NNN_*.md registry
-│   ├── fix-proposals/           ← applied SKILL fix proposals
-│   └── archive/                 ← deprecated docs + legacy logs
-├── logs/                        ← GITIGNORED runtime
-│   ├── action-logs/             ← per-TC audit
-│   └── aggregates/              ← retro analysis output
-├── reports/                     ← TOML reports committed
-├── src/                         ← TypeScript helpers (toml-reporter, etc.)
-└── .cache/                      ← auth state (gitignored)
-```
-
-## Note
-
-Root `qe-testing-kit/.agent/` (one level up) = Antigravity native path với `browser_subagent` SKILLs — separate convention, KHÔNG dùng cho playwright-cli workflow.
-
-Workspace này (`playwright-agent-cli/`) focus playwright-cli + cross-tool AI agent support.
-
----
-
-**Last updated**: 2026-05-25 (post `.agent/` bridge deletion)
+Xem [cách đọc CSV và kiểm tra offline](README.md). Dùng `.claude/` tại thư mục này cho runner, xem [quy tắc CLI](CLAUDE.md) trước khi chạy. Dùng tài liệu phiên trước làm nguồn tham khảo, kiểm chứng lại trạng thái hiện tại.

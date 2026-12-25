@@ -1,8 +1,10 @@
 # AGENTS.md
 
-AI-powered QE testing kit for ShopBase. Two-phase workflow: generate test cases from requirements → AI executes them like a manual tester.
+Bộ công cụ QA cho API và UI. Các ví dụ Web Builder chỉ áp dụng cho luồng tương ứng.
 
 ## Read first
+
+Đọc [quy tắc QA dùng chung](docs/qe/QA_AUTOMATION.md) trước khi review, tạo hoặc sửa test. Chọn hướng dẫn theo tác vụ trong đó. Giữ các quy tắc riêng của từng runner.
 
 | File                             | Why                                                          |
 | -------------------------------- | ------------------------------------------------------------ |
@@ -12,33 +14,20 @@ AI-powered QE testing kit for ShopBase. Two-phase workflow: generate test cases 
 | `playwright-agent-cli/CLAUDE.md` | CLI path locked decisions, viewport, selector tiers          |
 | `playwright-agent-cli/AGENTS.md` | CLI path conventions (SKILLs, slash commands, loop control)  |
 
-## Two paths — pick the right one
+## Phân tích và thiết kế
 
-| Path                     | Working dir                            | Tool                           | Config source                                                     |
-| ------------------------ | -------------------------------------- | ------------------------------ | ----------------------------------------------------------------- |
-| **AG native**            | `qe-testing-kit/` (this root)          | Antigravity `browser_subagent` | `.agent/` (rules, skills, workflows)                              |
-| **Playwright Agent CLI** | `qe-testing-kit/playwright-agent-cli/` | `npx playwright-cli` v0.1.13   | `playwright-agent-cli/.claude/` (single source for all AI agents) |
+Đọc [istqb-td-tc](.agents/skills/istqb-td-tc/SKILL.md) để lập TD, sinh TC, review hoặc cập nhật bộ cũ. Khi cần duyệt từng phần dùng [kế hoạch manual](plans/manual/README.md). Giữ REQ ID, TD ID, item ID và TC ID. Tách câu hỏi mở cùng phần thiếu liên kết. Tuyệt đối không xem số lượng TC đã sinh là số test đã chạy.
 
-→ If working with `playwright-cli`, switch to `playwright-agent-cli/` and follow its `CLAUDE.md`. Do NOT touch root `.agent/`.
+## Chọn công cụ
 
-## Folder map
+- Antigravity tại gốc dùng quy tắc, skill và workflow trong `.agent/`.
+- Khi dùng Playwright Agent CLI, làm việc trong `playwright-agent-cli/`, đọc hướng dẫn tại đó và dùng riêng `.claude/` của CLI. Không thay đổi quy trình Antigravity để sửa lỗi runner CLI.
+- Với code TypeScript trong `automation-suite/`, dùng Playwright Test và POM. Xem [sơ đồ các thành phần](agent_architecture_overview.md).
+- Xác minh phiên bản nguồn trước khi tái dùng tài liệu trong `specs/` và bộ cũ trong `test_cases/`. Dữ liệu mới để trong thư mục phiên bản riêng, không commit dữ liệu nội bộ hoặc runtime logs.
 
-| Directory               | Purpose                                                               |
-| ----------------------- | --------------------------------------------------------------------- |
-| `.agent/`               | AG native brain: rules, skills (13), workflows (22 slash commands)    |
-| `automation-suite/`     | Playwright TS code: `pages/` (POM), `tests/`, `playwright.config.ts`  |
-| `test_cases/`           | CSV test cases per block/feature (shared across paths)                |
-| `test_reports/`         | TOML execution reports (shared, AG benchmarks here)                   |
-| `specs/`                | Requirements/spec docs per block (90+ modules)                        |
-| `plans/`                | 6-step workflows: `manual/` (AI-RBT) and `automation/` (context→code) |
-| `prompt_templates/`     | 15 reusable prompt templates for common tasks                         |
-| `playwright-agent-cli/` | CLI path — isolated, has own AGENTS.md + CLAUDE.md + docs/            |
-| `report-compare-figma/` | Figma vs live UI comparison outputs                                   |
-| `chore/`                | POCs and experiments (playwright-cli, stagehand)                      |
+## CSV
 
-## Test case format
-
-CSV in `test_cases/`. Header: `case_id,module_id,case_code,case_name,...,step_action,step_input_data,step_expected_result,step_sort`. Steps are multiline within cells. Pre-conditions describe required state.
+Giữ bản 9 cột và ma trận truy vết. Bộ đọc hỗ trợ cả CSV cũ và TestHub 20 cột. Đối chiếu ID, số case, thứ tự bước và expected theo [hướng dẫn CLI](playwright-agent-cli/README.md). Dừng nếu file rỗng, không xác định được định dạng hoặc thiếu expected.
 
 ## Commands
 
@@ -46,8 +35,8 @@ CSV in `test_cases/`. Header: `case_id,module_id,case_code,case_name,...,step_ac
 
 ```bash
 cd automation-suite
-npm install                    # install deps
-npx playwright test            # run all tests
+npm ci                    # install deps
+npm test -- --list              # chỉ liệt kê test
 npx playwright test --headed   # run headed (debug)
 npx playwright test tests/breadcrumb/  # run single suite
 npx playwright show-report     # open HTML report
@@ -59,7 +48,10 @@ Config: `playwright.config.ts` — 1920×1080 viewport, 180s test timeout, 30s a
 
 ```bash
 cd playwright-agent-cli
-npm install
+npm ci
+npm run typecheck
+npm test
+npm run smoke
 npx playwright-cli open --headed        # start daemon
 npx playwright-cli resize 1920 1080     # CSS viewport
 npx playwright-cli state-load .cache/auth.json  # skip re-login
@@ -80,7 +72,7 @@ playwright-agent-cli: `TEST_BUILDER_URL`, `TEST_EMAIL`, `TEST_PASSWORD`, `TEST_S
 - **No hard sleep**: Use Playwright smart waits (`expect().toBeVisible()`, etc.), never `waitForTimeout`.
 - **No locator guessing**: Inspect real DOM before writing any selector. Verify on live browser before committing.
 - **Test data**: All unique fields (email, username, ID) must be random + traceable. Format: `test_<name>_<timestamp>@auto.test`.
-- **Self-fix cap**: Max 3 attempts per step → hard stop. Log reason, skip, move on.
+- **Self-fix cap**: Tối đa 3 lần thử mỗi bước, kể cả lần đầu. Dừng và ghi bằng chứng khi hết lượt. Với CLI, theo quy tắc phân loại và ghi FAIL của runner. Không biến lỗi assertion thành SKIP.
 - **Step timeout**: 60s → skip with reason.
 - **3 consecutive skips** → stop entire run (setup issue).
 - **WB DnD**: For `playwright-agent-cli/`, always follow `playwright-agent-cli/.claude/skills/drag-drop-block/SKILL.md`. Do not summarize or reimplement the DnD internals here.
@@ -109,5 +101,7 @@ playwright-agent-cli: `TEST_BUILDER_URL`, `TEST_EMAIL`, `TEST_PASSWORD`, `TEST_S
 
 ## Bug classification
 
+Phân biệt lỗi dữ liệu, cấu hình và yêu cầu chưa rõ theo [bảng chẩn đoán](docs/qe/DEBUGGING.md) trước khi quy lỗi cho ứng dụng hoặc script. Trong CLI, bảng này hỗ trợ phân tích sau lượt chạy và giữ nguyên quy trình A/B/C.
+
 - **Automation bug** (selector miss, timing) → log in per-run action-log
-- **App bug** (render wrong, expected mismatch) → file in `playwright-agent-cli/docs/app-bugs/` (Google Sheet tracking, NOT JIRA)
+- **App bug** (render wrong, expected mismatch) → ghi bằng chứng theo [mẫu lỗi ứng dụng](playwright-agent-cli/docs/specs/app-bug-template.md) và theo quy trình dự án.

@@ -1,35 +1,31 @@
 ---
 name: convert_testcase_format
-description: Skill chuyển đổi cấu trúc file test cases từ định dạng CSV cũ (dành cho RBT) sang định dạng CSV mới (để import vào TestHub/TestRail).
+description: Chuyển CSV test case chuẩn sang mẫu nhập TestHub 20 cột và kiểm tra ID.
 ---
 
-# Convert Test Case Format Skill
+# Chuyển định dạng TestHub
 
-## 🎯 Mục tiêu
-Skill này hỗ trợ chuyển đổi tự động định dạng bảng kịch bản kiểm thử (Test Cases) từ dạng CSV cũ (sử dụng các cột như `Test Scenario`, `Pre-Condition`, `Test Steps`, `Expected Result`) sang định dạng CSV mới tương thích với hệ thống TestHub/TestRail (bao gồm 20 cột như `case_name`, `case_description`, `step_action`, v.v.).
+Dùng khi đầu vào có một dòng cho mỗi TC và có các cột trong bảng. Chạy từ gốc với Node.js, chỉ định file đích mới. Giữ RTM và bản gốc vì định dạng đích không lưu toàn bộ trường.
 
-## 🔄 Ánh xạ các cột (Mappings)
-
-| Cột cũ (Source CSV) | Cột mới (Target CSV) | Ghi chú |
-|---|---|---|
-| `Test Scenario` | `case_name` | Tên của test case |
-| `Test Scenario` | `case_description` | Mô tả chi tiết test case |
-| `Pre-Condition` | `case_pre_conditions` | Điều kiện tiên quyết |
-| `Test Steps` | `step_action` | Các bước thực hiện |
-| `Test Data` | `step_input_data` | Dữ liệu kiểm thử |
-| `Expected Result` | `step_expected_result` | Kết quả mong đợi |
-| *Tất cả các cột khác* | *Để trống* | `case_id`, `module_id`, `case_code`, `step_sort`, v.v. |
-
-## 🛠️ Cách sử dụng
-
-Skill này cung cấp một script Node.js nằm ở thư mục `scripts/convert.js` để thực hiện việc chuyển đổi một cách chính xác, xử lý được các ký tự đặc biệt, dấu xuống dòng trong ô và dấu nháy kép.
-
-### Lệnh chạy convert:
 ```bash
-node .agent/skills/convert_testcase_format/scripts/convert.js <đường_dẫn_file_csv_cũ> <đường_dẫn_file_csv_mới>
+node .agent/skills/convert_testcase_format/scripts/convert.js out/coupon/tc.csv out/coupon/testhub.csv --keep-id
 ```
 
-Ví dụ:
-```bash
-node .agent/skills/convert_testcase_format/scripts/convert.js test_cases/testcases_block_account.csv test_cases/testcases_block_account_new.csv
-```
+| Cột nguồn | Cột đích |
+|---|---|
+| TC ID | case_code khi dùng `--keep-id` |
+| Test Scenario hoặc Test Title | case_name và case_description |
+| Pre-Condition | case_pre_conditions |
+| Test Data | step_input_data |
+| Test Steps | step_action |
+| Expected Result | step_expected_result |
+
+Mặc định để trống các cột khác, kể cả case_code nếu không dùng cờ. Không tự điền ID nội bộ, trạng thái duyệt hoặc ánh xạ mức rủi ro sang mã hệ thống. Xác nhận mẫu import trước khi chọn cờ.
+
+Khi bước và kết quả được đánh số thành nhiều cặp tương ứng, dòng đầu chứa thông tin case và cặp đầu tiên. Dòng sau chỉ ghi hành động và kết quả. Khi chỉ có một expected chung hoặc số lượng không khớp, giữ nguyên các ô nhiều dòng và kiểm tra thủ công trước khi nhập.
+
+Đọc lại file, đối chiếu số TC, ID, tiền điều kiện, dữ liệu, thứ tự bước và expected. Không ghi đè đầu vào hay tự động import.
+
+## Chuyển nhiều file
+
+Dùng `node .agent/skills/convert_testcase_format/scripts/batch_convert.js <thư-mục-nguồn> <thư-mục-mới> [--keep-id]`. Lệnh chỉ đọc CSV ở cấp đầu, bỏ qua TD, RTM của kit và file đã có định dạng TestHub. Luôn chỉ định thư mục mới. Nếu có file lỗi hoặc không có gì được chuyển đổi, lệnh trả mã 1. Kiểm tra các lỗi trước khi dùng phần đã xuất.

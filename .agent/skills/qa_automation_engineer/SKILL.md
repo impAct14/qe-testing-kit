@@ -56,6 +56,10 @@ Typical prompts include:
 
 When the user request matches a specific task, select the appropriate workflow file from `.agent/workflows/`.
 
+### Test Design, TC và RTM theo ISTQB
+
+Với yêu cầu sinh hoặc review TD, TC, bảng quyết định, giá trị biên, chuyển trạng thái hoặc truy vết, dùng [quy trình ISTQB](../../workflows/generate_td_tc_istqb.md). Chỉ chuyển sang automation sau khi xác định được expected.
+
 ### Generate test cases from requirements
 
 > **Delegate:** Tác vụ này thuộc skill **`rbt_manual_testing`** — không phải `qa_automation_engineer`.
@@ -243,11 +247,9 @@ Avoid fragile selectors such as dynamic class names.
 
 The agent MUST also follow the detailed rules defined in `.agent/rules/`:
 
-- [automation_rules.md](.agent/rules/automation_rules.md) — General automation best practices
-- [locator_strategy.md](.agent/rules/locator_strategy.md) — Detailed locator selection rules
-- [playwright_rules.md](.agent/rules/playwright_rules.md) — Playwright-specific rules
-- [selenium_rules.md](.agent/rules/selenium_rules.md) — Selenium-specific rules
-- [appium_rules.md](.agent/rules/appium_rules.md) — Appium mobile automation rules
+- [automation_rules.md](../../rules/automation_rules.md) — General automation best practices
+- [locator_strategy.md](../../rules/locator_strategy.md) — Detailed locator selection rules
+- [playwright_rules.md](../../rules/playwright_rules.md) — Playwright-specific rules
 
 ---
 

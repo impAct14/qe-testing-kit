@@ -27,6 +27,7 @@ function parseCSV(text) {
     if (row.length > 1 || row[0] !== '') {
         lines.push(row);
     }
+    if (inQuotes) throw new Error('Ô CSV thiếu dấu nháy kết thúc');
     return lines;
 }
 
@@ -72,12 +73,13 @@ function splitNumberedItems(text) {
 }
 
 const args = process.argv.slice(2);
-if (args.length < 2) {
-    console.error('Usage: node convert.js <inputFile> <outputFile>');
+if (args.length < 2 || args.length > 3 || (args.length === 3 && args[2] !== '--keep-id')) {
+    console.error('Usage: node convert.js <inputFile> <outputFile> [--keep-id]');
     process.exit(1);
 }
 
 const [inputFile, outputFile] = args;
+const keepId = args.includes('--keep-id');
 
 if (!fs.existsSync(inputFile)) {
     console.error(`File not found: ${inputFile}`);
@@ -95,6 +97,8 @@ if (parsed.length === 0) {
 const headers = parsed[0].map(h => h.trim().replace(/^"|"$/g, ''));
 console.log('Headers found:', headers);
 
+const idIdx = headers.indexOf('TC ID');
+if (keepId && idIdx === -1) throw new Error('Cần cột TC ID để giữ mã khi chuyển đổi.');
 const scenarioIdx = headers.findIndex(h => h === 'Test Scenario' || h === 'Test Title' || h === 'Title');
 const preCondIdx = headers.findIndex(h => h === 'Pre-Condition' || h === 'Pre-conditions' || h === 'Precondition');
 const stepsIdx = headers.findIndex(h => h === 'Test Steps' || h === 'Steps' || h === 'Test Step');
@@ -114,10 +118,13 @@ const targetHeaders = [
 ];
 
 const outputRows = [targetHeaders];
+const seen = new Set();
 
 for (let i = 1; i < parsed.length; i++) {
     const row = parsed[i];
-    if (row.length < headers.length) continue; // Skip malformed or empty rows
+    if (row.every(cell => !cell.trim())) continue;
+    if (row.length !== headers.length) throw new Error('Sai số cột ở bản ghi ' + i);
+    if (keepId && !row[idIdx].trim()) throw new Error('Thiếu TC ID ở bản ghi ' + i);
 
     const testScenario = row[scenarioIdx] || '';
     const preCondition = row[preCondIdx] || '';
@@ -125,15 +132,20 @@ for (let i = 1; i < parsed.length; i++) {
     const testData = testDataIdx !== -1 ? (row[testDataIdx] || '') : '';
     const expectedResult = row[expectedIdx] || '';
 
-    if (!testScenario && !preCondition && !testSteps && !expectedResult) {
-        continue; // Skip completely empty rows
+    if (![testScenario, testSteps, expectedResult].every(field => field.trim())) {
+        throw new Error('Thiếu tên, bước hoặc expected ở bản ghi ' + i);
+    }
+    if (keepId) {
+        const id = row[idIdx].trim();
+        if (id === '%' || seen.has(id)) throw new Error('TC ID không hợp lệ hoặc trùng ở bản ghi ' + i);
+        seen.add(id);
     }
 
     let steps = splitNumberedItems(testSteps);
     let expected = splitNumberedItems(expectedResult);
 
     // If expected result or steps is not numbered (length <= 1), do not split. Keep them grouped.
-    if (expected.length <= 1 || steps.length <= 1) {
+    if (expected.length <= 1 || steps.length !== expected.length) {
         steps = [testSteps];
         expected = [expectedResult];
     }
@@ -145,6 +157,7 @@ for (let i = 1; i < parsed.length; i++) {
 
         // Only populate case-level details on the first step row of this test case
         if (stepIdx === 0) {
+            if (keepId) targetRow[2] = row[idIdx];
             targetRow[3] = testScenario; // case_name
             targetRow[6] = testScenario; // case_description
             targetRow[7] = preCondition; // case_pre_conditions
@@ -165,5 +178,6 @@ for (let i = 1; i < parsed.length; i++) {
     }
 }
 
-fs.writeFileSync(outputFile, stringifyCSV(outputRows), 'utf-8');
+if (outputRows.length === 1) throw new Error('Không có case để chuyển đổi');
+fs.writeFileSync(outputFile, stringifyCSV(outputRows), { encoding: 'utf-8', flag: 'wx' });
 console.log(`Successfully converted and split ${outputRows.length - 1} step rows from ${parsed.length - 1} cases to ${outputFile}`);

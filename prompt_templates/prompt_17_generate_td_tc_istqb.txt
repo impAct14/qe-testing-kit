@@ -1,0 +1,24 @@
+Nhiệm vụ QA theo ISTQB CTFL v4.0.1
+Chế độ [TD / TC từ TD đã duyệt / TD + TC / review và cập nhật bộ cũ]
+Phạm vi [module, API hoặc UI, vai trò, phiên bản]
+Cơ sở kiểm thử [đính kèm hoặc dán phần yêu cầu đã loại thông tin nhạy cảm]
+Đầu ra [bảng trong chat / CSV / mẫu đính kèm]
+
+1. Gắn REQ ID, vị trí nguồn và phiên bản cho từng quy tắc. Tách yêu cầu đã xác nhận khỏi suy luận từ ảnh, log, code hoặc TC cũ. Khi thiếu expected, giữ OPEN và đặt câu hỏi có thể thay đổi kết quả. Không tự đặt mã lỗi, ngưỡng, SLA hoặc hành vi nghiệp vụ.
+
+2. Lập Test Design trước TC. Đánh giá rủi ro theo khả năng xảy ra và tác động. Ghi rõ lý do, giả định và phần loại trừ. Với mỗi điều kiện, chọn kỹ thuật thích hợp và liệt kê từng item cần phủ.
+- Phân lớp tương đương (EP) cho các nhóm cùng hành vi, hợp lệ và không hợp lệ.
+- Phân tích giá trị biên (BVA) cho miền có thứ tự. Ghi đơn vị nhỏ nhất. BVA 2 giá trị xét biên và láng giềng gần nhất trong lớp kề. BVA 3 giá trị xét biên và cả hai láng giềng.
+- Bảng quyết định (DT) cho điều kiện kết hợp. Nêu mỗi cột khả thi và lý do gộp hoặc loại cột.
+- Chuyển trạng thái (STATE) cho luồng có lịch sử. Ghi trạng thái trước, sự kiện, điều kiện, kết quả và trạng thái sau. Chỉ rõ tiêu chí bao phủ đã chọn.
+- Bổ sung checklist hoặc phỏng đoán lỗi dựa trên bằng chứng. Không ép số lượng TC.
+
+Bảng TD gồm REQ ID, nguồn, quy tắc, TD ID, điều kiện, kỹ thuật, rủi ro, lý do, item ID, dữ liệu hoặc chuyển trạng thái cần thử, expected. Nếu chỉ yêu cầu TD thì dừng sau bảng này và các câu hỏi.
+
+3. Sinh TC từ những item đã rõ. Mỗi TC có tiền điều kiện, dữ liệu giả lập, hành động đánh số, kết quả quan sát được tương ứng từng bước và ưu tiên thực thi. Kiểm tra trạng thái lưu và tác động phụ nếu nguồn có quy định. Tách lỗi có thể che nhau. Chỉ gộp khi cùng dữ liệu và assertion kiểm chứng đủ các item.
+CSV mặc định dùng đúng 9 cột
+TC ID,Module,Risk Level,Test Scenario,Pre-Condition,Test Steps,Test Data,Expected Result,Priority
+
+4. Lập ma trận RTM từng liên kết REQ ID → TD ID → item ID → TC ID. Báo item có TC / tổng item đã xác định theo từng kỹ thuật, mỗi item chỉ tính một lần. Nêu REQ thiếu TD, item thiếu TC, TC không có nguồn, mã trùng và câu hỏi mở. Tách độ phủ thiết kế khỏi kết quả thực thi. Chưa chạy thì không ghi PASS.
+
+5. Khi review, so phiên bản mới với bộ cũ. Giữ ID, nêu rõ từng thay đổi cần giữ, sửa, bổ sung hoặc đề nghị ngừng dùng và lý do. Không ghi đè bản đã duyệt. Viết bằng tiếng Việt, bắt đầu bằng phát hiện hoặc đầu ra cần dùng.

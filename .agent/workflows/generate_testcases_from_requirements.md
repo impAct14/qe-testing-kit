@@ -1,60 +1,11 @@
 ---
-description: Sinh manual test cases nhanh từ requirements (QUICK mode — không qua quy trình 6 bước).
+description: Sinh nhanh test case từ yêu cầu rõ ràng.
 skills:
   - rbt_manual_testing
 ---
 
-> **BẮT BUỘC (MANDATORY SKILL):** Bạn PHẢI nạp và đọc kỹ nội dung của skill **`rbt_manual_testing`** (tại `.agent/skills/rbt_manual_testing/SKILL.md`) trước khi bắt đầu thực hiện tác vụ này. Sử dụng **Mode QUICK** của skill.
+Đọc [hướng dẫn rbt_manual_testing](../skills/rbt_manual_testing/SKILL.md) trước khi xử lý.
 
-# Workflow: Sinh Manual Test Cases Nhanh từ Requirements
+Dùng QUICK. Lập TD rút gọn rồi xuất TC 9 cột và RTM trong một lượt. Với quy tắc chưa rõ, giữ OPEN và nêu câu hỏi có thể thay đổi expected.
 
-Workflow này sử dụng **Mode QUICK** của skill `rbt_manual_testing` để sinh test cases nhanh từ requirements đã sẵn có.
-
-## ⚠️ Nguyên tắc
-
-- **Mode:** QUICK (1 lượt duy nhất, không chờ user giữa chừng)
-- Phù hợp cho module đơn giản, requirements đã rõ ràng
-- Nếu phát hiện requirements quá phức tạp hoặc mơ hồ → **tự động chuyển sang FULL RBT** và thông báo user
-- Tất cả output bằng **Tiếng Việt**
-- **BẮT BUỘC:** Tất cả các file test case sinh ra **PHẢI** được lưu vào thư mục `test_cases/`.
-
-## Các bước thực hiện
-
-1. **Đọc và hiểu requirements** được user cung cấp
-2. **Xác định các luồng chính:** Happy Path, Negative Path, Boundary Cases
-3. **Áp dụng kỹ thuật thiết kế test case tự động:**
-   - Equivalence Partitioning (EP)
-   - Boundary Value Analysis (BVA)
-   - Decision Table (nếu có nhiều rules)
-   - State Transition (nếu có workflow)
-4. **Sinh test cases đầy đủ fields:**
-   - TC ID (format: `[DỰ_ÁN]_[MODULE]_TC_[SỐ]`)
-   - Module
-   - Test Scenario / Test Case Title
-   - Pre-conditions
-   - Test Steps (đánh số)
-   - Expected Results (đánh số tương ứng)
-   - Test Data (**phải cụ thể**, không placeholder)
-   - Priority (Critical / High / Medium / Low)
-5. **Xuất ra bảng Markdown chuẩn**
-
-## Bảng Output
-
-```
-| TC ID | Module | Test Scenario | Pre-Condition | Test Steps | Test Data | Expected Result | Priority |
-```
-
-## Quy tắc quan trọng
-
-- Test Data phải cụ thể: `test_login_01@domain.com`, không phải "email hợp lệ"
-- Phải bao gồm cả Positive, Negative, và Boundary cases
-- TC ID theo format thống nhất do user quy ước hoặc mặc định `[DỰ_ÁN]_[MODULE]_TC_[SỐ]`
-- Nếu quá nhiều TCs → chia thành Part 1, Part 2 và hỏi user
-
-## Khi nào chuyển sang FULL RBT
-
-Agent **tự động đề xuất chuyển mode** nếu phát hiện:
-- Requirements mơ hồ, cần hỏi Q&A
-- Scope lớn (>3 modules)
-- Logic nghiệp vụ phức tạp, nhiều điều kiện chồng chéo
-- User yêu cầu Traceability Matrix hoặc Risk Assessment
+Ghi kết quả ở thư mục mới do người dùng chọn hoặc trong `test_cases/<module>/<version>/` tính từ thư mục làm việc. Không ghi đè bộ case cũ. Nếu chỉ có chat, trả bảng tương đương.

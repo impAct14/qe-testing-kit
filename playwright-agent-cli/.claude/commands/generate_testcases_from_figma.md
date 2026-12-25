@@ -12,17 +12,16 @@ Khi User gọi workflow này, Agent phải thực hiện tuần tự các bướ
 
 ### Bước 1: Trích xuất Dữ liệu Thiết kế (Figma MCP)
 - Dùng công cụ của Figma MCP (ví dụ: `figma_get_file`, `figma_get_node`...) để đọc trực tiếp nội dung từ URL hoặc File Key do User cung cấp.
-- **Dữ liệu cần thu thập:** 
+- **Dữ liệu cần thu thập:**
   - Các phần tử tương tác: Buttons, Inputs, Checkboxes, Dropdowns.
   - Các trạng thái UI: Hover, Active, Disabled, Error states.
   - Text, Placeholder, cấu trúc Layout, và tên của các Layer/Components.
 
 ### Bước 2: Phân tích Yêu Cầu (Requirements Extraction)
-- Dịch các thành phần UI vừa lấy được thành Yêu cầu chức năng (Functional) và Yêu cầu giao diện (Non-functional/Visual).
-- *Ví dụ: "Form có input email và nút Submit bị disabled ban đầu" -> Yêu cầu: "Nút Submit chỉ được enable khi input email hợp lệ".*
+- Ghi node ID và phiên bản, phân biệt thuộc tính nhìn thấy với hành vi suy đoán. Nút ban đầu bị vô hiệu hóa chưa cho biết điều kiện để bật. Ghi câu hỏi nếu thiếu quy tắc.
 
 ### Bước 3: Sinh Test Cases (Áp dụng `rbt_manual_testing`)
-- Sử dụng format của `rbt_manual_testing` (QUICK mode) để viết Test Cases.
+- Đọc [hướng dẫn QUICK](../skills/rbt_manual_testing/SKILL.md). Gắn item với node tương ứng. Chỉ tạo expected có căn cứ.
 - **Phạm vi cover bắt buộc:**
   - **UI/Visual Testing:** Kiểm tra text, layout, trạng thái component theo chuẩn Figma.
   - **Functional Testing:** Kịch bản thao tác dự kiến của người dùng.

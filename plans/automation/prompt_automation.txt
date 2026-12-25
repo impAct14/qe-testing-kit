@@ -16,7 +16,7 @@
 
 /generate_automation_from_testcases
 
-Bạn là Senior Automation Engineer với 10 năm kinh nghiệm. Hãy tự động hóa toàn bộ Manual Test Cases bên dưới thành automation test script hoàn chỉnh, chạy được, PASS 100%.
+Hãy tự động hóa các Manual Test Cases bên dưới. Đối chiếu kết quả với yêu cầu, báo rõ case chưa chạy và lỗi còn lại.
 
 === TECH STACK ===
 
@@ -29,7 +29,7 @@ Bạn là Senior Automation Engineer với 10 năm kinh nghiệm. Hãy tự đ�
 === THÔNG TIN MÔI TRƯỜNG ===
 
 - URL: [Ví dụ: https://app.anhtester.com/login]
-- Tài khoản Test: [Ví dụ: admin@anhtester.com / Admin@123]
+- Tài khoản test lấy từ [tên biến môi trường, không dán mật khẩu]
 - Trình duyệt: [Chrome / Firefox / Edge -- mặc định Chromium]
 
 === KIẾN TRÚC PROJECT ===
@@ -52,8 +52,8 @@ TC_LOGIN_001: Đăng nhập thành công với tài khoản hợp lệ
 - Tiền điều kiện: User đã có tài khoản active
 - Các bước:
   1. Mở trang Login
-  2. Nhập email: admin@anhtester.com
-  3. Nhập password: Admin@123
+  2. Nhập email từ biến môi trường của tài khoản test
+  3. Nhập mật khẩu từ biến môi trường
   4. Click nút Sign In
 - Kết quả mong đợi: Chuyển hướng sang Dashboard, hiển thị tên user Admin
 
@@ -61,7 +61,7 @@ TC_LOGIN_002: Đăng nhập thất bại với password sai
 - Tiền điều kiện: User đã có tài khoản active
 - Các bước:
   1. Mở trang Login
-  2. Nhập email: admin@anhtester.com
+  2. Nhập email từ biến môi trường của tài khoản test
   3. Nhập password sai: WrongPassword
   4. Click nút Sign In
 - Kết quả mong đợi: Hiển thị thông báo lỗi Invalid credentials
@@ -73,7 +73,7 @@ TC_LOGIN_002: Đăng nhập thất bại với password sai
 2. Page Object Model: Phân tách rõ Pages và Tests.
 3. Smart Waits: KHÔNG BAO GIỜ dùng Thread.sleep, page.waitForTimeout. Chỉ auto-waiting.
 4. Unique Test Data: Dữ liệu unique + traceable format: auto_[testName]_[timestamp]@test.com
-5. Self-fix Loop: Sau khi sinh code, tự chạy test, nếu FAIL thì tự đọc log, tự sửa, chạy lại, đến khi PASS.
+5. Mỗi bước tối đa 3 lần thử, kể cả lần đầu. Chỉ tự sửa lỗi script có bằng chứng. Không đổi expected, bỏ assertion hoặc tăng retry để đạt PASS. Dừng khi chạm giới hạn của runner. Ghi lại lỗi sản phẩm, dữ liệu hay môi trường và phần chưa kiểm chứng.
 6. Clean Code: Sau khi PASS, xóa debug logs, unused code, commented code, deliver bản sạch.
 
 === QUY TRÌNH THỰC HIỆN (AI tự chạy toàn bộ) ===
@@ -84,7 +84,7 @@ Tự động thực hiện tuần tự 6 bước sau mà KHÔNG cần hỏi tôi
 2. Mở browser, điều hướng URL, inspect DOM, thu thập locators (bảng)
 3. Thiết kế POM, tạo Page classes với locators từ Bước 2
 4. Sinh Test Data, tạo class DataGenerator (unique + traceable)
-5. Sinh Test Script, viết test file, chạy test, self-fix loop đến khi PASS
-6. Dọn dẹp code, xóa debug artifacts, deliver bản clean code
+5. Sinh và chạy test, đối chiếu ID và số case thực chạy, ghi kết quả trước/sau mỗi thay đổi
+6. Dọn code tạm, giữ bằng chứng đã che dữ liệu nhạy cảm và báo kết quả thực tế
 
 Bắt đầu ngay. Xác nhận ngắn gọn rồi tiến hành Bước 2 (mở browser inspect DOM).
