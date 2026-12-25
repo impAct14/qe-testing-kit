@@ -7,6 +7,12 @@ AI-powered testing workflow cho team QE ShopBase. 2 phase:
 1. **Gen test case** từ nghiệp vụ → `test_cases/`
 2. **AI execute test case** như tester (thay manual)
 
+## Quy tắc QA cho cả hai luồng
+
+@docs/qe/QA_AUTOMATION.md
+
+Áp dụng quy tắc chung cùng hướng dẫn của luồng đã chọn. Giữ nguyên giới hạn dừng và định dạng báo cáo của từng runner.
+
 ## Core philosophy — Framework-agnostic workflow
 
 Asset chính = **workflow + SKILL + Rule** (markdown trong `.agent/`). Tools ở layer dưới (Antigravity / Microsoft Playwright Agent CLI / Playwright MCP) là interchangeable. SKILL chỉ đổi invoke layer, không đổi logic.

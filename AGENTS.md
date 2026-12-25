@@ -4,6 +4,8 @@ AI-powered QE testing kit for ShopBase. Two-phase workflow: generate test cases 
 
 ## Read first
 
+Đọc [quy tắc QA dùng chung](docs/qe/QA_AUTOMATION.md) trước khi review, tạo hoặc sửa test. Chọn hướng dẫn theo tác vụ trong đó. Giữ các quy tắc riêng của từng runner.
+
 | File                             | Why                                                          |
 | -------------------------------- | ------------------------------------------------------------ |
 | `CLAUDE.md`                      | Router — tells you which path to use (AG vs CLI)             |
@@ -31,7 +33,7 @@ AI-powered QE testing kit for ShopBase. Two-phase workflow: generate test cases 
 | `test_reports/`         | TOML execution reports (shared, AG benchmarks here)                   |
 | `specs/`                | Requirements/spec docs per block (90+ modules)                        |
 | `plans/`                | 6-step workflows: `manual/` (AI-RBT) and `automation/` (context→code) |
-| `prompt_templates/`     | 15 reusable prompt templates for common tasks                         |
+| `prompt_templates/`     | Reusable prompt templates for common QA tasks                         |
 | `playwright-agent-cli/` | CLI path — isolated, has own AGENTS.md + CLAUDE.md + docs/            |
 | `report-compare-figma/` | Figma vs live UI comparison outputs                                   |
 | `chore/`                | POCs and experiments (playwright-cli, stagehand)                      |
@@ -80,7 +82,7 @@ playwright-agent-cli: `TEST_BUILDER_URL`, `TEST_EMAIL`, `TEST_PASSWORD`, `TEST_S
 - **No hard sleep**: Use Playwright smart waits (`expect().toBeVisible()`, etc.), never `waitForTimeout`.
 - **No locator guessing**: Inspect real DOM before writing any selector. Verify on live browser before committing.
 - **Test data**: All unique fields (email, username, ID) must be random + traceable. Format: `test_<name>_<timestamp>@auto.test`.
-- **Self-fix cap**: Max 3 attempts per step → hard stop. Log reason, skip, move on.
+- **Self-fix cap**: Tối đa 3 lần thử mỗi bước, kể cả lần đầu. Dừng và ghi bằng chứng khi hết lượt. Với CLI, theo quy tắc phân loại và ghi FAIL của runner. Không biến lỗi assertion thành SKIP.
 - **Step timeout**: 60s → skip with reason.
 - **3 consecutive skips** → stop entire run (setup issue).
 - **WB DnD**: For `playwright-agent-cli/`, always follow `playwright-agent-cli/.claude/skills/drag-drop-block/SKILL.md`. Do not summarize or reimplement the DnD internals here.
@@ -108,6 +110,8 @@ playwright-agent-cli: `TEST_BUILDER_URL`, `TEST_EMAIL`, `TEST_PASSWORD`, `TEST_S
 | Let AI self-fix loop forever      | 3 attempts max, then stop        |
 
 ## Bug classification
+
+Phân biệt lỗi dữ liệu, cấu hình và yêu cầu chưa rõ theo [bảng chẩn đoán](docs/qe/DEBUGGING.md) trước khi quy lỗi cho ứng dụng hoặc script. Trong CLI, bảng này hỗ trợ phân tích sau lượt chạy và giữ nguyên quy trình A/B/C.
 
 - **Automation bug** (selector miss, timing) → log in per-run action-log
 - **App bug** (render wrong, expected mismatch) → file in `playwright-agent-cli/docs/app-bugs/` (Google Sheet tracking, NOT JIRA)

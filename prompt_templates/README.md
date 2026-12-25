@@ -18,13 +18,14 @@ Khác với `plan/` (quy trình 6 bước), các prompt ở đây là **1 lần 
 | 07 | `prompt_07_generate_test_data.txt` | Sinh test data có cấu trúc | `/generate_test_data` |
 | 08 | `prompt_08_analyze_flaky_tests.txt` | Phân tích test không ổn định | `/analyze_flaky_tests` |
 | 09 | `prompt_09_create_api_tests.txt` | Viết test API từ Swagger | `/generate_api_tests_from_swagger` |
+| 16 | [prompt_16_maintain_automation.txt](prompt_16_maintain_automation.txt) | Review hoặc sửa test theo bằng chứng, đối chiếu trước/sau | [Quy trình bảo trì](../docs/qe/WORKFLOW.md) |
 
 ## Cách sử dụng
 
 1. Chọn prompt phù hợp với tác vụ
 2. Mở file `.txt`
 3. Thay thế các phần trong `[...]` bằng dữ liệu thực tế
-4. Copy toàn bộ nội dung → paste vào Antigravity chat → gửi
+4. Dán prompt vào công cụ đang dùng. Với prompt 16, chọn rõ chỉ review hay cho phép sửa và chạy test. Ẩn dữ liệu nhạy cảm trước khi gửi.
 
 ## Khác biệt với plan/
 

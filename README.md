@@ -1,4 +1,16 @@
+# QE Testing Kit
 
+## Bảo trì test với AI
+
+Đọc [quy tắc QA](docs/qe/QA_AUTOMATION.md) để chọn đúng phạm vi, phản biện giả định và kiểm chứng kết quả trước khi báo PASS.
+
+| Bạn muốn làm gì? | Bắt đầu từ đâu? |
+|---|---|
+| Dùng ngay trong chat, không cần mở repo | [Sao chép prompt bảo trì test](prompt_templates/prompt_16_maintain_automation.txt), điền ID case, nguồn expected và log đã ẩn dữ liệu nhạy cảm |
+| Phân tích regression hoặc sửa từng case | [Quy trình trước và sau khi sửa](docs/qe/WORKFLOW.md) và [bảng chẩn đoán](docs/qe/DEBUGGING.md) |
+| Kiểm tra cùng một quy tắc nghiệp vụ với hai framework | [Playwright TypeScript](docs/qe/PLAYWRIGHT.md) và [Karate Java](docs/qe/KARATE.md) |
+
+Trong repo, `CLAUDE.md`, `AGENTS.md` và `GEMINI.md` cùng trỏ tới bộ quy tắc này. Nếu dùng ở dự án khác, sao chép cả thư mục `docs/qe/` và thêm dòng yêu cầu đọc `docs/qe/QA_AUTOMATION.md` vào file hướng dẫn hiện có của dự án. Riêng Claude Code có thể dùng dòng `@docs/qe/QA_AUTOMATION.md` trong `CLAUDE.md` ở thư mục gốc.
 
 ## 🌟 Tính Năng Nổi Bật
 
@@ -70,6 +82,7 @@ Sao chép và tùy chỉnh dữ liệu trong `[...]` để sử dụng ngay.
 | 10 | `prompt_10_turbo_mode.txt` | Tối ưu script chạy tốc độ cao (Turbo) |
 | 11 | `prompt_11_hyper_extreme_mode.txt` | Script siêu tốc độ, bỏ qua các bước chờ |
 | 12 | `prompt_12_convert_rbt_to_technical_script.txt` | Chuyển đổi bảng RBT sang danh sách các bước |
+| 16 | [prompt_16_maintain_automation.txt](prompt_templates/prompt_16_maintain_automation.txt) | Review, sửa và kiểm chứng test theo từng case |
 
 ---
 
@@ -79,7 +92,7 @@ Sao chép và tùy chỉnh dữ liệu trong `[...]` để sử dụng ngay.
    Hoặc bạn có thể copy trực tiếp thư mục `.agent` từ repo này.
    
 2. **Tích hợp vào dự án của bạn:**
-   Copy thư mục `.agent` vào thư mục gốc (root directory) của dự án mà bạn đang làm việc.
+   Copy thư mục `.agent` vào thư mục gốc (root directory) của dự án mà bạn đang làm việc. Để dùng thêm quy tắc QA ở đầu trang, mang theo `docs/qe/` và thêm hướng dẫn đọc vào `GEMINI.md` của dự án.
 
 3. **Bắt đầu trò chuyện với AI trên Antigravity:**
    Khi mở dự án, AI sẽ tự động nhận diện thư mục `.agent` và áp dụng cấu hình của **Anh Tester**.

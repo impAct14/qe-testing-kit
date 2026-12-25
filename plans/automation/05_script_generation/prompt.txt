@@ -7,7 +7,7 @@
 # CÁCH DÙNG:
 # 1. Gửi prompt này SAU KHI đã review POM (Bước 3) và Data (Bước 4)
 # 2. AI sẽ sinh file Test script hoàn chỉnh
-# 3. Chạy test → nếu fail → AI tự fix → lặp đến khi PASS
+# 3. Chạy test, phân loại lỗi và kiểm chứng thay đổi
 # ============================================================
 
 ---START---
@@ -57,11 +57,12 @@ await expect(page).toHaveURL(/dashboard/);
 ### 5. Self-fix Loop (Chế độ tự sửa)
 
 Sau khi sinh code, AI **phải tự chạy test**:
-1. Execute test bằng terminal
-2. Nếu **PASS** → DONE, sang Bước 6
-3. Nếu **FAIL** → Đọc error log → Phân tích root cause → Sửa code → Chạy lại
-4. Lặp lại cho đến khi PASS ổn định
-5. **KHÔNG hỏi user** trong quá trình self-fix (trừ khi phát hiện business rule không rõ)
+
+1. Đối chiếu ID và số test thực chạy. Nếu không chạy được hoặc chọn 0 test, báo rõ lý do.
+2. Ghi lỗi đầu tiên, expected, actual và bằng chứng đã che dữ liệu nhạy cảm. Phân biệt lỗi ứng dụng, script, dữ liệu và môi trường.
+3. Chỉ tự sửa lỗi script có căn cứ và chạy lại cùng case. Giữ nguyên assertion nghiệp vụ. Không tăng timeout hoặc retry để che lỗi.
+4. Tối đa 3 lần thử mỗi bước, tính cả lần đầu. Dừng sớm theo quy tắc runner. Khi thiếu căn cứ, báo phần chưa xác minh và bước tiếp theo.
+5. Ghi kết quả trước và sau. Chỉ sang Bước 6 khi đạt tiêu chí ổn định của dự án.
 
 ---
 

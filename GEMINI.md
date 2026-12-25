@@ -3,6 +3,8 @@
 > **Scope:** Áp dụng cho mọi tác vụ Test Automation do Gemini (Antigravity) hoạt động trong dự án này.
 > **Mục tiêu:** Sinh ra test scripts hiệu quả, ổn định – dễ debug – dễ scale – CI friendly.
 
+Đọc [quy tắc QA dùng chung](docs/qe/QA_AUTOMATION.md) trước khi phân tích, review hoặc tự sửa test. Giữ các tiêu chí bàn giao UI bên dưới.
+
 ## Browser Rules (MANDATORY)
 
 ### 🖥️ Viewport & Mode
@@ -30,7 +32,7 @@ navigate → resize(1920×1080) → wait_for(page_load) → snapshot → interac
 ### ⏳ Timeout & Skip Policy
 * Nếu một **step** trong một test case thực thi quá lâu (**từ 1 phút trở lên**) mà không có tiến triển:
     * **BẮT BUỘC** dừng (skip) test case hiện tại.
-    * **Ghi nhận lí do skip** rõ ràng vào báo cáo (ví dụ: "Timeout: Web Builder loading quá lâu > 3p").
+    * **Ghi nhận lí do skip** rõ ràng vào báo cáo (ví dụ: "Timeout: Web Builder không tiến triển trong 60 giây").
     * Chuyển sang test case tiếp theo hoặc thử phục hồi (refresh page) trước khi tiếp tục.
 
 ---
@@ -99,9 +101,11 @@ Test chỉ được coi là **hoàn thành** khi đáp ứng **toàn bộ** các
 
 ## 2. Quy Trình Làm Việc (Workflow)
 
+Các bước DOM và POM dưới đây áp dụng cho UI. Với API, đối chiếu request, response và tác động nghiệp vụ với hợp đồng.
+
 - **Recon (Điều tra):** Luôn inspect giao diện thực tế hoặc DOM/HTML/XML trước khi viết automation. Tuyệt đối KHÔNG ĐOÁN locator.
 - **Implementation:** Giữ vững mô hình **Page Object Model (POM)**. Phân tách rõ Page objects, Test execution và Utils/Test data.
-- **Execution & Self-fix:** Chạy test ngay sau khi code xong. Nếu test FAIL → tự đọc log → phân tích root cause → sửa code → chạy lại → đến khi PASS ổn định. Chỉ hỏi User khi gặp business rule mâu thuẫn.
+- **Execution & Self-fix:** Chạy đúng case, ghi bằng chứng và chỉ tự sửa lỗi automation đã xác định. Tối đa 3 lần thử mỗi bước, tính cả lần đầu. Dừng tự sửa bước hiện tại khi có lỗi sản phẩm, mâu thuẫn yêu cầu hoặc timeout. Không nới assertion để đạt PASS. Dừng cả lượt nếu 3 case liên tiếp bị SKIP.
 - **Cleanup:** Gỡ bỏ debug logs, code thừa, locator không dùng trước khi deliver.
 
 ## 3. Tech Stack Hỗ Trợ

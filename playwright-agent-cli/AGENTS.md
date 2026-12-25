@@ -4,6 +4,8 @@ Workspace dùng được bởi mọi AI coding agent (Claude Code, Antigravity, 
 
 `.claude/` folder name historical (Claude Code native) nhưng content tool-agnostic — mọi AI agent có thể đọc.
 
+Đọc [quy tắc QA dùng chung](../docs/qe/QA_AUTOMATION.md) nếu chưa đọc từ thư mục gốc. Khi chạy CSV, áp dụng giới hạn dừng và cách ghi nhận kết quả trong mục Loop control bên dưới.
+
 ## Tool layer
 
 **Microsoft Playwright Agent CLI v0.1.13** (`npx playwright-cli`). Daemon-based browser automation. Invoke qua Bash tool.
@@ -165,4 +167,4 @@ Workspace này (`playwright-agent-cli/`) focus playwright-cli + cross-tool AI ag
 
 ---
 
-**Last updated**: 2026-05-25 (post `.agent/` bridge deletion)
+**Last updated**: 2026-12-25

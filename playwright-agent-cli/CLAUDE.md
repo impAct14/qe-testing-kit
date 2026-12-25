@@ -2,6 +2,8 @@
 
 Đây là **CLI path** của QE testing kit. Folder isolation: KHÔNG cross-reference root `qe-testing-kit/.agent/` (đó là AG path).
 
+Nếu chưa nạp từ thư mục gốc, đọc [quy tắc QA dùng chung](../docs/qe/QA_AUTOMATION.md). Khi chạy CSV, giữ nguyên giới hạn dừng, phân loại A/B/C và mẫu báo cáo của CLI. Sau HARD STOP, chỉ phân tích sâu ở lượt retro.
+
 ## Working scope
 
 - **SKILLs**: `.claude/skills/` — single source of truth cho mọi AI agent (Claude Code, Antigravity, Cursor, etc.). 15 QE SKILL + 1 MS `playwright-cli` skill từ `install --skills`.
