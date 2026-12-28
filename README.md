@@ -46,6 +46,23 @@ node --test tests/istqb.test.mjs
 
 Dùng `--td-only` cho bản thiết kế hoặc `--allow-gaps` cho bản nháp còn thiếu liên kết. Mặc định công cụ báo lỗi khi còn câu hỏi mở hoặc liên kết thiếu. Xem [kỹ thuật theo ISTQB CTFL v4.0.1](.agents/skills/istqb-td-tc/references/techniques.md) và [chuyển đổi TestHub](plans/manual/06_template_mapping/README.md). Mẫu CSV và cách đặt ID là quy ước của kit.
 
+## Dùng Codex sau mỗi lượt regression
+
+Mở Codex ở gốc repo. Chọn lệnh theo mục tiêu. Các ví dụ bên dưới chỉ dùng dữ liệu Coupon giả lập.
+
+| Mục tiêu | Nội dung gửi Codex |
+|---|---|
+| Tìm lỗi mới | `$sit-regression So sánh after.json với before.json trong ví dụ Coupon. Nêu ID mới FAIL, yêu cầu liên quan và cách kiểm tra. Chỉ review.` |
+| Cải thiện kit | `$qe-improve-kit Khi lần chạy sau chỉ có SKIP, không được coi lỗi trước đã sửa xong. Kiểm tra quy tắc hiện có, bổ sung test đối chứng nếu thiếu và chạy lại offline.` |
+
+Xem [báo cáo trước và sau](.agents/skills/sit-regression/examples/report.md), [quy ước dữ liệu](.agents/skills/sit-regression/SKILL.md) và [mẫu ghi bài học](.agents/skills/qe-improve-kit/SKILL.md). Nhập một tình huống tổng quát do bạn tự viết, quy tắc mong muốn và một phản ví dụ. Giữ Memory, mã nguồn nội bộ, log và dữ liệu thật ngoài repo. Hai lệnh trên chỉ làm việc khi được gọi trong ngữ cảnh có đủ file của kit.
+
+Chạy bộ kiểm tra thiết kế và regression tại gốc với Node.js 20.6+.
+
+```bash
+node --test tests/istqb.test.mjs tests/sit-regression.test.mjs
+```
+
 ## Chọn phần cần dùng
 
 - **Review và thiết kế** — [6 bước theo rủi ro](plans/manual/README.md), [thư viện prompt](prompt_templates/README.md) và [chia lô theo ID](TIPS_QUOTA.md).

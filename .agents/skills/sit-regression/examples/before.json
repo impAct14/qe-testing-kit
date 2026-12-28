@@ -1,0 +1,10 @@
+[
+  {"id":"TC-01","attempts":["PASS"]},
+  {"id":"TC-02","attempts":["FAIL"],"signal":"SETUP"},
+  {"id":"TC-03","attempts":["FAIL"],"signal":"SETUP"},
+  {"id":"TC-04","attempts":["PASS"]},
+  {"id":"TC-05","attempts":["FAIL"],"signal":"BUSINESS"},
+  {"id":"TC-06","attempts":["PASS"]},
+  {"id":"TC-07","attempts":["FAIL","PASS"],"signal":"TIMEOUT"},
+  {"id":"TC-08","attempts":["SKIP"]}
+]

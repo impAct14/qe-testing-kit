@@ -18,6 +18,11 @@ Bộ công cụ QA cho API và UI. Các ví dụ Web Builder chỉ áp dụng ch
 
 Đọc [istqb-td-tc](.agents/skills/istqb-td-tc/SKILL.md) để lập TD, sinh TC, review hoặc cập nhật bộ cũ. Khi cần duyệt từng phần dùng [kế hoạch manual](plans/manual/README.md). Giữ REQ ID, TD ID, item ID và TC ID. Tách câu hỏi mở cùng phần thiếu liên kết. Tuyệt đối không xem số lượng TC đã sinh là số test đã chạy.
 
+## Regression và cải tiến kit
+
+- Khi đối chiếu kết quả, theo [sit-regression](.agents/skills/sit-regression/SKILL.md). Đếm theo TC ID, tách retry, SKIP và thiếu kết quả. Giữ liên kết với yêu cầu.
+- Khi được yêu cầu biến bài học QA thành thay đổi của kit, theo [qe-improve-kit](.agents/skills/qe-improve-kit/SKILL.md). Tạo ví dụ giả lập và đối chứng. Không nhập Memory hoặc log nội bộ vào repo.
+
 ## Chọn công cụ
 
 - Antigravity tại gốc dùng quy tắc, skill và workflow trong `.agent/`.
